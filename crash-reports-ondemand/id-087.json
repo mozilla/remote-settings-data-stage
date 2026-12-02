@@ -1,1 +1,16 @@
-{"description":"main (Windows nightly): js::gc::detail::ChunkPtrHasStoreBuffer","hashes":["940cb423b235a97108508ee1e6b86d7e7512a662bb65dca5b06d806684f10b5d","5641b4c29fa3020a1970a0e2f62abaffbe836dcbaf32c6343510bcbe904c1e75","56e07f741fafa56112115fb04012b4f55e65cd2fd03fe0fe00198b0039f089dd","2a8db56be2a27ef7ffe76f9e29e9f3edb629839b134d49059753c9629357731e","5d1e11ec232e095f5acc94f5cf0811471c4eee83bb0acba16e85ace9711bdf63","b06d9d45fba715c9336a50e8b2e5c64f50b29c460822d1d7b60353c5b07d8c9c","9424b908490b08cfef04f8c2f09729d04fc4c27ae6db1516cc61d0d72f5afde3"],"id":"id-087","last_modified":1796113851439,"schema":1796113323326}
+{
+  "description": "main (Windows nightly): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash | js::gc::AllocateTenuredCellInGC",
+  "hashes": [
+    "03908790aea01e1011eb8d18092071cd2bcdfcbe63b5222fa6a20003dfefd863",
+    "860a584e36eb82b38b33a1b7639c6fe3b0a5bb86f57cefb1c591cf63d2c39821",
+    "c9a69590878d3752e5f94b9c38f0c8631b73bbc1beda3ab5680b422cfaf256ad",
+    "84dafdbf82a6eb5afd7d54b75c82c1a5c39a1d45b8f3293042455fa7d8c29577",
+    "2f55ddff20155f9c9057acfec829a71768df10912dc687d3e98aeefa63441b55",
+    "a3bea3f6f427543e4c11fdbca82e6387465abbeef665ef6d421b9e64b3b88d58",
+    "2ebc7dd7ed64326adba19312b54daa92fcb97747a26f359baa79c82dd2a1e43b",
+    "173967780660a1a65d88aa9e609e27961a1f30014e37b46dd4af761cd0f2ef41"
+  ],
+  "id": "id-087",
+  "last_modified": 1796200887523,
+  "schema": 1796200343931
+}
