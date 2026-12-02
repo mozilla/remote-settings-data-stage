@@ -13,7 +13,9 @@
         "/buckets/main",
         "/buckets/main-preview",
         "/buckets/security-state",
-        "/buckets/security-state-preview"
+        "/buckets/security-state-preview",
+        "/buckets/thunderbird",
+        "/buckets/thunderbird-preview"
       ],
       "description": "Track modifications of records in Kinto and store the collection timestamps into a specific bucket and collection.",
       "url": "http://kinto.readthedocs.io/en/latest/tutorials/synchronisation.html#polling-for-remote-changes",
@@ -27,7 +29,7 @@
     }
   },
   "config": {
-    "hash": "9e6b7a414f5ada9a4045c16fd4cd675a0a758c5356ba592a892cf8f4609ceb5d",
+    "hash": "dd962225acb46b608fb3c92cdfd227743ab4cb28a1ac9443023f863b61a85d73",
     "path": "/etc/kinto.ini"
   },
   "http_api_version": "1.23",
