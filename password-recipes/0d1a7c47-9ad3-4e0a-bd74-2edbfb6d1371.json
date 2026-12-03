@@ -1,1 +1,11 @@
-{"description":"United uses a useless password field plus one per frequent flyer number during checkin. Don't save any of them (Bug 1330810)","hosts":["www.united.com"],"id":"0d1a7c47-9ad3-4e0a-bd74-2edbfb6d1371","last_modified":1598544380736,"notPasswordSelector":"input[type='password']","pathRegex":"^\\/travel\\/checkin\\/changefqtv.aspx","schema":1598544125841}
+{
+  "description": "United uses a useless password field plus one per frequent flyer number during checkin. Don't save any of them (Bug 1330810)",
+  "hosts": [
+    "www.united.com"
+  ],
+  "id": "0d1a7c47-9ad3-4e0a-bd74-2edbfb6d1371",
+  "last_modified": 1598544380736,
+  "notPasswordSelector": "input[type='password']",
+  "pathRegex": "^\\/travel\\/checkin\\/changefqtv.aspx",
+  "schema": 1598544125841
+}

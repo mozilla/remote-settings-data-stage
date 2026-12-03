@@ -1,1 +1,10 @@
-{"description":"anthem uses a hidden password and username field to disable filling","hosts":["www.anthem.com"],"id":"ebf92144-aac1-4088-a244-1f4a0b324010","last_modified":1598544380744,"passwordSelector":"#LoginContent_textLoginPass","schema":1598544125551}
+{
+  "description": "anthem uses a hidden password and username field to disable filling",
+  "hosts": [
+    "www.anthem.com"
+  ],
+  "id": "ebf92144-aac1-4088-a244-1f4a0b324010",
+  "last_modified": 1598544380744,
+  "passwordSelector": "#LoginContent_textLoginPass",
+  "schema": 1598544125551
+}

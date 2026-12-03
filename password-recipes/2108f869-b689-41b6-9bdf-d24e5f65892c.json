@@ -1,1 +1,10 @@
-{"description":"An ephemeral password-shim field is incorrectly selected as the username field","hosts":["www.discover.com"],"id":"2108f869-b689-41b6-9bdf-d24e5f65892c","last_modified":1598544380742,"schema":1598544125653,"usernameSelector":"#login-account"}
+{
+  "description": "An ephemeral password-shim field is incorrectly selected as the username field",
+  "hosts": [
+    "www.discover.com"
+  ],
+  "id": "2108f869-b689-41b6-9bdf-d24e5f65892c",
+  "last_modified": 1598544380742,
+  "schema": 1598544125653,
+  "usernameSelector": "#login-account"
+}

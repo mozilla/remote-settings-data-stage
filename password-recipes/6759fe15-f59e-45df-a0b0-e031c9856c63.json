@@ -1,1 +1,11 @@
-{"description":"The Fortuneo bank uses a different form for each input, defeating the password manager (Bug 1433754)","hosts":["mabanque.fortuneo.fr"],"id":"6759fe15-f59e-45df-a0b0-e031c9856c63","last_modified":1598544380731,"pathRegex":"\\\\/identification\\\\.jsp$","schema":1598544126035,"usernameSelector":"input[name='LOGIN']"}
+{
+  "description": "The Fortuneo bank uses a different form for each input, defeating the password manager (Bug 1433754)",
+  "hosts": [
+    "mabanque.fortuneo.fr"
+  ],
+  "id": "6759fe15-f59e-45df-a0b0-e031c9856c63",
+  "last_modified": 1598544380731,
+  "pathRegex": "\\\\/identification\\\\.jsp$",
+  "schema": 1598544126035,
+  "usernameSelector": "input[name='LOGIN']"
+}

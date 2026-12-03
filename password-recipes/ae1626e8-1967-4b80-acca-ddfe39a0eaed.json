@@ -1,1 +1,12 @@
-{"description":"Tibia uses type=password for its username field and puts the email address before the password field during registration","hosts":["secure.tibia.com"],"id":"ae1626e8-1967-4b80-acca-ddfe39a0eaed","last_modified":1598544380739,"passwordSelector":"#password1, input[name='loginpassword']","pathRegex":"^\\/account\\/","schema":1598544125751,"usernameSelector":"#accountname, input[name='loginname']"}
+{
+  "description": "Tibia uses type=password for its username field and puts the email address before the password field during registration",
+  "hosts": [
+    "secure.tibia.com"
+  ],
+  "id": "ae1626e8-1967-4b80-acca-ddfe39a0eaed",
+  "last_modified": 1598544380739,
+  "passwordSelector": "#password1, input[name='loginpassword']",
+  "pathRegex": "^\\/account\\/",
+  "schema": 1598544125751,
+  "usernameSelector": "#accountname, input[name='loginname']"
+}
