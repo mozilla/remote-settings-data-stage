@@ -1,1 +1,102 @@
-{"bucket":"security-state-preview","displayFields":["description","url","admissible","crlite_enrolled"],"id":"ct-logs","last_modified":1796142331578,"schema":{"additionalProperties":false,"description":"Metadata for one CT log","properties":{"admissible":{"description":"Whether SCTs from this log are admissible in CT policy checks.","title":"Admissible","type":"boolean"},"crlite_enrolled":{"description":"Whether or not CRLite monitors this log.","title":"CRLite enrolled","type":"boolean"},"description":{"description":"A description of the CT log","title":"Description","type":"string"},"key":{"description":"The CT log's signature verification key. A DER encoded X.509\nSubjectPublicKeyInfo field presented in base64.","title":"Signature verification key","type":"string"},"logID":{"description":"The CT log's RFC 6962 LogID presented in base64.","title":"Log ID","type":"string"},"mmd":{"description":"The CT log's maximum merge delay in seconds.","title":"Maximum merge delay","type":"integer"},"operator":{"description":"The name of the organization that operates this log.","title":"Operator","type":"string"},"tiled":{"description":"Whether this log supports the static-ct API","title":"Tiled","type":"boolean"},"url":{"description":"The CT log's base URL for RFC 6962 client messages.","title":"URL","type":"string"}},"required":["admissible","crlite_enrolled","description","key","logID","mmd","operator","url"],"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEbWkbrNkMJ4rAYje+SkQCU5F2k7vQbUzd2isWlwTJKtnY3xqL7BEXzXRB19BZbp7+MokUqz8Qh0q3r5sAoYB/SX0alCHUTIEJSCSn8lqqhyLMFtCuBuov7pcAnsaIPiY5","ref":"1olnpspx2o88r13oszslp7obs5","signature":"aX1Fo83J2COtgtxX80dddxmURS5055CX0sPTAVCxsA7kNbbyGSyjG_gLc_wQYZ3RVqoCh2mkqjas6PWaCH0j49m7SLew8hmlSvIvYiZqkmp59gLWTEo4TgvTJq1fRBIy","signer_id":"cas_new_onecrl","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/onecrl.content-signature.mozilla.org-2027-01-09-18-02-32.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEbWkbrNkMJ4rAYje+SkQCU5F2k7vQbUzd2isWlwTJKtnY3xqL7BEXzXRB19BZbp7+MokUqz8Qh0q3r5sAoYB/SX0alCHUTIEJSCSn8lqqhyLMFtCuBuov7pcAnsaIPiY5","ref":"1olnpspx2o88r13oszslp7obs5","signature":"aX1Fo83J2COtgtxX80dddxmURS5055CX0sPTAVCxsA7kNbbyGSyjG_gLc_wQYZ3RVqoCh2mkqjas6PWaCH0j49m7SLew8hmlSvIvYiZqkmp59gLWTEo4TgvTJq1fRBIy","signer_id":"cas_new_onecrl","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/onecrl.content-signature.mozilla.org-2027-01-09-18-02-32.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEbWkbrNkMJ4rAYje+SkQCU5F2k7vQbUzd2isWlwTJKtnY3xqL7BEXzXRB19BZbp7+MokUqz8Qh0q3r5sAoYB/SX0alCHUTIEJSCSn8lqqhyLMFtCuBuov7pcAnsaIPiY5","ref":"38lxmz8cd4e5e1q367obtkqjpp","signature":"iPbmnj3iDAtA59hqL23E3qHgRv8XYFZlMKiFH9Zo-EGSYO4bYCTjc5Kyq8DNo01_pHzI3U_QBVJ2ve3hU6yKYuwaD_MH4J8YtJBN8oj9Uds_vgHmMjx-SbbXaALTBbil","signer_id":"cas_new_onecrl","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/onecrl.content-signature.mozilla.org-2027-01-09-18-02-32.chain"}]}
+{
+  "bucket": "security-state-preview",
+  "displayFields": [
+    "description",
+    "url",
+    "admissible",
+    "crlite_enrolled"
+  ],
+  "id": "ct-logs",
+  "last_modified": 1796142331578,
+  "schema": {
+    "additionalProperties": false,
+    "description": "Metadata for one CT log",
+    "properties": {
+      "admissible": {
+        "description": "Whether SCTs from this log are admissible in CT policy checks.",
+        "title": "Admissible",
+        "type": "boolean"
+      },
+      "crlite_enrolled": {
+        "description": "Whether or not CRLite monitors this log.",
+        "title": "CRLite enrolled",
+        "type": "boolean"
+      },
+      "description": {
+        "description": "A description of the CT log",
+        "title": "Description",
+        "type": "string"
+      },
+      "key": {
+        "description": "The CT log's signature verification key. A DER encoded X.509\nSubjectPublicKeyInfo field presented in base64.",
+        "title": "Signature verification key",
+        "type": "string"
+      },
+      "logID": {
+        "description": "The CT log's RFC 6962 LogID presented in base64.",
+        "title": "Log ID",
+        "type": "string"
+      },
+      "mmd": {
+        "description": "The CT log's maximum merge delay in seconds.",
+        "title": "Maximum merge delay",
+        "type": "integer"
+      },
+      "operator": {
+        "description": "The name of the organization that operates this log.",
+        "title": "Operator",
+        "type": "string"
+      },
+      "tiled": {
+        "description": "Whether this log supports the static-ct API",
+        "title": "Tiled",
+        "type": "boolean"
+      },
+      "url": {
+        "description": "The CT log's base URL for RFC 6962 client messages.",
+        "title": "URL",
+        "type": "string"
+      }
+    },
+    "required": [
+      "admissible",
+      "crlite_enrolled",
+      "description",
+      "key",
+      "logID",
+      "mmd",
+      "operator",
+      "url"
+    ],
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEbWkbrNkMJ4rAYje+SkQCU5F2k7vQbUzd2isWlwTJKtnY3xqL7BEXzXRB19BZbp7+MokUqz8Qh0q3r5sAoYB/SX0alCHUTIEJSCSn8lqqhyLMFtCuBuov7pcAnsaIPiY5",
+    "ref": "1olnpspx2o88r13oszslp7obs5",
+    "signature": "aX1Fo83J2COtgtxX80dddxmURS5055CX0sPTAVCxsA7kNbbyGSyjG_gLc_wQYZ3RVqoCh2mkqjas6PWaCH0j49m7SLew8hmlSvIvYiZqkmp59gLWTEo4TgvTJq1fRBIy",
+    "signer_id": "cas_new_onecrl",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/onecrl.content-signature.mozilla.org-2027-01-09-18-02-32.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEbWkbrNkMJ4rAYje+SkQCU5F2k7vQbUzd2isWlwTJKtnY3xqL7BEXzXRB19BZbp7+MokUqz8Qh0q3r5sAoYB/SX0alCHUTIEJSCSn8lqqhyLMFtCuBuov7pcAnsaIPiY5",
+      "ref": "1olnpspx2o88r13oszslp7obs5",
+      "signature": "aX1Fo83J2COtgtxX80dddxmURS5055CX0sPTAVCxsA7kNbbyGSyjG_gLc_wQYZ3RVqoCh2mkqjas6PWaCH0j49m7SLew8hmlSvIvYiZqkmp59gLWTEo4TgvTJq1fRBIy",
+      "signer_id": "cas_new_onecrl",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/onecrl.content-signature.mozilla.org-2027-01-09-18-02-32.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEbWkbrNkMJ4rAYje+SkQCU5F2k7vQbUzd2isWlwTJKtnY3xqL7BEXzXRB19BZbp7+MokUqz8Qh0q3r5sAoYB/SX0alCHUTIEJSCSn8lqqhyLMFtCuBuov7pcAnsaIPiY5",
+      "ref": "38lxmz8cd4e5e1q367obtkqjpp",
+      "signature": "iPbmnj3iDAtA59hqL23E3qHgRv8XYFZlMKiFH9Zo-EGSYO4bYCTjc5Kyq8DNo01_pHzI3U_QBVJ2ve3hU6yKYuwaD_MH4J8YtJBN8oj9Uds_vgHmMjx-SbbXaALTBbil",
+      "signer_id": "cas_new_onecrl",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/onecrl.content-signature.mozilla.org-2027-01-09-18-02-32.chain"
+    }
+  ]
+}
