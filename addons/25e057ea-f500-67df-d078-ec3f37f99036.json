@@ -1,1 +1,23 @@
-{"blockID":"i1022","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1208708","created":"2015-09-28T15:23:08Z","name":"WatchIt (malware)","who":"All users who have this add-on installed.","why":"This is a malicious add-on that hijacks Facebook accounts."},"enabled":true,"guid":"g99hiaoekjoasiijdkoleabsy278djasi@jetpack","id":"25e057ea-f500-67df-d078-ec3f37f99036","last_modified":1470403720086,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1022",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1208708",
+    "created": "2015-09-28T15:23:08Z",
+    "name": "WatchIt (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "g99hiaoekjoasiijdkoleabsy278djasi@jetpack",
+  "id": "25e057ea-f500-67df-d078-ec3f37f99036",
+  "last_modified": 1470403720086,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

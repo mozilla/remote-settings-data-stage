@@ -1,1 +1,23 @@
-{"blockID":"i990","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1172198","created":"2015-08-19T13:07:28Z","name":"YouTube Unblocker before 0.6.17","who":"All users who have versions of this add-on older than 0.6.17.","why":"Versions of YouTube Unblocker before 0.6.17 are vulnerable to MITM attacks, potentially compromising the user's profile directory. The latest version approved on addons.mozilla.org doesn't have this problem."},"enabled":true,"guid":"youtubeunblocker@unblocker.yt","id":"44cff35e-b9dc-2feb-7b5a-10e63e8ba54d","last_modified":1470663200224,"prefs":[],"versionRange":[{"maxVersion":"0.6.16","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i990",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1172198",
+    "created": "2015-08-19T13:07:28Z",
+    "name": "YouTube Unblocker before 0.6.17",
+    "who": "All users who have versions of this add-on older than 0.6.17.",
+    "why": "Versions of YouTube Unblocker before 0.6.17 are vulnerable to MITM attacks, potentially compromising the user's profile directory. The latest version approved on addons.mozilla.org doesn't have this problem."
+  },
+  "enabled": true,
+  "guid": "youtubeunblocker@unblocker.yt",
+  "id": "44cff35e-b9dc-2feb-7b5a-10e63e8ba54d",
+  "last_modified": 1470663200224,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "0.6.16",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

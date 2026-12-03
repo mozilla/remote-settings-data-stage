@@ -1,1 +1,23 @@
-{"blockID":"i820","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1073810","created":"2015-01-13T09:27:49Z","name":"Incredible Web","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed into users' systems without their consent, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{aab02ab1-33cf-4dfa-8a9f-f4e60e976d27}","id":"847ecc6e-1bc1-f7ff-e1d5-a76e6b8447d2","last_modified":1470403726427,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i820",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1073810",
+    "created": "2015-01-13T09:27:49Z",
+    "name": "Incredible Web",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed into users' systems without their consent, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{aab02ab1-33cf-4dfa-8a9f-f4e60e976d27}",
+  "id": "847ecc6e-1bc1-f7ff-e1d5-a76e6b8447d2",
+  "last_modified": 1470403726427,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

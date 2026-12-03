@@ -1,1 +1,23 @@
-{"blockID":"i1077","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1231010","created":"2016-01-14T14:32:53Z","name":"YouTube Video Downloader (from AddonCrop)","who":"All Firefox users who have this add-on installed. Users who wish to continue using the add-on can enable it in the Add-ons Manager.","why":"This add-on injects remote scripts and injects unwanted content into web pages."},"enabled":true,"guid":"helper@vidscrab.com","id":"36b2e1e0-5fda-bde3-db55-dfcbe24dfd04","last_modified":1470403720119,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i1077",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1231010",
+    "created": "2016-01-14T14:32:53Z",
+    "name": "YouTube Video Downloader (from AddonCrop)",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using the add-on can enable it in the Add-ons Manager.",
+    "why": "This add-on injects remote scripts and injects unwanted content into web pages."
+  },
+  "enabled": true,
+  "guid": "helper@vidscrab.com",
+  "id": "36b2e1e0-5fda-bde3-db55-dfcbe24dfd04",
+  "last_modified": 1470403720119,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

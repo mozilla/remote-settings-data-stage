@@ -1,1 +1,23 @@
-{"blockID":"i432","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=902072","created":"2013-08-06T13:16:22Z","name":"FB Color Changer (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on includes malicious code that spams users' Facebook accounts with unwanted messages."},"enabled":true,"guid":"lugcla21@gmail.com","id":"b6943f35-9429-1f8e-bf8e-fe37979fe183","last_modified":1470403721783,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i432",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=902072",
+    "created": "2013-08-06T13:16:22Z",
+    "name": "FB Color Changer (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on includes malicious code that spams users' Facebook accounts with unwanted messages."
+  },
+  "enabled": true,
+  "guid": "lugcla21@gmail.com",
+  "id": "b6943f35-9429-1f8e-bf8e-fe37979fe183",
+  "last_modified": 1470403721783,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

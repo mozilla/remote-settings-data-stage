@@ -1,1 +1,23 @@
-{"blockID":"i465","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=845610","created":"2013-11-01T15:21:49Z","name":"TornTV","who":"All Firefox users who have this add-on installed.","why":"This add-on doesn't follow our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>, bypassing our third party install opt-in screen. Users who wish to continue using this extension can enable it in the Add-ons Manager."},"enabled":true,"guid":"trtv3@trtv.com","id":"3d4d8a33-2eff-2556-c699-9be0841a8cd4","last_modified":1470403722158,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i465",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=845610",
+    "created": "2013-11-01T15:21:49Z",
+    "name": "TornTV",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on doesn't follow our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>, bypassing our third party install opt-in screen. Users who wish to continue using this extension can enable it in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "trtv3@trtv.com",
+  "id": "3d4d8a33-2eff-2556-c699-9be0841a8cd4",
+  "last_modified": 1470403722158,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i818","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1119971","created":"2015-01-12T09:29:19Z","name":"Astro Play (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious extension that hijacks Facebook accounts."},"enabled":true,"guid":"contentarget@maildrop.cc","id":"440e9923-027a-6089-e036-2f78937dc193","last_modified":1470403719533,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i818",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1119971",
+    "created": "2015-01-12T09:29:19Z",
+    "name": "Astro Play (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious extension that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "contentarget@maildrop.cc",
+  "id": "440e9923-027a-6089-e036-2f78937dc193",
+  "last_modified": 1470403719533,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

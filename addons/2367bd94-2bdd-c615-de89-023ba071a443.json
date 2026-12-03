@@ -1,1 +1,23 @@
-{"blockID":"i382","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=844956","created":"2013-06-25T12:05:34Z","name":"appbario7","who":"All Firefox users who have this add-on installed. Those who wish to continue using it can enable it again in the Add-ons Manager.","why":"This add-on is silently installed, bypassing the Firefox opt-in screen and violating our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{6926c7f7-6006-42d1-b046-eba1b3010315}","id":"2367bd94-2bdd-c615-de89-023ba071a443","last_modified":1470403729270,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i382",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=844956",
+    "created": "2013-06-25T12:05:34Z",
+    "name": "appbario7",
+    "who": "All Firefox users who have this add-on installed. Those who wish to continue using it can enable it again in the Add-ons Manager.",
+    "why": "This add-on is silently installed, bypassing the Firefox opt-in screen and violating our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{6926c7f7-6006-42d1-b046-eba1b3010315}",
+  "id": "2367bd94-2bdd-c615-de89-023ba071a443",
+  "last_modified": 1470403729270,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

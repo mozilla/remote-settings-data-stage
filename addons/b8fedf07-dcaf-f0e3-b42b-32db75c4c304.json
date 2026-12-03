@@ -1,1 +1,23 @@
-{"blockID":"i710","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1073810","created":"2014-09-30T15:28:14Z","name":"Site Counselor","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed into users' systems. It uses very unsafe practices to load its code, and leaks information of all web browsing activity. These are all violations of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{e0352044-1439-48ba-99b6-b05ed1a4d2de}","id":"b8fedf07-dcaf-f0e3-b42b-32db75c4c304","last_modified":1470403727161,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i710",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1073810",
+    "created": "2014-09-30T15:28:14Z",
+    "name": "Site Counselor",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed into users' systems. It uses very unsafe practices to load its code, and leaks information of all web browsing activity. These are all violations of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{e0352044-1439-48ba-99b6-b05ed1a4d2de}",
+  "id": "b8fedf07-dcaf-f0e3-b42b-32db75c4c304",
+  "last_modified": 1470403727161,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

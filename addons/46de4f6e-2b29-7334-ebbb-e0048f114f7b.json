@@ -1,1 +1,26 @@
-{"blockID":"i886","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1152555","created":"2015-04-10T16:25:21Z","name":"Search Enginer","who":"All Firefox users who have this add-on installed. Users who wish to continue using this add-on can enable it in the Add-on Manager.","why":"This add-on appears to be malware, being silently installed and hijacking user settings, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"searchengine@gmail.com","id":"46de4f6e-2b29-7334-ebbb-e0048f114f7b","last_modified":1470403721365,"prefs":["browser.startup.homepage","browser.search.defaultenginename"],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i886",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1152555",
+    "created": "2015-04-10T16:25:21Z",
+    "name": "Search Enginer",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using this add-on can enable it in the Add-on Manager.",
+    "why": "This add-on appears to be malware, being silently installed and hijacking user settings, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "searchengine@gmail.com",
+  "id": "46de4f6e-2b29-7334-ebbb-e0048f114f7b",
+  "last_modified": 1470403721365,
+  "prefs": [
+    "browser.startup.homepage",
+    "browser.search.defaultenginename"
+  ],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i91","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=754648","created":"2012-05-14T14:16:43Z","name":"Remove My Timeline (malware)","who":"All Firefox users who have installed this add-on.","why":"Versions of this add-on prior to 0.81.44 automatically post message to users' walls and hide them from their view. Version 0.81.44 corrects this."},"enabled":true,"guid":"crossriderapp4926@crossrider.com","id":"5ee3e72e-96fb-c150-fc50-dd581e960963","last_modified":1470403721880,"prefs":[],"versionRange":[{"maxVersion":"0.81.43","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i91",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=754648",
+    "created": "2012-05-14T14:16:43Z",
+    "name": "Remove My Timeline (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "Versions of this add-on prior to 0.81.44 automatically post message to users' walls and hide them from their view. Version 0.81.44 corrects this."
+  },
+  "enabled": true,
+  "guid": "crossriderapp4926@crossrider.com",
+  "id": "5ee3e72e-96fb-c150-fc50-dd581e960963",
+  "last_modified": 1470403721880,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "0.81.43",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

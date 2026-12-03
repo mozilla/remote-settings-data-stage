@@ -1,1 +1,23 @@
-{"blockID":"i1079","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1240597","created":"2016-01-18T12:32:32Z","name":"Default SearchProtected (malware)","who":"All Firefox users who have these add-ons installed.","why":"These add-ons are malicious, manipulating registry and search settings for users."},"enabled":true,"guid":"/^(@9338379C-DD5C-4A45-9A36-9733DC806FAE|9338379C-DD5C-4A45-9A36-9733DC806FAE|@EBC7B466-8A28-4061-81B5-10ACC05FFE53|@bd6a97c0-4b18-40ed-bce7-3b7d3309e3c4222|@bd6a97c0-4b18-40ed-bce7-3b7d3309e3c4|@b2d6a97c0-4b18-40ed-bce7-3b7d3309e3c4222)$/","id":"ddc5237e-42e4-1bf1-54d3-a5e5799dd828","last_modified":1470403726525,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1079",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1240597",
+    "created": "2016-01-18T12:32:32Z",
+    "name": "Default SearchProtected (malware)",
+    "who": "All Firefox users who have these add-ons installed.",
+    "why": "These add-ons are malicious, manipulating registry and search settings for users."
+  },
+  "enabled": true,
+  "guid": "/^(@9338379C-DD5C-4A45-9A36-9733DC806FAE|9338379C-DD5C-4A45-9A36-9733DC806FAE|@EBC7B466-8A28-4061-81B5-10ACC05FFE53|@bd6a97c0-4b18-40ed-bce7-3b7d3309e3c4222|@bd6a97c0-4b18-40ed-bce7-3b7d3309e3c4|@b2d6a97c0-4b18-40ed-bce7-3b7d3309e3c4222)$/",
+  "id": "ddc5237e-42e4-1bf1-54d3-a5e5799dd828",
+  "last_modified": 1470403726525,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

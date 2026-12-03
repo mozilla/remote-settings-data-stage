@@ -1,1 +1,23 @@
-{"blockID":"i772","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1073810","created":"2014-10-31T16:15:26Z","name":"SitezExpert","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed into users' systems. It uses very unsafe practices to load its code, and leaks information of all web browsing activity. These are all violations of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{72b98dbc-939a-4e0e-b5a9-9fdbf75963ef}","id":"386cb2c9-e674-ce2e-345f-d30a785f90c5","last_modified":1470403727634,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i772",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1073810",
+    "created": "2014-10-31T16:15:26Z",
+    "name": "SitezExpert",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed into users' systems. It uses very unsafe practices to load its code, and leaks information of all web browsing activity. These are all violations of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{72b98dbc-939a-4e0e-b5a9-9fdbf75963ef}",
+  "id": "386cb2c9-e674-ce2e-345f-d30a785f90c5",
+  "last_modified": 1470403727634,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

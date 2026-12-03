@@ -1,1 +1,23 @@
-{"blockID":"i360","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=845969","created":"2013-06-06T12:29:13Z","name":"YouTube Downloader","who":"All Firefox users who have this add-on installed. Users who want to enable the add-on again can do so in the Add-ons Manager tab.","why":"The installer that includes this add-on performs Firefox settings changes separately from the add-on install, making it very difficult to opt-out to these changes."},"enabled":true,"guid":"ytd@mybrowserbar.com","id":"63669524-93fe-4823-95ba-37cf6cbd4914","last_modified":1470403727242,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i360",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=845969",
+    "created": "2013-06-06T12:29:13Z",
+    "name": "YouTube Downloader",
+    "who": "All Firefox users who have this add-on installed. Users who want to enable the add-on again can do so in the Add-ons Manager tab.",
+    "why": "The installer that includes this add-on performs Firefox settings changes separately from the add-on install, making it very difficult to opt-out to these changes."
+  },
+  "enabled": true,
+  "guid": "ytd@mybrowserbar.com",
+  "id": "63669524-93fe-4823-95ba-37cf6cbd4914",
+  "last_modified": 1470403727242,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

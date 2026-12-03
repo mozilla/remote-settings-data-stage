@@ -1,1 +1,23 @@
-{"blockID":"i666","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=818614","created":"2014-07-10T16:18:36Z","name":"We-Care Reminder","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"This add-on is being silently installed by various software packages, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"wecarereminder@bryan","id":"51e0ead7-144c-c1f4-32f2-25fc5fcde870","last_modified":1470403723417,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i666",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=818614",
+    "created": "2014-07-10T16:18:36Z",
+    "name": "We-Care Reminder",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "This add-on is being silently installed by various software packages, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "wecarereminder@bryan",
+  "id": "51e0ead7-144c-c1f4-32f2-25fc5fcde870",
+  "last_modified": 1470403723417,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

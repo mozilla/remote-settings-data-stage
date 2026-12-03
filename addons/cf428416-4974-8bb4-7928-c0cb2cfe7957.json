@@ -1,1 +1,23 @@
-{"blockID":"i448","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=912746","created":"2013-09-13T16:15:39Z","name":"KeyBar add-on","who":"All Firefox users who have this add-on installed.","why":"This add-on doesn't follow our Add-on Guidelines. It manipulates settings without reverting them on removal. Users who wish to continue using this add-on can enable it in the Add-ons Manager."},"enabled":true,"guid":"{0134af61-7a0c-4649-aeca-90d776060cb3}","id":"cf428416-4974-8bb4-7928-c0cb2cfe7957","last_modified":1470403724560,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i448",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=912746",
+    "created": "2013-09-13T16:15:39Z",
+    "name": "KeyBar add-on",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on doesn't follow our Add-on Guidelines. It manipulates settings without reverting them on removal. Users who wish to continue using this add-on can enable it in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "{0134af61-7a0c-4649-aeca-90d776060cb3}",
+  "id": "cf428416-4974-8bb4-7928-c0cb2cfe7957",
+  "last_modified": 1470403724560,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

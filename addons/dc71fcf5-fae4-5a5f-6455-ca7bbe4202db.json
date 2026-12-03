@@ -1,1 +1,23 @@
-{"blockID":"i372","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=875752","created":"2013-06-18T13:23:40Z","name":"Flash Player 11 (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on is malware pretending to be the Flash Player plugin."},"enabled":true,"guid":"5nc3QHFgcb@r06Ws9gvNNVRfH.com","id":"dc71fcf5-fae4-5a5f-6455-ca7bbe4202db","last_modified":1470403720563,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i372",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=875752",
+    "created": "2013-06-18T13:23:40Z",
+    "name": "Flash Player 11 (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is malware pretending to be the Flash Player plugin."
+  },
+  "enabled": true,
+  "guid": "5nc3QHFgcb@r06Ws9gvNNVRfH.com",
+  "id": "dc71fcf5-fae4-5a5f-6455-ca7bbe4202db",
+  "last_modified": 1470403720563,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i438","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=896581","created":"2013-08-09T15:27:49Z","name":"KeyBar Toolbar","who":"All Firefox users who have this add-on installed.","why":"This add-on doesn't follow our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. It is installed bypassing the Firefox opt-in screen, and manipulates settings without reverting them on removal. Users who wish to continue using this add-on can enable it in the Add-ons Manager."},"enabled":true,"guid":"{02edb56b-9b33-435b-b7df-b2843273a694}","id":"896710d2-5a65-e9b0-845b-05aa72c2bd51","last_modified":1470403722699,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i438",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=896581",
+    "created": "2013-08-09T15:27:49Z",
+    "name": "KeyBar Toolbar",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on doesn't follow our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. It is installed bypassing the Firefox opt-in screen, and manipulates settings without reverting them on removal. Users who wish to continue using this add-on can enable it in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "{02edb56b-9b33-435b-b7df-b2843273a694}",
+  "id": "896710d2-5a65-e9b0-845b-05aa72c2bd51",
+  "last_modified": 1470403722699,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

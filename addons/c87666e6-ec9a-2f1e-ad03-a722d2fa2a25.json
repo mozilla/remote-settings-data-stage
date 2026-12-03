@@ -1,1 +1,23 @@
-{"blockID":"i224","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=812292","created":"2012-11-29T16:22:49Z","name":"IB Updater","who":"All Firefox users who have this add-on installed.","why":"This add-on is side-installed with other software, and blocks setting reversions attempted by users who want to recover their settings after they are hijacked by other add-ons."},"enabled":true,"guid":"{336D0C35-8A85-403a-B9D2-65C292C39087}","id":"c87666e6-ec9a-2f1e-ad03-a722d2fa2a25","last_modified":1470403728563,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i224",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=812292",
+    "created": "2012-11-29T16:22:49Z",
+    "name": "IB Updater",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is side-installed with other software, and blocks setting reversions attempted by users who want to recover their settings after they are hijacked by other add-ons."
+  },
+  "enabled": true,
+  "guid": "{336D0C35-8A85-403a-B9D2-65C292C39087}",
+  "id": "c87666e6-ec9a-2f1e-ad03-a722d2fa2a25",
+  "last_modified": 1470403728563,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

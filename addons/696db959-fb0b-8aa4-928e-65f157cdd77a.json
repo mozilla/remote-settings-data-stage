@@ -1,1 +1,24 @@
-{"blockID":"i56","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=722526","created":"2012-01-30T15:41:51Z","name":"Adobe Flash Update (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on poses as an Adobe Flash update and injects malicious scripts into web pages. It hides itself in the Add-ons Manager."},"enabled":true,"guid":"flash@adobe.com","id":"696db959-fb0b-8aa4-928e-65f157cdd77a","last_modified":1483004197583,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i56",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=722526",
+    "created": "2012-01-30T15:41:51Z",
+    "name": "Adobe Flash Update (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on poses as an Adobe Flash update and injects malicious scripts into web pages. It hides itself in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "flash@adobe.com",
+  "id": "696db959-fb0b-8aa4-928e-65f157cdd77a",
+  "last_modified": 1483004197583,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

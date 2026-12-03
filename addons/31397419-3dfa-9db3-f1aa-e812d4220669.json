@@ -1,1 +1,23 @@
-{"blockID":"i1016","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1208051","created":"2015-09-24T09:49:42Z","name":"SpeedFox (malware)","who":"All users who have this add-on installed.","why":"This add-on is injecting unwanted and unexpected advertisements into all web pages, and masking this behavior as ad-blocking in its code."},"enabled":true,"guid":"jid1-uabu5A9hduqzCw@jetpack","id":"31397419-3dfa-9db3-f1aa-e812d4220669","last_modified":1470403720612,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1016",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1208051",
+    "created": "2015-09-24T09:49:42Z",
+    "name": "SpeedFox (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This add-on is injecting unwanted and unexpected advertisements into all web pages, and masking this behavior as ad-blocking in its code."
+  },
+  "enabled": true,
+  "guid": "jid1-uabu5A9hduqzCw@jetpack",
+  "id": "31397419-3dfa-9db3-f1aa-e812d4220669",
+  "last_modified": 1470403720612,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

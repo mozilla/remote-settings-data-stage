@@ -1,1 +1,23 @@
-{"blockID":"i451","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=916966","created":"2013-09-18T16:33:57Z","name":"Entrusted","who":"All Firefox users who have this add-on installed.","why":"This add-on doesn't follow our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>, manipulating settings without reverting them on removal. Users who wish to continue using this add-on can enable it in the Add-ons Manager."},"enabled":true,"guid":"{e44a1809-4d10-4ab8-b343-3326b64c7cdd}","id":"ad5f53ed-7a43-cb1f-cbd7-41808fac1791","last_modified":1470403721478,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i451",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=916966",
+    "created": "2013-09-18T16:33:57Z",
+    "name": "Entrusted",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on doesn't follow our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>, manipulating settings without reverting them on removal. Users who wish to continue using this add-on can enable it in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "{e44a1809-4d10-4ab8-b343-3326b64c7cdd}",
+  "id": "ad5f53ed-7a43-cb1f-cbd7-41808fac1791",
+  "last_modified": 1470403721478,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

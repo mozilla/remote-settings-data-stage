@@ -1,1 +1,23 @@
-{"blockID":"i1030","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1205479","created":"2015-10-01T16:53:06Z","name":"Todoist","who":"All users who have this add-on installed. Users who wish to continue using this add-on can enable it in the Add-ons Manager.","why":"This add-on is sending all sites visited by the user to a remote server, additionally doing so in an unsafe way."},"enabled":true,"guid":"support@todoist.com","id":"d0a84aab-0661-b3c5-c184-a2fd3f9dfb9c","last_modified":1470403722485,"prefs":[],"versionRange":[{"maxVersion":"3.9","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i1030",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1205479",
+    "created": "2015-10-01T16:53:06Z",
+    "name": "Todoist",
+    "who": "All users who have this add-on installed. Users who wish to continue using this add-on can enable it in the Add-ons Manager.",
+    "why": "This add-on is sending all sites visited by the user to a remote server, additionally doing so in an unsafe way."
+  },
+  "enabled": true,
+  "guid": "support@todoist.com",
+  "id": "d0a84aab-0661-b3c5-c184-a2fd3f9dfb9c",
+  "last_modified": 1470403722485,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "3.9",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

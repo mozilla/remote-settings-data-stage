@@ -1,1 +1,24 @@
-{"blockID":"i101","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=761874","created":"2012-06-05T18:37:42Z","name":"Timeline Remove (malware)","who":"All Firefox users who have installed this add-on.","why":"This add-on is malware disguised as a Facebook timeline remover."},"enabled":true,"guid":"{3a12052a-66ef-49db-8c39-e5b0bd5c83fa}","id":"b01b321b-6628-7166-bd15-52f21a04d8bd","last_modified":1483003935365,"prefs":[],"schema":1483003923848,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i101",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=761874",
+    "created": "2012-06-05T18:37:42Z",
+    "name": "Timeline Remove (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "This add-on is malware disguised as a Facebook timeline remover."
+  },
+  "enabled": true,
+  "guid": "{3a12052a-66ef-49db-8c39-e5b0bd5c83fa}",
+  "id": "b01b321b-6628-7166-bd15-52f21a04d8bd",
+  "last_modified": 1483003935365,
+  "prefs": [],
+  "schema": 1483003923848,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

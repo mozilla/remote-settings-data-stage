@@ -1,1 +1,24 @@
-{"blockID":"i79","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=739482","created":"2012-03-27T10:53:33Z","name":"Facebook Essentials (malware)","who":"All Firefox users who have installed this extension.","why":"This extension is malicious and is installed under false pretenses."},"enabled":true,"guid":"GifBlock@facebook.com","id":"728451e8-1273-d887-37e9-5712b1cc3bff","last_modified":1483003935400,"prefs":[],"schema":1483003923848,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i79",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=739482",
+    "created": "2012-03-27T10:53:33Z",
+    "name": "Facebook Essentials (malware)",
+    "who": "All Firefox users who have installed this extension.",
+    "why": "This extension is malicious and is installed under false pretenses."
+  },
+  "enabled": true,
+  "guid": "GifBlock@facebook.com",
+  "id": "728451e8-1273-d887-37e9-5712b1cc3bff",
+  "last_modified": 1483003935400,
+  "prefs": [],
+  "schema": 1483003923848,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

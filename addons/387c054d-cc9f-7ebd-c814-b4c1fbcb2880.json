@@ -1,1 +1,23 @@
-{"blockID":"i814","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1119657","created":"2015-01-09T12:49:05Z","name":"One Tab (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed into users' systems without their consent and performs unwanted operations."},"enabled":true,"guid":"liiros@facebook.com","id":"387c054d-cc9f-7ebd-c814-b4c1fbcb2880","last_modified":1470403722453,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i814",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1119657",
+    "created": "2015-01-09T12:49:05Z",
+    "name": "One Tab (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed into users' systems without their consent and performs unwanted operations."
+  },
+  "enabled": true,
+  "guid": "liiros@facebook.com",
+  "id": "387c054d-cc9f-7ebd-c814-b4c1fbcb2880",
+  "last_modified": 1470403722453,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

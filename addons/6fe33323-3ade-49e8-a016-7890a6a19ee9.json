@@ -1,1 +1,19 @@
-{"details":{"name":"addon-1dwewewe","why":"Block with out of range blocked versions in kinto "},"enabled":true,"guid":"{6fe33323-3ade-49e8-a016-7890a6a19ee9}","id":"6fe33323-3ade-49e8-a016-7890a6a19ee9","last_modified":1588928521362,"prefs":[],"schema":1588927516636,"versionRange":[{"maxVersion":"6.6.6","minVersion":"1.0.0","severity":3}]}
+{
+  "details": {
+    "name": "addon-1dwewewe",
+    "why": "Block with out of range blocked versions in kinto "
+  },
+  "enabled": true,
+  "guid": "{6fe33323-3ade-49e8-a016-7890a6a19ee9}",
+  "id": "6fe33323-3ade-49e8-a016-7890a6a19ee9",
+  "last_modified": 1588928521362,
+  "prefs": [],
+  "schema": 1588927516636,
+  "versionRange": [
+    {
+      "maxVersion": "6.6.6",
+      "minVersion": "1.0.0",
+      "severity": 3
+    }
+  ]
+}

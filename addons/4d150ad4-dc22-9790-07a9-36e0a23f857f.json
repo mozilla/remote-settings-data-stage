@@ -1,1 +1,23 @@
-{"blockID":"i560","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=962793","created":"2014-02-27T09:57:31Z","name":"Ad Removal","who":"All Firefox users who have this add-on installed. If you wish to continue using this add-on, you can enable it in the Add-ons Manager.","why":"This add-on is silently installed and changes various user settings, in violation of the <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"adsremoval@adsremoval.net","id":"4d150ad4-dc22-9790-07a9-36e0a23f857f","last_modified":1470403728612,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i560",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=962793",
+    "created": "2014-02-27T09:57:31Z",
+    "name": "Ad Removal",
+    "who": "All Firefox users who have this add-on installed. If you wish to continue using this add-on, you can enable it in the Add-ons Manager.",
+    "why": "This add-on is silently installed and changes various user settings, in violation of the <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "adsremoval@adsremoval.net",
+  "id": "4d150ad4-dc22-9790-07a9-36e0a23f857f",
+  "last_modified": 1470403728612,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

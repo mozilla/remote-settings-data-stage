@@ -1,1 +1,23 @@
-{"blockID":"i69","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=729356","created":"2012-02-22T16:41:23Z","name":"Zuperface+","who":"All Firefox users who have this add-on installed.","why":"This add-on adds apps to users' accounts, with full access permissions, and sends spam posts using these apps, all without any consent from users."},"enabled":true,"guid":"{977f3b97-5461-4346-92c8-a14c749b77c9}","id":"f105bdc7-7ebd-587c-6344-1533249f50b3","last_modified":1470403720021,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i69",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=729356",
+    "created": "2012-02-22T16:41:23Z",
+    "name": "Zuperface+",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on adds apps to users' accounts, with full access permissions, and sends spam posts using these apps, all without any consent from users."
+  },
+  "enabled": true,
+  "guid": "{977f3b97-5461-4346-92c8-a14c749b77c9}",
+  "id": "f105bdc7-7ebd-587c-6344-1533249f50b3",
+  "last_modified": 1470403720021,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

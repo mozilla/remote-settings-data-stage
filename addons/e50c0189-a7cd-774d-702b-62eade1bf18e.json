@@ -1,1 +1,23 @@
-{"blockID":"i652","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1036757","created":"2014-07-10T15:17:38Z","name":"Save My YouTube Day!, version 67.9","who":"All Firefox users who have this version of the add-on installed.","why":"Certain versions of the Save My YouTube Day! extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."},"enabled":true,"guid":"garg_sms@yahoo.in","id":"e50c0189-a7cd-774d-702b-62eade1bf18e","last_modified":1470403721332,"prefs":[],"versionRange":[{"maxVersion":"67.9","minVersion":"67.9","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i652",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1036757",
+    "created": "2014-07-10T15:17:38Z",
+    "name": "Save My YouTube Day!, version 67.9",
+    "who": "All Firefox users who have this version of the add-on installed.",
+    "why": "Certain versions of the Save My YouTube Day! extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."
+  },
+  "enabled": true,
+  "guid": "garg_sms@yahoo.in",
+  "id": "e50c0189-a7cd-774d-702b-62eade1bf18e",
+  "last_modified": 1470403721332,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "67.9",
+      "minVersion": "67.9",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

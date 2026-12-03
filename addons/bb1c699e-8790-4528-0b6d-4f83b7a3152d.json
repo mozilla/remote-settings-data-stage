@@ -1,1 +1,29 @@
-{"blockID":"i986","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1189264","created":"2015-08-17T15:56:04Z","name":"trackerbird 1.2.6","who":"All Thunderbird users who have this version of the add-on installed on Thunderbird 38.0a2 and above.","why":"This add-on is causing consistent crashes on Thunderbird 38.0a2 and above."},"enabled":true,"guid":"trackerbird@bustany.org","id":"bb1c699e-8790-4528-0b6d-4f83b7a3152d","last_modified":1470403724576,"prefs":[],"versionRange":[{"maxVersion":"1.2.6","minVersion":"1.2.6","severity":1,"targetApplication":[{"guid":"{3550f703-e582-4d05-9a08-453d09bdfdc6}","maxVersion":"*","minVersion":"38.0a2"}]}]}
+{
+  "blockID": "i986",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1189264",
+    "created": "2015-08-17T15:56:04Z",
+    "name": "trackerbird 1.2.6",
+    "who": "All Thunderbird users who have this version of the add-on installed on Thunderbird 38.0a2 and above.",
+    "why": "This add-on is causing consistent crashes on Thunderbird 38.0a2 and above."
+  },
+  "enabled": true,
+  "guid": "trackerbird@bustany.org",
+  "id": "bb1c699e-8790-4528-0b6d-4f83b7a3152d",
+  "last_modified": 1470403724576,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "1.2.6",
+      "minVersion": "1.2.6",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{3550f703-e582-4d05-9a08-453d09bdfdc6}",
+          "maxVersion": "*",
+          "minVersion": "38.0a2"
+        }
+      ]
+    }
+  ]
+}

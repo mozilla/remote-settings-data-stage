@@ -1,1 +1,23 @@
-{"blockID":"i218","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=816762","created":"2012-11-29T16:07:00Z","name":"Claro Toolbar","who":"All Firefox users who have installed this add-on.","why":"The Claro Toolbar is side-installed with other software, unexpectedly changing users' settings and then making it impossible for these settings to be reverted by users."},"enabled":true,"guid":"ffxtlbr@claro.com","id":"e017a3b2-9b37-b8a0-21b0-bc412ae8a7f4","last_modified":1470403719418,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i218",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=816762",
+    "created": "2012-11-29T16:07:00Z",
+    "name": "Claro Toolbar",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "The Claro Toolbar is side-installed with other software, unexpectedly changing users' settings and then making it impossible for these settings to be reverted by users."
+  },
+  "enabled": true,
+  "guid": "ffxtlbr@claro.com",
+  "id": "e017a3b2-9b37-b8a0-21b0-bc412ae8a7f4",
+  "last_modified": 1470403719418,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

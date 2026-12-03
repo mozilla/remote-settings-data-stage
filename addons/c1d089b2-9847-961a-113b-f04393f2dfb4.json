@@ -1,1 +1,23 @@
-{"blockID":"i502","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=946824","created":"2013-12-05T11:58:44Z","name":"Facebook Haber (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious Firefox extension that uses a deceptive name and hijacks users' Facebook accounts."},"enabled":true,"guid":"{df6bb2ec-333b-4267-8c4f-3f27dc8c6e07}","id":"c1d089b2-9847-961a-113b-f04393f2dfb4","last_modified":1470663199945,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i502",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=946824",
+    "created": "2013-12-05T11:58:44Z",
+    "name": "Facebook Haber (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious Firefox extension that uses a deceptive name and hijacks users' Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "{df6bb2ec-333b-4267-8c4f-3f27dc8c6e07}",
+  "id": "c1d089b2-9847-961a-113b-f04393f2dfb4",
+  "last_modified": 1470663199945,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

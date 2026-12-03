@@ -1,1 +1,28 @@
-{"blockID":"i1024","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1209588","created":"2015-09-29T09:25:27Z","name":"Web Shield","who":"All users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"This add-on hides itself in the Add-ons Manager, interrupts the Firefox update process, and reportedly causes other problems to users, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{458fb825-2370-4973-bf66-9d7142141847}","id":"32c5baa7-d547-eaab-302d-b873c83bfe2d","last_modified":1470403720167,"prefs":["app.update.auto","app.update.enabled","app.update.interval","app.update.url"],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i1024",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1209588",
+    "created": "2015-09-29T09:25:27Z",
+    "name": "Web Shield",
+    "who": "All users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "This add-on hides itself in the Add-ons Manager, interrupts the Firefox update process, and reportedly causes other problems to users, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{458fb825-2370-4973-bf66-9d7142141847}",
+  "id": "32c5baa7-d547-eaab-302d-b873c83bfe2d",
+  "last_modified": 1470403720167,
+  "prefs": [
+    "app.update.auto",
+    "app.update.enabled",
+    "app.update.interval",
+    "app.update.url"
+  ],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

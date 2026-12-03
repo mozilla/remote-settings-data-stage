@@ -1,1 +1,23 @@
-{"blockID":"i500","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=946087","created":"2013-12-04T15:29:44Z","name":"Adobe Photo (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious Firefox extension that uses a deceptive name and hijacks users' Facebook accounts."},"enabled":true,"guid":"{2aab351c-ad56-444c-b935-38bffe18ad26}","id":"f7a76d34-ddcd-155e-9fae-5967bd796041","last_modified":1470403724642,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i500",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=946087",
+    "created": "2013-12-04T15:29:44Z",
+    "name": "Adobe Photo (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious Firefox extension that uses a deceptive name and hijacks users' Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "{2aab351c-ad56-444c-b935-38bffe18ad26}",
+  "id": "f7a76d34-ddcd-155e-9fae-5967bd796041",
+  "last_modified": 1470403724642,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

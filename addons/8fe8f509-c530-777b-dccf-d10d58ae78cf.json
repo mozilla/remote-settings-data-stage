@@ -1,1 +1,23 @@
-{"blockID":"i449","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=912742","created":"2013-09-13T16:19:39Z","name":"Define Ext","who":"All Firefox users who have this add-on installed.","why":"This add-on doesn't follow our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. It is installed bypassing the Firefox opt-in screen, and manipulates settings without reverting them on removal. Users who wish to continue using this add-on can enable it in the Add-ons Manager."},"enabled":true,"guid":"gystqfr@ylgga.com","id":"8fe8f509-c530-777b-dccf-d10d58ae78cf","last_modified":1470403728282,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i449",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=912742",
+    "created": "2013-09-13T16:19:39Z",
+    "name": "Define Ext",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on doesn't follow our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. It is installed bypassing the Firefox opt-in screen, and manipulates settings without reverting them on removal. Users who wish to continue using this add-on can enable it in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "gystqfr@ylgga.com",
+  "id": "8fe8f509-c530-777b-dccf-d10d58ae78cf",
+  "last_modified": 1470403728282,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

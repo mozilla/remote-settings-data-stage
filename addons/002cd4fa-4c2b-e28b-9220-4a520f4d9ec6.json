@@ -1,1 +1,23 @@
-{"blockID":"i545","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=949596","created":"2014-01-30T11:52:42Z","name":"SuperLyrics","who":"All Firefox users who have this add-on installed. If you wish to continue using this add-on, you can enable it in the Add-ons Manager.","why":"This add-on is in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>, using multiple add-on IDs and potentially doing other unwanted activities."},"enabled":true,"guid":"superlrcs@svenyor.net","id":"002cd4fa-4c2b-e28b-9220-4a520f4d9ec6","last_modified":1470403762947,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i545",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=949596",
+    "created": "2014-01-30T11:52:42Z",
+    "name": "SuperLyrics",
+    "who": "All Firefox users who have this add-on installed. If you wish to continue using this add-on, you can enable it in the Add-ons Manager.",
+    "why": "This add-on is in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>, using multiple add-on IDs and potentially doing other unwanted activities."
+  },
+  "enabled": true,
+  "guid": "superlrcs@svenyor.net",
+  "id": "002cd4fa-4c2b-e28b-9220-4a520f4d9ec6",
+  "last_modified": 1470403762947,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

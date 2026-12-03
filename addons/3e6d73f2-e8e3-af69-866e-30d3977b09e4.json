@@ -1,1 +1,23 @@
-{"blockID":"i988","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1161573","created":"2015-08-17T16:04:35Z","name":"Hero Fighter Community Toolbar","who":"All users who have this add-on installed. Those who wish continue using this add-on can enable it in the Add-ons Manager.","why":"This add-on overrides user's preferences without consent, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{b12785f5-d8d0-4530-a3ea-5c4263b85bef}","id":"3e6d73f2-e8e3-af69-866e-30d3977b09e4","last_modified":1470403722599,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i988",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1161573",
+    "created": "2015-08-17T16:04:35Z",
+    "name": "Hero Fighter Community Toolbar",
+    "who": "All users who have this add-on installed. Those who wish continue using this add-on can enable it in the Add-ons Manager.",
+    "why": "This add-on overrides user's preferences without consent, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{b12785f5-d8d0-4530-a3ea-5c4263b85bef}",
+  "id": "3e6d73f2-e8e3-af69-866e-30d3977b09e4",
+  "last_modified": 1470403722599,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

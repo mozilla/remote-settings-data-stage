@@ -1,1 +1,23 @@
-{"blockID":"i778","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1073810","created":"2014-11-07T13:53:13Z","name":"Sup-SW","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed into users' systems. It uses very unsafe practices to load its code, and leaks information of all web browsing activity. These are all violations of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{f2456568-e603-43db-8838-ffa7c4a685c7}","id":"93568fa2-0cb7-4e1d-e893-d7261e81547c","last_modified":1470403720151,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i778",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1073810",
+    "created": "2014-11-07T13:53:13Z",
+    "name": "Sup-SW",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed into users' systems. It uses very unsafe practices to load its code, and leaks information of all web browsing activity. These are all violations of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{f2456568-e603-43db-8838-ffa7c4a685c7}",
+  "id": "93568fa2-0cb7-4e1d-e893-d7261e81547c",
+  "last_modified": 1470403720151,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

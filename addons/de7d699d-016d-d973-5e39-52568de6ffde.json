@@ -1,1 +1,23 @@
-{"blockID":"i490","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=926378","created":"2013-11-27T08:06:04Z","name":"MSNNow (discontinued social provider)","who":"All Firefox users who have this add-on installed.","why":"As part of their ongoing work to fine-tune their editorial mix, msnNOW has decided that msnNOW will stop publishing on Dec. 3, 2013. Rather than having a single home for trending content, they will continue integrating that material throughout all MSN channels. A big thank you to everyone who followed msnNOW stories using the Firefox sidebar"},"enabled":true,"guid":"now.msn.com@services.mozilla.org","id":"de7d699d-016d-d973-5e39-52568de6ffde","last_modified":1470403727045,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i490",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=926378",
+    "created": "2013-11-27T08:06:04Z",
+    "name": "MSNNow (discontinued social provider)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "As part of their ongoing work to fine-tune their editorial mix, msnNOW has decided that msnNOW will stop publishing on Dec. 3, 2013. Rather than having a single home for trending content, they will continue integrating that material throughout all MSN channels. A big thank you to everyone who followed msnNOW stories using the Firefox sidebar"
+  },
+  "enabled": true,
+  "guid": "now.msn.com@services.mozilla.org",
+  "id": "de7d699d-016d-d973-5e39-52568de6ffde",
+  "last_modified": 1470403727045,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

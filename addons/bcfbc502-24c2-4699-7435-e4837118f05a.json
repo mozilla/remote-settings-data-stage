@@ -1,1 +1,23 @@
-{"blockID":"i547","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=798621","created":"2014-01-30T12:42:01Z","name":"Ad-Aware Security Toolbar","who":"All Firefox users who have this add-on installed. If you wish to continue using it, it can be enabled in the Add-ons Manager.","why":"This add-on is silently installed and makes various unwanted changes, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{87934c42-161d-45bc-8cef-ef18abe2a30c}","id":"bcfbc502-24c2-4699-7435-e4837118f05a","last_modified":1470403724039,"prefs":[],"versionRange":[{"maxVersion":"3.7.9999999999","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i547",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=798621",
+    "created": "2014-01-30T12:42:01Z",
+    "name": "Ad-Aware Security Toolbar",
+    "who": "All Firefox users who have this add-on installed. If you wish to continue using it, it can be enabled in the Add-ons Manager.",
+    "why": "This add-on is silently installed and makes various unwanted changes, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{87934c42-161d-45bc-8cef-ef18abe2a30c}",
+  "id": "bcfbc502-24c2-4699-7435-e4837118f05a",
+  "last_modified": 1470403724039,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "3.7.9999999999",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

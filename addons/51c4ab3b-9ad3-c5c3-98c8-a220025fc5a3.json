@@ -1,1 +1,23 @@
-{"blockID":"i600","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1024719","created":"2014-06-12T14:16:08Z","name":"Ask Toolbar (old Avira Security Toolbar bundle)","who":"All Firefox users who have these versions of the Ask Toolbar installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"Certain old versions of the Ask Toolbar are causing problems to users when trying to open new tabs. Using more recent versions of the Ask Toolbar should also fix this problem."},"enabled":true,"guid":"toolbar@ask.com","id":"51c4ab3b-9ad3-c5c3-98c8-a220025fc5a3","last_modified":1470403720661,"prefs":[],"versionRange":[{"maxVersion":"3.15.5.*","minVersion":"3.15.5","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i600",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1024719",
+    "created": "2014-06-12T14:16:08Z",
+    "name": "Ask Toolbar (old Avira Security Toolbar bundle)",
+    "who": "All Firefox users who have these versions of the Ask Toolbar installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "Certain old versions of the Ask Toolbar are causing problems to users when trying to open new tabs. Using more recent versions of the Ask Toolbar should also fix this problem."
+  },
+  "enabled": true,
+  "guid": "toolbar@ask.com",
+  "id": "51c4ab3b-9ad3-c5c3-98c8-a220025fc5a3",
+  "last_modified": 1470403720661,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "3.15.5.*",
+      "minVersion": "3.15.5",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

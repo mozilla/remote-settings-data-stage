@@ -1,1 +1,23 @@
-{"blockID":"i698","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1052611","created":"2014-08-21T15:46:31Z","name":"BrowserShield","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"This add-on is silently installed into users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{6b2a75c8-6e2e-4267-b955-43e25b54e575}","id":"492e4e43-f89f-da58-9c09-d99528ee9ca9","last_modified":1470403728645,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i698",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1052611",
+    "created": "2014-08-21T15:46:31Z",
+    "name": "BrowserShield",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "This add-on is silently installed into users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{6b2a75c8-6e2e-4267-b955-43e25b54e575}",
+  "id": "492e4e43-f89f-da58-9c09-d99528ee9ca9",
+  "last_modified": 1470403728645,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

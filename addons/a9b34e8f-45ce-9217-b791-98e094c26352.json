@@ -1,1 +1,30 @@
-{"blockID":"i11","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=542686","created":"2011-03-31T16:28:25Z","name":"YSlow","who":"Users of YSlow version 2.0.5 for Firefox 3.5.7 and later.","why":"This add-on causes a high volume of Firefox crashes and other stability issues. Users should <a href=\"https://addons.mozilla.org/firefox/addon/yslow/\">update to the latest version</a>."},"enabled":true,"guid":"yslow@yahoo-inc.com","id":"a9b34e8f-45ce-9217-b791-98e094c26352","last_modified":1483004194322,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"2.0.5","minVersion":"2.0.5","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"3.5.7"}]}]}
+{
+  "blockID": "i11",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=542686",
+    "created": "2011-03-31T16:28:25Z",
+    "name": "YSlow",
+    "who": "Users of YSlow version 2.0.5 for Firefox 3.5.7 and later.",
+    "why": "This add-on causes a high volume of Firefox crashes and other stability issues. Users should <a href=\"https://addons.mozilla.org/firefox/addon/yslow/\">update to the latest version</a>."
+  },
+  "enabled": true,
+  "guid": "yslow@yahoo-inc.com",
+  "id": "a9b34e8f-45ce-9217-b791-98e094c26352",
+  "last_modified": 1483004194322,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "2.0.5",
+      "minVersion": "2.0.5",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "3.5.7"
+        }
+      ]
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i440","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=903647","created":"2013-08-09T16:26:46Z","name":"GlitterFun","who":"All Firefox users who have this add-on installed.","why":"This add-on is installed silently and doesn't follow many other of the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. If you want to continue using this add-on, you can enable it in the Add-ons Manager."},"enabled":true,"guid":"{2d069a16-fca1-4e81-81ea-5d5086dcbd0c}","id":"e3f77f3c-b1d6-3b29-730a-846007b9cb16","last_modified":1470403720742,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i440",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=903647",
+    "created": "2013-08-09T16:26:46Z",
+    "name": "GlitterFun",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is installed silently and doesn't follow many other of the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. If you want to continue using this add-on, you can enable it in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "{2d069a16-fca1-4e81-81ea-5d5086dcbd0c}",
+  "id": "e3f77f3c-b1d6-3b29-730a-846007b9cb16",
+  "last_modified": 1470403720742,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

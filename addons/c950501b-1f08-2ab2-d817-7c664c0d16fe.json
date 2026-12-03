@@ -1,1 +1,30 @@
-{"blockID":"i25","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=637542","created":"2011-03-14T15:53:07Z","name":"McAfee SiteAdvisor","who":"Users of McAfee SiteAdvisor below version 3.3.1 for Firefox 4.\r\n\r\nUsers of McAfee SiteAdvisor 3.3.1 and below for Firefox 5 and higher.","why":"This add-on causes a high volume of crashes and is incompatible with certain versions of Firefox."},"enabled":true,"guid":"{B7082FAA-CB62-4872-9106-E42DD88EDE45}","id":"c950501b-1f08-2ab2-d817-7c664c0d16fe","last_modified":1483004193737,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"3.3.0.*","minVersion":"0.1","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"3.7a1"}]}]}
+{
+  "blockID": "i25",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=637542",
+    "created": "2011-03-14T15:53:07Z",
+    "name": "McAfee SiteAdvisor",
+    "who": "Users of McAfee SiteAdvisor below version 3.3.1 for Firefox 4.\r\n\r\nUsers of McAfee SiteAdvisor 3.3.1 and below for Firefox 5 and higher.",
+    "why": "This add-on causes a high volume of crashes and is incompatible with certain versions of Firefox."
+  },
+  "enabled": true,
+  "guid": "{B7082FAA-CB62-4872-9106-E42DD88EDE45}",
+  "id": "c950501b-1f08-2ab2-d817-7c664c0d16fe",
+  "last_modified": 1483004193737,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "3.3.0.*",
+      "minVersion": "0.1",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "3.7a1"
+        }
+      ]
+    }
+  ]
+}

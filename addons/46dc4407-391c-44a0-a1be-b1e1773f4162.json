@@ -1,1 +1,23 @@
-{"details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=666666","name":"Example block","who":"All Firefox users","why":"Just testing"},"enabled":true,"guid":"example@example.com","id":"46dc4407-391c-44a0-a1be-b1e1773f4162","last_modified":1485555986934,"os":"","prefs":[],"schema":1483007754559,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=666666",
+    "name": "Example block",
+    "who": "All Firefox users",
+    "why": "Just testing"
+  },
+  "enabled": true,
+  "guid": "example@example.com",
+  "id": "46dc4407-391c-44a0-a1be-b1e1773f4162",
+  "last_modified": 1485555986934,
+  "os": "",
+  "prefs": [],
+  "schema": 1483007754559,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

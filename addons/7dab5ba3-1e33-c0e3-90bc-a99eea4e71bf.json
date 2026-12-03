@@ -1,1 +1,24 @@
-{"blockID":"i106","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=764210","created":"2012-06-12T18:11:41Z","name":"RealPlayer Browser Record Plugin","who":"All Firefox users on Windows who have the RealPlayer Browser Record extension installed.","why":"The RealPlayer Browser Record extension is causing significant problems on Flash video sites like YouTube. This block automatically disables the add-on, but users can re-enable it from the Add-ons Manager if necessary.\r\n\r\nThis block shouldn't disable any other RealPlayer plugins, so watching RealPlayer content on the web should be unaffected.\r\n\r\nIf you still have problems playing videos on YouTube or elsewhere, please visit our <a href=\"http://support.mozilla.com/\">support site</a> for help."},"enabled":true,"guid":"{97E22097-9A2F-45b1-8DAF-36AD648C7EF4}","id":"7dab5ba3-1e33-c0e3-90bc-a99eea4e71bf","last_modified":1470663199961,"os":"WINNT","prefs":[],"versionRange":[{"maxVersion":"15.0.5","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i106",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=764210",
+    "created": "2012-06-12T18:11:41Z",
+    "name": "RealPlayer Browser Record Plugin",
+    "who": "All Firefox users on Windows who have the RealPlayer Browser Record extension installed.",
+    "why": "The RealPlayer Browser Record extension is causing significant problems on Flash video sites like YouTube. This block automatically disables the add-on, but users can re-enable it from the Add-ons Manager if necessary.\r\n\r\nThis block shouldn't disable any other RealPlayer plugins, so watching RealPlayer content on the web should be unaffected.\r\n\r\nIf you still have problems playing videos on YouTube or elsewhere, please visit our <a href=\"http://support.mozilla.com/\">support site</a> for help."
+  },
+  "enabled": true,
+  "guid": "{97E22097-9A2F-45b1-8DAF-36AD648C7EF4}",
+  "id": "7dab5ba3-1e33-c0e3-90bc-a99eea4e71bf",
+  "last_modified": 1470663199961,
+  "os": "WINNT",
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "15.0.5",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i994","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1200848","created":"2015-09-01T15:32:36Z","name":"Addon Hack","who":"All users who have this add-on installed.","why":"This add-on is a proof of concept of malicious behavior in an add-on. In itself it doesn't cause any harm, but it still needs to be blocked for security reasons."},"enabled":true,"guid":"addonhack@mozilla.kewis.ch","id":"81f75571-ca2a-0e50-a925-daf2037ce63c","last_modified":1470403725164,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i994",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1200848",
+    "created": "2015-09-01T15:32:36Z",
+    "name": "Addon Hack",
+    "who": "All users who have this add-on installed.",
+    "why": "This add-on is a proof of concept of malicious behavior in an add-on. In itself it doesn't cause any harm, but it still needs to be blocked for security reasons."
+  },
+  "enabled": true,
+  "guid": "addonhack@mozilla.kewis.ch",
+  "id": "81f75571-ca2a-0e50-a925-daf2037ce63c",
+  "last_modified": 1470403725164,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

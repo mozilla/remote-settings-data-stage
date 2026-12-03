@@ -1,1 +1,23 @@
-{"blockID":"i380","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=866332","created":"2013-06-19T13:03:00Z","name":"Update My Browser (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious add-on that hijacks Facebook accounts and performs unwanted actions on behalf of the user."},"enabled":true,"guid":"{cc8f597b-0765-404e-a575-82aefbd81daf}","id":"4950d7aa-c602-15f5-a7a2-d844182d5cbd","last_modified":1470403763561,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i380",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=866332",
+    "created": "2013-06-19T13:03:00Z",
+    "name": "Update My Browser (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious add-on that hijacks Facebook accounts and performs unwanted actions on behalf of the user."
+  },
+  "enabled": true,
+  "guid": "{cc8f597b-0765-404e-a575-82aefbd81daf}",
+  "id": "4950d7aa-c602-15f5-a7a2-d844182d5cbd",
+  "last_modified": 1470403763561,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

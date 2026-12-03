@@ -1,1 +1,23 @@
-{"blockID":"i426","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=891605","created":"2013-07-09T15:25:30Z","name":"Add Lyrics","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed, violating our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>.\r\n\r\nUsers who wish to continue using this add-on can enable it in the Add-ons Manager."},"enabled":true,"guid":"addlyrics@addlyrics.net","id":"81678e9e-ebf0-47d6-e409-085c25e67c7e","last_modified":1470403727128,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i426",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=891605",
+    "created": "2013-07-09T15:25:30Z",
+    "name": "Add Lyrics",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed, violating our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>.\r\n\r\nUsers who wish to continue using this add-on can enable it in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "addlyrics@addlyrics.net",
+  "id": "81678e9e-ebf0-47d6-e409-085c25e67c7e",
+  "last_modified": 1470403727128,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

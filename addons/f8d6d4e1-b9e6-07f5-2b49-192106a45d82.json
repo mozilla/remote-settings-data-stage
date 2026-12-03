@@ -1,1 +1,23 @@
-{"blockID":"i848","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1128266","created":"2015-02-09T15:21:17Z","name":"boomdeal","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed and performs unwanted actions, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"bcVX5@nQm9l.org","id":"f8d6d4e1-b9e6-07f5-2b49-192106a45d82","last_modified":1470403719972,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i848",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1128266",
+    "created": "2015-02-09T15:21:17Z",
+    "name": "boomdeal",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed and performs unwanted actions, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "bcVX5@nQm9l.org",
+  "id": "f8d6d4e1-b9e6-07f5-2b49-192106a45d82",
+  "last_modified": 1470403719972,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

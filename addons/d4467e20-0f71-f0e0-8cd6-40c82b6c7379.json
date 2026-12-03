@@ -1,1 +1,23 @@
-{"blockID":"i674","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=877836","created":"2014-07-22T16:26:19Z","name":"JollyWallet","who":"All Firefox users who have this add-on installed. Users who wish to continue using this add-on can enable it in the Add-ons Manager.","why":"The add-on is silently installed, in violation of our <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"crossriderapp12555@crossrider.com","id":"d4467e20-0f71-f0e0-8cd6-40c82b6c7379","last_modified":1470403726395,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i674",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=877836",
+    "created": "2014-07-22T16:26:19Z",
+    "name": "JollyWallet",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using this add-on can enable it in the Add-ons Manager.",
+    "why": "The add-on is silently installed, in violation of our <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "crossriderapp12555@crossrider.com",
+  "id": "d4467e20-0f71-f0e0-8cd6-40c82b6c7379",
+  "last_modified": 1470403726395,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

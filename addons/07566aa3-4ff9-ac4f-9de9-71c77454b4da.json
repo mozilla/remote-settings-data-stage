@@ -1,1 +1,23 @@
-{"blockID":"i162","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=799266","created":"2012-10-11T12:25:36Z","name":"Mozilla Safe Browsing and others (Medfos malware)","who":"All Firefox users who have installed any of these add-ons.","why":"This block covers a number of malicious add-ons that deceive users, using names like \"Mozilla Safe Browsing\" and \"Translate This!\", and claiming they are developed by \"Mozilla Corp.\". They hijack searches and redirects users to pages they didn't intend to go to.\r\n\r\nNote: this block won't be active until bug 799266 is fixed."},"enabled":true,"guid":"{EB7508CA-C7B2-46E0-8C04-3E94A035BD49}","id":"07566aa3-4ff9-ac4f-9de9-71c77454b4da","last_modified":1470403763626,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i162",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=799266",
+    "created": "2012-10-11T12:25:36Z",
+    "name": "Mozilla Safe Browsing and others (Medfos malware)",
+    "who": "All Firefox users who have installed any of these add-ons.",
+    "why": "This block covers a number of malicious add-ons that deceive users, using names like \"Mozilla Safe Browsing\" and \"Translate This!\", and claiming they are developed by \"Mozilla Corp.\". They hijack searches and redirects users to pages they didn't intend to go to.\r\n\r\nNote: this block won't be active until bug 799266 is fixed."
+  },
+  "enabled": true,
+  "guid": "{EB7508CA-C7B2-46E0-8C04-3E94A035BD49}",
+  "id": "07566aa3-4ff9-ac4f-9de9-71c77454b4da",
+  "last_modified": 1470403763626,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

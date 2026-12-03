@@ -1,1 +1,23 @@
-{"blockID":"i842","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1128325","created":"2015-02-06T14:45:57Z","name":"Shopper-Pro","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed into users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{746505DC-0E21-4667-97F8-72EA6BCF5EEF}","id":"5f19c5fb-1c78-cbd6-8a03-1678efb54cbc","last_modified":1470403726624,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i842",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1128325",
+    "created": "2015-02-06T14:45:57Z",
+    "name": "Shopper-Pro",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed into users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{746505DC-0E21-4667-97F8-72EA6BCF5EEF}",
+  "id": "5f19c5fb-1c78-cbd6-8a03-1678efb54cbc",
+  "last_modified": 1470403726624,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

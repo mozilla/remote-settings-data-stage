@@ -1,1 +1,24 @@
-{"blockID":"i82","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=743012","created":"2012-04-09T10:04:28Z","name":"Face Plus (malware)","who":"All Firefox users who have installed this add-on.","why":"This add-on maliciously manipulates Facebook and is installed under false pretenses."},"enabled":true,"guid":"{8f42fb8b-b6f6-45de-81c0-d6d39f54f971}","id":"09319ab3-55e7-fec1-44e0-84067d014b9b","last_modified":1483004197929,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i82",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=743012",
+    "created": "2012-04-09T10:04:28Z",
+    "name": "Face Plus (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "This add-on maliciously manipulates Facebook and is installed under false pretenses."
+  },
+  "enabled": true,
+  "guid": "{8f42fb8b-b6f6-45de-81c0-d6d39f54f971}",
+  "id": "09319ab3-55e7-fec1-44e0-84067d014b9b",
+  "last_modified": 1483004197929,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

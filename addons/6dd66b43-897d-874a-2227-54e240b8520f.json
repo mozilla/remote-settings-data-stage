@@ -1,1 +1,24 @@
-{"blockID":"i73","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=736275","created":"2012-03-15T15:03:04Z","name":"Flash Player (malware)","who":"All Firefox users who have installed this add-on.","why":"This add-on is malware disguised as Flash Player. It steals user cookies and sends them to a remote location."},"enabled":true,"guid":"a1g0a9g219d@a1.com","id":"6dd66b43-897d-874a-2227-54e240b8520f","last_modified":1483004194013,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i73",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=736275",
+    "created": "2012-03-15T15:03:04Z",
+    "name": "Flash Player (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "This add-on is malware disguised as Flash Player. It steals user cookies and sends them to a remote location."
+  },
+  "enabled": true,
+  "guid": "a1g0a9g219d@a1.com",
+  "id": "6dd66b43-897d-874a-2227-54e240b8520f",
+  "last_modified": 1483004194013,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

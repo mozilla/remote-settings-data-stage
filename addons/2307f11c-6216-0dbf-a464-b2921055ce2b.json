@@ -1,1 +1,23 @@
-{"blockID":"i358","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=874131","created":"2013-05-24T14:09:47Z","name":"Lyrics Finder","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed, violating our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>.\r\n\r\nUsers who wish to continue using this add-on can enable it in the Add-ons Manager."},"enabled":true,"guid":"lfind@nijadsoft.net","id":"2307f11c-6216-0dbf-a464-b2921055ce2b","last_modified":1470403725803,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i358",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=874131",
+    "created": "2013-05-24T14:09:47Z",
+    "name": "Lyrics Finder",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed, violating our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>.\r\n\r\nUsers who wish to continue using this add-on can enable it in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "lfind@nijadsoft.net",
+  "id": "2307f11c-6216-0dbf-a464-b2921055ce2b",
+  "last_modified": 1470403725803,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

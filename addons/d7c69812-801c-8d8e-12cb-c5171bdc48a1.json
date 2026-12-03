@@ -1,1 +1,23 @@
-{"blockID":"i168","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=807052","created":"2012-10-30T12:07:41Z","name":"Zombie Browser Pack","who":"All Firefox users who have this add-on installed.","why":"This is an exploit proof-of-concept created for a conference presentation, which will probably be copied and modified for malicious purposes. \r\n"},"enabled":true,"guid":"flashX@adobe.com","id":"d7c69812-801c-8d8e-12cb-c5171bdc48a1","last_modified":1470403719646,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i168",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=807052",
+    "created": "2012-10-30T12:07:41Z",
+    "name": "Zombie Browser Pack",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is an exploit proof-of-concept created for a conference presentation, which will probably be copied and modified for malicious purposes. \r\n"
+  },
+  "enabled": true,
+  "guid": "flashX@adobe.com",
+  "id": "d7c69812-801c-8d8e-12cb-c5171bdc48a1",
+  "last_modified": 1470403719646,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

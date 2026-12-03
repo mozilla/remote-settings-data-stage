@@ -1,1 +1,23 @@
-{"blockID":"i174","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=806802","created":"2012-10-30T13:40:31Z","name":"Bflix (malware)","who":"All Firefox users who have these add-ons installed.","why":"These are malicious add-ons that are distributed with a trojan and negatively affect web browsing."},"enabled":true,"guid":"info@thebflix.com","id":"811a61d4-9435-133e-6262-fb72486c36b0","last_modified":1470403725147,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i174",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=806802",
+    "created": "2012-10-30T13:40:31Z",
+    "name": "Bflix (malware)",
+    "who": "All Firefox users who have these add-ons installed.",
+    "why": "These are malicious add-ons that are distributed with a trojan and negatively affect web browsing."
+  },
+  "enabled": true,
+  "guid": "info@thebflix.com",
+  "id": "811a61d4-9435-133e-6262-fb72486c36b0",
+  "last_modified": 1470403725147,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

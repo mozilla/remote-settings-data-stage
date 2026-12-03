@@ -1,1 +1,24 @@
-{"blockID":"i67","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=728476","created":"2012-02-18T09:10:30Z","name":"Youtube Online (malware)","who":"All Firefox users who have installed this add-on.","why":"This add-on is malware, installed under false pretenses."},"enabled":true,"guid":"youtube2@youtube2.com","id":"14650ece-295b-a667-f9bc-a3d973e2228c","last_modified":1483004193841,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i67",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=728476",
+    "created": "2012-02-18T09:10:30Z",
+    "name": "Youtube Online (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "This add-on is malware, installed under false pretenses."
+  },
+  "enabled": true,
+  "guid": "youtube2@youtube2.com",
+  "id": "14650ece-295b-a667-f9bc-a3d973e2228c",
+  "last_modified": 1483004193841,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

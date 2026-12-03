@@ -1,1 +1,23 @@
-{"blockID":"i228","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=810016","created":"2012-11-29T16:31:13Z","name":"Savings Sidekick","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently side-installed by other software, and it overrides user preferences and inserts advertisements in web content."},"enabled":true,"guid":"crossriderapp5060@crossrider.com","id":"a37f76ac-7b77-b5a3-bac8-addaacf34bae","last_modified":1470403720270,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i228",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=810016",
+    "created": "2012-11-29T16:31:13Z",
+    "name": "Savings Sidekick",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently side-installed by other software, and it overrides user preferences and inserts advertisements in web content."
+  },
+  "enabled": true,
+  "guid": "crossriderapp5060@crossrider.com",
+  "id": "a37f76ac-7b77-b5a3-bac8-addaacf34bae",
+  "last_modified": 1470403720270,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

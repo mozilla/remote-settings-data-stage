@@ -1,1 +1,23 @@
-{"blockID":"i142","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=792132","created":"2012-09-18T13:37:47Z","name":"Cuevana Stream (malicious version)","who":"Todos los usuarios de Firefox que instalaron la versi\u00f3n 4.2 del complemento Cuevana Stream.\r\n\r\nAll Firefox users who have installed version 4.2 of the Cuevana Stream add-on.","why":"<strong>Espa\u00f1ol</strong>\r\nUna versi\u00f3n maliciosa del complemento Cuevana Stream (4.2) fue colocada en el sitio Cuevana y distribuida a muchos usuarios del sitio. Esta versi\u00f3n recopila informaci\u00f3n de formularios web y los env\u00eda a una direcci\u00f3n remota con fines maliciosos. Se le recomienda a todos los usuarios que instalaron esta versi\u00f3n que cambien sus contrase\u00f1as inmediatamente, y que se actualicen a la nueva versi\u00f3n segura, que es la 4.3.\r\n\r\n<strong>English</strong>\r\nA malicious version of the Cuevana Stream add-on (4.2) was uploaded to the Cuevana website and distributed to many of its users. This version takes form data and sends it to a remote location with malicious intent. It is recommended that all users who installed this version to update their passwords immediately, and update to the new safe version, version 4.3.\r\n\r\n"},"enabled":true,"guid":"{a3a5c777-f583-4fef-9380-ab4add1bc2a8}","id":"91e551b9-7e94-60e2-f1bd-52f25844ab16","last_modified":1470403720070,"prefs":[],"versionRange":[{"maxVersion":"4.2","minVersion":"4.2","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i142",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=792132",
+    "created": "2012-09-18T13:37:47Z",
+    "name": "Cuevana Stream (malicious version)",
+    "who": "Todos los usuarios de Firefox que instalaron la versi\u00f3n 4.2 del complemento Cuevana Stream.\r\n\r\nAll Firefox users who have installed version 4.2 of the Cuevana Stream add-on.",
+    "why": "<strong>Espa\u00f1ol</strong>\r\nUna versi\u00f3n maliciosa del complemento Cuevana Stream (4.2) fue colocada en el sitio Cuevana y distribuida a muchos usuarios del sitio. Esta versi\u00f3n recopila informaci\u00f3n de formularios web y los env\u00eda a una direcci\u00f3n remota con fines maliciosos. Se le recomienda a todos los usuarios que instalaron esta versi\u00f3n que cambien sus contrase\u00f1as inmediatamente, y que se actualicen a la nueva versi\u00f3n segura, que es la 4.3.\r\n\r\n<strong>English</strong>\r\nA malicious version of the Cuevana Stream add-on (4.2) was uploaded to the Cuevana website and distributed to many of its users. This version takes form data and sends it to a remote location with malicious intent. It is recommended that all users who installed this version to update their passwords immediately, and update to the new safe version, version 4.3.\r\n\r\n"
+  },
+  "enabled": true,
+  "guid": "{a3a5c777-f583-4fef-9380-ab4add1bc2a8}",
+  "id": "91e551b9-7e94-60e2-f1bd-52f25844ab16",
+  "last_modified": 1470403720070,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "4.2",
+      "minVersion": "4.2",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

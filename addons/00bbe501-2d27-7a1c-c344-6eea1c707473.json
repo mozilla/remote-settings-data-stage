@@ -1,1 +1,23 @@
-{"blockID":"i167","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=805973","created":"2012-10-29T17:17:46Z","name":"Browser Manager","who":"All Firefox users who have this add-on installed.","why":"This add-on is a frequent cause for browser crashes and other problems."},"enabled":true,"guid":"{b64982b1-d112-42b5-b1e4-d3867c4533f8}","id":"00bbe501-2d27-7a1c-c344-6eea1c707473","last_modified":1470403722404,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i167",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=805973",
+    "created": "2012-10-29T17:17:46Z",
+    "name": "Browser Manager",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is a frequent cause for browser crashes and other problems."
+  },
+  "enabled": true,
+  "guid": "{b64982b1-d112-42b5-b1e4-d3867c4533f8}",
+  "id": "00bbe501-2d27-7a1c-c344-6eea1c707473",
+  "last_modified": 1470403722404,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

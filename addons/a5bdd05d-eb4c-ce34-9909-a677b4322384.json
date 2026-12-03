@@ -1,1 +1,23 @@
-{"blockID":"i336","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=864551","created":"2013-04-22T16:10:17Z","name":"CortonExt","who":"All Firefox users who have this add-on installed.","why":"This add-on is reported to be installed without user consent, with a non-descriptive name, and ties a number of browser features to Amazon URLs, probably monetizing on affiliate codes."},"enabled":true,"guid":"CortonExt@ext.com","id":"a5bdd05d-eb4c-ce34-9909-a677b4322384","last_modified":1470403727751,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i336",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=864551",
+    "created": "2013-04-22T16:10:17Z",
+    "name": "CortonExt",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is reported to be installed without user consent, with a non-descriptive name, and ties a number of browser features to Amazon URLs, probably monetizing on affiliate codes."
+  },
+  "enabled": true,
+  "guid": "CortonExt@ext.com",
+  "id": "a5bdd05d-eb4c-ce34-9909-a677b4322384",
+  "last_modified": 1470403727751,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

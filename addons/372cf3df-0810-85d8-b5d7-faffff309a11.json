@@ -1,1 +1,23 @@
-{"blockID":"i348","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=867359","created":"2013-05-08T15:55:57Z","name":"mywebsearch","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed, violating our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>. It also fails to revert settings changes on removal.\r\n\r\nUsers who wish to continue using this add-on can enable it in the Add-ons Manager."},"enabled":true,"guid":"{13c9f1f9-2322-4d5c-81df-6d4bf8476ba4}","id":"372cf3df-0810-85d8-b5d7-faffff309a11","last_modified":1470403728446,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i348",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=867359",
+    "created": "2013-05-08T15:55:57Z",
+    "name": "mywebsearch",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed, violating our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>. It also fails to revert settings changes on removal.\r\n\r\nUsers who wish to continue using this add-on can enable it in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "{13c9f1f9-2322-4d5c-81df-6d4bf8476ba4}",
+  "id": "372cf3df-0810-85d8-b5d7-faffff309a11",
+  "last_modified": 1470403728446,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i262","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=812303","created":"2013-01-29T13:33:25Z","name":"WhiteSmoke (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently side-installed by other software, and doesn't do much more than changing the users' settings, without reverting them on removal."},"enabled":true,"guid":"{167d9323-f7cc-48f5-948a-6f012831a69f}","id":"a8f249fe-3db8-64b8-da89-7b584337a7af","last_modified":1470403722780,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i262",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=812303",
+    "created": "2013-01-29T13:33:25Z",
+    "name": "WhiteSmoke (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently side-installed by other software, and doesn't do much more than changing the users' settings, without reverting them on removal."
+  },
+  "enabled": true,
+  "guid": "{167d9323-f7cc-48f5-948a-6f012831a69f}",
+  "id": "a8f249fe-3db8-64b8-da89-7b584337a7af",
+  "last_modified": 1470403722780,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

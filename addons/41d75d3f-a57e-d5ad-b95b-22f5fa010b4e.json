@@ -1,1 +1,23 @@
-{"blockID":"i445","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=911966","created":"2013-09-04T16:53:37Z","name":"YouTube Enhancer Plus (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious add-on that imitates a popular video downloader extension, and attempts to hijack Facebook accounts. The add-on available in the add-ons site is safe to use."},"enabled":true,"guid":"firefoxaddon@youtubeenhancer.com","id":"41d75d3f-a57e-d5ad-b95b-22f5fa010b4e","last_modified":1470403728596,"prefs":[],"versionRange":[{"maxVersion":"208.7.0","minVersion":"208.7.0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i445",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=911966",
+    "created": "2013-09-04T16:53:37Z",
+    "name": "YouTube Enhancer Plus (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious add-on that imitates a popular video downloader extension, and attempts to hijack Facebook accounts. The add-on available in the add-ons site is safe to use."
+  },
+  "enabled": true,
+  "guid": "firefoxaddon@youtubeenhancer.com",
+  "id": "41d75d3f-a57e-d5ad-b95b-22f5fa010b4e",
+  "last_modified": 1470403728596,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "208.7.0",
+      "minVersion": "208.7.0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

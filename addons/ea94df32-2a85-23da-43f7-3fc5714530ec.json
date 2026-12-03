@@ -1,1 +1,23 @@
-{"blockID":"i398","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=835678","created":"2013-06-25T15:15:46Z","name":"Searchqu","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"This group of add-ons is silently installed, bypassing our install opt-in screen. This violates our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{377e5d4d-77e5-476a-8716-7e70a9272da0}","id":"ea94df32-2a85-23da-43f7-3fc5714530ec","last_modified":1470403724380,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i398",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=835678",
+    "created": "2013-06-25T15:15:46Z",
+    "name": "Searchqu",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "This group of add-ons is silently installed, bypassing our install opt-in screen. This violates our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{377e5d4d-77e5-476a-8716-7e70a9272da0}",
+  "id": "ea94df32-2a85-23da-43f7-3fc5714530ec",
+  "last_modified": 1470403724380,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

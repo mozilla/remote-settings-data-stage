@@ -1,1 +1,29 @@
-{"blockID":"i806","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1106948","created":"2014-12-16T08:35:41Z","name":"Yoono","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable the add-on in the Add-on Manager.","why":"Starting with Firefox 34, current versions of the Yoono add-on cause all tabs to appear blank."},"enabled":true,"guid":"{d9284e50-81fc-11da-a72b-0800200c9a66}","id":"ccdceb04-3083-012f-9d9f-aac85f10b494","last_modified":1470403723384,"prefs":[],"versionRange":[{"maxVersion":"7.7.34","minVersion":"0","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"34.0a1"}]}]}
+{
+  "blockID": "i806",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1106948",
+    "created": "2014-12-16T08:35:41Z",
+    "name": "Yoono",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable the add-on in the Add-on Manager.",
+    "why": "Starting with Firefox 34, current versions of the Yoono add-on cause all tabs to appear blank."
+  },
+  "enabled": true,
+  "guid": "{d9284e50-81fc-11da-a72b-0800200c9a66}",
+  "id": "ccdceb04-3083-012f-9d9f-aac85f10b494",
+  "last_modified": 1470403723384,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "7.7.34",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "34.0a1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i638","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1036137","created":"2014-07-08T16:07:56Z","name":"YouTube High Definition 27.8 and 27.9","who":"All Firefox users who have this version of the add-on installed.","why":"Versions 27.8 and 27.9 of the YouTube High Definition extension weren't developed by the original developer, and are likely malicious in nature. It violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."},"enabled":true,"guid":"{7b1bf0b6-a1b9-42b0-b75d-252036438bdc}","id":"ffdc8ba0-d548-dc5b-d2fd-79a20837124b","last_modified":1470403727112,"prefs":[],"versionRange":[{"maxVersion":"27.9","minVersion":"27.8","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i638",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1036137",
+    "created": "2014-07-08T16:07:56Z",
+    "name": "YouTube High Definition 27.8 and 27.9",
+    "who": "All Firefox users who have this version of the add-on installed.",
+    "why": "Versions 27.8 and 27.9 of the YouTube High Definition extension weren't developed by the original developer, and are likely malicious in nature. It violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."
+  },
+  "enabled": true,
+  "guid": "{7b1bf0b6-a1b9-42b0-b75d-252036438bdc}",
+  "id": "ffdc8ba0-d548-dc5b-d2fd-79a20837124b",
+  "last_modified": 1470403727112,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "27.9",
+      "minVersion": "27.8",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

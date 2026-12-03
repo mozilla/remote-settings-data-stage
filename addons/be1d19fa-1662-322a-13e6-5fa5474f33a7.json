@@ -1,1 +1,23 @@
-{"blockID":"i499","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=946086","created":"2013-12-04T15:22:02Z","name":"Facebook Credits (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious Firefox extension that uses a deceptive name and hijacks users' Facebook accounts."},"enabled":true,"guid":"{babb9931-ad56-444c-b935-38bffe18ad26}","id":"be1d19fa-1662-322a-13e6-5fa5474f33a7","last_modified":1470403729041,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i499",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=946086",
+    "created": "2013-12-04T15:22:02Z",
+    "name": "Facebook Credits (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious Firefox extension that uses a deceptive name and hijacks users' Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "{babb9931-ad56-444c-b935-38bffe18ad26}",
+  "id": "be1d19fa-1662-322a-13e6-5fa5474f33a7",
+  "last_modified": 1470403729041,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

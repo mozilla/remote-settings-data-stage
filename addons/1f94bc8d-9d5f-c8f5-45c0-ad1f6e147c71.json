@@ -1,1 +1,23 @@
-{"blockID":"i282","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=835683","created":"2013-02-15T12:19:26Z","name":"Complitly","who":"All Firefox users who have this add-on installed. Users who wish to continue using this add-on can enable it in the Add-ons Manager.","why":"This add-on violates our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">add-on guidelines</a>, bypassing the third party opt-in screen."},"enabled":true,"guid":"{33e0daa6-3af3-d8b5-6752-10e949c61516}","id":"1f94bc8d-9d5f-c8f5-45c0-ad1f6e147c71","last_modified":1470403726509,"prefs":[],"versionRange":[{"maxVersion":"1.1.999","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i282",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=835683",
+    "created": "2013-02-15T12:19:26Z",
+    "name": "Complitly",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using this add-on can enable it in the Add-ons Manager.",
+    "why": "This add-on violates our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">add-on guidelines</a>, bypassing the third party opt-in screen."
+  },
+  "enabled": true,
+  "guid": "{33e0daa6-3af3-d8b5-6752-10e949c61516}",
+  "id": "1f94bc8d-9d5f-c8f5-45c0-ad1f6e147c71",
+  "last_modified": 1470403726509,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "1.1.999",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

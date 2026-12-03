@@ -1,1 +1,23 @@
-{"blockID":"i42","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=690184","created":"2011-10-03T09:38:39Z","name":"McAfee ScriptScan","who":"Users of McAfee ScriptScan versions 14.4.0 and below for all versions of Firefox and SeaMonkey.","why":"This add-on causes a high volume of crashes."},"enabled":true,"guid":"{D19CA586-DD6C-4a0a-96F8-14644F340D60}","id":"1d35ac9d-49df-23cf-51f5-f3c228ad0dc9","last_modified":1470403726559,"prefs":[],"versionRange":[{"maxVersion":"14.4.0","minVersion":"0.1","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i42",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=690184",
+    "created": "2011-10-03T09:38:39Z",
+    "name": "McAfee ScriptScan",
+    "who": "Users of McAfee ScriptScan versions 14.4.0 and below for all versions of Firefox and SeaMonkey.",
+    "why": "This add-on causes a high volume of crashes."
+  },
+  "enabled": true,
+  "guid": "{D19CA586-DD6C-4a0a-96F8-14644F340D60}",
+  "id": "1d35ac9d-49df-23cf-51f5-f3c228ad0dc9",
+  "last_modified": 1470403726559,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "14.4.0",
+      "minVersion": "0.1",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

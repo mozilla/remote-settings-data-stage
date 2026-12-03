@@ -1,1 +1,23 @@
-{"blockID":"i446","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=788838","created":"2013-09-06T15:59:29Z","name":"YouTube to MP3 Converter","who":"All Firefox users who have this add-on installed. The add-on can be enabled again in the Add-ons Manager.","why":"This add-on is installed silently, in violation of our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{E90FA778-C2B7-41D0-9FA9-3FEC1CA54D66}","id":"83eb6337-a3b6-84e4-e76c-ee9200b80796","last_modified":1470403720807,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i446",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=788838",
+    "created": "2013-09-06T15:59:29Z",
+    "name": "YouTube to MP3 Converter",
+    "who": "All Firefox users who have this add-on installed. The add-on can be enabled again in the Add-ons Manager.",
+    "why": "This add-on is installed silently, in violation of our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{E90FA778-C2B7-41D0-9FA9-3FEC1CA54D66}",
+  "id": "83eb6337-a3b6-84e4-e76c-ee9200b80796",
+  "last_modified": 1470403720807,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

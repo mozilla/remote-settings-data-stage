@@ -1,1 +1,23 @@
-{"blockID":"i688","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1049533","created":"2014-08-06T17:13:00Z","name":"FinFisher (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious add-on that hides itself under the name Java_plugin, among others."},"enabled":true,"guid":"firefox-extension@mozilla.org","id":"98aca74a-69c7-9960-cccc-096a4a4adc6c","last_modified":1470403723170,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i688",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1049533",
+    "created": "2014-08-06T17:13:00Z",
+    "name": "FinFisher (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious add-on that hides itself under the name Java_plugin, among others."
+  },
+  "enabled": true,
+  "guid": "firefox-extension@mozilla.org",
+  "id": "98aca74a-69c7-9960-cccc-096a4a4adc6c",
+  "last_modified": 1470403723170,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

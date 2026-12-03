@@ -1,1 +1,23 @@
-{"blockID":"i447","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=788838","created":"2013-09-06T16:00:19Z","name":"My Smart Tabs","who":"All Firefox users who have this add-on installed. The add-on can be enabled again in the Add-ons Manager.","why":"This add-on is installed silently, in violation of our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{B18B1E5C-4D81-11E1-9C00-AFEB4824019B}","id":"40332fae-0444-a141-ade9-8d9e50370f56","last_modified":1470403725886,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i447",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=788838",
+    "created": "2013-09-06T16:00:19Z",
+    "name": "My Smart Tabs",
+    "who": "All Firefox users who have this add-on installed. The add-on can be enabled again in the Add-ons Manager.",
+    "why": "This add-on is installed silently, in violation of our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{B18B1E5C-4D81-11E1-9C00-AFEB4824019B}",
+  "id": "40332fae-0444-a141-ade9-8d9e50370f56",
+  "last_modified": 1470403725886,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

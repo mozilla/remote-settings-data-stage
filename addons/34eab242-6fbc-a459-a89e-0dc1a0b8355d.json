@@ -1,1 +1,23 @@
-{"blockID":"i582","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1004231","created":"2014-04-30T16:10:03Z","name":"Website Discovery Pro","who":"All Firefox users who have this add-on installed. If you wish to continue using this add-on, you can enabled it in the Add-ons Manager.","why":"This add-on is silently installed by the CNET installer for MP3 Rocket and probably other software packages. This is in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"discoverypro@discoverypro.com","id":"34eab242-6fbc-a459-a89e-0dc1a0b8355d","last_modified":1470403720004,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i582",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1004231",
+    "created": "2014-04-30T16:10:03Z",
+    "name": "Website Discovery Pro",
+    "who": "All Firefox users who have this add-on installed. If you wish to continue using this add-on, you can enabled it in the Add-ons Manager.",
+    "why": "This add-on is silently installed by the CNET installer for MP3 Rocket and probably other software packages. This is in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "discoverypro@discoverypro.com",
+  "id": "34eab242-6fbc-a459-a89e-0dc1a0b8355d",
+  "last_modified": 1470403720004,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

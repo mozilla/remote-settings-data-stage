@@ -1,1 +1,24 @@
-{"blockID":"i90","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=752483","created":"2012-05-07T08:58:30Z","name":"FlashPlayer 11 (malware)","who":"All Firefox users who have installed this add-on.","why":"This add-on is malware disguised as a Flash Player update. It can hijack Google searches and Facebook accounts."},"enabled":true,"guid":"videoplugin@player.com","id":"d25943f1-39ef-b9ec-ab77-baeef3498365","last_modified":1483004193597,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i90",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=752483",
+    "created": "2012-05-07T08:58:30Z",
+    "name": "FlashPlayer 11 (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "This add-on is malware disguised as a Flash Player update. It can hijack Google searches and Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "videoplugin@player.com",
+  "id": "d25943f1-39ef-b9ec-ab77-baeef3498365",
+  "last_modified": 1483004193597,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

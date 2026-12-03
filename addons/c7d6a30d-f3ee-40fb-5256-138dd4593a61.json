@@ -1,1 +1,23 @@
-{"blockID":"i535","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=952717","created":"2014-01-09T11:22:19Z","name":"Webexp Enhanced","who":"All Firefox users who have this add-on installed. If you wish to continue using this add-on, it can be enabled in the Add-ons Manager.","why":"This add-on is generally unwanted by users and uses multiple random IDs in violation of the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"/^ext@WebexpEnhancedV1alpha[0-9]+\\.net$/","id":"c7d6a30d-f3ee-40fb-5256-138dd4593a61","last_modified":1470403720103,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i535",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=952717",
+    "created": "2014-01-09T11:22:19Z",
+    "name": "Webexp Enhanced",
+    "who": "All Firefox users who have this add-on installed. If you wish to continue using this add-on, it can be enabled in the Add-ons Manager.",
+    "why": "This add-on is generally unwanted by users and uses multiple random IDs in violation of the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "/^ext@WebexpEnhancedV1alpha[0-9]+\\.net$/",
+  "id": "c7d6a30d-f3ee-40fb-5256-138dd4593a61",
+  "last_modified": 1470403720103,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

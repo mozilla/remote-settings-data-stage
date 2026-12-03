@@ -1,1 +1,23 @@
-{"blockID":"i578","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1002037","created":"2014-04-28T16:25:03Z","name":"Flash Player (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious add-on that presents itself as \"Flash Player\" but is really injecting unwanted content into Facebook pages."},"enabled":true,"guid":"jid1-XLjasWL55iEE1Q@jetpack","id":"1e75b2f0-02fc-77a4-ad2f-52a4caff1a71","last_modified":1470403720710,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i578",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1002037",
+    "created": "2014-04-28T16:25:03Z",
+    "name": "Flash Player (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious add-on that presents itself as \"Flash Player\" but is really injecting unwanted content into Facebook pages."
+  },
+  "enabled": true,
+  "guid": "jid1-XLjasWL55iEE1Q@jetpack",
+  "id": "1e75b2f0-02fc-77a4-ad2f-52a4caff1a71",
+  "last_modified": 1470403720710,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

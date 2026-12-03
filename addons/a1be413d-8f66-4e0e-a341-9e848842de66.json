@@ -1,1 +1,19 @@
-{"details":{"name":"unicode-addon-name","why":"bulk block from kinto (hopefully)"},"enabled":true,"guid":"{a1be413d-8f66-4e0e-a341-9e848842de66}","id":"a1be413d-8f66-4e0e-a341-9e848842de66","last_modified":1588776615496,"schema":1588776242419,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "details": {
+    "name": "unicode-addon-name",
+    "why": "bulk block from kinto (hopefully)"
+  },
+  "enabled": true,
+  "guid": "{a1be413d-8f66-4e0e-a341-9e848842de66}",
+  "id": "a1be413d-8f66-4e0e-a341-9e848842de66",
+  "last_modified": 1588776615496,
+  "schema": 1588776242419,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i1126","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1251940","created":"2016-02-29T21:58:10Z","name":"Tab Extension (malware)","who":"All users who have this add-on installed.","why":"This is a malicious add-on that disables various security checks in Firefox."},"enabled":true,"guid":"{bbea93c6-64a3-4a5a-854a-9cc61c8d309e}","id":"5acb9dcc-59d4-46d1-2a11-1194c4948239","last_modified":1470403729678,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1126",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1251940",
+    "created": "2016-02-29T21:58:10Z",
+    "name": "Tab Extension (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that disables various security checks in Firefox."
+  },
+  "enabled": true,
+  "guid": "{bbea93c6-64a3-4a5a-854a-9cc61c8d309e}",
+  "id": "5acb9dcc-59d4-46d1-2a11-1194c4948239",
+  "last_modified": 1470403729678,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

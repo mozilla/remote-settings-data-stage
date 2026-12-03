@@ -1,1 +1,30 @@
-{"blockID":"i45","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=699134","created":"2011-11-19T06:14:56Z","name":"Roboform","who":"Users of Roboform versions 7.6.1 and lower using Firefox versions 8.0a1 and higher.","why":"This add-on causes a high volume of crashes in Firefox versions 8 and above."},"enabled":true,"guid":"{22119944-ED35-4ab1-910B-E619EA06A115}","id":"5f7f9e13-d3e8-ea74-8341-b83e36d67d94","last_modified":1483004194081,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"7.6.1","minVersion":"0.1","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"8.0a1"}]}]}
+{
+  "blockID": "i45",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=699134",
+    "created": "2011-11-19T06:14:56Z",
+    "name": "Roboform",
+    "who": "Users of Roboform versions 7.6.1 and lower using Firefox versions 8.0a1 and higher.",
+    "why": "This add-on causes a high volume of crashes in Firefox versions 8 and above."
+  },
+  "enabled": true,
+  "guid": "{22119944-ED35-4ab1-910B-E619EA06A115}",
+  "id": "5f7f9e13-d3e8-ea74-8341-b83e36d67d94",
+  "last_modified": 1483004194081,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "7.6.1",
+      "minVersion": "0.1",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "8.0a1"
+        }
+      ]
+    }
+  ]
+}

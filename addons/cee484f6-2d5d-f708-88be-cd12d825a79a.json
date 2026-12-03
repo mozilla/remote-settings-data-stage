@@ -1,1 +1,24 @@
-{"blockID":"i568","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=988490","created":"2014-03-28T15:48:38Z","name":"Thunder, 2.0.6 and lower","who":"All Firefox users who have versions 2.0.6 or lower of the Thunder add-on installed on Mac OS.","why":"Versions 2.0.6 and lower of the Thunder add-on are causing startup crashes on Mac OS."},"enabled":true,"guid":"thunder@xunlei.com","id":"cee484f6-2d5d-f708-88be-cd12d825a79a","last_modified":1470403727325,"os":"Darwin","prefs":[],"versionRange":[{"maxVersion":"2.0.6","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i568",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=988490",
+    "created": "2014-03-28T15:48:38Z",
+    "name": "Thunder, 2.0.6 and lower",
+    "who": "All Firefox users who have versions 2.0.6 or lower of the Thunder add-on installed on Mac OS.",
+    "why": "Versions 2.0.6 and lower of the Thunder add-on are causing startup crashes on Mac OS."
+  },
+  "enabled": true,
+  "guid": "thunder@xunlei.com",
+  "id": "cee484f6-2d5d-f708-88be-cd12d825a79a",
+  "last_modified": 1470403727325,
+  "os": "Darwin",
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "2.0.6",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

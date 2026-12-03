@@ -1,1 +1,23 @@
-{"blockID":"i1032","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1211172","created":"2015-10-05T16:22:58Z","name":"Video Player (malware)","who":"All users who have this add-on installed.","why":"This is a malicious add-on that hijacks Facebook accounts."},"enabled":true,"guid":"KSqOiTeSJEDZtTGuvc18PdPmYodROmYzfpoyiCr2@jetpack","id":"3d9188ac-235f-773a-52a2-261b3ea9c03c","last_modified":1470403723318,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1032",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1211172",
+    "created": "2015-10-05T16:22:58Z",
+    "name": "Video Player (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "KSqOiTeSJEDZtTGuvc18PdPmYodROmYzfpoyiCr2@jetpack",
+  "id": "3d9188ac-235f-773a-52a2-261b3ea9c03c",
+  "last_modified": 1470403723318,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

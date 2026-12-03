@@ -1,1 +1,23 @@
-{"blockID":"i1136","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1251940","created":"2016-03-04T17:56:08Z","name":"Watcher (malware)","who":"All users who have this add-on installed.","why":"This is a malicious add-on that hides itself from view and disables various security features in Firefox."},"enabled":true,"guid":"/^({1f43c8af-e9e4-4e5a-b77a-f51c7a916324}|{3a3bd700-322e-440a-8a6a-37243d5c7f92}|{6a5b9fc2-733a-4964-a96a-958dd3f3878e}|{7b5d6334-8bc7-4bca-a13e-ff218d5a3f17}|{b87bca5b-2b5d-4ae8-ad53-997aa2e238d4}|{bf8e032b-150f-4656-8f2d-6b5c4a646e0d})$/","id":"a2d0378f-ebe4-678c-62d8-2e4c6a613c17","last_modified":1470403720758,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1136",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1251940",
+    "created": "2016-03-04T17:56:08Z",
+    "name": "Watcher (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that hides itself from view and disables various security features in Firefox."
+  },
+  "enabled": true,
+  "guid": "/^({1f43c8af-e9e4-4e5a-b77a-f51c7a916324}|{3a3bd700-322e-440a-8a6a-37243d5c7f92}|{6a5b9fc2-733a-4964-a96a-958dd3f3878e}|{7b5d6334-8bc7-4bca-a13e-ff218d5a3f17}|{b87bca5b-2b5d-4ae8-ad53-997aa2e238d4}|{bf8e032b-150f-4656-8f2d-6b5c4a646e0d})$/",
+  "id": "a2d0378f-ebe4-678c-62d8-2e4c6a613c17",
+  "last_modified": 1470403720758,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

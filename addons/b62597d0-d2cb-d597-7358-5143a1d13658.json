@@ -1,1 +1,23 @@
-{"blockID":"i196","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=806451","created":"2012-11-05T09:24:13Z","name":"Codec (malware)","who":"All Firefox users who have these add-ons installed.","why":"These are malicious add-ons that are distributed with a trojan and negatively affect web browsing."},"enabled":true,"guid":"info@wxdownloadmanager.com","id":"b62597d0-d2cb-d597-7358-5143a1d13658","last_modified":1470403728976,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i196",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=806451",
+    "created": "2012-11-05T09:24:13Z",
+    "name": "Codec (malware)",
+    "who": "All Firefox users who have these add-ons installed.",
+    "why": "These are malicious add-ons that are distributed with a trojan and negatively affect web browsing."
+  },
+  "enabled": true,
+  "guid": "info@wxdownloadmanager.com",
+  "id": "b62597d0-d2cb-d597-7358-5143a1d13658",
+  "last_modified": 1470403728976,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

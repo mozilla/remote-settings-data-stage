@@ -1,1 +1,23 @@
-{"blockID":"i1036","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1211170","created":"2015-10-05T16:37:08Z","name":"Mega Player (malware)","who":"All users who have this add-on installed.","why":"This is a malicious add-on that hijacks Facebook accounts."},"enabled":true,"guid":"HxLVJK1ioigz9WEWo8QgCs3evE7uW6LEExAniBGG@jetpack","id":"32e34b41-a73c-72d4-c96c-136917ad1d4d","last_modified":1470403722012,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1036",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1211170",
+    "created": "2015-10-05T16:37:08Z",
+    "name": "Mega Player (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "HxLVJK1ioigz9WEWo8QgCs3evE7uW6LEExAniBGG@jetpack",
+  "id": "32e34b41-a73c-72d4-c96c-136917ad1d4d",
+  "last_modified": 1470403722012,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

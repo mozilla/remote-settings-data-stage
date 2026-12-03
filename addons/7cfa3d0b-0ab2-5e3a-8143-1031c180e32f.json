@@ -1,1 +1,23 @@
-{"blockID":"i510","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=951301","created":"2013-12-17T14:27:13Z","name":"Facebook Haber (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on is malware that hijacks users' Facebook accounts."},"enabled":true,"guid":"{3c9a72a0-b849-40f3-8c84-219109c27554}","id":"7cfa3d0b-0ab2-5e3a-8143-1031c180e32f","last_modified":1470403724658,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i510",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=951301",
+    "created": "2013-12-17T14:27:13Z",
+    "name": "Facebook Haber (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is malware that hijacks users' Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "{3c9a72a0-b849-40f3-8c84-219109c27554}",
+  "id": "7cfa3d0b-0ab2-5e3a-8143-1031c180e32f",
+  "last_modified": 1470403724658,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,25 @@
-{"blockID":"i684","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1033857","created":"2014-08-06T13:33:33Z","name":"webget","who":"All Firefox users who have this add-on installed. Users who wish to continue using this add-on can enable it in the Add-ons Manager.","why":"This add-on is believed to be silently installed in Firefox, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{9edd0ea8-2819-47c2-8320-b007d5996f8a}","id":"d38561f5-370f-14be-1443-a74dad29b1f3","last_modified":1470403722534,"prefs":["browser.search.defaultenginename"],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i684",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1033857",
+    "created": "2014-08-06T13:33:33Z",
+    "name": "webget",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using this add-on can enable it in the Add-ons Manager.",
+    "why": "This add-on is believed to be silently installed in Firefox, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{9edd0ea8-2819-47c2-8320-b007d5996f8a}",
+  "id": "d38561f5-370f-14be-1443-a74dad29b1f3",
+  "last_modified": 1470403722534,
+  "prefs": [
+    "browser.search.defaultenginename"
+  ],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

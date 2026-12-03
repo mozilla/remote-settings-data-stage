@@ -1,1 +1,23 @@
-{"blockID":"i536","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=959279","created":"2014-01-13T10:36:05Z","name":"Microsoft DirectInput Object (malware)","who":"All Firefox users who have this extension installed.","why":"This is a malicious extension that is installed alongside a trojan. It hijacks searches on selected sites."},"enabled":true,"guid":"{25D77636-38B1-1260-887C-2D4AFA92D6A4}","id":"cd174588-940e-f5b3-12ea-896c957bd4b3","last_modified":1470403727915,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i536",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=959279",
+    "created": "2014-01-13T10:36:05Z",
+    "name": "Microsoft DirectInput Object (malware)",
+    "who": "All Firefox users who have this extension installed.",
+    "why": "This is a malicious extension that is installed alongside a trojan. It hijacks searches on selected sites."
+  },
+  "enabled": true,
+  "guid": "{25D77636-38B1-1260-887C-2D4AFA92D6A4}",
+  "id": "cd174588-940e-f5b3-12ea-896c957bd4b3",
+  "last_modified": 1470403727915,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

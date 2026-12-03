@@ -1,1 +1,23 @@
-{"blockID":"i496","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=945530","created":"2013-12-03T16:07:59Z","name":"DVDVideoSoft Menu","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"The installer that includes this add-on violates the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> by making settings changes that can't be easily reverted."},"enabled":true,"guid":"{ACAA314B-EEBA-48e4-AD47-84E31C44796C}","id":"70d2c912-8d04-8065-56d6-d793b13d5f67","last_modified":1470403724511,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i496",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=945530",
+    "created": "2013-12-03T16:07:59Z",
+    "name": "DVDVideoSoft Menu",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "The installer that includes this add-on violates the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> by making settings changes that can't be easily reverted."
+  },
+  "enabled": true,
+  "guid": "{ACAA314B-EEBA-48e4-AD47-84E31C44796C}",
+  "id": "70d2c912-8d04-8065-56d6-d793b13d5f67",
+  "last_modified": 1470403724511,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

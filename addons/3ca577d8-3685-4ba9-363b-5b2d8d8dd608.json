@@ -1,1 +1,23 @@
-{"blockID":"i970","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1190963","created":"2015-08-04T15:15:07Z","name":"Video fix (malware)","who":"All users who have this add-on installed.","why":"This is a malicious add-on that hijacks Facebook accounts."},"enabled":true,"guid":"hha8771ui3-Fo9j9h7aH98jsdfa8sda@jetpack","id":"3ca577d8-3685-4ba9-363b-5b2d8d8dd608","last_modified":1470403727618,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i970",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1190963",
+    "created": "2015-08-04T15:15:07Z",
+    "name": "Video fix (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "hha8771ui3-Fo9j9h7aH98jsdfa8sda@jetpack",
+  "id": "3ca577d8-3685-4ba9-363b-5b2d8d8dd608",
+  "last_modified": 1470403727618,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

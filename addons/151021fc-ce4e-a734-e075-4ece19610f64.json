@@ -1,1 +1,23 @@
-{"blockID":"i678","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=895668","created":"2014-07-23T14:12:23Z","name":"DataMngr","who":"All Firefox users who have this add-on installed. If you wish to continue using it, you can enable it in the Add-ons Manager.","why":"This add-on is generally silently installed, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{C4A4F5A0-4B89-4392-AFAC-D58010E349AF}","id":"151021fc-ce4e-a734-e075-4ece19610f64","last_modified":1470403722028,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i678",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=895668",
+    "created": "2014-07-23T14:12:23Z",
+    "name": "DataMngr",
+    "who": "All Firefox users who have this add-on installed. If you wish to continue using it, you can enable it in the Add-ons Manager.",
+    "why": "This add-on is generally silently installed, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{C4A4F5A0-4B89-4392-AFAC-D58010E349AF}",
+  "id": "151021fc-ce4e-a734-e075-4ece19610f64",
+  "last_modified": 1470403722028,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

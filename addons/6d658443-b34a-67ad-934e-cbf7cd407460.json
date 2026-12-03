@@ -1,1 +1,23 @@
-{"blockID":"i491","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=940753","created":"2013-11-29T14:52:24Z","name":"Connect DLC","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"The installer that includes this add-on violates the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> by making changes that can't be easily reverted."},"enabled":true,"guid":"{515b2424-5911-40bd-8a2c-bdb20286d8f5}","id":"6d658443-b34a-67ad-934e-cbf7cd407460","last_modified":1470403719923,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i491",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=940753",
+    "created": "2013-11-29T14:52:24Z",
+    "name": "Connect DLC",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "The installer that includes this add-on violates the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> by making changes that can't be easily reverted."
+  },
+  "enabled": true,
+  "guid": "{515b2424-5911-40bd-8a2c-bdb20286d8f5}",
+  "id": "6d658443-b34a-67ad-934e-cbf7cd407460",
+  "last_modified": 1470403719923,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

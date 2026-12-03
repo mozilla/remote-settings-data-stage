@@ -1,1 +1,24 @@
-{"blockID":"i1246","details":{"bug":"https://github.com/mozilla/addons-server/issues/3787","created":"2016-10-19T11:16:11Z","name":"severity1-window-valentina","who":"test","why":"test"},"enabled":true,"guid":"firefox1@night.ws","id":"8eea8fc5-7c14-c4df-e5a0-63c9dfe7d98f","last_modified":1480331339744,"prefs":[],"schema":1480331335778,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i1246",
+  "details": {
+    "bug": "https://github.com/mozilla/addons-server/issues/3787",
+    "created": "2016-10-19T11:16:11Z",
+    "name": "severity1-window-valentina",
+    "who": "test",
+    "why": "test"
+  },
+  "enabled": true,
+  "guid": "firefox1@night.ws",
+  "id": "8eea8fc5-7c14-c4df-e5a0-63c9dfe7d98f",
+  "last_modified": 1480331339744,
+  "prefs": [],
+  "schema": 1480331335778,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

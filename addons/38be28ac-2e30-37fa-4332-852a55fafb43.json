@@ -1,1 +1,24 @@
-{"blockID":"i17","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=599971","created":"2011-03-31T16:28:25Z","name":"Default Manager (Microsoft)","who":"Users of version 2.2 of this add-on in all versions of Firefox.","why":"This add-on has security issues and was blocked at Microsoft's request. For more information, please see <a href=\"http://support.microsoft.com/kb/2430460\">this article</a>."},"enabled":true,"guid":"{3252b9ae-c69a-4eaf-9502-dc9c1f6c009e}","id":"38be28ac-2e30-37fa-4332-852a55fafb43","last_modified":1483003939237,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"2.2","minVersion":"2.2","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i17",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=599971",
+    "created": "2011-03-31T16:28:25Z",
+    "name": "Default Manager (Microsoft)",
+    "who": "Users of version 2.2 of this add-on in all versions of Firefox.",
+    "why": "This add-on has security issues and was blocked at Microsoft's request. For more information, please see <a href=\"http://support.microsoft.com/kb/2430460\">this article</a>."
+  },
+  "enabled": true,
+  "guid": "{3252b9ae-c69a-4eaf-9502-dc9c1f6c009e}",
+  "id": "38be28ac-2e30-37fa-4332-852a55fafb43",
+  "last_modified": 1483003939237,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "2.2",
+      "minVersion": "2.2",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

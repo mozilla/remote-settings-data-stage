@@ -1,1 +1,23 @@
-{"blockID":"i562","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=948695","created":"2014-02-27T10:00:54Z","name":"IObit Apps Toolbar","who":"All Firefox users who have this add-on installed. If you wish to continue using it, it can be enabled in the Add-ons Manager.","why":"This add-on is installed silently and changes users settings without reverting them, in violation of the <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"iobitapps@mybrowserbar.com","id":"be9a54f6-20c1-7dee-3aea-300b336b2ae5","last_modified":1470403729759,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i562",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=948695",
+    "created": "2014-02-27T10:00:54Z",
+    "name": "IObit Apps Toolbar",
+    "who": "All Firefox users who have this add-on installed. If you wish to continue using it, it can be enabled in the Add-ons Manager.",
+    "why": "This add-on is installed silently and changes users settings without reverting them, in violation of the <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "iobitapps@mybrowserbar.com",
+  "id": "be9a54f6-20c1-7dee-3aea-300b336b2ae5",
+  "last_modified": 1470403729759,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

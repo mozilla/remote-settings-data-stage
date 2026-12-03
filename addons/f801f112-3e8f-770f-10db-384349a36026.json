@@ -1,1 +1,23 @@
-{"blockID":"i1034","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1211171","created":"2015-10-05T16:28:48Z","name":"Fast Unlock (malware)","who":"All users who have this add-on installed.","why":"This is a malicious add-on that takes over Facebook accounts."},"enabled":true,"guid":"a88a77ahjjfjakckmmabsy278djasi@jetpack","id":"f801f112-3e8f-770f-10db-384349a36026","last_modified":1470403720286,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1034",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1211171",
+    "created": "2015-10-05T16:28:48Z",
+    "name": "Fast Unlock (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that takes over Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "a88a77ahjjfjakckmmabsy278djasi@jetpack",
+  "id": "f801f112-3e8f-770f-10db-384349a36026",
+  "last_modified": 1470403720286,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

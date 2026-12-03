@@ -1,1 +1,23 @@
-{"blockID":"i222","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=811435","created":"2012-11-29T16:20:24Z","name":"DealCabby","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently side-installed with other software, injecting advertisements in Firefox."},"enabled":true,"guid":"dealcabby@jetpack","id":"6585f0bd-4f66-71e8-c565-d9762c5c084a","last_modified":1470403724884,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i222",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=811435",
+    "created": "2012-11-29T16:20:24Z",
+    "name": "DealCabby",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently side-installed with other software, injecting advertisements in Firefox."
+  },
+  "enabled": true,
+  "guid": "dealcabby@jetpack",
+  "id": "6585f0bd-4f66-71e8-c565-d9762c5c084a",
+  "last_modified": 1470403724884,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

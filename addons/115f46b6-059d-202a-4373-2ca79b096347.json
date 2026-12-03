@@ -1,1 +1,30 @@
-{"blockID":"i9","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=531047","created":"2011-03-31T16:28:25Z","name":"Enigmail","who":"Users of Enigmail versions older than 0.97a for Thunderbird 3 and later.","why":"This add-on causes a high volume of crashes and other stability issues. Users should <a href=\"https://addons.mozilla.org/en-US/thunderbird/addon/enigmail/\">update Enigmail</a>."},"enabled":true,"guid":"{847b3a00-7ab1-11d4-8f02-006008948af5}","id":"115f46b6-059d-202a-4373-2ca79b096347","last_modified":1483004194288,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"0.97a","minVersion":" ","severity":1,"targetApplication":[{"guid":"{3550f703-e582-4d05-9a08-453d09bdfdc6}","maxVersion":"*","minVersion":"3.0pre"}]}]}
+{
+  "blockID": "i9",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=531047",
+    "created": "2011-03-31T16:28:25Z",
+    "name": "Enigmail",
+    "who": "Users of Enigmail versions older than 0.97a for Thunderbird 3 and later.",
+    "why": "This add-on causes a high volume of crashes and other stability issues. Users should <a href=\"https://addons.mozilla.org/en-US/thunderbird/addon/enigmail/\">update Enigmail</a>."
+  },
+  "enabled": true,
+  "guid": "{847b3a00-7ab1-11d4-8f02-006008948af5}",
+  "id": "115f46b6-059d-202a-4373-2ca79b096347",
+  "last_modified": 1483004194288,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "0.97a",
+      "minVersion": " ",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{3550f703-e582-4d05-9a08-453d09bdfdc6}",
+          "maxVersion": "*",
+          "minVersion": "3.0pre"
+        }
+      ]
+    }
+  ]
+}

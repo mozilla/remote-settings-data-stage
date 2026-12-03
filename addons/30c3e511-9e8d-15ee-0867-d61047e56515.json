@@ -1,1 +1,23 @@
-{"blockID":"i998","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1201164","created":"2015-09-07T13:54:25Z","name":"Smooth Player (malware)","who":"All users who have this add-on installed.","why":"This is a malicious add-on that hijacks Facebook accounts."},"enabled":true,"guid":"meOYKQEbBBjH5Ml91z0p9Aosgus8P55bjTa4KPfl@jetpack","id":"30c3e511-9e8d-15ee-0867-d61047e56515","last_modified":1470403726314,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i998",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1201164",
+    "created": "2015-09-07T13:54:25Z",
+    "name": "Smooth Player (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "meOYKQEbBBjH5Ml91z0p9Aosgus8P55bjTa4KPfl@jetpack",
+  "id": "30c3e511-9e8d-15ee-0867-d61047e56515",
+  "last_modified": 1470403726314,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

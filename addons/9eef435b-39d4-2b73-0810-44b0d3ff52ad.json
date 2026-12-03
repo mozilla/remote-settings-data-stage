@@ -1,1 +1,23 @@
-{"blockID":"i88","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=748269","created":"2012-05-01T10:32:11Z","name":"Ant Video Downloader and Player","who":"All Firefox users who have installed version 2.4.6.4 of the Ant Video Downloader and Player add-on.","why":"Version 2.4.6.4 of the Ant Video Downloader and Player add-on is causing a very high number of crashes in Firefox. There's an updated version 2.4.6.5 that doesn't have this problem. All users are recommended to update as soon as possible."},"enabled":true,"guid":"anttoolbar@ant.com","id":"9eef435b-39d4-2b73-0810-44b0d3ff52ad","last_modified":1470403720823,"prefs":[],"versionRange":[{"maxVersion":"2.4.6.4","minVersion":"2.4.6.4","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i88",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=748269",
+    "created": "2012-05-01T10:32:11Z",
+    "name": "Ant Video Downloader and Player",
+    "who": "All Firefox users who have installed version 2.4.6.4 of the Ant Video Downloader and Player add-on.",
+    "why": "Version 2.4.6.4 of the Ant Video Downloader and Player add-on is causing a very high number of crashes in Firefox. There's an updated version 2.4.6.5 that doesn't have this problem. All users are recommended to update as soon as possible."
+  },
+  "enabled": true,
+  "guid": "anttoolbar@ant.com",
+  "id": "9eef435b-39d4-2b73-0810-44b0d3ff52ad",
+  "last_modified": 1470403720823,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "2.4.6.4",
+      "minVersion": "2.4.6.4",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

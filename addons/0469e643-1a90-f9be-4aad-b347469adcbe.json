@@ -1,1 +1,23 @@
-{"blockID":"i304","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=845975","created":"2013-02-27T13:10:18Z","name":"WhiteSmoke B","who":"All Firefox users who have this add-on installed.","why":"This add-on doesn't follow our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">installation guidelines</a> and is dropped silently into user's profiles."},"enabled":true,"guid":"{f0e59437-6148-4a98-b0a6-60d557ef57f4}","id":"0469e643-1a90-f9be-4aad-b347469adcbe","last_modified":1470403763528,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i304",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=845975",
+    "created": "2013-02-27T13:10:18Z",
+    "name": "WhiteSmoke B",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on doesn't follow our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">installation guidelines</a> and is dropped silently into user's profiles."
+  },
+  "enabled": true,
+  "guid": "{f0e59437-6148-4a98-b0a6-60d557ef57f4}",
+  "id": "0469e643-1a90-f9be-4aad-b347469adcbe",
+  "last_modified": 1470403763528,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

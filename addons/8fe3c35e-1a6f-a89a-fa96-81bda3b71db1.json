@@ -1,1 +1,23 @@
-{"blockID":"i640","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1036640","created":"2014-07-09T14:35:40Z","name":"Bitcoin Mining Software","who":"All Firefox users who have this add-on installed.","why":"This add-on attempts to gather private user data and send it to a remote location. It doesn't appear to be very effective at it, but its malicious nature is undeniable."},"enabled":true,"guid":"jid0-l9BxpNUhx1UUgRfKigWzSfrZqAc@jetpack","id":"8fe3c35e-1a6f-a89a-fa96-81bda3b71db1","last_modified":1470403725247,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i640",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1036640",
+    "created": "2014-07-09T14:35:40Z",
+    "name": "Bitcoin Mining Software",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on attempts to gather private user data and send it to a remote location. It doesn't appear to be very effective at it, but its malicious nature is undeniable."
+  },
+  "enabled": true,
+  "guid": "jid0-l9BxpNUhx1UUgRfKigWzSfrZqAc@jetpack",
+  "id": "8fe3c35e-1a6f-a89a-fa96-81bda3b71db1",
+  "last_modified": 1470403725247,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

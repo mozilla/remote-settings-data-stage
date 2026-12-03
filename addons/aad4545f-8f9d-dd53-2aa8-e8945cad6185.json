@@ -1,1 +1,23 @@
-{"blockID":"i334","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=862272","created":"2013-04-16T13:25:01Z","name":"Browser Protect / bProtector (malware)","who":"All Firefox users who have this extension installed.","why":"This extension is malicious and is installed under false pretenses, causing problems for many Firefox users. Note that this is not the same <a href=\"https://addons.mozilla.org/firefox/addon/browserprotect/\">BrowserProtect extension</a> that is listed on our add-ons site. That one is safe to use."},"enabled":true,"guid":"{0F827075-B026-42F3-885D-98981EE7B1AE}","id":"aad4545f-8f9d-dd53-2aa8-e8945cad6185","last_modified":1470403719303,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i334",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=862272",
+    "created": "2013-04-16T13:25:01Z",
+    "name": "Browser Protect / bProtector (malware)",
+    "who": "All Firefox users who have this extension installed.",
+    "why": "This extension is malicious and is installed under false pretenses, causing problems for many Firefox users. Note that this is not the same <a href=\"https://addons.mozilla.org/firefox/addon/browserprotect/\">BrowserProtect extension</a> that is listed on our add-ons site. That one is safe to use."
+  },
+  "enabled": true,
+  "guid": "{0F827075-B026-42F3-885D-98981EE7B1AE}",
+  "id": "aad4545f-8f9d-dd53-2aa8-e8945cad6185",
+  "last_modified": 1470403719303,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i41","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=665775","created":"2011-07-19T10:20:50Z","name":"Searchqu Toolbar","who":"Users of Searchqu Toolbar versions 4.3.1.00 and below in all versions of Firefox.","why":"This add-on causes a high volume of crashes and is incompatible with certain versions of Firefox."},"enabled":true,"guid":"{99079a25-328f-4bd4-be04-00955acaa0a7}","id":"dc6ada01-332f-ff88-5488-26d2d299e75f","last_modified":1470663200208,"prefs":[],"versionRange":[{"maxVersion":"4.3.1.00","minVersion":"0.1","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i41",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=665775",
+    "created": "2011-07-19T10:20:50Z",
+    "name": "Searchqu Toolbar",
+    "who": "Users of Searchqu Toolbar versions 4.3.1.00 and below in all versions of Firefox.",
+    "why": "This add-on causes a high volume of crashes and is incompatible with certain versions of Firefox."
+  },
+  "enabled": true,
+  "guid": "{99079a25-328f-4bd4-be04-00955acaa0a7}",
+  "id": "dc6ada01-332f-ff88-5488-26d2d299e75f",
+  "last_modified": 1470663200208,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "4.3.1.00",
+      "minVersion": "0.1",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

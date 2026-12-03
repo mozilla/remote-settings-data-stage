@@ -1,1 +1,23 @@
-{"blockID":"i790","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1103516","created":"2014-11-24T14:14:47Z","name":"YouttubeAdBlocke","who":"All users who have this add-on installed.","why":"This is a malicious add-on that hijacks Facebook accounts."},"enabled":true,"guid":"JMLv@njMaHh.org","id":"070d5747-137d-8500-8713-cfc6437558a3","last_modified":1470403728331,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i790",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1103516",
+    "created": "2014-11-24T14:14:47Z",
+    "name": "YouttubeAdBlocke",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "JMLv@njMaHh.org",
+  "id": "070d5747-137d-8500-8713-cfc6437558a3",
+  "last_modified": 1470403728331,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,24 @@
-{"blockID":"i62","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=724650","created":"2012-02-06T14:46:33Z","name":"YouTube extension (malware)","who":"All Firefox users who have installed this add-on.","why":"Add-on is installed under false pretenses and delivers malware."},"enabled":true,"guid":"jid0-EcdqvFOgWLKHNJPuqAnawlykCGZ@jetpack","id":"5ae1e642-b53c-54c0-19e7-5562cfdac3a3","last_modified":1483003938864,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i62",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=724650",
+    "created": "2012-02-06T14:46:33Z",
+    "name": "YouTube extension (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "Add-on is installed under false pretenses and delivers malware."
+  },
+  "enabled": true,
+  "guid": "jid0-EcdqvFOgWLKHNJPuqAnawlykCGZ@jetpack",
+  "id": "5ae1e642-b53c-54c0-19e7-5562cfdac3a3",
+  "last_modified": 1483003938864,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

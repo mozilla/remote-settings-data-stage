@@ -1,1 +1,23 @@
-{"blockID":"i442","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=904050","created":"2013-08-13T14:00:36Z","name":"Console Video (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious add-on that hijacks Facebook accounts."},"enabled":true,"guid":"pennerdu@faceobooks.ws","id":"fb83e48e-a780-9d06-132c-9ecc65b43674","last_modified":1470403720839,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i442",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=904050",
+    "created": "2013-08-13T14:00:36Z",
+    "name": "Console Video (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious add-on that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "pennerdu@faceobooks.ws",
+  "id": "fb83e48e-a780-9d06-132c-9ecc65b43674",
+  "last_modified": 1470403720839,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

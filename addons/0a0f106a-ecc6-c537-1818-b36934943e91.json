@@ -1,1 +1,23 @@
-{"blockID":"i507","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=949266","created":"2013-12-12T15:37:23Z","name":"VideoDownloadConverter","who":"All Firefox users who have this add-on installed.","why":"Certain versions of this add-on contains an executable that is flagged by multiple tools as malware. Newer versions no longer use it."},"enabled":true,"guid":"4zffxtbr-bs@VideoDownloadConverter_4z.com","id":"0a0f106a-ecc6-c537-1818-b36934943e91","last_modified":1470403723693,"prefs":[],"versionRange":[{"maxVersion":"5.75.3.25126","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i507",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=949266",
+    "created": "2013-12-12T15:37:23Z",
+    "name": "VideoDownloadConverter",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "Certain versions of this add-on contains an executable that is flagged by multiple tools as malware. Newer versions no longer use it."
+  },
+  "enabled": true,
+  "guid": "4zffxtbr-bs@VideoDownloadConverter_4z.com",
+  "id": "0a0f106a-ecc6-c537-1818-b36934943e91",
+  "last_modified": 1470403723693,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "5.75.3.25126",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

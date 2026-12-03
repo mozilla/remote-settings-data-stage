@@ -1,1 +1,24 @@
-{"blockID":"i103","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=763065","created":"2012-06-08T14:32:51Z","name":"Timeline Kapat (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious add-on that inserts scripts into Facebook and hijacks the user's session."},"enabled":true,"guid":"kdrgun@gmail.com","id":"a9a46ab2-2f56-1046-201c-5faa3435e248","last_modified":1483004193875,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i103",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=763065",
+    "created": "2012-06-08T14:32:51Z",
+    "name": "Timeline Kapat (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious add-on that inserts scripts into Facebook and hijacks the user's session."
+  },
+  "enabled": true,
+  "guid": "kdrgun@gmail.com",
+  "id": "a9a46ab2-2f56-1046-201c-5faa3435e248",
+  "last_modified": 1483004193875,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

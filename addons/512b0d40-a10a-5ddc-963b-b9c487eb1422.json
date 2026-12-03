@@ -1,1 +1,23 @@
-{"blockID":"i690","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1048647","created":"2014-08-12T16:23:46Z","name":"Deal Keeper","who":"All Firefox users. Users who wish to continue using this add-on can enable it in the Add-ons Manager.","why":"This add-on is being silently installed in users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{55dce8ba-9dec-4013-937e-adbf9317d990","id":"512b0d40-a10a-5ddc-963b-b9c487eb1422","last_modified":1470403719614,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i690",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1048647",
+    "created": "2014-08-12T16:23:46Z",
+    "name": "Deal Keeper",
+    "who": "All Firefox users. Users who wish to continue using this add-on can enable it in the Add-ons Manager.",
+    "why": "This add-on is being silently installed in users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{55dce8ba-9dec-4013-937e-adbf9317d990",
+  "id": "512b0d40-a10a-5ddc-963b-b9c487eb1422",
+  "last_modified": 1470403719614,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,26 @@
-{"blockID":"i686","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1033809","created":"2014-08-06T16:35:39Z","name":"HomeTab","who":"All users who have this add-on installed. Users who wish to continue using this add-on can enable it in the Add-on Manager.","why":"This add-on is silently installed into users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{a7f2cb14-0472-42a1-915a-8adca2280a2c}","id":"33a8f403-b2c8-cadf-e1ba-40b39edeaf18","last_modified":1470403729824,"prefs":["browser.startup.homepage","browser.search.defaultenginename"],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i686",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1033809",
+    "created": "2014-08-06T16:35:39Z",
+    "name": "HomeTab",
+    "who": "All users who have this add-on installed. Users who wish to continue using this add-on can enable it in the Add-on Manager.",
+    "why": "This add-on is silently installed into users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{a7f2cb14-0472-42a1-915a-8adca2280a2c}",
+  "id": "33a8f403-b2c8-cadf-e1ba-40b39edeaf18",
+  "last_modified": 1470403729824,
+  "prefs": [
+    "browser.startup.homepage",
+    "browser.search.defaultenginename"
+  ],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

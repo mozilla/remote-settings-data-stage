@@ -1,1 +1,23 @@
-{"blockID":"i982","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1190630","created":"2015-08-11T11:25:43Z","name":"IBM Endpoint Manager for Remote Control 9.0.1.1 to 9.0.1.100","who":"All users who have these versions installed. The latest versions of this add-on aren't blocked, so updating to them should be sufficient to fix this problem.","why":"Certain versions of the IBM Remote Control add-on could leave a machine vulnerable to run untrusted code."},"enabled":true,"guid":"odtffplugin@ibm.com","id":"f6e3e5d2-9331-1097-ba4b-cf2e484b7187","last_modified":1470403722502,"prefs":[],"versionRange":[{"maxVersion":"9.0.1.100","minVersion":"9.0.1.1","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i982",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1190630",
+    "created": "2015-08-11T11:25:43Z",
+    "name": "IBM Endpoint Manager for Remote Control 9.0.1.1 to 9.0.1.100",
+    "who": "All users who have these versions installed. The latest versions of this add-on aren't blocked, so updating to them should be sufficient to fix this problem.",
+    "why": "Certain versions of the IBM Remote Control add-on could leave a machine vulnerable to run untrusted code."
+  },
+  "enabled": true,
+  "guid": "odtffplugin@ibm.com",
+  "id": "f6e3e5d2-9331-1097-ba4b-cf2e484b7187",
+  "last_modified": 1470403722502,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "9.0.1.100",
+      "minVersion": "9.0.1.1",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

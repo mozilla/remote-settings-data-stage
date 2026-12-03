@@ -1,1 +1,23 @@
-{"blockID":"i566","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=964594","created":"2014-03-05T13:20:54Z","name":"V-Bates","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-on Manager.","why":"This add-on is silently installed into Firefox, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{77BEC163-D389-42c1-91A4-C758846296A5}","id":"080edbac-25d6-e608-abdd-feb1ce7a9a77","last_modified":1470403720135,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i566",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=964594",
+    "created": "2014-03-05T13:20:54Z",
+    "name": "V-Bates",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-on Manager.",
+    "why": "This add-on is silently installed into Firefox, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{77BEC163-D389-42c1-91A4-C758846296A5}",
+  "id": "080edbac-25d6-e608-abdd-feb1ce7a9a77",
+  "last_modified": 1470403720135,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

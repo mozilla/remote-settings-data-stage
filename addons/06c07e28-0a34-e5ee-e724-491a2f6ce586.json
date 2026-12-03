@@ -1,1 +1,23 @@
-{"blockID":"i314","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=835665","created":"2013-03-06T14:14:51Z","name":"Coupon Companion","who":"All Firefox users who have this add-on installed.","why":"This add-on doesn't follow our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>, bypassing our third party install opt-in screen. Users who wish to continue using this extension can enable it in the Add-ons Manager."},"enabled":true,"guid":"crossriderapp8812@crossrider.com","id":"06c07e28-0a34-e5ee-e724-491a2f6ce586","last_modified":1470403725870,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i314",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=835665",
+    "created": "2013-03-06T14:14:51Z",
+    "name": "Coupon Companion",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on doesn't follow our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>, bypassing our third party install opt-in screen. Users who wish to continue using this extension can enable it in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "crossriderapp8812@crossrider.com",
+  "id": "06c07e28-0a34-e5ee-e724-491a2f6ce586",
+  "last_modified": 1470403725870,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

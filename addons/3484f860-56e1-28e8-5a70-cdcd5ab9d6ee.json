@@ -1,1 +1,24 @@
-{"blockID":"i98","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=759663","created":"2012-05-30T09:30:14Z","name":"Youtube Video Player (malware)","who":"All Firefox users who have installed this add-on.","why":"This add-on is malware disguised as a Youtube add-on."},"enabled":true,"guid":"youtubeeing@youtuberie.com","id":"3484f860-56e1-28e8-5a70-cdcd5ab9d6ee","last_modified":1483003934950,"prefs":[],"schema":1483003923848,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i98",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=759663",
+    "created": "2012-05-30T09:30:14Z",
+    "name": "Youtube Video Player (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "This add-on is malware disguised as a Youtube add-on."
+  },
+  "enabled": true,
+  "guid": "youtubeeing@youtuberie.com",
+  "id": "3484f860-56e1-28e8-5a70-cdcd5ab9d6ee",
+  "last_modified": 1483003934950,
+  "prefs": [],
+  "schema": 1483003923848,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

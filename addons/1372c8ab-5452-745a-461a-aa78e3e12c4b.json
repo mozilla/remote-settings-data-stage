@@ -1,1 +1,24 @@
-{"blockID":"i54","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=721562","created":"2012-01-26T16:17:49Z","name":"Applebees Gift Card (malware)","who":"All Firefox users that install this add-on.","why":"Add-on is malware installed under false pretenses."},"enabled":true,"guid":"applebeegifts@mozilla.doslash.org","id":"1372c8ab-5452-745a-461a-aa78e3e12c4b","last_modified":1483003938933,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i54",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=721562",
+    "created": "2012-01-26T16:17:49Z",
+    "name": "Applebees Gift Card (malware)",
+    "who": "All Firefox users that install this add-on.",
+    "why": "Add-on is malware installed under false pretenses."
+  },
+  "enabled": true,
+  "guid": "applebeegifts@mozilla.doslash.org",
+  "id": "1372c8ab-5452-745a-461a-aa78e3e12c4b",
+  "last_modified": 1483003938933,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

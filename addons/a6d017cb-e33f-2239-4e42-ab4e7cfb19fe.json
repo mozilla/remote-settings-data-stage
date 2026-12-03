@@ -1,1 +1,23 @@
-{"blockID":"i634","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1033002","created":"2014-07-04T14:13:57Z","name":"YouTube Plus Plus 99.7","who":"All Firefox users who have this version of the add-on installed.","why":"Version 99.7 of the YouTube Plus Plus extension isn't developed by the original developer, and is likely malicious in nature. It violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."},"enabled":true,"guid":"jid1-4vUehhSALFNqCw@jetpack","id":"a6d017cb-e33f-2239-4e42-ab4e7cfb19fe","last_modified":1470403726444,"prefs":[],"versionRange":[{"maxVersion":"99.7","minVersion":"99.7","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i634",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1033002",
+    "created": "2014-07-04T14:13:57Z",
+    "name": "YouTube Plus Plus 99.7",
+    "who": "All Firefox users who have this version of the add-on installed.",
+    "why": "Version 99.7 of the YouTube Plus Plus extension isn't developed by the original developer, and is likely malicious in nature. It violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."
+  },
+  "enabled": true,
+  "guid": "jid1-4vUehhSALFNqCw@jetpack",
+  "id": "a6d017cb-e33f-2239-4e42-ab4e7cfb19fe",
+  "last_modified": 1470403726444,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "99.7",
+      "minVersion": "99.7",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

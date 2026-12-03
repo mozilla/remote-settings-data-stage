@@ -1,1 +1,23 @@
-{"blockID":"i258","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=817786","created":"2013-01-28T13:52:26Z","name":"Snap.do","who":"All Firefox users who have this add-on installed. This only applies to version 1.0 of Snap.do. Version 1.1 fixed all the issues for which this block was created.","why":"This extension violates a number of our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>, particularly on installation and settings handling. It also causes some stability problems in Firefox due to the way the toolbar is handled.\r\n\r\nUsers who wish to keep the add-on enabled can enable it again in the Add-ons Manager."},"enabled":true,"guid":"helperbar@helperbar.com","id":"f1ede5b8-7757-5ec5-d8ed-1a01889154aa","last_modified":1470403719385,"prefs":[],"versionRange":[{"maxVersion":"1.0","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i258",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=817786",
+    "created": "2013-01-28T13:52:26Z",
+    "name": "Snap.do",
+    "who": "All Firefox users who have this add-on installed. This only applies to version 1.0 of Snap.do. Version 1.1 fixed all the issues for which this block was created.",
+    "why": "This extension violates a number of our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>, particularly on installation and settings handling. It also causes some stability problems in Firefox due to the way the toolbar is handled.\r\n\r\nUsers who wish to keep the add-on enabled can enable it again in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "helperbar@helperbar.com",
+  "id": "f1ede5b8-7757-5ec5-d8ed-1a01889154aa",
+  "last_modified": 1470403719385,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "1.0",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,24 @@
-{"blockID":"i1178","details":{"bug":"http://www.com.com","created":"2016-10-12T13:56:54Z","name":"blocklistvictor1","who":"dsadas","why":"dasdsad"},"enabled":true,"guid":"blocklistunu@test.com","id":"e45df8fa-fe1e-3d12-acc2-15b81923c947","last_modified":1480331340070,"prefs":[],"schema":1480331335778,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i1178",
+  "details": {
+    "bug": "http://www.com.com",
+    "created": "2016-10-12T13:56:54Z",
+    "name": "blocklistvictor1",
+    "who": "dsadas",
+    "why": "dasdsad"
+  },
+  "enabled": true,
+  "guid": "blocklistunu@test.com",
+  "id": "e45df8fa-fe1e-3d12-acc2-15b81923c947",
+  "last_modified": 1480331340070,
+  "prefs": [],
+  "schema": 1480331335778,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

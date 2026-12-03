@@ -1,1 +1,24 @@
-{"blockID":"i64","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=725777","created":"2012-02-09T13:24:23Z","name":"Facebook ! (malware)","who":"All Firefox users who have installed this add-on.","why":"Malicious add-on posing as a Facebook tool."},"enabled":true,"guid":"royal@facebook.com","id":"dd1d2623-0d15-c93e-8fbd-ba07b0299a44","last_modified":1483003935123,"prefs":[],"schema":1483003923848,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i64",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=725777",
+    "created": "2012-02-09T13:24:23Z",
+    "name": "Facebook ! (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "Malicious add-on posing as a Facebook tool."
+  },
+  "enabled": true,
+  "guid": "royal@facebook.com",
+  "id": "dd1d2623-0d15-c93e-8fbd-ba07b0299a44",
+  "last_modified": 1483003935123,
+  "prefs": [],
+  "schema": 1483003923848,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

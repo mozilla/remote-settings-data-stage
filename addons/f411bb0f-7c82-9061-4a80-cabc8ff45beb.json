@@ -1,1 +1,23 @@
-{"blockID":"i596","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1011325","created":"2014-06-12T13:19:59Z","name":"BrowseMark","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"This add-on is silently installed, in violation with our <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{b99c8534-7800-48fa-bd71-519a46cdc7e1}","id":"f411bb0f-7c82-9061-4a80-cabc8ff45beb","last_modified":1470403720203,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i596",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1011325",
+    "created": "2014-06-12T13:19:59Z",
+    "name": "BrowseMark",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "This add-on is silently installed, in violation with our <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{b99c8534-7800-48fa-bd71-519a46cdc7e1}",
+  "id": "f411bb0f-7c82-9061-4a80-cabc8ff45beb",
+  "last_modified": 1470403720203,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

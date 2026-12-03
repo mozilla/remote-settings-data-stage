@@ -1,1 +1,26 @@
-{"blockID":"i844","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1128324","created":"2015-02-06T15:01:47Z","name":"Sense","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed and attempts to change user settings like the home page and default search, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"e9d197d59f2f45f382b1aa5c14d82@8706aaed9b904554b5cb7984e9.com","id":"f8f8695c-a356-a1d6-9291-502b377c63c2","last_modified":1470403728265,"prefs":["browser.startup.homepage","browser.search.defaultenginename"],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i844",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1128324",
+    "created": "2015-02-06T15:01:47Z",
+    "name": "Sense",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed and attempts to change user settings like the home page and default search, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "e9d197d59f2f45f382b1aa5c14d82@8706aaed9b904554b5cb7984e9.com",
+  "id": "f8f8695c-a356-a1d6-9291-502b377c63c2",
+  "last_modified": 1470403728265,
+  "prefs": [
+    "browser.startup.homepage",
+    "browser.search.defaultenginename"
+  ],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

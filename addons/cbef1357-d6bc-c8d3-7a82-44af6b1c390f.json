@@ -1,1 +1,23 @@
-{"blockID":"i437","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=900695","created":"2013-08-09T15:14:27Z","name":"Win32.SMSWebalta (malware)","who":"All Firefox users.","why":"This add-on is widely reported to be malware."},"enabled":true,"guid":"{4933189D-C7F7-4C6E-834B-A29F087BFD23}","id":"cbef1357-d6bc-c8d3-7a82-44af6b1c390f","last_modified":1470403724363,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i437",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=900695",
+    "created": "2013-08-09T15:14:27Z",
+    "name": "Win32.SMSWebalta (malware)",
+    "who": "All Firefox users.",
+    "why": "This add-on is widely reported to be malware."
+  },
+  "enabled": true,
+  "guid": "{4933189D-C7F7-4C6E-834B-A29F087BFD23}",
+  "id": "cbef1357-d6bc-c8d3-7a82-44af6b1c390f",
+  "last_modified": 1470403724363,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

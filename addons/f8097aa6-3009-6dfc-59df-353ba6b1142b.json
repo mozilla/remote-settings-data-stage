@@ -1,1 +1,23 @@
-{"blockID":"i530","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=949558","created":"2013-12-20T14:49:25Z","name":"WhiteSmoke New","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"The installer that includes this add-on violates the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> by making changes that can't be easily reverted."},"enabled":true,"guid":"{739df940-c5ee-4bab-9d7e-270894ae687a}","id":"f8097aa6-3009-6dfc-59df-353ba6b1142b","last_modified":1470403726995,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i530",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=949558",
+    "created": "2013-12-20T14:49:25Z",
+    "name": "WhiteSmoke New",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "The installer that includes this add-on violates the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> by making changes that can't be easily reverted."
+  },
+  "enabled": true,
+  "guid": "{739df940-c5ee-4bab-9d7e-270894ae687a}",
+  "id": "f8097aa6-3009-6dfc-59df-353ba6b1142b",
+  "last_modified": 1470403726995,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

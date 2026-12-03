@@ -1,1 +1,23 @@
-{"blockID":"i656","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1036757","created":"2014-07-10T15:22:59Z","name":"High Definition Video, version 102.0","who":"All Firefox users who have this version of the add-on installed.","why":"Certain versions of the High Definition Video extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."},"enabled":true,"guid":"hdv@vovcacik.addons.mozilla.org","id":"972249b2-bba8-b508-2ead-c336631135ac","last_modified":1470403723677,"prefs":[],"versionRange":[{"maxVersion":"102.0","minVersion":"102.0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i656",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1036757",
+    "created": "2014-07-10T15:22:59Z",
+    "name": "High Definition Video, version 102.0",
+    "who": "All Firefox users who have this version of the add-on installed.",
+    "why": "Certain versions of the High Definition Video extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."
+  },
+  "enabled": true,
+  "guid": "hdv@vovcacik.addons.mozilla.org",
+  "id": "972249b2-bba8-b508-2ead-c336631135ac",
+  "last_modified": 1470403723677,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "102.0",
+      "minVersion": "102.0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

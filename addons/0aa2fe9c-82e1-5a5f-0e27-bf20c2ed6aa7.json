@@ -1,1 +1,24 @@
-{"blockID":"i1168","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=838845","created":"2016-10-11T10:30:27Z","name":"Add-on unlisted","who":"test","why":"test"},"enabled":true,"guid":"mada@mada.ro","id":"0aa2fe9c-82e1-5a5f-0e27-bf20c2ed6aa7","last_modified":1483004198000,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i1168",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=838845",
+    "created": "2016-10-11T10:30:27Z",
+    "name": "Add-on unlisted",
+    "who": "test",
+    "why": "test"
+  },
+  "enabled": true,
+  "guid": "mada@mada.ro",
+  "id": "0aa2fe9c-82e1-5a5f-0e27-bf20c2ed6aa7",
+  "last_modified": 1483004198000,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

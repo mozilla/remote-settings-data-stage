@@ -1,1 +1,25 @@
-{"blockID":"i1228","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=838845","created":"2016-10-17T09:00:02Z","name":"severity1-install-valentina","who":"test","why":"test"},"enabled":true,"guid":"valentina32@valentina.com","id":"2d83e640-ef9d-f260-f5a3-a1a5c8390bfc","last_modified":1480331335116,"os":"WINNT, Linux","prefs":[],"schema":1480273028114,"versionRange":[{"maxVersion":"4","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i1228",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=838845",
+    "created": "2016-10-17T09:00:02Z",
+    "name": "severity1-install-valentina",
+    "who": "test",
+    "why": "test"
+  },
+  "enabled": true,
+  "guid": "valentina32@valentina.com",
+  "id": "2d83e640-ef9d-f260-f5a3-a1a5c8390bfc",
+  "last_modified": 1480331335116,
+  "os": "WINNT, Linux",
+  "prefs": [],
+  "schema": 1480273028114,
+  "versionRange": [
+    {
+      "maxVersion": "4",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i650","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1036757","created":"2014-07-10T15:14:26Z","name":"YouTube ALL HTML5, versions between 39.5.1 and 47.0.4","who":"All Firefox users who have this version of the add-on installed.","why":"Certain versions of the YouTube ALL HTML5 extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."},"enabled":true,"guid":"jid1-qj0w91o64N7Eeg@jetpack","id":"b30b1f7a-2a30-a6cd-fc20-6c9cb23c7198","last_modified":1470403723710,"prefs":[],"versionRange":[{"maxVersion":"47.0.4","minVersion":"39.5.1","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i650",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1036757",
+    "created": "2014-07-10T15:14:26Z",
+    "name": "YouTube ALL HTML5, versions between 39.5.1 and 47.0.4",
+    "who": "All Firefox users who have this version of the add-on installed.",
+    "why": "Certain versions of the YouTube ALL HTML5 extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."
+  },
+  "enabled": true,
+  "guid": "jid1-qj0w91o64N7Eeg@jetpack",
+  "id": "b30b1f7a-2a30-a6cd-fc20-6c9cb23c7198",
+  "last_modified": 1470403723710,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "47.0.4",
+      "minVersion": "39.5.1",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

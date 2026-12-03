@@ -1,1 +1,23 @@
-{"blockID":"i443","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=904815","created":"2013-08-13T14:04:11Z","name":"Facebook 2013 (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious add-on that hijacks Facebook accounts."},"enabled":true,"guid":"{B40794A0-7477-4335-95C5-8CB9BBC5C4A5}","id":"3f26553a-2a7c-64dc-86a1-35e5e0b45cbd","last_modified":1470663199880,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i443",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=904815",
+    "created": "2013-08-13T14:04:11Z",
+    "name": "Facebook 2013 (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious add-on that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "{B40794A0-7477-4335-95C5-8CB9BBC5C4A5}",
+  "id": "3f26553a-2a7c-64dc-86a1-35e5e0b45cbd",
+  "last_modified": 1470663199880,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

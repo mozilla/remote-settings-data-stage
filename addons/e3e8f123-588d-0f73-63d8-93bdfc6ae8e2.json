@@ -1,1 +1,23 @@
-{"blockID":"i454","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=918566","created":"2013-09-20T09:55:14Z","name":"Mozilla Service Pack (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious add-on that uses a deceitful name and hijacks Facebook accounts."},"enabled":true,"guid":"sqlmoz@facebook.com","id":"e3e8f123-588d-0f73-63d8-93bdfc6ae8e2","last_modified":1470663199847,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i454",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=918566",
+    "created": "2013-09-20T09:55:14Z",
+    "name": "Mozilla Service Pack (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious add-on that uses a deceitful name and hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "sqlmoz@facebook.com",
+  "id": "e3e8f123-588d-0f73-63d8-93bdfc6ae8e2",
+  "last_modified": 1470663199847,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

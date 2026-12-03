@@ -1,1 +1,23 @@
-{"blockID":"i498","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=946029","created":"2013-12-04T15:17:58Z","name":"Adobe Flash Player (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious Firefox extension that uses a deceptive name and hijacks users' Facebook accounts."},"enabled":true,"guid":"hoverst@facebook.com","id":"2b25ba3e-45db-0e6c-965a-3acda1a44117","last_modified":1470403724007,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i498",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=946029",
+    "created": "2013-12-04T15:17:58Z",
+    "name": "Adobe Flash Player (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious Firefox extension that uses a deceptive name and hijacks users' Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "hoverst@facebook.com",
+  "id": "2b25ba3e-45db-0e6c-965a-3acda1a44117",
+  "last_modified": 1470403724007,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

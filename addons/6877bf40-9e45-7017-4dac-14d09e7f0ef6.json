@@ -1,1 +1,26 @@
-{"blockID":"i858","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1131078","created":"2015-02-11T15:32:36Z","name":"FF Toolbar","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed and changes users' settings, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"fftoolbar2014@etech.com","id":"6877bf40-9e45-7017-4dac-14d09e7f0ef6","last_modified":1470403727028,"prefs":["browser.startup.homepage","browser.search.defaultenginename"],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i858",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1131078",
+    "created": "2015-02-11T15:32:36Z",
+    "name": "FF Toolbar",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed and changes users' settings, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "fftoolbar2014@etech.com",
+  "id": "6877bf40-9e45-7017-4dac-14d09e7f0ef6",
+  "last_modified": 1470403727028,
+  "prefs": [
+    "browser.startup.homepage",
+    "browser.search.defaultenginename"
+  ],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

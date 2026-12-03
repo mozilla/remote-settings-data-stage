@@ -1,1 +1,23 @@
-{"blockID":"i542","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=963819","created":"2014-01-28T14:10:49Z","name":"MixiDJ (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on has been repeatedly blocked before and keeps showing up with new add-on IDs, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"/^({bf67a47c-ea97-4caf-a5e3-feeba5331231}|{24a0cfe1-f479-4b19-b627-a96bf1ea3a56})$/","id":"fc442b64-1b5d-bebb-c486-f431b154f3db","last_modified":1470403720887,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i542",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=963819",
+    "created": "2014-01-28T14:10:49Z",
+    "name": "MixiDJ (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on has been repeatedly blocked before and keeps showing up with new add-on IDs, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "/^({bf67a47c-ea97-4caf-a5e3-feeba5331231}|{24a0cfe1-f479-4b19-b627-a96bf1ea3a56})$/",
+  "id": "fc442b64-1b5d-bebb-c486-f431b154f3db",
+  "last_modified": 1470403720887,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,29 @@
-{"blockID":"i424","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=860641","created":"2013-07-01T10:45:20Z","name":"RelevantKnowledge 1.0.0.2 and lower","who":"Users of Firefox 23 or later who have RelevantKnowledge 1.0.0.2 or lower.","why":"Old versions of this add-on are causing startup crashes in Firefox 23, currently on the Beta channel. RelevantKnowledge users on Firefox 23 and above should update to version 1.0.0.3 of the add-on."},"enabled":true,"guid":"{C7AE725D-FA5C-4027-BB4C-787EF9F8248A}","id":"c888d167-7970-4b3f-240f-2d8e6f14ded4","last_modified":1470403762980,"prefs":[],"versionRange":[{"maxVersion":"1.0.0.2","minVersion":"0","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"23.0a1"}]}]}
+{
+  "blockID": "i424",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=860641",
+    "created": "2013-07-01T10:45:20Z",
+    "name": "RelevantKnowledge 1.0.0.2 and lower",
+    "who": "Users of Firefox 23 or later who have RelevantKnowledge 1.0.0.2 or lower.",
+    "why": "Old versions of this add-on are causing startup crashes in Firefox 23, currently on the Beta channel. RelevantKnowledge users on Firefox 23 and above should update to version 1.0.0.3 of the add-on."
+  },
+  "enabled": true,
+  "guid": "{C7AE725D-FA5C-4027-BB4C-787EF9F8248A}",
+  "id": "c888d167-7970-4b3f-240f-2d8e6f14ded4",
+  "last_modified": 1470403762980,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "1.0.0.2",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "23.0a1"
+        }
+      ]
+    }
+  ]
+}

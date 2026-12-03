@@ -1,1 +1,26 @@
-{"blockID":"i882","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1153001","created":"2015-04-10T16:18:35Z","name":"PackageTracer","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"This add-on appears to be malware, hijacking user's settings, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"69ffxtbr@PackageTracer_69.com","id":"0d37b4e0-3c60-fdad-dd8c-59baff6eae87","last_modified":1470403724527,"prefs":["browser.startup.homepage","browser.search.defaultenginename"],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i882",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1153001",
+    "created": "2015-04-10T16:18:35Z",
+    "name": "PackageTracer",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "This add-on appears to be malware, hijacking user's settings, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "69ffxtbr@PackageTracer_69.com",
+  "id": "0d37b4e0-3c60-fdad-dd8c-59baff6eae87",
+  "last_modified": 1470403724527,
+  "prefs": [
+    "browser.startup.homepage",
+    "browser.search.defaultenginename"
+  ],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

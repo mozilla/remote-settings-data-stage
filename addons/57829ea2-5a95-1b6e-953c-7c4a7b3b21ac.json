@@ -1,1 +1,23 @@
-{"blockID":"i100","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=761339","created":"2012-06-05T09:24:51Z","name":"Lightshot","who":"All Firefox users who have Lightshot 2.5.0 installed.","why":"The Lightshot add-on, version 2.5.0, is causing widespread and frequent crashes in Firefox. Lightshot users are strongly recommended to update to version 2.6.0 as soon as possible."},"enabled":true,"guid":"{394DCBA4-1F92-4f8e-8EC9-8D2CB90CB69B}","id":"57829ea2-5a95-1b6e-953c-7c4a7b3b21ac","last_modified":1470403729841,"prefs":[],"versionRange":[{"maxVersion":"2.5.0","minVersion":"2.5.0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i100",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=761339",
+    "created": "2012-06-05T09:24:51Z",
+    "name": "Lightshot",
+    "who": "All Firefox users who have Lightshot 2.5.0 installed.",
+    "why": "The Lightshot add-on, version 2.5.0, is causing widespread and frequent crashes in Firefox. Lightshot users are strongly recommended to update to version 2.6.0 as soon as possible."
+  },
+  "enabled": true,
+  "guid": "{394DCBA4-1F92-4f8e-8EC9-8D2CB90CB69B}",
+  "id": "57829ea2-5a95-1b6e-953c-7c4a7b3b21ac",
+  "last_modified": 1470403729841,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "2.5.0",
+      "minVersion": "2.5.0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

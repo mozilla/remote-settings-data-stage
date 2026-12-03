@@ -1,1 +1,23 @@
-{"blockID":"i672","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1011337","created":"2014-07-22T15:13:57Z","name":"Spigot Shopping Assistant","who":"All Firefox users who have these add-ons installed. Users wishing to continue using these add-ons can enable them in the Add-ons Manager.","why":"These add-ons are being silently installed, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"/^(saamazon@mybrowserbar\\.com)|(saebay@mybrowserbar\\.com)$/","id":"e072a461-ee5a-c83d-8d4e-5686eb585a15","last_modified":1470403720235,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i672",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1011337",
+    "created": "2014-07-22T15:13:57Z",
+    "name": "Spigot Shopping Assistant",
+    "who": "All Firefox users who have these add-ons installed. Users wishing to continue using these add-ons can enable them in the Add-ons Manager.",
+    "why": "These add-ons are being silently installed, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "/^(saamazon@mybrowserbar\\.com)|(saebay@mybrowserbar\\.com)$/",
+  "id": "e072a461-ee5a-c83d-8d4e-5686eb585a15",
+  "last_modified": 1470403720235,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

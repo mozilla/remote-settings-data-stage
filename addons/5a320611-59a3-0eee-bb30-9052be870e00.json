@@ -1,1 +1,24 @@
-{"blockID":"i8","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=627278","created":"2011-03-31T16:28:25Z","name":"Original Skype Toolbar","who":"Users of all versions of the original Skype Toolbar in all versions of Firefox.","why":"This add-on causes a high volume of Firefox crashes and introduces severe performance issues. Please <a href=\"http://www.skype.com/intl/en/get-skype/on-your-computer/click-and-call/\">update to the latest version</a>. For more information, please <a href=\"http://blog.mozilla.com/addons/2011/01/20/blocking-the-skype-toolbar-in-firefox/\">read our announcement</a>."},"enabled":true,"guid":"{B13721C7-F507-4982-B2E5-502A71474FED}","id":"5a320611-59a3-0eee-bb30-9052be870e00","last_modified":1483004193489,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":" 0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i8",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=627278",
+    "created": "2011-03-31T16:28:25Z",
+    "name": "Original Skype Toolbar",
+    "who": "Users of all versions of the original Skype Toolbar in all versions of Firefox.",
+    "why": "This add-on causes a high volume of Firefox crashes and introduces severe performance issues. Please <a href=\"http://www.skype.com/intl/en/get-skype/on-your-computer/click-and-call/\">update to the latest version</a>. For more information, please <a href=\"http://blog.mozilla.com/addons/2011/01/20/blocking-the-skype-toolbar-in-firefox/\">read our announcement</a>."
+  },
+  "enabled": true,
+  "guid": "{B13721C7-F507-4982-B2E5-502A71474FED}",
+  "id": "5a320611-59a3-0eee-bb30-9052be870e00",
+  "last_modified": 1483004193489,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": " 0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

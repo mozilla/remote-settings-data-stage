@@ -1,1 +1,30 @@
-{"blockID":"i1","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=578443","created":"2007-12-18T12:10:52Z","name":"Internet Download Manager","who":"Users of Firefox 3 and later with Internet Download Manager versions between 2.1 and 3.3.","why":"This add-on causes a high volume of crashes and has other stability issues."},"enabled":true,"guid":"mozilla_cc@internetdownloadmanager.com","id":"9ce88802-f075-91e5-ce04-57ef51ece021","last_modified":1483003938829,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"3.3","minVersion":"2.1","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"3.0a1"}]}]}
+{
+  "blockID": "i1",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=578443",
+    "created": "2007-12-18T12:10:52Z",
+    "name": "Internet Download Manager",
+    "who": "Users of Firefox 3 and later with Internet Download Manager versions between 2.1 and 3.3.",
+    "why": "This add-on causes a high volume of crashes and has other stability issues."
+  },
+  "enabled": true,
+  "guid": "mozilla_cc@internetdownloadmanager.com",
+  "id": "9ce88802-f075-91e5-ce04-57ef51ece021",
+  "last_modified": 1483003938829,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "3.3",
+      "minVersion": "2.1",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "3.0a1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i434","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=844945","created":"2013-08-09T11:26:11Z","name":"Hotspot Shield Helper","who":"All Firefox users who have this add-on installed.","why":"This add-on bypasses the external install opt in screen in Firefox, violating the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. Users who wish to continue using this add-on can enable it in the Add-ons Manager."},"enabled":true,"guid":"afurladvisor@anchorfree.com","id":"083585eb-d7e7-e228-5fbf-bf35c52044e4","last_modified":1470403725181,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i434",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=844945",
+    "created": "2013-08-09T11:26:11Z",
+    "name": "Hotspot Shield Helper",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on bypasses the external install opt in screen in Firefox, violating the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. Users who wish to continue using this add-on can enable it in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "afurladvisor@anchorfree.com",
+  "id": "083585eb-d7e7-e228-5fbf-bf35c52044e4",
+  "last_modified": 1470403725181,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

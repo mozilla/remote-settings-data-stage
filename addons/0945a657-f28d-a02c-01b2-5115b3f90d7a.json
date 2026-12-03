@@ -1,1 +1,23 @@
-{"blockID":"i836","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1130406","created":"2015-02-06T14:17:39Z","name":"Inside News (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious add-on that hijacks Facebook accounts."},"enabled":true,"guid":"hansin@topvest.id","id":"0945a657-f28d-a02c-01b2-5115b3f90d7a","last_modified":1470403725820,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i836",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1130406",
+    "created": "2015-02-06T14:17:39Z",
+    "name": "Inside News (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious add-on that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "hansin@topvest.id",
+  "id": "0945a657-f28d-a02c-01b2-5115b3f90d7a",
+  "last_modified": 1470403725820,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

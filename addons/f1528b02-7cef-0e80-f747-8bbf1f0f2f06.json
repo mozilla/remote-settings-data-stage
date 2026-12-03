@@ -1,1 +1,23 @@
-{"blockID":"i70","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=730059","created":"2012-02-23T13:44:41Z","name":"PublishSync (malware)","who":"All Firefox users who have installed this add-on.","why":"Add-on spams Facebook accounts and blocks Facebook warnings."},"enabled":true,"guid":"psid-vhvxQHMZBOzUZA@jetpack","id":"f1528b02-7cef-0e80-f747-8bbf1f0f2f06","last_modified":1470403725902,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i70",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=730059",
+    "created": "2012-02-23T13:44:41Z",
+    "name": "PublishSync (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "Add-on spams Facebook accounts and blocks Facebook warnings."
+  },
+  "enabled": true,
+  "guid": "psid-vhvxQHMZBOzUZA@jetpack",
+  "id": "f1528b02-7cef-0e80-f747-8bbf1f0f2f06",
+  "last_modified": 1470403725902,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

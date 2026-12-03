@@ -1,1 +1,23 @@
-{"blockID":"i564","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=974104","created":"2014-03-05T13:02:57Z","name":"veberGreat and vis (Free Driver Scout bundle)","who":"All Firefox users who have these add-ons installed. If you wish to continue using these add-ons, you can enable them in the Add-ons Manager.","why":"These add-ons are silently installed by the Free Driver Scout installer, in violation of our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"/^(firefox@vebergreat\\.net|EFGLQA@78ETGYN-0W7FN789T87\\.COM)$/","id":"487538f1-698e-147e-6395-986759ceed7e","last_modified":1470403724543,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i564",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=974104",
+    "created": "2014-03-05T13:02:57Z",
+    "name": "veberGreat and vis (Free Driver Scout bundle)",
+    "who": "All Firefox users who have these add-ons installed. If you wish to continue using these add-ons, you can enable them in the Add-ons Manager.",
+    "why": "These add-ons are silently installed by the Free Driver Scout installer, in violation of our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "/^(firefox@vebergreat\\.net|EFGLQA@78ETGYN-0W7FN789T87\\.COM)$/",
+  "id": "487538f1-698e-147e-6395-986759ceed7e",
+  "last_modified": 1470403724543,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i866","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1131217","created":"2015-02-26T13:12:47Z","name":"Fast Start","who":"All users who have this add-on installed. Users who wish to continue using the add-on can enable it in the Add-ons Manager.","why":"This add-on is silently installed into users' systems, in violation of our <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"faststartff@gmail.com","id":"9e730bca-c7d1-da82-64f6-c74de216cb7d","last_modified":1470403729253,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i866",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1131217",
+    "created": "2015-02-26T13:12:47Z",
+    "name": "Fast Start",
+    "who": "All users who have this add-on installed. Users who wish to continue using the add-on can enable it in the Add-ons Manager.",
+    "why": "This add-on is silently installed into users' systems, in violation of our <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "faststartff@gmail.com",
+  "id": "9e730bca-c7d1-da82-64f6-c74de216cb7d",
+  "last_modified": 1470403729253,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

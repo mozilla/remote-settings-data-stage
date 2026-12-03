@@ -1,1 +1,23 @@
-{"blockID":"i392","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=881447","created":"2013-06-25T12:38:45Z","name":"SweetPacks Toolbar","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"This add-on changes search settings without user interaction, and fails to reset them after it is removed. This violates our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{EEE6C361-6118-11DC-9C72-001320C79847}","id":"c1dc6607-4c0a-4031-9f14-70ef1ae1edcb","last_modified":1470403725130,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i392",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=881447",
+    "created": "2013-06-25T12:38:45Z",
+    "name": "SweetPacks Toolbar",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "This add-on changes search settings without user interaction, and fails to reset them after it is removed. This violates our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{EEE6C361-6118-11DC-9C72-001320C79847}",
+  "id": "c1dc6607-4c0a-4031-9f14-70ef1ae1edcb",
+  "last_modified": 1470403725130,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

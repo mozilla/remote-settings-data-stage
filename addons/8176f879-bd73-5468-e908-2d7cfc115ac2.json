@@ -1,1 +1,23 @@
-{"blockID":"i466","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=933988","created":"2013-11-07T13:32:41Z","name":"Hotspot Shield Extension","who":"All Firefox users who have this add-on installed.","why":"This add-on doesn't respect user choice, violating the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. Users who wish to continue using this add-on can enable it in the Add-ons Manager."},"enabled":true,"guid":"afext@anchorfree.com","id":"8176f879-bd73-5468-e908-2d7cfc115ac2","last_modified":1470403725027,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i466",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=933988",
+    "created": "2013-11-07T13:32:41Z",
+    "name": "Hotspot Shield Extension",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on doesn't respect user choice, violating the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. Users who wish to continue using this add-on can enable it in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "afext@anchorfree.com",
+  "id": "8176f879-bd73-5468-e908-2d7cfc115ac2",
+  "last_modified": 1470403725027,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

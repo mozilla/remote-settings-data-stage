@@ -1,1 +1,23 @@
-{"blockID":"i117","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=781269","created":"2012-08-10T08:50:52Z","name":"Search By Image (by Google)","who":"All Firefox users who have this add-on installed.","why":"The Search By Image (by Google) extension causes very high CPU utilization during regular browsing, often damaging user experience significantly, in a way that is very difficult to associate with the extension.\r\n\r\nUsers who want to continue using the add-on regardless of its performance impact can enable it in the Add-ons Manager."},"enabled":true,"guid":"{ce7e73df-6a44-4028-8079-5927a588c948}","id":"fb1f9aed-2f1f-3e2c-705d-3b34ca9168b6","last_modified":1470403723040,"prefs":[],"versionRange":[{"maxVersion":"1.0.8","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i117",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=781269",
+    "created": "2012-08-10T08:50:52Z",
+    "name": "Search By Image (by Google)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "The Search By Image (by Google) extension causes very high CPU utilization during regular browsing, often damaging user experience significantly, in a way that is very difficult to associate with the extension.\r\n\r\nUsers who want to continue using the add-on regardless of its performance impact can enable it in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "{ce7e73df-6a44-4028-8079-5927a588c948}",
+  "id": "fb1f9aed-2f1f-3e2c-705d-3b34ca9168b6",
+  "last_modified": 1470403723040,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "1.0.8",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

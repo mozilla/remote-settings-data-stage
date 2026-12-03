@@ -1,1 +1,23 @@
-{"blockID":"i1058","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1227605","created":"2015-11-24T09:03:01Z","name":" AMO Validator Bypass","who":"All users who install this add-on.","why":"This add-on is a proof of concept of a malicious add-on that bypasses the code validator."},"enabled":true,"guid":"amo-validator-bypass@example.com","id":"86e38e3e-a729-b5a2-20a8-4738b376eea6","last_modified":1470403729889,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1058",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1227605",
+    "created": "2015-11-24T09:03:01Z",
+    "name": " AMO Validator Bypass",
+    "who": "All users who install this add-on.",
+    "why": "This add-on is a proof of concept of a malicious add-on that bypasses the code validator."
+  },
+  "enabled": true,
+  "guid": "amo-validator-bypass@example.com",
+  "id": "86e38e3e-a729-b5a2-20a8-4738b376eea6",
+  "last_modified": 1470403729889,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

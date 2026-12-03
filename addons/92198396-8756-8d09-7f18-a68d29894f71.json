@@ -1,1 +1,23 @@
-{"blockID":"i476","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=936590","created":"2013-11-08T15:32:13Z","name":"Mozilla Storage Service (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on is malware that hijacks the users' Facebook account."},"enabled":true,"guid":"mbroctone@facebook.com","id":"92198396-8756-8d09-7f18-a68d29894f71","last_modified":1470403762882,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i476",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=936590",
+    "created": "2013-11-08T15:32:13Z",
+    "name": "Mozilla Storage Service (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is malware that hijacks the users' Facebook account."
+  },
+  "enabled": true,
+  "guid": "mbroctone@facebook.com",
+  "id": "92198396-8756-8d09-7f18-a68d29894f71",
+  "last_modified": 1470403762882,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

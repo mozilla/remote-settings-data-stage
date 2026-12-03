@@ -1,1 +1,23 @@
-{"blockID":"i537","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=950267","created":"2014-01-23T15:51:48Z","name":"Rally Toolbar","who":"All Firefox users who have this extension installed. If you want to continue using it, you can enable it in the Add-ons Manager.","why":"The installer that includes this add-on violates the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> by silently installing it."},"enabled":true,"guid":"rally_toolbar_ff@bulletmedia.com","id":"4ac6eb63-b51a-3296-5b02-bae77f424032","last_modified":1470403721414,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i537",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=950267",
+    "created": "2014-01-23T15:51:48Z",
+    "name": "Rally Toolbar",
+    "who": "All Firefox users who have this extension installed. If you want to continue using it, you can enable it in the Add-ons Manager.",
+    "why": "The installer that includes this add-on violates the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> by silently installing it."
+  },
+  "enabled": true,
+  "guid": "rally_toolbar_ff@bulletmedia.com",
+  "id": "4ac6eb63-b51a-3296-5b02-bae77f424032",
+  "last_modified": 1470403721414,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

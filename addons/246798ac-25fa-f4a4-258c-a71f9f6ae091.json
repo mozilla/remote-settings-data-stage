@@ -1,1 +1,23 @@
-{"blockID":"i1012","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1206157","created":"2015-09-21T13:04:09Z","name":"Video fix (malware)","who":"All users who have this add-on installed.","why":"This is a malicious add-on that takes over Facebook accounts."},"enabled":true,"guid":"wxtui502n2xce9j@no14","id":"246798ac-25fa-f4a4-258c-a71f9f6ae091","last_modified":1470403719663,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1012",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1206157",
+    "created": "2015-09-21T13:04:09Z",
+    "name": "Video fix (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that takes over Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "wxtui502n2xce9j@no14",
+  "id": "246798ac-25fa-f4a4-258c-a71f9f6ae091",
+  "last_modified": 1470403719663,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

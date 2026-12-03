@@ -1,1 +1,23 @@
-{"blockID":"i318","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=812264","created":"2013-03-20T14:40:32Z","name":"IncrediBar","who":"All Firefox users who have this add-on installed.","why":"This add-on doesn't follow our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>, bypassing our third party install opt-in screen. Users who wish to continue using this extension can enable it in the Add-ons Manager."},"enabled":true,"guid":"ffxtlbr@incredibar.com","id":"9e84b07c-84d5-c932-85f2-589713d7e380","last_modified":1470403723760,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i318",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=812264",
+    "created": "2013-03-20T14:40:32Z",
+    "name": "IncrediBar",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on doesn't follow our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>, bypassing our third party install opt-in screen. Users who wish to continue using this extension can enable it in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "ffxtlbr@incredibar.com",
+  "id": "9e84b07c-84d5-c932-85f2-589713d7e380",
+  "last_modified": 1470403723760,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

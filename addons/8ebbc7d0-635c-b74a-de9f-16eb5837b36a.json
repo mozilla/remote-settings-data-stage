@@ -1,1 +1,23 @@
-{"blockID":"i746","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=963787","created":"2014-10-17T16:01:53Z","name":"Start Page","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"This add-on is silently installed into users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{58d2a791-6199-482f-a9aa-9b725ec61362}","id":"8ebbc7d0-635c-b74a-de9f-16eb5837b36a","last_modified":1470403719582,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i746",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=963787",
+    "created": "2014-10-17T16:01:53Z",
+    "name": "Start Page",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "This add-on is silently installed into users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{58d2a791-6199-482f-a9aa-9b725ec61362}",
+  "id": "8ebbc7d0-635c-b74a-de9f-16eb5837b36a",
+  "last_modified": 1470403719582,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

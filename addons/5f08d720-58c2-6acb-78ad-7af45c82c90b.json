@@ -1,1 +1,23 @@
-{"blockID":"i441","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=844985","created":"2013-08-09T16:58:50Z","name":"ytbyclick","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed, violating our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. Users who wish to continue using this add-on can enable it in the Add-ons Manager."},"enabled":true,"guid":"{49c53dce-afa0-49a1-a08b-2eb8e8444128}","id":"5f08d720-58c2-6acb-78ad-7af45c82c90b","last_modified":1470403721381,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i441",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=844985",
+    "created": "2013-08-09T16:58:50Z",
+    "name": "ytbyclick",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed, violating our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. Users who wish to continue using this add-on can enable it in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "{49c53dce-afa0-49a1-a08b-2eb8e8444128}",
+  "id": "5f08d720-58c2-6acb-78ad-7af45c82c90b",
+  "last_modified": 1470403721381,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}
