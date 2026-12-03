@@ -1,1 +1,20 @@
-{"blockID":"g150","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=793869","created":"2012-09-25T14:33:17Z","name":"ATI/AMD driver 8.982.0.0 (Direct3D)","who":"All Firefox users who have these drivers installed.","why":"Some features in these drivers are causing frequent crashes in Firefox."},"devices":[],"driverVersion":"8.982.0.0","driverVersionComparator":"EQUAL","enabled":true,"feature":"DIRECT3D_9_LAYERS","featureStatus":"BLOCKED_DRIVER_VERSION","id":"6a3c05bb-f971-d3d4-2a02-184e6970ba87","last_modified":1470403675870,"os":"All","vendor":"0x1002"}
+{
+  "blockID": "g150",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=793869",
+    "created": "2012-09-25T14:33:17Z",
+    "name": "ATI/AMD driver 8.982.0.0 (Direct3D)",
+    "who": "All Firefox users who have these drivers installed.",
+    "why": "Some features in these drivers are causing frequent crashes in Firefox."
+  },
+  "devices": [],
+  "driverVersion": "8.982.0.0",
+  "driverVersionComparator": "EQUAL",
+  "enabled": true,
+  "feature": "DIRECT3D_9_LAYERS",
+  "featureStatus": "BLOCKED_DRIVER_VERSION",
+  "id": "6a3c05bb-f971-d3d4-2a02-184e6970ba87",
+  "last_modified": 1470403675870,
+  "os": "All",
+  "vendor": "0x1002"
+}

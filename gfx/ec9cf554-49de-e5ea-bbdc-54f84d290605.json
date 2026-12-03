@@ -1,1 +1,41 @@
-{"blockID":"g974","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1189266","created":"2015-08-11T10:30:37Z","name":"ATI cards on Windows 10","who":"All users who have these cards on Windows 10.","why":"Crashes on Windows 10."},"devices":["0x6920","0x6921","0x6928","0x6929","0x692b","0x692f","0x6930","0x6938","0x6939","0x6900","0x6901","0x6902","0x6903","0x6907","0x7300","0x9870","0x9874","0x9875","0x9876","0x9877"],"driverVersion":"15.201.1151.0","driverVersionComparator":"LESS_THAN","enabled":true,"feature":"DIRECT2D","featureStatus":"BLOCKED_DRIVER_VERSION","id":"ec9cf554-49de-e5ea-bbdc-54f84d290605","last_modified":1470403676215,"os":"WINNT 10.0","vendor":"0x1002"}
+{
+  "blockID": "g974",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1189266",
+    "created": "2015-08-11T10:30:37Z",
+    "name": "ATI cards on Windows 10",
+    "who": "All users who have these cards on Windows 10.",
+    "why": "Crashes on Windows 10."
+  },
+  "devices": [
+    "0x6920",
+    "0x6921",
+    "0x6928",
+    "0x6929",
+    "0x692b",
+    "0x692f",
+    "0x6930",
+    "0x6938",
+    "0x6939",
+    "0x6900",
+    "0x6901",
+    "0x6902",
+    "0x6903",
+    "0x6907",
+    "0x7300",
+    "0x9870",
+    "0x9874",
+    "0x9875",
+    "0x9876",
+    "0x9877"
+  ],
+  "driverVersion": "15.201.1151.0",
+  "driverVersionComparator": "LESS_THAN",
+  "enabled": true,
+  "feature": "DIRECT2D",
+  "featureStatus": "BLOCKED_DRIVER_VERSION",
+  "id": "ec9cf554-49de-e5ea-bbdc-54f84d290605",
+  "last_modified": 1470403676215,
+  "os": "WINNT 10.0",
+  "vendor": "0x1002"
+}

@@ -1,1 +1,23 @@
-{"blockID":"g1249","details":{"bug":"https://github.com/mozilla/addons-server/issues/3787","created":"2016-10-20T11:51:45Z","name":"GFX-blocklist-test","who":"test","why":"test"},"devices":["0x9616"],"driverVersion":"8.723.0.0","driverVersionComparator":"EQUAL","enabled":true,"feature":"DIRECT3D_11_LAYERS","featureStatus":"BLOCKED_DRIVER_VERSION","id":"5bbd4751-5616-a3cc-e31c-1d04ade888bf","last_modified":1480331863786,"os":"All","schema":1480331860267,"vendor":"0x1002"}
+{
+  "blockID": "g1249",
+  "details": {
+    "bug": "https://github.com/mozilla/addons-server/issues/3787",
+    "created": "2016-10-20T11:51:45Z",
+    "name": "GFX-blocklist-test",
+    "who": "test",
+    "why": "test"
+  },
+  "devices": [
+    "0x9616"
+  ],
+  "driverVersion": "8.723.0.0",
+  "driverVersionComparator": "EQUAL",
+  "enabled": true,
+  "feature": "DIRECT3D_11_LAYERS",
+  "featureStatus": "BLOCKED_DRIVER_VERSION",
+  "id": "5bbd4751-5616-a3cc-e31c-1d04ade888bf",
+  "last_modified": 1480331863786,
+  "os": "All",
+  "schema": 1480331860267,
+  "vendor": "0x1002"
+}

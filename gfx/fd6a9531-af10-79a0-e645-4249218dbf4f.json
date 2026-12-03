@@ -1,1 +1,20 @@
-{"blockID":"g1057","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=951422","created":"2015-11-18T12:52:47Z","name":"Intel driver < 6.14.10.5216 for DIRECT3D_9_LAYERS on XP","who":".","why":"."},"devices":[],"driverVersion":"6.14.10.5218","driverVersionComparator":"LESS_THAN","enabled":true,"feature":"WEBGL_ANGLE","featureStatus":"BLOCKED_DRIVER_VERSION","id":"fd6a9531-af10-79a0-e645-4249218dbf4f","last_modified":1470663159912,"os":"WINNT 5.1","vendor":"0x8086"}
+{
+  "blockID": "g1057",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=951422",
+    "created": "2015-11-18T12:52:47Z",
+    "name": "Intel driver < 6.14.10.5216 for DIRECT3D_9_LAYERS on XP",
+    "who": ".",
+    "why": "."
+  },
+  "devices": [],
+  "driverVersion": "6.14.10.5218",
+  "driverVersionComparator": "LESS_THAN",
+  "enabled": true,
+  "feature": "WEBGL_ANGLE",
+  "featureStatus": "BLOCKED_DRIVER_VERSION",
+  "id": "fd6a9531-af10-79a0-e645-4249218dbf4f",
+  "last_modified": 1470663159912,
+  "os": "WINNT 5.1",
+  "vendor": "0x8086"
+}

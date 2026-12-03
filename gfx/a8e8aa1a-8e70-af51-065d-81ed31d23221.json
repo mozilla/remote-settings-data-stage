@@ -1,1 +1,18 @@
-{"blockID":"g208","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=809550","created":"2012-11-12T10:42:34Z","name":"Mac OS X WebGL anti-aliasing","who":"All Firefox users.","why":"Security problems"},"devices":[],"enabled":true,"feature":"WEBGL_MSAA","featureStatus":"BLOCKED_DEVICE","id":"a8e8aa1a-8e70-af51-065d-81ed31d23221","last_modified":1470403676345,"os":"Darwin 12","vendor":"0x8086"}
+{
+  "blockID": "g208",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=809550",
+    "created": "2012-11-12T10:42:34Z",
+    "name": "Mac OS X WebGL anti-aliasing",
+    "who": "All Firefox users.",
+    "why": "Security problems"
+  },
+  "devices": [],
+  "enabled": true,
+  "feature": "WEBGL_MSAA",
+  "featureStatus": "BLOCKED_DEVICE",
+  "id": "a8e8aa1a-8e70-af51-065d-81ed31d23221",
+  "last_modified": 1470403676345,
+  "os": "Darwin 12",
+  "vendor": "0x8086"
+}

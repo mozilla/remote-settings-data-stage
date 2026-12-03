@@ -1,1 +1,20 @@
-{"blockID":"g984","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1193802","created":"2015-08-14T16:21:45Z","name":"Intel graphics block","who":"All users using these driver versions.","why":"Major graphics artifacts."},"devices":[],"driverVersion":"8.15.10.2413","driverVersionComparator":"LESS_THAN_OR_EQUAL","enabled":true,"feature":"DIRECT2D","featureStatus":"BLOCKED_DRIVER_VERSION","id":"f1830d7b-c807-afda-1b97-f41474157165","last_modified":1470403676181,"os":"All","vendor":"0x8086"}
+{
+  "blockID": "g984",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1193802",
+    "created": "2015-08-14T16:21:45Z",
+    "name": "Intel graphics block",
+    "who": "All users using these driver versions.",
+    "why": "Major graphics artifacts."
+  },
+  "devices": [],
+  "driverVersion": "8.15.10.2413",
+  "driverVersionComparator": "LESS_THAN_OR_EQUAL",
+  "enabled": true,
+  "feature": "DIRECT2D",
+  "featureStatus": "BLOCKED_DRIVER_VERSION",
+  "id": "f1830d7b-c807-afda-1b97-f41474157165",
+  "last_modified": 1470403676181,
+  "os": "All",
+  "vendor": "0x8086"
+}
