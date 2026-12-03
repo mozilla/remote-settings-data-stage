@@ -1,1 +1,28 @@
-{"blockID":"p30","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=430826","created":"2011-03-31T16:28:26Z","name":"Apple QuickTime Plugin","who":"Users of QuickTime version 7.1 for Firefox 3 on Windows.\r\n\r\nUsers of QuickTime version 7.1 for SeaMonkey 1.0.0.5 and later on Windows.","why":"This plugin has multiple remote code execution security vulnerabilities and causes a high volume of Firefox and SeaMonkey crashes."},"enabled":true,"id":"ff41163c-57ea-8378-b801-dea44ff5429c","last_modified":1483003752465,"matchFilename":"npqtplugin.?[.]dll","matchName":"QuickTime Plug-in 7[.]1[.]","schema":1483003745844,"versionRange":[{"severity":1,"targetApplication":[{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"*","minVersion":"1.0.0.5"}]}]}
+{
+  "blockID": "p30",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=430826",
+    "created": "2011-03-31T16:28:26Z",
+    "name": "Apple QuickTime Plugin",
+    "who": "Users of QuickTime version 7.1 for Firefox 3 on Windows.\r\n\r\nUsers of QuickTime version 7.1 for SeaMonkey 1.0.0.5 and later on Windows.",
+    "why": "This plugin has multiple remote code execution security vulnerabilities and causes a high volume of Firefox and SeaMonkey crashes."
+  },
+  "enabled": true,
+  "id": "ff41163c-57ea-8378-b801-dea44ff5429c",
+  "last_modified": 1483003752465,
+  "matchFilename": "npqtplugin.?[.]dll",
+  "matchName": "QuickTime Plug-in 7[.]1[.]",
+  "schema": 1483003745844,
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "*",
+          "minVersion": "1.0.0.5"
+        }
+      ]
+    }
+  ]
+}

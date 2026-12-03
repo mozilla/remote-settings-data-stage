@@ -1,1 +1,23 @@
-{"blockID":"p558","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=974012","created":"2014-02-25T08:29:51Z","name":"Unity Web Player 4.6.6f1 and lower (click-to-play), Mac OS","who":"All Firefox users who have these versions of the plugin installed.","why":"Current versions of the Unity Web Player plugin have known vulnerabilities that can put users at risk."},"enabled":true,"id":"bbf83e70-65f5-75af-b841-7cebcf3e38c1","last_modified":1483007086412,"matchDescription":"^($|Unity Web Player version ([0-3]|(4\\.([0-5]|6(\\.([0-5]|6f1)))?[^0-9.])))","matchFilename":"Unity Web Player\\.plugin","schema":1483007071853,"versionRange":[{"severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p558",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=974012",
+    "created": "2014-02-25T08:29:51Z",
+    "name": "Unity Web Player 4.6.6f1 and lower (click-to-play), Mac OS",
+    "who": "All Firefox users who have these versions of the plugin installed.",
+    "why": "Current versions of the Unity Web Player plugin have known vulnerabilities that can put users at risk."
+  },
+  "enabled": true,
+  "id": "bbf83e70-65f5-75af-b841-7cebcf3e38c1",
+  "last_modified": 1483007086412,
+  "matchDescription": "^($|Unity Web Player version ([0-3]|(4\\.([0-5]|6(\\.([0-5]|6f1)))?[^0-9.])))",
+  "matchFilename": "Unity Web Player\\.plugin",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

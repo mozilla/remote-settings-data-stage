@@ -1,1 +1,25 @@
-{"blockID":"p940","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1181458","created":"2015-07-10T13:38:10Z","name":"Flash Player Plugin 13.0.0.296 to 13.0.0.301  (click-to-play)","who":"All users who have these versions of the plugin installed in Firefox.","why":"Old versions of the Flash Player plugin have known vulnerabilities. All users are strongly recommended to check for updates on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."},"enabled":true,"id":"de82ceab-e70e-06f4-3b83-8c7a4c99c589","infoURL":"https://get.adobe.com/flashplayer/","last_modified":1483007078103,"matchFilename":"(NPSWF32.*\\.dll)|(NPSWF64.*\\.dll)|(Flash\\ Player\\.plugin)","schema":1483007071853,"versionRange":[{"maxVersion":"13.0.0.301","minVersion":"13.0.0.296","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p940",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1181458",
+    "created": "2015-07-10T13:38:10Z",
+    "name": "Flash Player Plugin 13.0.0.296 to 13.0.0.301  (click-to-play)",
+    "who": "All users who have these versions of the plugin installed in Firefox.",
+    "why": "Old versions of the Flash Player plugin have known vulnerabilities. All users are strongly recommended to check for updates on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."
+  },
+  "enabled": true,
+  "id": "de82ceab-e70e-06f4-3b83-8c7a4c99c589",
+  "infoURL": "https://get.adobe.com/flashplayer/",
+  "last_modified": 1483007078103,
+  "matchFilename": "(NPSWF32.*\\.dll)|(NPSWF64.*\\.dll)|(Flash\\ Player\\.plugin)",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "13.0.0.301",
+      "minVersion": "13.0.0.296",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

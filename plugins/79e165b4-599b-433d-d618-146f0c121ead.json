@@ -1,1 +1,24 @@
-{"blockID":"p908","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1159917","created":"2015-05-19T09:03:44Z","name":"Java Plugin 8 update 44 and lower (click-to-play), Windows","who":"All users who have these versions of the plugin installed in Firefox.","why":"Old versions of the Java plugin are potentially insecure and unstable. All users are strongly recommended to update on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."},"enabled":true,"id":"79e165b4-599b-433d-d618-146f0c121ead","infoURL":"https://java.com/","last_modified":1483007081948,"matchFilename":"npjp2\\.dll","matchName":"Java\\(TM\\) Platform SE 8( U([1-3]?\\d|4[0-4]))?(\\s[^\\d\\._U]|$)","schema":1483007071853,"versionRange":[{"severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p908",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1159917",
+    "created": "2015-05-19T09:03:44Z",
+    "name": "Java Plugin 8 update 44 and lower (click-to-play), Windows",
+    "who": "All users who have these versions of the plugin installed in Firefox.",
+    "why": "Old versions of the Java plugin are potentially insecure and unstable. All users are strongly recommended to update on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."
+  },
+  "enabled": true,
+  "id": "79e165b4-599b-433d-d618-146f0c121ead",
+  "infoURL": "https://java.com/",
+  "last_modified": 1483007081948,
+  "matchFilename": "npjp2\\.dll",
+  "matchName": "Java\\(TM\\) Platform SE 8( U([1-3]?\\d|4[0-4]))?(\\s[^\\d\\._U]|$)",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

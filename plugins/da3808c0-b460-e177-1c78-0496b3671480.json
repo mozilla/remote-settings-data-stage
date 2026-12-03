@@ -1,1 +1,25 @@
-{"blockID":"p1055","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1218880","created":"2015-11-13T14:17:24Z","name":"Shockwave for Director 12.2.0.162 and earlier, Mac OS X (click-to-play)","who":"All users who have these versions of this plugin installed.","why":"Versions 12.2.0.162 and earlier of this plugin are affected by a critical security vulnerability that puts users at risk."},"enabled":true,"id":"da3808c0-b460-e177-1c78-0496b3671480","infoURL":"https://get.adobe.com/shockwave/","last_modified":1483007090577,"matchFilename":"DirectorShockwave\\.plugin","schema":1483007071853,"versionRange":[{"maxVersion":"12.2.0.162","minVersion":"0","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p1055",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1218880",
+    "created": "2015-11-13T14:17:24Z",
+    "name": "Shockwave for Director 12.2.0.162 and earlier, Mac OS X (click-to-play)",
+    "who": "All users who have these versions of this plugin installed.",
+    "why": "Versions 12.2.0.162 and earlier of this plugin are affected by a critical security vulnerability that puts users at risk."
+  },
+  "enabled": true,
+  "id": "da3808c0-b460-e177-1c78-0496b3671480",
+  "infoURL": "https://get.adobe.com/shockwave/",
+  "last_modified": 1483007090577,
+  "matchFilename": "DirectorShockwave\\.plugin",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "12.2.0.162",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

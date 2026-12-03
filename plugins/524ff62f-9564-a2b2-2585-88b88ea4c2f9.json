@@ -1,1 +1,32 @@
-{"blockID":"p214","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=812896","created":"2012-11-22T09:34:13Z","name":"Java Plugin 1.7u7 (Windows)","who":"All Firefox users who have the Java 7 plugin, updates 7 and below.","why":"The Java 7 Runtime Environment, update version 7 and below, has a <a href=\"http://www.oracle.com/technetwork/topics/security/javacpuoct2012-1515924.html\">serious security vulnerability</a> that is fixed in the latest update. All Firefox users are strongly encouraged to update as soon as possible. This can be done on the <a href=\"http://www.mozilla.com/plugincheck/\">Plugin Check</a> page."},"enabled":true,"id":"524ff62f-9564-a2b2-2585-88b88ea4c2f9","last_modified":1470403688227,"matchFilename":"npjp2\\.dll","matchName":"Java\\(TM\\) Platform SE 7 U7(\\s[^\\d\\._U]|$)","versionRange":[{"severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"17.*","minVersion":"0.1"},{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"2.14.*","minVersion":"0.1"}]}]}
+{
+  "blockID": "p214",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=812896",
+    "created": "2012-11-22T09:34:13Z",
+    "name": "Java Plugin 1.7u7 (Windows)",
+    "who": "All Firefox users who have the Java 7 plugin, updates 7 and below.",
+    "why": "The Java 7 Runtime Environment, update version 7 and below, has a <a href=\"http://www.oracle.com/technetwork/topics/security/javacpuoct2012-1515924.html\">serious security vulnerability</a> that is fixed in the latest update. All Firefox users are strongly encouraged to update as soon as possible. This can be done on the <a href=\"http://www.mozilla.com/plugincheck/\">Plugin Check</a> page."
+  },
+  "enabled": true,
+  "id": "524ff62f-9564-a2b2-2585-88b88ea4c2f9",
+  "last_modified": 1470403688227,
+  "matchFilename": "npjp2\\.dll",
+  "matchName": "Java\\(TM\\) Platform SE 7 U7(\\s[^\\d\\._U]|$)",
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "17.*",
+          "minVersion": "0.1"
+        },
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "2.14.*",
+          "minVersion": "0.1"
+        }
+      ]
+    }
+  ]
+}

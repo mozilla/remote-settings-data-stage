@@ -1,1 +1,32 @@
-{"blockID":"p119","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=780717","created":"2012-08-14T09:27:32Z","name":"Java Plugin","who":"All Firefox users who have installed the Java plugin, JRE versions below 1.6.0_33 or between 1.7.0 and 1.7.0_4.","why":"Outdated versions of the Java plugin are vulnerable to an actively exploited security issue. All users are strongly encouraged to <a href=\"http://java.com/inc/BrowserRedirect1.jsp\">update their Java plugin</a>. For more information, please <a href=\"http://blog.mozilla.org/addons/2012/08/14/new-java-blocklist/\">read our blog post</a> or <a href=\"http://www.oracle.com/technetwork/topics/security/javacpujun2012-1515912.html\">Oracle's Advisory</a>."},"enabled":true,"id":"d1aa9366-d40b-a68d-b3ed-4b36e4939442","last_modified":1470403688076,"matchFilename":"libnpjp2\\.so","matchName":"Java\\(TM\\) Plug-in 1\\.(6\\.0_(\\d|[0-2]\\d?|3[0-2])|7\\.0(_0?([1-4]))?)([^\\d\\._]|$)","versionRange":[{"severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"17.*","minVersion":"0.1"},{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"2.14.*","minVersion":"0.1"}]}]}
+{
+  "blockID": "p119",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=780717",
+    "created": "2012-08-14T09:27:32Z",
+    "name": "Java Plugin",
+    "who": "All Firefox users who have installed the Java plugin, JRE versions below 1.6.0_33 or between 1.7.0 and 1.7.0_4.",
+    "why": "Outdated versions of the Java plugin are vulnerable to an actively exploited security issue. All users are strongly encouraged to <a href=\"http://java.com/inc/BrowserRedirect1.jsp\">update their Java plugin</a>. For more information, please <a href=\"http://blog.mozilla.org/addons/2012/08/14/new-java-blocklist/\">read our blog post</a> or <a href=\"http://www.oracle.com/technetwork/topics/security/javacpujun2012-1515912.html\">Oracle's Advisory</a>."
+  },
+  "enabled": true,
+  "id": "d1aa9366-d40b-a68d-b3ed-4b36e4939442",
+  "last_modified": 1470403688076,
+  "matchFilename": "libnpjp2\\.so",
+  "matchName": "Java\\(TM\\) Plug-in 1\\.(6\\.0_(\\d|[0-2]\\d?|3[0-2])|7\\.0(_0?([1-4]))?)([^\\d\\._]|$)",
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "17.*",
+          "minVersion": "0.1"
+        },
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "2.14.*",
+          "minVersion": "0.1"
+        }
+      ]
+    }
+  ]
+}

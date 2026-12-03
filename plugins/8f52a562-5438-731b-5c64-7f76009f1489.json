@@ -1,1 +1,29 @@
-{"blockID":"p29","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=421993","created":"2011-03-31T16:28:26Z","name":"Yahoo Application State Plugin (SeaMonkey)","who":"Users of all versions of Yahoo Application State Plugin for Firefox 3 and later.\r\n\r\nUsers of all versions of Yahoo Application State Plugin for SeaMonkey 1.0.0.5 and later.","why":"This plugin causes a high volume of Firefox and SeaMonkey crashes."},"enabled":true,"id":"8f52a562-5438-731b-5c64-7f76009f1489","last_modified":1483003752325,"matchDescription":"^Yahoo Application State Plugin$","matchFilename":"npYState.dll","matchName":"^Yahoo Application State Plugin$","schema":1483003745844,"versionRange":[{"severity":1,"targetApplication":[{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"*","minVersion":"1.0.0.5"}]}]}
+{
+  "blockID": "p29",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=421993",
+    "created": "2011-03-31T16:28:26Z",
+    "name": "Yahoo Application State Plugin (SeaMonkey)",
+    "who": "Users of all versions of Yahoo Application State Plugin for Firefox 3 and later.\r\n\r\nUsers of all versions of Yahoo Application State Plugin for SeaMonkey 1.0.0.5 and later.",
+    "why": "This plugin causes a high volume of Firefox and SeaMonkey crashes."
+  },
+  "enabled": true,
+  "id": "8f52a562-5438-731b-5c64-7f76009f1489",
+  "last_modified": 1483003752325,
+  "matchDescription": "^Yahoo Application State Plugin$",
+  "matchFilename": "npYState.dll",
+  "matchName": "^Yahoo Application State Plugin$",
+  "schema": 1483003745844,
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "*",
+          "minVersion": "1.0.0.5"
+        }
+      ]
+    }
+  ]
+}

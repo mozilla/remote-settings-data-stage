@@ -1,1 +1,25 @@
-{"blockID":"p1120","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1241237","created":"2016-02-03T09:42:43Z","name":"Silverlight plugin 5.1.41105.0 and lower (click to play)","who":"All users who have these versions of the Silverlight plugin installed.","why":"Old versions of the Silverlight plugin are known to have critical security vulnerabilities. You can get the latest version of Silverlight <a href=\"http://www.microsoft.com/getsilverlight/get-started/install/default.aspx\">here</a>."},"enabled":true,"id":"f0bfeb8c-04ee-d5ef-6670-b28c0e0d0f58","infoURL":"https://www.microsoft.com/getsilverlight","last_modified":1483007090952,"matchFilename":"(Silverlight\\.plugin|npctrl\\.dll)","schema":1483007071853,"versionRange":[{"maxVersion":"5.1.41105.0","minVersion":"5.1.20125","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p1120",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1241237",
+    "created": "2016-02-03T09:42:43Z",
+    "name": "Silverlight plugin 5.1.41105.0 and lower (click to play)",
+    "who": "All users who have these versions of the Silverlight plugin installed.",
+    "why": "Old versions of the Silverlight plugin are known to have critical security vulnerabilities. You can get the latest version of Silverlight <a href=\"http://www.microsoft.com/getsilverlight/get-started/install/default.aspx\">here</a>."
+  },
+  "enabled": true,
+  "id": "f0bfeb8c-04ee-d5ef-6670-b28c0e0d0f58",
+  "infoURL": "https://www.microsoft.com/getsilverlight",
+  "last_modified": 1483007090952,
+  "matchFilename": "(Silverlight\\.plugin|npctrl\\.dll)",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "5.1.41105.0",
+      "minVersion": "5.1.20125",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

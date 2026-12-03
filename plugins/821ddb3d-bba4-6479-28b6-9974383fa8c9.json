@@ -1,1 +1,23 @@
-{"blockID":"p252","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=826002","created":"2013-01-15T10:56:30Z","name":"Adobe Reader XI for Mac OS X","who":"All Firefox users on Mac OS X who have installed the Adobe Reader XI plugin. Users are recommended to update when a new version of Adobe Reader becomes available, or to downgrade to the latest version of Adobe Reader 10.","why":"The Adobe Reader XI plugin is causing frequent crashes on Firefox for Mac OS X. The impact and this block are currently limited to versions 11.0.0 and 11.0.01."},"enabled":true,"id":"821ddb3d-bba4-6479-28b6-9974383fa8c9","last_modified":1470403690789,"matchFilename":"AdobePDFViewerNPAPI\\.plugin","os":"Darwin","versionRange":[{"maxVersion":"11.0.01","minVersion":"11.0.0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "p252",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=826002",
+    "created": "2013-01-15T10:56:30Z",
+    "name": "Adobe Reader XI for Mac OS X",
+    "who": "All Firefox users on Mac OS X who have installed the Adobe Reader XI plugin. Users are recommended to update when a new version of Adobe Reader becomes available, or to downgrade to the latest version of Adobe Reader 10.",
+    "why": "The Adobe Reader XI plugin is causing frequent crashes on Firefox for Mac OS X. The impact and this block are currently limited to versions 11.0.0 and 11.0.01."
+  },
+  "enabled": true,
+  "id": "821ddb3d-bba4-6479-28b6-9974383fa8c9",
+  "last_modified": 1470403690789,
+  "matchFilename": "AdobePDFViewerNPAPI\\.plugin",
+  "os": "Darwin",
+  "versionRange": [
+    {
+      "maxVersion": "11.0.01",
+      "minVersion": "11.0.0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

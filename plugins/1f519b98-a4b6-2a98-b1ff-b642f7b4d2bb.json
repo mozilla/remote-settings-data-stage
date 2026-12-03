@@ -1,1 +1,32 @@
-{"blockID":"p134","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=794247","created":"2012-08-31T15:22:51Z","name":"Java Plugin","who":"All Firefox users who have the Java 7 plugin, update 6 and below.","why":"The Java 7 Runtime Environment, update versions 6 and below, has a <a href=\"https://blog.mozilla.org/security/2012/08/28/protecting-users-against-java-security-vulnerability/\">serious security vulnerability</a> that is fixed in the latest update. All Firefox users are strongly encouraged to update as soon as possible. This can be done on the <a href=\"http://www.mozilla.com/plugincheck/\">Plugin Check</a> page."},"enabled":true,"id":"1f519b98-a4b6-2a98-b1ff-b642f7b4d2bb","last_modified":1470403689322,"matchFilename":"npjp2\\.dll","matchName":"Java\\(TM\\) Platform SE 7 U[5-6](\\s[^\\d\\._U]|$)","versionRange":[{"severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"17.*","minVersion":"0.1"},{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"2.14.*","minVersion":"0.1"}]}]}
+{
+  "blockID": "p134",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=794247",
+    "created": "2012-08-31T15:22:51Z",
+    "name": "Java Plugin",
+    "who": "All Firefox users who have the Java 7 plugin, update 6 and below.",
+    "why": "The Java 7 Runtime Environment, update versions 6 and below, has a <a href=\"https://blog.mozilla.org/security/2012/08/28/protecting-users-against-java-security-vulnerability/\">serious security vulnerability</a> that is fixed in the latest update. All Firefox users are strongly encouraged to update as soon as possible. This can be done on the <a href=\"http://www.mozilla.com/plugincheck/\">Plugin Check</a> page."
+  },
+  "enabled": true,
+  "id": "1f519b98-a4b6-2a98-b1ff-b642f7b4d2bb",
+  "last_modified": 1470403689322,
+  "matchFilename": "npjp2\\.dll",
+  "matchName": "Java\\(TM\\) Platform SE 7 U[5-6](\\s[^\\d\\._U]|$)",
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "17.*",
+          "minVersion": "0.1"
+        },
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "2.14.*",
+          "minVersion": "0.1"
+        }
+      ]
+    }
+  ]
+}

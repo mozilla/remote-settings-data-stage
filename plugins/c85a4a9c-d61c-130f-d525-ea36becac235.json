@@ -1,1 +1,22 @@
-{"blockID":"p28","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=512406","created":"2011-03-31T16:28:26Z","name":"Internet Saving Optimizer (plugin)","who":"All users of Internet Saving Optimizer for all Mozilla applications.","why":"This plugin causes a high volume of Firefox crashes and is considered malware."},"enabled":true,"id":"c85a4a9c-d61c-130f-d525-ea36becac235","last_modified":1483003752500,"matchFilename":"NPFFAddOn.dll","schema":1483003745844,"versionRange":[{"maxVersion":"*","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "p28",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=512406",
+    "created": "2011-03-31T16:28:26Z",
+    "name": "Internet Saving Optimizer (plugin)",
+    "who": "All users of Internet Saving Optimizer for all Mozilla applications.",
+    "why": "This plugin causes a high volume of Firefox crashes and is considered malware."
+  },
+  "enabled": true,
+  "id": "c85a4a9c-d61c-130f-d525-ea36becac235",
+  "last_modified": 1483003752500,
+  "matchFilename": "NPFFAddOn.dll",
+  "schema": 1483003745844,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

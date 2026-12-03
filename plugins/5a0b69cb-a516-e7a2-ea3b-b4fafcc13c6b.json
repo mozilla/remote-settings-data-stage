@@ -1,1 +1,23 @@
-{"blockID":"p1004","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=974012","created":"2015-09-09T14:11:57Z","name":"Unity Web Player 5.0 to 5.0.3f1 (click-to-play), Mac OS","who":"All users who have these versions of the plugin installed","why":"These versions of the Unity Web Player plugin have known vulnerabilities that can put users at risk."},"enabled":true,"id":"5a0b69cb-a516-e7a2-ea3b-b4fafcc13c6b","last_modified":1483007090611,"matchDescription":"^($|Unity Web Player version 5.0(\\.([0-2]|3f1))?[^0-9.])","matchFilename":"Unity Web Player\\.plugin","schema":1483007071853,"versionRange":[{"severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p1004",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=974012",
+    "created": "2015-09-09T14:11:57Z",
+    "name": "Unity Web Player 5.0 to 5.0.3f1 (click-to-play), Mac OS",
+    "who": "All users who have these versions of the plugin installed",
+    "why": "These versions of the Unity Web Player plugin have known vulnerabilities that can put users at risk."
+  },
+  "enabled": true,
+  "id": "5a0b69cb-a516-e7a2-ea3b-b4fafcc13c6b",
+  "last_modified": 1483007090611,
+  "matchDescription": "^($|Unity Web Player version 5.0(\\.([0-2]|3f1))?[^0-9.])",
+  "matchFilename": "Unity Web Player\\.plugin",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

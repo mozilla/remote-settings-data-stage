@@ -1,1 +1,24 @@
-{"blockID":"p592","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=980355","created":"2014-06-11T16:48:48Z","name":"Cisco Web Communicator < 3.0.6 (Mac OS X)","who":"All Firefox users who have installed a version of the Cisco Web Communicator plugin lower than 3.0.6.","why":"Versions lower than 3.0.6 of the Cisco Web Communicator plugin are known to have security issues and should not be used. All users should update to version 3.0.6 or later. <a href=\"https://developer.cisco.com/site/collaboration/jabber/websdk/develop-and-test/voice-and-video/troubleshooting/#plugin_vulnerabilities_user\">Find updates here.</a>"},"enabled":true,"id":"1f9f9b90-e733-3929-821f-1b78a8698747","last_modified":1483007082187,"matchFilename":"CiscoWebCommunicator\\.plugin","schema":1483007071853,"versionRange":[{"maxVersion":"3.0.5.99999999999999","minVersion":"0","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p592",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=980355",
+    "created": "2014-06-11T16:48:48Z",
+    "name": "Cisco Web Communicator < 3.0.6 (Mac OS X)",
+    "who": "All Firefox users who have installed a version of the Cisco Web Communicator plugin lower than 3.0.6.",
+    "why": "Versions lower than 3.0.6 of the Cisco Web Communicator plugin are known to have security issues and should not be used. All users should update to version 3.0.6 or later. <a href=\"https://developer.cisco.com/site/collaboration/jabber/websdk/develop-and-test/voice-and-video/troubleshooting/#plugin_vulnerabilities_user\">Find updates here.</a>"
+  },
+  "enabled": true,
+  "id": "1f9f9b90-e733-3929-821f-1b78a8698747",
+  "last_modified": 1483007082187,
+  "matchFilename": "CiscoWebCommunicator\\.plugin",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "3.0.5.99999999999999",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

@@ -1,1 +1,25 @@
-{"blockID":"p1052","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=829111","created":"2015-11-06T13:30:02Z","name":"Java Plugin 7 update 11 (click-to-play), Mac OS X","who":"All users who have this version of the plugin installed.","why":"The Java plugin is causing significant security problems. All users are strongly recommended to keep the plugin disabled unless necessary."},"enabled":true,"id":"c62a171f-7564-734f-0310-bae88c3baf85","infoURL":"https://java.com/","last_modified":1483007078409,"matchFilename":"JavaAppletPlugin\\.plugin","schema":1483007071853,"versionRange":[{"maxVersion":"Java 7 Update 11","minVersion":"Java 7 Update 11","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p1052",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=829111",
+    "created": "2015-11-06T13:30:02Z",
+    "name": "Java Plugin 7 update 11 (click-to-play), Mac OS X",
+    "who": "All users who have this version of the plugin installed.",
+    "why": "The Java plugin is causing significant security problems. All users are strongly recommended to keep the plugin disabled unless necessary."
+  },
+  "enabled": true,
+  "id": "c62a171f-7564-734f-0310-bae88c3baf85",
+  "infoURL": "https://java.com/",
+  "last_modified": 1483007078409,
+  "matchFilename": "JavaAppletPlugin\\.plugin",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "Java 7 Update 11",
+      "minVersion": "Java 7 Update 11",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

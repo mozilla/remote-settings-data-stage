@@ -1,1 +1,22 @@
-{"blockID":"p240","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=821972","created":"2012-12-19T13:03:27Z","name":"DivX Web Player 1.4 (DivX 7) and below","who":"All Firefox users who have versions of the DivX Web Player plugin lower than 1.4.","why":"Old versions of the DivX Web Player plugin are causing significant stability problems on Firefox 18 and above, on Mac OS X. All users should update their DivX software to the latest available version, available at <a href=\"http://www.divx.com\">divx.com</a>."},"enabled":true,"id":"d7f644bb-61aa-4594-f9fc-8dba7d9f3306","last_modified":1470403687721,"matchFilename":"DivXBrowserPlugin\\.plugin","versionRange":[{"maxVersion":"1.4","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "p240",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=821972",
+    "created": "2012-12-19T13:03:27Z",
+    "name": "DivX Web Player 1.4 (DivX 7) and below",
+    "who": "All Firefox users who have versions of the DivX Web Player plugin lower than 1.4.",
+    "why": "Old versions of the DivX Web Player plugin are causing significant stability problems on Firefox 18 and above, on Mac OS X. All users should update their DivX software to the latest available version, available at <a href=\"http://www.divx.com\">divx.com</a>."
+  },
+  "enabled": true,
+  "id": "d7f644bb-61aa-4594-f9fc-8dba7d9f3306",
+  "last_modified": 1470403687721,
+  "matchFilename": "DivXBrowserPlugin\\.plugin",
+  "versionRange": [
+    {
+      "maxVersion": "1.4",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

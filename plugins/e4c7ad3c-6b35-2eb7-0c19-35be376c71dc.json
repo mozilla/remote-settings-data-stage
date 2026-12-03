@@ -1,1 +1,41 @@
-{"blockID":"p178","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=885517","created":"2012-10-30T14:24:14Z","name":"Flash Player Plugin between 11.0 and 11.7.700.169 (click-to-play)","who":"All users who have these versions of the plugin installed in Firefox.","why":"Old versions of the Flash Player plugin are potentially insecure and unstable. All users are strongly recommended to update on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."},"enabled":true,"id":"e4c7ad3c-6b35-2eb7-0c19-35be376c71dc","infoURL":"https://get.adobe.com/flashplayer/","last_modified":1483007090133,"matchFilename":"(NPSWF[0-9_]*\\.dll)|(Flash\\ Player\\.plugin)","schema":1483007071853,"versionRange":[{"maxVersion":"11.7.700.169","minVersion":"11.0","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"19.0a1"},{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"*","minVersion":"2.16a1"},{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"17.0.*","minVersion":"17.0.4"}],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p178",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=885517",
+    "created": "2012-10-30T14:24:14Z",
+    "name": "Flash Player Plugin between 11.0 and 11.7.700.169 (click-to-play)",
+    "who": "All users who have these versions of the plugin installed in Firefox.",
+    "why": "Old versions of the Flash Player plugin are potentially insecure and unstable. All users are strongly recommended to update on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."
+  },
+  "enabled": true,
+  "id": "e4c7ad3c-6b35-2eb7-0c19-35be376c71dc",
+  "infoURL": "https://get.adobe.com/flashplayer/",
+  "last_modified": 1483007090133,
+  "matchFilename": "(NPSWF[0-9_]*\\.dll)|(Flash\\ Player\\.plugin)",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "11.7.700.169",
+      "minVersion": "11.0",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "19.0a1"
+        },
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "*",
+          "minVersion": "2.16a1"
+        },
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "17.0.*",
+          "minVersion": "17.0.4"
+        }
+      ],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

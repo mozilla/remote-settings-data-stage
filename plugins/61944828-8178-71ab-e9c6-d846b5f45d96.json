@@ -1,1 +1,35 @@
-{"blockID":"p188","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=829111","created":"2012-10-30T14:48:54Z","name":"Java Plugin 6 updates 38 and lower (click-to-play), Mac OS X","who":"All users who have these versions of the plugin installed in Firefox 17 and above.","why":"The Java plugin is causing significant security problems. All users are strongly recommended to keep the plugin disabled unless necessary."},"enabled":true,"id":"61944828-8178-71ab-e9c6-d846b5f45d96","last_modified":1483007082629,"matchFilename":"JavaAppletPlugin\\.plugin","schema":1483007071853,"versionRange":[{"maxVersion":"Java 6 Update 38","minVersion":"Java 6 Update 0","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"17.0"},{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"*","minVersion":"2.14"}],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p188",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=829111",
+    "created": "2012-10-30T14:48:54Z",
+    "name": "Java Plugin 6 updates 38 and lower (click-to-play), Mac OS X",
+    "who": "All users who have these versions of the plugin installed in Firefox 17 and above.",
+    "why": "The Java plugin is causing significant security problems. All users are strongly recommended to keep the plugin disabled unless necessary."
+  },
+  "enabled": true,
+  "id": "61944828-8178-71ab-e9c6-d846b5f45d96",
+  "last_modified": 1483007082629,
+  "matchFilename": "JavaAppletPlugin\\.plugin",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "Java 6 Update 38",
+      "minVersion": "Java 6 Update 0",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "17.0"
+        },
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "*",
+          "minVersion": "2.14"
+        }
+      ],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

@@ -1,1 +1,22 @@
-{"blockID":"p31","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=449062","created":"2011-03-31T16:28:26Z","name":"MyWebSearch","who":"All users of MyWebSearch for all Mozilla applications.","why":"This plugin causes a high volume of Firefox crashes."},"enabled":true,"id":"2b2b85e9-4f64-9894-e3fa-3c05ead892b3","last_modified":1483003752394,"matchFilename":"NPMySrch.dll","schema":1483003745844,"versionRange":[{"maxVersion":"*","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "p31",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=449062",
+    "created": "2011-03-31T16:28:26Z",
+    "name": "MyWebSearch",
+    "who": "All users of MyWebSearch for all Mozilla applications.",
+    "why": "This plugin causes a high volume of Firefox crashes."
+  },
+  "enabled": true,
+  "id": "2b2b85e9-4f64-9894-e3fa-3c05ead892b3",
+  "last_modified": 1483003752394,
+  "matchFilename": "NPMySrch.dll",
+  "schema": 1483003745844,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

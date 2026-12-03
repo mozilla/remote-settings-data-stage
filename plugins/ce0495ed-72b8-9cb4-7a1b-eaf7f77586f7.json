@@ -1,1 +1,41 @@
-{"blockID":"p260","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=832038","created":"2013-01-29T11:29:00Z","name":"Flash Player Plugin 10.2.* and lower (click-to-play)","who":"All users who have these versions of the Flash plugin installed in Firefox 18 and above.","why":"Old versions of the Flash Player plugin are potentially insecure and unstable. All users are strongly recommended to check for updates at our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>.\r\n\r\nFor more information and feedback, please <a href=\"https://blog.mozilla.org/addons/2013/01/29/flash-10-2-lower-now-click-to-play/\">visit this post</a>."},"enabled":true,"id":"ce0495ed-72b8-9cb4-7a1b-eaf7f77586f7","infoURL":"https://get.adobe.com/flashplayer/","last_modified":1483007082289,"matchFilename":"(NPSWF32\\.dll)|(Flash\\ Player\\.plugin)","schema":1483007071853,"versionRange":[{"maxVersion":"10.2.9999","minVersion":"0","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"18.0a1"},{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"*","minVersion":"2.14a1"},{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"17.0.*","minVersion":"17.0.4"}],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p260",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=832038",
+    "created": "2013-01-29T11:29:00Z",
+    "name": "Flash Player Plugin 10.2.* and lower (click-to-play)",
+    "who": "All users who have these versions of the Flash plugin installed in Firefox 18 and above.",
+    "why": "Old versions of the Flash Player plugin are potentially insecure and unstable. All users are strongly recommended to check for updates at our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>.\r\n\r\nFor more information and feedback, please <a href=\"https://blog.mozilla.org/addons/2013/01/29/flash-10-2-lower-now-click-to-play/\">visit this post</a>."
+  },
+  "enabled": true,
+  "id": "ce0495ed-72b8-9cb4-7a1b-eaf7f77586f7",
+  "infoURL": "https://get.adobe.com/flashplayer/",
+  "last_modified": 1483007082289,
+  "matchFilename": "(NPSWF32\\.dll)|(Flash\\ Player\\.plugin)",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "10.2.9999",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "18.0a1"
+        },
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "*",
+          "minVersion": "2.14a1"
+        },
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "17.0.*",
+          "minVersion": "17.0.4"
+        }
+      ],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

@@ -1,1 +1,34 @@
-{"blockID":"p412","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=885362","created":"2013-06-28T12:42:20Z","name":"Java Plugin 6 updates 42 to 45 (click-to-play), Linux","who":"All users who have these versions of the plugin installed in Firefox.","why":"Old versions of the Java plugin are potentially insecure and unstable. All users are strongly recommended to update on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."},"enabled":true,"id":"8f652c63-cda4-1640-0b0c-23025e336b20","last_modified":1483007082153,"matchFilename":"libnpjp2\\.so","matchName":"Java\\(TM\\) Plug-in 1\\.6\\.0_4[2-5]([^\\d\\._]|$)","schema":1483007071853,"versionRange":[{"severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"17.0"},{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"*","minVersion":"2.14"}],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p412",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=885362",
+    "created": "2013-06-28T12:42:20Z",
+    "name": "Java Plugin 6 updates 42 to 45 (click-to-play), Linux",
+    "who": "All users who have these versions of the plugin installed in Firefox.",
+    "why": "Old versions of the Java plugin are potentially insecure and unstable. All users are strongly recommended to update on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."
+  },
+  "enabled": true,
+  "id": "8f652c63-cda4-1640-0b0c-23025e336b20",
+  "last_modified": 1483007082153,
+  "matchFilename": "libnpjp2\\.so",
+  "matchName": "Java\\(TM\\) Plug-in 1\\.6\\.0_4[2-5]([^\\d\\._]|$)",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "17.0"
+        },
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "*",
+          "minVersion": "2.14"
+        }
+      ],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

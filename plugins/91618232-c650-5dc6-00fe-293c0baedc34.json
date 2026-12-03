@@ -1,1 +1,27 @@
-{"blockID":"p34","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=634639","created":"2011-02-17T17:20:54Z","name":"Java Plugin","who":"Users of Java 2 Plugin versions 1.5_00 to 1.6_99 in Firefox 3.6 and later.","why":"These versions of the Java plugin are no longer supported by Oracle and cause a high volume of Firefox crashes."},"enabled":true,"id":"91618232-c650-5dc6-00fe-293c0baedc34","last_modified":1483003752359,"matchFilename":"[Nn][Pp][Jj][Pp][Ii]1[56]0_[0-9]+\\.[Dd][Ll][Ll]","schema":1483003745844,"versionRange":[{"severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"3.6a1pre"}]}]}
+{
+  "blockID": "p34",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=634639",
+    "created": "2011-02-17T17:20:54Z",
+    "name": "Java Plugin",
+    "who": "Users of Java 2 Plugin versions 1.5_00 to 1.6_99 in Firefox 3.6 and later.",
+    "why": "These versions of the Java plugin are no longer supported by Oracle and cause a high volume of Firefox crashes."
+  },
+  "enabled": true,
+  "id": "91618232-c650-5dc6-00fe-293c0baedc34",
+  "last_modified": 1483003752359,
+  "matchFilename": "[Nn][Pp][Jj][Pp][Ii]1[56]0_[0-9]+\\.[Dd][Ll][Ll]",
+  "schema": 1483003745844,
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "3.6a1pre"
+        }
+      ]
+    }
+  ]
+}

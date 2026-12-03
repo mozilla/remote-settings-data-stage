@@ -1,1 +1,24 @@
-{"blockID":"p906","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1159917","created":"2015-05-19T09:02:45Z","name":"Java Plugin 7 update 45 to 78 (click-to-play), Windows","who":"All users who have these versions of the plugin installed in Firefox.","why":"Old versions of the Java plugin are potentially insecure and unstable. All users are strongly recommended to update on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."},"enabled":true,"id":"f254e5bc-12c7-7954-fe6b-8f1fdab0ae88","infoURL":"https://java.com/","last_modified":1483007090509,"matchFilename":"npjp2\\.dll","matchName":"Java\\(TM\\) Platform SE 7 U(4[5-9]|(5|6)\\d|7[0-8])(\\s[^\\d\\._U]|$)","schema":1483007071853,"versionRange":[{"severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p906",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1159917",
+    "created": "2015-05-19T09:02:45Z",
+    "name": "Java Plugin 7 update 45 to 78 (click-to-play), Windows",
+    "who": "All users who have these versions of the plugin installed in Firefox.",
+    "why": "Old versions of the Java plugin are potentially insecure and unstable. All users are strongly recommended to update on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."
+  },
+  "enabled": true,
+  "id": "f254e5bc-12c7-7954-fe6b-8f1fdab0ae88",
+  "infoURL": "https://java.com/",
+  "last_modified": 1483007090509,
+  "matchFilename": "npjp2\\.dll",
+  "matchName": "Java\\(TM\\) Platform SE 7 U(4[5-9]|(5|6)\\d|7[0-8])(\\s[^\\d\\._U]|$)",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

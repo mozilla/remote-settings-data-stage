@@ -1,1 +1,24 @@
-{"blockID":"p250","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=828982","created":"2013-01-14T13:07:03Z","name":"Foxit Reader Plugin 2.2.1.530 and below","who":"All Firefox users on Windows who have installed the Foxit Reader Plugin, versions 2.2.1.530 and below.","why":"The Foxit Reader plugin is vulnerable to a <a href=\"http://secunia.com/advisories/51733/\">critical security bug</a> that can compromise a user's system by visiting a malicious site."},"enabled":true,"id":"c6299be0-ab77-8bbd-bcaf-c886cec4e799","last_modified":1483007086241,"matchFilename":"npFoxitReaderPlugin\\.dll","schema":1483007071853,"versionRange":[{"maxVersion":"2.2.1.530","minVersion":"0","severity":1,"targetApplication":[],"vulnerabilityStatus":2}]}
+{
+  "blockID": "p250",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=828982",
+    "created": "2013-01-14T13:07:03Z",
+    "name": "Foxit Reader Plugin 2.2.1.530 and below",
+    "who": "All Firefox users on Windows who have installed the Foxit Reader Plugin, versions 2.2.1.530 and below.",
+    "why": "The Foxit Reader plugin is vulnerable to a <a href=\"http://secunia.com/advisories/51733/\">critical security bug</a> that can compromise a user's system by visiting a malicious site."
+  },
+  "enabled": true,
+  "id": "c6299be0-ab77-8bbd-bcaf-c886cec4e799",
+  "last_modified": 1483007086241,
+  "matchFilename": "npFoxitReaderPlugin\\.dll",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "2.2.1.530",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 2
+    }
+  ]
+}

@@ -1,1 +1,35 @@
-{"blockID":"p416","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=885362","created":"2013-06-28T12:44:58Z","name":"Java Plugin 6 updates 42 to 45 (click-to-play), Mac OS X","who":"All users who have these versions of the plugin installed in Firefox.","why":"Old versions of the Java plugin are potentially insecure and unstable. All users are strongly recommended to update on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."},"enabled":true,"id":"02a5865d-f6ea-a330-674e-7dea7390680f","last_modified":1483007078308,"matchFilename":"JavaAppletPlugin\\.plugin","schema":1483007071853,"versionRange":[{"maxVersion":"Java 6 Update 45","minVersion":"Java 6 Update 42","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"17.0"},{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"*","minVersion":"2.14"}],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p416",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=885362",
+    "created": "2013-06-28T12:44:58Z",
+    "name": "Java Plugin 6 updates 42 to 45 (click-to-play), Mac OS X",
+    "who": "All users who have these versions of the plugin installed in Firefox.",
+    "why": "Old versions of the Java plugin are potentially insecure and unstable. All users are strongly recommended to update on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."
+  },
+  "enabled": true,
+  "id": "02a5865d-f6ea-a330-674e-7dea7390680f",
+  "last_modified": 1483007078308,
+  "matchFilename": "JavaAppletPlugin\\.plugin",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "Java 6 Update 45",
+      "minVersion": "Java 6 Update 42",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "17.0"
+        },
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "*",
+          "minVersion": "2.14"
+        }
+      ],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

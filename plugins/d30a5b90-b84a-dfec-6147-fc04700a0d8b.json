@@ -1,1 +1,22 @@
-{"blockID":"p428","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=636633","created":"2013-07-18T15:39:12Z","name":"Java Deployment Toolkit (click-to-play)","who":"All Firefox users who have this plugin installed.","why":"The Java Deployment Toolkit plugin is known to be insecure and is unnecessary in most cases. Users should keep it disabled unless strictly necessary."},"enabled":true,"id":"d30a5b90-b84a-dfec-6147-fc04700a0d8b","last_modified":1483007078341,"matchFilename":"np[dD]eployJava1\\.dll","schema":1483007071853,"versionRange":[{"severity":1,"targetApplication":[],"vulnerabilityStatus":2}]}
+{
+  "blockID": "p428",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=636633",
+    "created": "2013-07-18T15:39:12Z",
+    "name": "Java Deployment Toolkit (click-to-play)",
+    "who": "All Firefox users who have this plugin installed.",
+    "why": "The Java Deployment Toolkit plugin is known to be insecure and is unnecessary in most cases. Users should keep it disabled unless strictly necessary."
+  },
+  "enabled": true,
+  "id": "d30a5b90-b84a-dfec-6147-fc04700a0d8b",
+  "last_modified": 1483007078341,
+  "matchFilename": "np[dD]eployJava1\\.dll",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 2
+    }
+  ]
+}

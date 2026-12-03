@@ -1,1 +1,24 @@
-{"blockID":"p572","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=992976","created":"2014-04-08T14:42:05Z","name":"DjVu Plugin Viewer 6.1.4.27993 and earlier (Windows)","who":"All Firefox users who have this plugin installed. Updated versions can be found <a href=\"https://www.cuminas.jp/en/downloads/download/?pid=1\">on this site</a>.","why":"Versions 6.1.4.27993 and earlier of this plugin are known to have security vulnerabilities."},"enabled":true,"id":"8a416fb1-29bf-ace9-02de-605d805b6e79","last_modified":1483007082255,"matchFilename":"npdjvu\\.dll","schema":1483007071853,"versionRange":[{"maxVersion":"6.1.4.27993","minVersion":"0","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p572",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=992976",
+    "created": "2014-04-08T14:42:05Z",
+    "name": "DjVu Plugin Viewer 6.1.4.27993 and earlier (Windows)",
+    "who": "All Firefox users who have this plugin installed. Updated versions can be found <a href=\"https://www.cuminas.jp/en/downloads/download/?pid=1\">on this site</a>.",
+    "why": "Versions 6.1.4.27993 and earlier of this plugin are known to have security vulnerabilities."
+  },
+  "enabled": true,
+  "id": "8a416fb1-29bf-ace9-02de-605d805b6e79",
+  "last_modified": 1483007082255,
+  "matchFilename": "npdjvu\\.dll",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "6.1.4.27993",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}
