@@ -1,1 +1,20 @@
-{"appliesTo":[{"included":{"locales":{"matches":["ja-JP-macos","ja"]}}}],"id":"9e73a342-4e27-4e9f-8a29-be193d59236a","last_modified":1595820511669,"schema":1595513757673,"webExtension":{"id":"yahoo-jp@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "ja-JP-macos",
+            "ja"
+          ]
+        }
+      }
+    }
+  ],
+  "id": "9e73a342-4e27-4e9f-8a29-be193d59236a",
+  "last_modified": 1595820511669,
+  "schema": 1595513757673,
+  "webExtension": {
+    "id": "yahoo-jp@search.mozilla.org"
+  }
+}

@@ -1,1 +1,67 @@
-{"appliesTo":[{"included":{"everywhere":true}},{"application":{"channel":["esr"]},"extraParams":[{"condition":"purpose","name":"t","purpose":"searchbar","value":"ftsa"}],"included":{"everywhere":true},"telemetryId":"ddg-esr"},{"application":{"distributions":["mint-001"]},"extraParams":[{"condition":"purpose","name":"t","purpose":"searchbar","value":"lm"}],"override":true}],"extraParams":[{"condition":"purpose","name":"t","purpose":"searchbar","value":"ffab"}],"id":"c0b26c0e-63e6-4235-b2ce-5f16b6a8bf87","last_modified":1685560937810,"params":{"searchUrlGetParams":[{"name":"q","value":"{searchTerms}"}]},"schema":1685464008803,"telemetryId":"ddg","webExtension":{"id":"ddg@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "everywhere": true
+      }
+    },
+    {
+      "application": {
+        "channel": [
+          "esr"
+        ]
+      },
+      "extraParams": [
+        {
+          "condition": "purpose",
+          "name": "t",
+          "purpose": "searchbar",
+          "value": "ftsa"
+        }
+      ],
+      "included": {
+        "everywhere": true
+      },
+      "telemetryId": "ddg-esr"
+    },
+    {
+      "application": {
+        "distributions": [
+          "mint-001"
+        ]
+      },
+      "extraParams": [
+        {
+          "condition": "purpose",
+          "name": "t",
+          "purpose": "searchbar",
+          "value": "lm"
+        }
+      ],
+      "override": true
+    }
+  ],
+  "extraParams": [
+    {
+      "condition": "purpose",
+      "name": "t",
+      "purpose": "searchbar",
+      "value": "ffab"
+    }
+  ],
+  "id": "c0b26c0e-63e6-4235-b2ce-5f16b6a8bf87",
+  "last_modified": 1685560937810,
+  "params": {
+    "searchUrlGetParams": [
+      {
+        "name": "q",
+        "value": "{searchTerms}"
+      }
+    ]
+  },
+  "schema": 1685464008803,
+  "telemetryId": "ddg",
+  "webExtension": {
+    "id": "ddg@search.mozilla.org"
+  }
+}

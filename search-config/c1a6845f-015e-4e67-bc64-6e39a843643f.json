@@ -1,1 +1,19 @@
-{"appliesTo":[{"included":{"locales":{"matches":["az"]}}}],"id":"c1a6845f-015e-4e67-bc64-6e39a843643f","last_modified":1595820511515,"schema":1595513731150,"webExtension":{"id":"azerdict@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "az"
+          ]
+        }
+      }
+    }
+  ],
+  "id": "c1a6845f-015e-4e67-bc64-6e39a843643f",
+  "last_modified": 1595820511515,
+  "schema": 1595513731150,
+  "webExtension": {
+    "id": "azerdict@search.mozilla.org"
+  }
+}

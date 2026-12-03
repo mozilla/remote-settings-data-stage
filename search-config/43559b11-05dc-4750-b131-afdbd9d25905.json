@@ -1,1 +1,20 @@
-{"appliesTo":[{"included":{"locales":{"matches":["ja-JP-macos","ja"]}}}],"id":"43559b11-05dc-4750-b131-afdbd9d25905","last_modified":1595820511672,"schema":1595513758186,"webExtension":{"id":"yahoo-jp-auctions@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "ja-JP-macos",
+            "ja"
+          ]
+        }
+      }
+    }
+  ],
+  "id": "43559b11-05dc-4750-b131-afdbd9d25905",
+  "last_modified": 1595820511672,
+  "schema": 1595513758186,
+  "webExtension": {
+    "id": "yahoo-jp-auctions@search.mozilla.org"
+  }
+}

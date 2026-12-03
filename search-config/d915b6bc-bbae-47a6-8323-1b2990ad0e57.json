@@ -1,1 +1,20 @@
-{"appliesTo":[{"included":{"locales":{"matches":["pl","szl"]}}}],"id":"d915b6bc-bbae-47a6-8323-1b2990ad0e57","last_modified":1612892160431,"schema":1612879953897,"webExtension":{"id":"allegro-pl@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "pl",
+            "szl"
+          ]
+        }
+      }
+    }
+  ],
+  "id": "d915b6bc-bbae-47a6-8323-1b2990ad0e57",
+  "last_modified": 1612892160431,
+  "schema": 1612879953897,
+  "webExtension": {
+    "id": "allegro-pl@search.mozilla.org"
+  }
+}

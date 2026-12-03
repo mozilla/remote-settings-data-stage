@@ -1,1 +1,391 @@
-{"appliesTo":[{"included":{"locales":{"matches":["en-US"]},"regions":["us"]}},{"included":{"locales":{"matches":["an","ast","ca","ca-valencia","es-ES","eu","gl"]}},"telemetryId":"ebay-es","webExtension":{"locales":["es"]}},{"included":{"locales":{"matches":["br","fr","wo"]}},"telemetryId":"ebay-fr","webExtension":{"locales":["fr"]}},{"included":{"locales":{"matches":["br","en-US","fr","wo"]},"regions":["be"]},"telemetryId":"ebay-be","webExtension":{"locales":["be"]}},{"included":{"locales":{"matches":["br","en-US","fr","wo"]},"regions":["ca"]},"telemetryId":"ebay-ca","webExtension":{"locales":["ca"]}},{"included":{"locales":{"matches":["br","en-US","fr","wo"]},"regions":["ch"]},"telemetryId":"ebay-ch","webExtension":{"locales":["ch"]}},{"included":{"locales":{"matches":["cy","en-GB","gd"]}},"telemetryId":"ebay-uk","webExtension":{"locales":["uk"]}},{"included":{"locales":{"matches":["sco"]},"regions":["gb"]},"telemetryId":"ebay-uk","webExtension":{"locales":["uk"]}},{"included":{"locales":{"matches":["en-US"]},"regions":["gb"]},"telemetryId":"ebay-uk","webExtension":{"locales":["uk"]}},{"included":{"locales":{"matches":["cy","en-GB","en-US","gd"]},"regions":["au"]},"telemetryId":"ebay-au","webExtension":{"locales":["au"]}},{"included":{"locales":{"matches":["cy","en-GB","en-US","gd"]},"regions":["ie"]},"telemetryId":"ebay-ie","webExtension":{"locales":["ie"]}},{"included":{"locales":{"matches":["de","dsb","hsb"]}},"telemetryId":"ebay-de","webExtension":{"locales":["de"]}},{"included":{"locales":{"matches":["de","dsb","hsb"]},"regions":["at"]},"telemetryId":"ebay-at","webExtension":{"locales":["at"]}},{"included":{"locales":{"matches":["de","dsb","hsb"]},"regions":["ch"]},"telemetryId":"ebay-ch","webExtension":{"locales":["ch"]}},{"included":{"locales":{"matches":["en-CA"]}},"telemetryId":"ebay-ca","webExtension":{"locales":["ca"]}},{"included":{"locales":{"matches":["fy-NL","nl"]}},"telemetryId":"ebay-nl","webExtension":{"locales":["nl"]}},{"included":{"locales":{"matches":["en-US"]},"regions":["nl"]},"telemetryId":"ebay-nl","webExtension":{"locales":["nl"]}},{"included":{"locales":{"matches":["fy-NL","nl"]},"regions":["be"]},"telemetryId":"ebay-be","webExtension":{"locales":["be"]}},{"included":{"locales":{"matches":["ga-IE"]}},"telemetryId":"ebay-ie","webExtension":{"locales":["ie"]}},{"included":{"locales":{"matches":["fur","it","lij","sc"]}},"telemetryId":"ebay-it","webExtension":{"locales":["it"]}},{"included":{"locales":{"matches":["rm"]}},"telemetryId":"ebay-ch","webExtension":{"locales":["ch"]}}],"id":"cbe309e0-f638-4996-9dfc-ea5c19ef16e9","last_modified":1675271638373,"schema":1674570992077,"webExtension":{"id":"ebay@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "en-US"
+          ]
+        },
+        "regions": [
+          "us"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "an",
+            "ast",
+            "ca",
+            "ca-valencia",
+            "es-ES",
+            "eu",
+            "gl"
+          ]
+        }
+      },
+      "telemetryId": "ebay-es",
+      "webExtension": {
+        "locales": [
+          "es"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "br",
+            "fr",
+            "wo"
+          ]
+        }
+      },
+      "telemetryId": "ebay-fr",
+      "webExtension": {
+        "locales": [
+          "fr"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "br",
+            "en-US",
+            "fr",
+            "wo"
+          ]
+        },
+        "regions": [
+          "be"
+        ]
+      },
+      "telemetryId": "ebay-be",
+      "webExtension": {
+        "locales": [
+          "be"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "br",
+            "en-US",
+            "fr",
+            "wo"
+          ]
+        },
+        "regions": [
+          "ca"
+        ]
+      },
+      "telemetryId": "ebay-ca",
+      "webExtension": {
+        "locales": [
+          "ca"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "br",
+            "en-US",
+            "fr",
+            "wo"
+          ]
+        },
+        "regions": [
+          "ch"
+        ]
+      },
+      "telemetryId": "ebay-ch",
+      "webExtension": {
+        "locales": [
+          "ch"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "cy",
+            "en-GB",
+            "gd"
+          ]
+        }
+      },
+      "telemetryId": "ebay-uk",
+      "webExtension": {
+        "locales": [
+          "uk"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "sco"
+          ]
+        },
+        "regions": [
+          "gb"
+        ]
+      },
+      "telemetryId": "ebay-uk",
+      "webExtension": {
+        "locales": [
+          "uk"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "en-US"
+          ]
+        },
+        "regions": [
+          "gb"
+        ]
+      },
+      "telemetryId": "ebay-uk",
+      "webExtension": {
+        "locales": [
+          "uk"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "cy",
+            "en-GB",
+            "en-US",
+            "gd"
+          ]
+        },
+        "regions": [
+          "au"
+        ]
+      },
+      "telemetryId": "ebay-au",
+      "webExtension": {
+        "locales": [
+          "au"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "cy",
+            "en-GB",
+            "en-US",
+            "gd"
+          ]
+        },
+        "regions": [
+          "ie"
+        ]
+      },
+      "telemetryId": "ebay-ie",
+      "webExtension": {
+        "locales": [
+          "ie"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "de",
+            "dsb",
+            "hsb"
+          ]
+        }
+      },
+      "telemetryId": "ebay-de",
+      "webExtension": {
+        "locales": [
+          "de"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "de",
+            "dsb",
+            "hsb"
+          ]
+        },
+        "regions": [
+          "at"
+        ]
+      },
+      "telemetryId": "ebay-at",
+      "webExtension": {
+        "locales": [
+          "at"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "de",
+            "dsb",
+            "hsb"
+          ]
+        },
+        "regions": [
+          "ch"
+        ]
+      },
+      "telemetryId": "ebay-ch",
+      "webExtension": {
+        "locales": [
+          "ch"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "en-CA"
+          ]
+        }
+      },
+      "telemetryId": "ebay-ca",
+      "webExtension": {
+        "locales": [
+          "ca"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "fy-NL",
+            "nl"
+          ]
+        }
+      },
+      "telemetryId": "ebay-nl",
+      "webExtension": {
+        "locales": [
+          "nl"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "en-US"
+          ]
+        },
+        "regions": [
+          "nl"
+        ]
+      },
+      "telemetryId": "ebay-nl",
+      "webExtension": {
+        "locales": [
+          "nl"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "fy-NL",
+            "nl"
+          ]
+        },
+        "regions": [
+          "be"
+        ]
+      },
+      "telemetryId": "ebay-be",
+      "webExtension": {
+        "locales": [
+          "be"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "ga-IE"
+          ]
+        }
+      },
+      "telemetryId": "ebay-ie",
+      "webExtension": {
+        "locales": [
+          "ie"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "fur",
+            "it",
+            "lij",
+            "sc"
+          ]
+        }
+      },
+      "telemetryId": "ebay-it",
+      "webExtension": {
+        "locales": [
+          "it"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "rm"
+          ]
+        }
+      },
+      "telemetryId": "ebay-ch",
+      "webExtension": {
+        "locales": [
+          "ch"
+        ]
+      }
+    }
+  ],
+  "id": "cbe309e0-f638-4996-9dfc-ea5c19ef16e9",
+  "last_modified": 1675271638373,
+  "schema": 1674570992077,
+  "webExtension": {
+    "id": "ebay@search.mozilla.org"
+  }
+}

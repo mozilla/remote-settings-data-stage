@@ -1,1 +1,21 @@
-{"appliesTo":[{"application":{"distributions":["mail.com"]},"default":"yes","included":{"everywhere":true}}],"id":"62d232d5-304e-4c35-a4da-46626a9b54c2","last_modified":1595820511496,"schema":1595513728100,"webExtension":{"id":"mailcom@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "application": {
+        "distributions": [
+          "mail.com"
+        ]
+      },
+      "default": "yes",
+      "included": {
+        "everywhere": true
+      }
+    }
+  ],
+  "id": "62d232d5-304e-4c35-a4da-46626a9b54c2",
+  "last_modified": 1595820511496,
+  "schema": 1595513728100,
+  "webExtension": {
+    "id": "mailcom@search.mozilla.org"
+  }
+}

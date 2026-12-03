@@ -1,1 +1,22 @@
-{"appliesTo":[{"included":{"locales":{"matches":["de","dsb","hsb","rm"]}}}],"id":"03d60939-2c92-45b0-874f-11c8e6d0c2b9","last_modified":1595820511577,"schema":1595513741904,"webExtension":{"id":"leo_ende_de@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "de",
+            "dsb",
+            "hsb",
+            "rm"
+          ]
+        }
+      }
+    }
+  ],
+  "id": "03d60939-2c92-45b0-874f-11c8e6d0c2b9",
+  "last_modified": 1595820511577,
+  "schema": 1595513741904,
+  "webExtension": {
+    "id": "leo_ende_de@search.mozilla.org"
+  }
+}

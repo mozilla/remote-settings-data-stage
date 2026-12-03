@@ -1,1 +1,37 @@
-{"appliesTo":[{"application":{"minVersion":"89.0a1"},"included":{"regions":["us"]},"telemetryId":"amazondotcom-us","webExtension":{"locales":["us"]}},{"application":{"maxVersion":"89.0a1"},"included":{"regions":["us"]}}],"id":"071c671c-7c1b-469d-a771-ab16ff6e8beb","last_modified":1707482423452,"schema":1707350405245,"telemetryId":"amazondotcom","webExtension":{"id":"amazondotcom@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "application": {
+        "minVersion": "89.0a1"
+      },
+      "included": {
+        "regions": [
+          "us"
+        ]
+      },
+      "telemetryId": "amazondotcom-us",
+      "webExtension": {
+        "locales": [
+          "us"
+        ]
+      }
+    },
+    {
+      "application": {
+        "maxVersion": "89.0a1"
+      },
+      "included": {
+        "regions": [
+          "us"
+        ]
+      }
+    }
+  ],
+  "id": "071c671c-7c1b-469d-a771-ab16ff6e8beb",
+  "last_modified": 1707482423452,
+  "schema": 1707350405245,
+  "telemetryId": "amazondotcom",
+  "webExtension": {
+    "id": "amazondotcom@search.mozilla.org"
+  }
+}

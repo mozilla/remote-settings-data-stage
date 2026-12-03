@@ -1,1 +1,320 @@
-{"appliesTo":[{"default":"yes-if-no-other","excluded":{"regions":["ru","tr","by","kz"]},"included":{"everywhere":true}},{"application":{"distributions":["MozillaOnline"]},"orderHint":2000,"override":true},{"application":{"channel":["esr"]},"included":{"everywhere":true},"params":{"searchUrlGetParams":[{"name":"client","value":"firefox-b-e"},{"name":"q","value":"{searchTerms}"}]},"telemetryId":"google-b-e"},{"default":"yes","included":{"regions":["ru","tr","by","kz"]},"params":{"searchUrlGetParams":[{"name":"q","value":"{searchTerms}"}]},"telemetryId":"google-com-nocodes"},{"default":"no","included":{"locales":{"matches":["zh-CN"]},"regions":["cn"]}},{"application":{"channel":["esr"]},"default":"no","included":{"locales":{"matches":["zh-CN"]},"regions":["cn"]},"params":{"searchUrlGetParams":[{"name":"client","value":"firefox-b-e"},{"name":"q","value":"{searchTerms}"}]}},{"extraParams":[{"condition":"pref","name":"channel","pref":"google_channel_us"}],"included":{"regions":["us"]},"params":{"searchUrlGetParams":[{"name":"client","value":"firefox-b-1-d"},{"name":"q","value":"{searchTerms}"}]},"suggestExtraParams":[{"condition":"pref","name":"channel","pref":"search_rich_suggestions"}],"telemetryId":"google-b-1-d"},{"application":{"channel":["esr"]},"extraParams":[{"condition":"pref","name":"channel","pref":"google_channel_us"}],"included":{"regions":["us"]},"params":{"searchUrlGetParams":[{"name":"client","value":"firefox-b-1-e"},{"name":"q","value":"{searchTerms}"}]},"telemetryId":"google-b-1-e"},{"application":{"distributions":["canonical","canonical-001"]},"extraParams":[{"name":"channel","value":"fs"}],"override":true,"params":{"searchUrlGetParams":[{"name":"client","value":"ubuntu"},{"name":"q","value":"{searchTerms}"}]},"telemetryId":"google-canonical"},{"application":{"distributions":["canonical-002"]},"extraParams":[{"name":"channel","value":"fs"}],"override":true,"params":{"searchUrlGetParams":[{"name":"client","value":"ubuntu-sn"},{"name":"q","value":"{searchTerms}"}]},"telemetryId":"google-ubuntu-sn"},{"application":{"distributions":["mint-001"]},"override":true,"params":{"searchUrlGetParams":[{"name":"client","value":"firefox-b-lm"},{"name":"q","value":"{searchTerms}"}]},"telemetryId":"google-b-lm"},{"application":{"distributions":["mint-001"]},"included":{"regions":["us"]},"override":true,"params":{"searchUrlGetParams":[{"name":"client","value":"firefox-b-1-lm"},{"name":"q","value":"{searchTerms}"}]},"telemetryId":"google-b-1-lm"}],"extraParams":[{"condition":"pref","name":"channel","pref":"google_channel_row"}],"id":"e02fcbbc-8918-4adf-9d64-eacbb2e03a70","last_modified":1687437774781,"params":{"searchUrlGetParams":[{"name":"client","value":"firefox-b-d"},{"name":"q","value":"{searchTerms}"}]},"schema":1687361513406,"suggestExtraParams":[{"condition":"pref","name":"channel","pref":"search_rich_suggestions"}],"telemetryId":"google-b-d","urls":{"trending":{"fullPath":"https://www.google.com/complete/search","query":"client=firefox&channel=ftr&q={searchTerms}"}},"webExtension":{"id":"google@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "default": "yes-if-no-other",
+      "excluded": {
+        "regions": [
+          "ru",
+          "tr",
+          "by",
+          "kz"
+        ]
+      },
+      "included": {
+        "everywhere": true
+      }
+    },
+    {
+      "application": {
+        "distributions": [
+          "MozillaOnline"
+        ]
+      },
+      "orderHint": 2000,
+      "override": true
+    },
+    {
+      "application": {
+        "channel": [
+          "esr"
+        ]
+      },
+      "included": {
+        "everywhere": true
+      },
+      "params": {
+        "searchUrlGetParams": [
+          {
+            "name": "client",
+            "value": "firefox-b-e"
+          },
+          {
+            "name": "q",
+            "value": "{searchTerms}"
+          }
+        ]
+      },
+      "telemetryId": "google-b-e"
+    },
+    {
+      "default": "yes",
+      "included": {
+        "regions": [
+          "ru",
+          "tr",
+          "by",
+          "kz"
+        ]
+      },
+      "params": {
+        "searchUrlGetParams": [
+          {
+            "name": "q",
+            "value": "{searchTerms}"
+          }
+        ]
+      },
+      "telemetryId": "google-com-nocodes"
+    },
+    {
+      "default": "no",
+      "included": {
+        "locales": {
+          "matches": [
+            "zh-CN"
+          ]
+        },
+        "regions": [
+          "cn"
+        ]
+      }
+    },
+    {
+      "application": {
+        "channel": [
+          "esr"
+        ]
+      },
+      "default": "no",
+      "included": {
+        "locales": {
+          "matches": [
+            "zh-CN"
+          ]
+        },
+        "regions": [
+          "cn"
+        ]
+      },
+      "params": {
+        "searchUrlGetParams": [
+          {
+            "name": "client",
+            "value": "firefox-b-e"
+          },
+          {
+            "name": "q",
+            "value": "{searchTerms}"
+          }
+        ]
+      }
+    },
+    {
+      "extraParams": [
+        {
+          "condition": "pref",
+          "name": "channel",
+          "pref": "google_channel_us"
+        }
+      ],
+      "included": {
+        "regions": [
+          "us"
+        ]
+      },
+      "params": {
+        "searchUrlGetParams": [
+          {
+            "name": "client",
+            "value": "firefox-b-1-d"
+          },
+          {
+            "name": "q",
+            "value": "{searchTerms}"
+          }
+        ]
+      },
+      "suggestExtraParams": [
+        {
+          "condition": "pref",
+          "name": "channel",
+          "pref": "search_rich_suggestions"
+        }
+      ],
+      "telemetryId": "google-b-1-d"
+    },
+    {
+      "application": {
+        "channel": [
+          "esr"
+        ]
+      },
+      "extraParams": [
+        {
+          "condition": "pref",
+          "name": "channel",
+          "pref": "google_channel_us"
+        }
+      ],
+      "included": {
+        "regions": [
+          "us"
+        ]
+      },
+      "params": {
+        "searchUrlGetParams": [
+          {
+            "name": "client",
+            "value": "firefox-b-1-e"
+          },
+          {
+            "name": "q",
+            "value": "{searchTerms}"
+          }
+        ]
+      },
+      "telemetryId": "google-b-1-e"
+    },
+    {
+      "application": {
+        "distributions": [
+          "canonical",
+          "canonical-001"
+        ]
+      },
+      "extraParams": [
+        {
+          "name": "channel",
+          "value": "fs"
+        }
+      ],
+      "override": true,
+      "params": {
+        "searchUrlGetParams": [
+          {
+            "name": "client",
+            "value": "ubuntu"
+          },
+          {
+            "name": "q",
+            "value": "{searchTerms}"
+          }
+        ]
+      },
+      "telemetryId": "google-canonical"
+    },
+    {
+      "application": {
+        "distributions": [
+          "canonical-002"
+        ]
+      },
+      "extraParams": [
+        {
+          "name": "channel",
+          "value": "fs"
+        }
+      ],
+      "override": true,
+      "params": {
+        "searchUrlGetParams": [
+          {
+            "name": "client",
+            "value": "ubuntu-sn"
+          },
+          {
+            "name": "q",
+            "value": "{searchTerms}"
+          }
+        ]
+      },
+      "telemetryId": "google-ubuntu-sn"
+    },
+    {
+      "application": {
+        "distributions": [
+          "mint-001"
+        ]
+      },
+      "override": true,
+      "params": {
+        "searchUrlGetParams": [
+          {
+            "name": "client",
+            "value": "firefox-b-lm"
+          },
+          {
+            "name": "q",
+            "value": "{searchTerms}"
+          }
+        ]
+      },
+      "telemetryId": "google-b-lm"
+    },
+    {
+      "application": {
+        "distributions": [
+          "mint-001"
+        ]
+      },
+      "included": {
+        "regions": [
+          "us"
+        ]
+      },
+      "override": true,
+      "params": {
+        "searchUrlGetParams": [
+          {
+            "name": "client",
+            "value": "firefox-b-1-lm"
+          },
+          {
+            "name": "q",
+            "value": "{searchTerms}"
+          }
+        ]
+      },
+      "telemetryId": "google-b-1-lm"
+    }
+  ],
+  "extraParams": [
+    {
+      "condition": "pref",
+      "name": "channel",
+      "pref": "google_channel_row"
+    }
+  ],
+  "id": "e02fcbbc-8918-4adf-9d64-eacbb2e03a70",
+  "last_modified": 1687437774781,
+  "params": {
+    "searchUrlGetParams": [
+      {
+        "name": "client",
+        "value": "firefox-b-d"
+      },
+      {
+        "name": "q",
+        "value": "{searchTerms}"
+      }
+    ]
+  },
+  "schema": 1687361513406,
+  "suggestExtraParams": [
+    {
+      "condition": "pref",
+      "name": "channel",
+      "pref": "search_rich_suggestions"
+    }
+  ],
+  "telemetryId": "google-b-d",
+  "urls": {
+    "trending": {
+      "fullPath": "https://www.google.com/complete/search",
+      "query": "client=firefox&channel=ftr&q={searchTerms}"
+    }
+  },
+  "webExtension": {
+    "id": "google@search.mozilla.org"
+  }
+}

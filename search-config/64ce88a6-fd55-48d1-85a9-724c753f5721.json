@@ -1,1 +1,20 @@
-{"appliesTo":[{"included":{"locales":{"matches":["nb-NO","nn-NO"]}}}],"id":"64ce88a6-fd55-48d1-85a9-724c753f5721","last_modified":1595820511524,"schema":1595514714521,"webExtension":{"id":"bok-NO@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "nb-NO",
+            "nn-NO"
+          ]
+        }
+      }
+    }
+  ],
+  "id": "64ce88a6-fd55-48d1-85a9-724c753f5721",
+  "last_modified": 1595820511524,
+  "schema": 1595514714521,
+  "webExtension": {
+    "id": "bok-NO@search.mozilla.org"
+  }
+}

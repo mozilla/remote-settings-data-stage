@@ -1,1 +1,26 @@
-{"appliesTo":[{"application":{"distributions":["qwant-001","qwant-002"]},"included":{"locales":{"matches":["fr"]}},"orderHint":1500}],"id":"f59fddbc-580b-4672-9cda-32941ceec730","last_modified":1595820511467,"schema":1595513721969,"webExtension":{"id":"qwantjr@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "application": {
+        "distributions": [
+          "qwant-001",
+          "qwant-002"
+        ]
+      },
+      "included": {
+        "locales": {
+          "matches": [
+            "fr"
+          ]
+        }
+      },
+      "orderHint": 1500
+    }
+  ],
+  "id": "f59fddbc-580b-4672-9cda-32941ceec730",
+  "last_modified": 1595820511467,
+  "schema": 1595513721969,
+  "webExtension": {
+    "id": "qwantjr@search.mozilla.org"
+  }
+}
