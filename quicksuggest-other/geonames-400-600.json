@@ -1,1 +1,14 @@
-{"attachment":{"filename":"geonames-400-600.json","hash":"d19d858293c42ff6a8bd41364d1cbe8e336891ebeb2d837cbd9db875608e6905","location":"main-workspace/quicksuggest-other/78046ac8-b2fb-41d7-a08e-a57ee12aa682.json","mimetype":"application/json","size":60059},"filter_expression":"env.country in ['CA', 'GB', 'US'] && env.formFactor == 'desktop'","id":"geonames-400-600","last_modified":1744941621517,"schema":1744940815888,"type":"geonames"}
+{
+  "attachment": {
+    "filename": "geonames-400-600.json",
+    "hash": "d19d858293c42ff6a8bd41364d1cbe8e336891ebeb2d837cbd9db875608e6905",
+    "location": "main-workspace/quicksuggest-other/78046ac8-b2fb-41d7-a08e-a57ee12aa682.json",
+    "mimetype": "application/json",
+    "size": 60059
+  },
+  "filter_expression": "env.country in ['CA', 'GB', 'US'] && env.formFactor == 'desktop'",
+  "id": "geonames-400-600",
+  "last_modified": 1744941621517,
+  "schema": 1744940815888,
+  "type": "geonames"
+}

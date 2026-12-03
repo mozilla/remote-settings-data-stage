@@ -1,1 +1,19 @@
-{"configuration":{"impression_caps":{"sponsored":{"custom":[{"interval_s":777600,"max_count":6}]}},"show_less_frequently_cap":3},"id":"firefox-suggest-configuration","last_modified":1741740946140,"schema":1741687841574,"type":"configuration"}
+{
+  "configuration": {
+    "impression_caps": {
+      "sponsored": {
+        "custom": [
+          {
+            "interval_s": 777600,
+            "max_count": 6
+          }
+        ]
+      }
+    },
+    "show_less_frequently_cap": 3
+  },
+  "id": "firefox-suggest-configuration",
+  "last_modified": 1741740946140,
+  "schema": 1741687841574,
+  "type": "configuration"
+}

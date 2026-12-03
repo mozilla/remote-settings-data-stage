@@ -1,1 +1,18 @@
-{"attachment":{"filename":"geonames-US-0100-0250.json","hash":"2c4e099acd782ad6460793d98acfe869da9730b886fff8e87793ca389a566fa1","location":"main-workspace/quicksuggest-other/455718d0-e310-43d5-9fd8-2c640702f59f.json","mimetype":"application/json","size":154275},"client_countries":["US"],"country":"US","filter_expression":"env.country in ['US']","id":"geonames-US-0100-0250","last_modified":1749588898332,"schema":1749586093260,"type":"geonames-2"}
+{
+  "attachment": {
+    "filename": "geonames-US-0100-0250.json",
+    "hash": "2c4e099acd782ad6460793d98acfe869da9730b886fff8e87793ca389a566fa1",
+    "location": "main-workspace/quicksuggest-other/455718d0-e310-43d5-9fd8-2c640702f59f.json",
+    "mimetype": "application/json",
+    "size": 154275
+  },
+  "client_countries": [
+    "US"
+  ],
+  "country": "US",
+  "filter_expression": "env.country in ['US']",
+  "id": "geonames-US-0100-0250",
+  "last_modified": 1749588898332,
+  "schema": 1749586093260,
+  "type": "geonames-2"
+}

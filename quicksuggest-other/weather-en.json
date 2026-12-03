@@ -1,1 +1,14 @@
-{"attachment":{"filename":"weather-en.json","hash":"f04f04ea54c2fd998b383a886c7c348259d9c41a228f54289c204249d8f8c9d3","location":"main-workspace/quicksuggest-other/dfa88e2e-2d48-412f-a04f-7d74fdc0849a.json","mimetype":"application/json","size":845},"filter_expression":"env.locale in ['en-CA', 'en-GB', 'en-US', 'en-ZA']","id":"weather-en","last_modified":1751061700500,"schema":1751005834210,"type":"weather"}
+{
+  "attachment": {
+    "filename": "weather-en.json",
+    "hash": "f04f04ea54c2fd998b383a886c7c348259d9c41a228f54289c204249d8f8c9d3",
+    "location": "main-workspace/quicksuggest-other/dfa88e2e-2d48-412f-a04f-7d74fdc0849a.json",
+    "mimetype": "application/json",
+    "size": 845
+  },
+  "filter_expression": "env.locale in ['en-CA', 'en-GB', 'en-US', 'en-ZA']",
+  "id": "weather-en",
+  "last_modified": 1751061700500,
+  "schema": 1751005834210,
+  "type": "weather"
+}

@@ -1,1 +1,14 @@
-{"attachment":{"filename":"data-wikipedia-4200-4400.json","hash":"13c50640b41c7a86d09a0939b4771c793d79e0bdf23bb7c4ea0b092482a6c3cd","location":"main-workspace/quicksuggest-other/590b6c6c-3452-4ed6-b07f-06cfd86059c0.json","mimetype":"application/json","size":90579},"filter_expression":"env.country in ['CA', 'GB', 'US']","id":"data-wikipedia-4200-4400","last_modified":1743734195046,"schema":1743733746296,"type":"wikipedia"}
+{
+  "attachment": {
+    "filename": "data-wikipedia-4200-4400.json",
+    "hash": "13c50640b41c7a86d09a0939b4771c793d79e0bdf23bb7c4ea0b092482a6c3cd",
+    "location": "main-workspace/quicksuggest-other/590b6c6c-3452-4ed6-b07f-06cfd86059c0.json",
+    "mimetype": "application/json",
+    "size": 90579
+  },
+  "filter_expression": "env.country in ['CA', 'GB', 'US']",
+  "id": "data-wikipedia-4200-4400",
+  "last_modified": 1743734195046,
+  "schema": 1743733746296,
+  "type": "wikipedia"
+}
