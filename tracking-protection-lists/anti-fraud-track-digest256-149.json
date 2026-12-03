@@ -1,1 +1,21 @@
-{"Categories":["Anti-fraud"],"Checksum":"a857a68def392fd9dd2925f95784467d279ee6906d2784e46fe68a641f5daadd","ExcludedCategories":[],"Name":"anti-fraud-track-digest256","Type":"Tracker","Version":1772154602,"attachment":{"filename":"anti-fraud-track-digest256","hash":"d17d786ec66381ed7aa1b768045e1ce01f3ab8b2ffc535c3c5f03e0e3a778697","location":"main-workspace/tracking-protection-lists/11f301ef-cd7c-472a-b912-a2f870909c19","mimetype":"text/plain","size":820},"filter_expression":"env.version|versionCompare(\"149.0a1\") >= 0 && env.version|versionCompare(\"150.0a1\") < 0","id":"anti-fraud-track-digest256-149","last_modified":1772184090615,"schema":1772154995344}
+{
+  "Categories": [
+    "Anti-fraud"
+  ],
+  "Checksum": "a857a68def392fd9dd2925f95784467d279ee6906d2784e46fe68a641f5daadd",
+  "ExcludedCategories": [],
+  "Name": "anti-fraud-track-digest256",
+  "Type": "Tracker",
+  "Version": 1772154602,
+  "attachment": {
+    "filename": "anti-fraud-track-digest256",
+    "hash": "d17d786ec66381ed7aa1b768045e1ce01f3ab8b2ffc535c3c5f03e0e3a778697",
+    "location": "main-workspace/tracking-protection-lists/11f301ef-cd7c-472a-b912-a2f870909c19",
+    "mimetype": "text/plain",
+    "size": 820
+  },
+  "filter_expression": "env.version|versionCompare(\"149.0a1\") >= 0 && env.version|versionCompare(\"150.0a1\") < 0",
+  "id": "anti-fraud-track-digest256-149",
+  "last_modified": 1772184090615,
+  "schema": 1772154995344
+}

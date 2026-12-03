@@ -1,1 +1,19 @@
-{"Categories":[],"Checksum":"075dd0c6a962ad39bb7736ce2d083e3304a65100138b3dfdaaeea3f4d07c8792","ExcludedCategories":[],"Name":"block-flashsubdoc-digest256","Type":"Plugin","Version":1771895404,"attachment":{"filename":"block-flashsubdoc-digest256","hash":"4f55ea2c8b591341811ff1372cc5669148b3ce6bb3becd1b6726cf29b25d4182","location":"main-workspace/tracking-protection-lists/129ced86-000c-498f-807b-bf67ddc80f7f","mimetype":"text/plain","size":73398},"filter_expression":"env.version|versionCompare(\"149.0a1\") >= 0","id":"block-flashsubdoc-digest256","last_modified":1772010614079,"schema":1771895458115}
+{
+  "Categories": [],
+  "Checksum": "075dd0c6a962ad39bb7736ce2d083e3304a65100138b3dfdaaeea3f4d07c8792",
+  "ExcludedCategories": [],
+  "Name": "block-flashsubdoc-digest256",
+  "Type": "Plugin",
+  "Version": 1771895404,
+  "attachment": {
+    "filename": "block-flashsubdoc-digest256",
+    "hash": "4f55ea2c8b591341811ff1372cc5669148b3ce6bb3becd1b6726cf29b25d4182",
+    "location": "main-workspace/tracking-protection-lists/129ced86-000c-498f-807b-bf67ddc80f7f",
+    "mimetype": "text/plain",
+    "size": 73398
+  },
+  "filter_expression": "env.version|versionCompare(\"149.0a1\") >= 0",
+  "id": "block-flashsubdoc-digest256",
+  "last_modified": 1772010614079,
+  "schema": 1771895458115
+}

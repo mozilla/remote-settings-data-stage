@@ -1,1 +1,21 @@
-{"Categories":["Analytics"],"Checksum":"74e6e7074194c2d2c227fab359da418cbaca385ffaeb292bb2c03a110c340294","ExcludedCategories":[],"Name":"analytics-track-digest256","Type":"Tracker","Version":1754961004,"attachment":{"filename":"analytics-track-digest256","hash":"0dbd6eae1e982bde3f22116e5a26b66cc5f455e537613696473065d830a807f2","location":"main-workspace/tracking-protection-lists/3b4f3297-c740-42cd-a922-6a1fed29f659","mimetype":"text/plain","size":13974},"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0 && env.version|versionCompare(\"143.0a1\") < 0","id":"analytics-track-digest256-142","last_modified":1755154467841,"schema":1754961677476}
+{
+  "Categories": [
+    "Analytics"
+  ],
+  "Checksum": "74e6e7074194c2d2c227fab359da418cbaca385ffaeb292bb2c03a110c340294",
+  "ExcludedCategories": [],
+  "Name": "analytics-track-digest256",
+  "Type": "Tracker",
+  "Version": 1754961004,
+  "attachment": {
+    "filename": "analytics-track-digest256",
+    "hash": "0dbd6eae1e982bde3f22116e5a26b66cc5f455e537613696473065d830a807f2",
+    "location": "main-workspace/tracking-protection-lists/3b4f3297-c740-42cd-a922-6a1fed29f659",
+    "mimetype": "text/plain",
+    "size": 13974
+  },
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0 && env.version|versionCompare(\"143.0a1\") < 0",
+  "id": "analytics-track-digest256-142",
+  "last_modified": 1755154467841,
+  "schema": 1754961677476
+}

@@ -1,1 +1,21 @@
-{"Categories":["Advertising"],"Checksum":"6936785960d8ef65eeae2f7d79ca8b61d678a5d6044f51e04eb598e5755c74b8","ExcludedCategories":[],"Name":"ads-track-digest256","Type":"Tracker","Version":1754961004,"attachment":{"filename":"ads-track-digest256","hash":"c4b0d43c50b14a4dcc76f1bdef30e9f3c9af7da5e82190bae550fa8e07a5e5c3","location":"main-workspace/tracking-protection-lists/e048bf9c-dc1b-4b26-b10b-c1124b2a606f","mimetype":"text/plain","size":74230},"filter_expression":"env.version|versionCompare(\"141.0a1\") >= 0 && env.version|versionCompare(\"142.0a1\") < 0","id":"ads-track-digest256-141","last_modified":1755154467844,"schema":1754961575849}
+{
+  "Categories": [
+    "Advertising"
+  ],
+  "Checksum": "6936785960d8ef65eeae2f7d79ca8b61d678a5d6044f51e04eb598e5755c74b8",
+  "ExcludedCategories": [],
+  "Name": "ads-track-digest256",
+  "Type": "Tracker",
+  "Version": 1754961004,
+  "attachment": {
+    "filename": "ads-track-digest256",
+    "hash": "c4b0d43c50b14a4dcc76f1bdef30e9f3c9af7da5e82190bae550fa8e07a5e5c3",
+    "location": "main-workspace/tracking-protection-lists/e048bf9c-dc1b-4b26-b10b-c1124b2a606f",
+    "mimetype": "text/plain",
+    "size": 74230
+  },
+  "filter_expression": "env.version|versionCompare(\"141.0a1\") >= 0 && env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "ads-track-digest256-141",
+  "last_modified": 1755154467844,
+  "schema": 1754961575849
+}

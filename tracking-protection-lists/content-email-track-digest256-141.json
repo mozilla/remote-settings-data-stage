@@ -1,1 +1,21 @@
-{"Categories":["EmailAggressive"],"Checksum":"4b3939f748434a38f0e615c0ad1ca926b1d142003a7e7e81fa55f09f8c673be0","ExcludedCategories":[],"Name":"content-email-track-digest256","Type":"Tracker","Version":1754961004,"attachment":{"filename":"content-email-track-digest256","hash":"4eb31a91d17cfa070d89307f4f0a0c01a40a450bc2aaabe4f823c2c8402c49c8","location":"main-workspace/tracking-protection-lists/53508121-199d-4d7d-b562-96099de54894","mimetype":"text/plain","size":8661},"filter_expression":"env.version|versionCompare(\"141.0a1\") >= 0 && env.version|versionCompare(\"142.0a1\") < 0","id":"content-email-track-digest256-141","last_modified":1755154467926,"schema":1754961646863}
+{
+  "Categories": [
+    "EmailAggressive"
+  ],
+  "Checksum": "4b3939f748434a38f0e615c0ad1ca926b1d142003a7e7e81fa55f09f8c673be0",
+  "ExcludedCategories": [],
+  "Name": "content-email-track-digest256",
+  "Type": "Tracker",
+  "Version": 1754961004,
+  "attachment": {
+    "filename": "content-email-track-digest256",
+    "hash": "4eb31a91d17cfa070d89307f4f0a0c01a40a450bc2aaabe4f823c2c8402c49c8",
+    "location": "main-workspace/tracking-protection-lists/53508121-199d-4d7d-b562-96099de54894",
+    "mimetype": "text/plain",
+    "size": 8661
+  },
+  "filter_expression": "env.version|versionCompare(\"141.0a1\") >= 0 && env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "content-email-track-digest256-141",
+  "last_modified": 1755154467926,
+  "schema": 1754961646863
+}

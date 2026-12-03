@@ -1,1 +1,19 @@
-{"Categories":[],"Checksum":"2d7e67e1f47f34bf5d5370ba6956ff3c2fae4a6c5104e9ea2c30a778e39a817c","ExcludedCategories":[],"Name":"allow-flashallow-digest256","Type":"Plugin","Version":1771895404,"attachment":{"filename":"allow-flashallow-digest256","hash":"fc9ed4fcde30ab1e27f9fb8bf199ef79b8062bbf7b2e741262f29acebc938b00","location":"main-workspace/tracking-protection-lists/73627271-86d0-46a7-82ae-5f3f892bc77b","mimetype":"text/plain","size":51},"filter_expression":"env.version|versionCompare(\"149.0a1\") >= 0","id":"allow-flashallow-digest256","last_modified":1772010614045,"schema":1771895454030}
+{
+  "Categories": [],
+  "Checksum": "2d7e67e1f47f34bf5d5370ba6956ff3c2fae4a6c5104e9ea2c30a778e39a817c",
+  "ExcludedCategories": [],
+  "Name": "allow-flashallow-digest256",
+  "Type": "Plugin",
+  "Version": 1771895404,
+  "attachment": {
+    "filename": "allow-flashallow-digest256",
+    "hash": "fc9ed4fcde30ab1e27f9fb8bf199ef79b8062bbf7b2e741262f29acebc938b00",
+    "location": "main-workspace/tracking-protection-lists/73627271-86d0-46a7-82ae-5f3f892bc77b",
+    "mimetype": "text/plain",
+    "size": 51
+  },
+  "filter_expression": "env.version|versionCompare(\"149.0a1\") >= 0",
+  "id": "allow-flashallow-digest256",
+  "last_modified": 1772010614045,
+  "schema": 1771895454030
+}

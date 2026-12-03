@@ -1,1 +1,21 @@
-{"Categories":["Social"],"Checksum":"2dc7346ff051f6123614a89a7bac61e42f8fdbb76686e28a230b9939894a2426","ExcludedCategories":[],"Name":"social-track-digest256","Type":"Tracker","Version":1775697004,"attachment":{"filename":"social-track-digest256","hash":"4bca77f3831a2c410bfae8782f698984c0f46952b6b53bc3810e3658f6eca4c6","location":"main-workspace/tracking-protection-lists/6b85e099-5917-4f71-8ab5-8e5d44d84d4c","mimetype":"text/plain","size":1749},"filter_expression":"env.version|versionCompare(\"150.0a1\") >= 0 && env.version|versionCompare(\"151.0a1\") < 0","id":"social-track-digest256-150","last_modified":1775987155613,"schema":1775697397820}
+{
+  "Categories": [
+    "Social"
+  ],
+  "Checksum": "2dc7346ff051f6123614a89a7bac61e42f8fdbb76686e28a230b9939894a2426",
+  "ExcludedCategories": [],
+  "Name": "social-track-digest256",
+  "Type": "Tracker",
+  "Version": 1775697004,
+  "attachment": {
+    "filename": "social-track-digest256",
+    "hash": "4bca77f3831a2c410bfae8782f698984c0f46952b6b53bc3810e3658f6eca4c6",
+    "location": "main-workspace/tracking-protection-lists/6b85e099-5917-4f71-8ab5-8e5d44d84d4c",
+    "mimetype": "text/plain",
+    "size": 1749
+  },
+  "filter_expression": "env.version|versionCompare(\"150.0a1\") >= 0 && env.version|versionCompare(\"151.0a1\") < 0",
+  "id": "social-track-digest256-150",
+  "last_modified": 1775987155613,
+  "schema": 1775697397820
+}

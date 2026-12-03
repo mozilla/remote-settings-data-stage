@@ -1,1 +1,21 @@
-{"Categories":["LinkedIn"],"Checksum":"8208cb37114ad6685a91dd7fa351ef59bb9501d50236f0118b5c4adaebe5d75d","ExcludedCategories":[],"Name":"social-tracking-protection-linkedin-digest256","Type":"Tracker","Version":1765588203,"attachment":{"filename":"social-tracking-protection-linkedin-digest256","hash":"f640b42a7beb7edca6b96706742831fc4811270ab8c3b8d056c5538ef19b72dc","location":"main-workspace/tracking-protection-lists/dd5e92ff-5ecd-420d-b82a-2c202f099254","mimetype":"text/plain","size":148},"filter_expression":"env.version|versionCompare(\"147.0a1\") >= 0 && env.version|versionCompare(\"148.0a1\") < 0","id":"social-tracking-protection-linkedin-digest256-147","last_modified":1765787940435,"schema":1765588460141}
+{
+  "Categories": [
+    "LinkedIn"
+  ],
+  "Checksum": "8208cb37114ad6685a91dd7fa351ef59bb9501d50236f0118b5c4adaebe5d75d",
+  "ExcludedCategories": [],
+  "Name": "social-tracking-protection-linkedin-digest256",
+  "Type": "Tracker",
+  "Version": 1765588203,
+  "attachment": {
+    "filename": "social-tracking-protection-linkedin-digest256",
+    "hash": "f640b42a7beb7edca6b96706742831fc4811270ab8c3b8d056c5538ef19b72dc",
+    "location": "main-workspace/tracking-protection-lists/dd5e92ff-5ecd-420d-b82a-2c202f099254",
+    "mimetype": "text/plain",
+    "size": 148
+  },
+  "filter_expression": "env.version|versionCompare(\"147.0a1\") >= 0 && env.version|versionCompare(\"148.0a1\") < 0",
+  "id": "social-tracking-protection-linkedin-digest256-147",
+  "last_modified": 1765787940435,
+  "schema": 1765588460141
+}

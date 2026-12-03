@@ -1,1 +1,21 @@
-{"Categories":["Analytics"],"Checksum":"517e8d733c28bb19700e16c527405d2f00eb2d4b2b1f3ac2e66f779af4baf773","ExcludedCategories":[],"Name":"analytics-track-digest256","Type":"Tracker","Version":1777511405,"attachment":{"filename":"analytics-track-digest256","hash":"fd53846eac9abac6a7f4dcebca84f67c2ecac999ab4c8e6039c10327c5d2c7fa","location":"main-workspace/tracking-protection-lists/fda703e5-5c0d-48d8-a099-d5d93175610d","mimetype":"text/plain","size":16534},"filter_expression":"env.version|versionCompare(\"151.0a1\") >= 0 && env.version|versionCompare(\"152.0a1\") < 0","id":"analytics-track-digest256-151","last_modified":1778076054960,"schema":1777511804405}
+{
+  "Categories": [
+    "Analytics"
+  ],
+  "Checksum": "517e8d733c28bb19700e16c527405d2f00eb2d4b2b1f3ac2e66f779af4baf773",
+  "ExcludedCategories": [],
+  "Name": "analytics-track-digest256",
+  "Type": "Tracker",
+  "Version": 1777511405,
+  "attachment": {
+    "filename": "analytics-track-digest256",
+    "hash": "fd53846eac9abac6a7f4dcebca84f67c2ecac999ab4c8e6039c10327c5d2c7fa",
+    "location": "main-workspace/tracking-protection-lists/fda703e5-5c0d-48d8-a099-d5d93175610d",
+    "mimetype": "text/plain",
+    "size": 16534
+  },
+  "filter_expression": "env.version|versionCompare(\"151.0a1\") >= 0 && env.version|versionCompare(\"152.0a1\") < 0",
+  "id": "analytics-track-digest256-151",
+  "last_modified": 1778076054960,
+  "schema": 1777511804405
+}
