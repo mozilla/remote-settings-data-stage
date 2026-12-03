@@ -1,1 +1,14 @@
-{"attachment":{"filename":"amo.json","hash":"da23a1d81f217ca532c4e06f1b69ef2f63ab73672ac7bb4728a2b795426c7d49","location":"main-workspace/quicksuggest-other/f5f16218-9142-4a5f-b971-6281a3984cbf.json","mimetype":"application/json","size":3385},"filter_expression":"env.country in ['CA', 'US'] && env.formFactor == 'desktop'","id":"amo-suggestions-0-7","last_modified":1762558947620,"schema":1762481750858,"type":"amo-suggestions"}
+{
+  "attachment": {
+    "filename": "amo.json",
+    "hash": "da23a1d81f217ca532c4e06f1b69ef2f63ab73672ac7bb4728a2b795426c7d49",
+    "location": "main-workspace/quicksuggest-other/f5f16218-9142-4a5f-b971-6281a3984cbf.json",
+    "mimetype": "application/json",
+    "size": 3385
+  },
+  "filter_expression": "env.country in ['CA', 'US'] && env.formFactor == 'desktop'",
+  "id": "amo-suggestions-0-7",
+  "last_modified": 1762558947620,
+  "schema": 1762481750858,
+  "type": "amo-suggestions"
+}

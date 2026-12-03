@@ -1,1 +1,19 @@
-{"attachment":{"filename":"geonames-CA-0250-0500.json","hash":"6a17201b7ea019765b83c795f403c10c8d58d2e2a4b6dbec08b7fe921b026b07","location":"main-workspace/quicksuggest-other/59f6d8be-db62-494e-815b-f05734f137f5.json","mimetype":"application/json","size":3448},"client_countries":["CA","US"],"country":"CA","filter_expression":"env.country in ['CA', 'US']","id":"geonames-CA-0250-0500","last_modified":1749586145203,"schema":1749586039893,"type":"geonames-2"}
+{
+  "attachment": {
+    "filename": "geonames-CA-0250-0500.json",
+    "hash": "6a17201b7ea019765b83c795f403c10c8d58d2e2a4b6dbec08b7fe921b026b07",
+    "location": "main-workspace/quicksuggest-other/59f6d8be-db62-494e-815b-f05734f137f5.json",
+    "mimetype": "application/json",
+    "size": 3448
+  },
+  "client_countries": [
+    "CA",
+    "US"
+  ],
+  "country": "CA",
+  "filter_expression": "env.country in ['CA', 'US']",
+  "id": "geonames-CA-0250-0500",
+  "last_modified": 1749586145203,
+  "schema": 1749586039893,
+  "type": "geonames-2"
+}
