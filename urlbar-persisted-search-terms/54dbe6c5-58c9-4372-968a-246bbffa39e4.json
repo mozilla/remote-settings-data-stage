@@ -1,1 +1,16 @@
-{"id":"54dbe6c5-58c9-4372-968a-246bbffa39e4","includeParams":[{"canBeMissing":true,"key":"t","values":["web"]}],"last_modified":1719436517840,"providerId":"qwant","schema":1719429804732,"searchPageRegexp":"^https://www\\.qwant\\.com/"}
+{
+  "id": "54dbe6c5-58c9-4372-968a-246bbffa39e4",
+  "includeParams": [
+    {
+      "canBeMissing": true,
+      "key": "t",
+      "values": [
+        "web"
+      ]
+    }
+  ],
+  "last_modified": 1719436517840,
+  "providerId": "qwant",
+  "schema": 1719429804732,
+  "searchPageRegexp": "^https://www\\.qwant\\.com/"
+}
