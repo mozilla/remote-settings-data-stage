@@ -1,1 +1,32 @@
-{"addonId":"facebook-pixel-hunt@rally.mozilla.org","authors":{"name":"Rally Developers and The Markup","url":"https://addons.mozilla.org/en-US/firefox/addon/facebook-pixel-hunt/"},"dataCollectionDetails":["Facebook tracking pixels","User journey"],"description":"Study purpose: Finding Facebook pixel trackers.","downloadLink":"https://github.com/mozilla-rally/facebook-pixel-hunt/releases/download/v0.1.5/facebook_pixel_hunt-0.1.5.xpi","endDate":"2022-04-04","icons":{"128":"https://addons.cdn.mozilla.net/static/img/addon-icons/default-128.png","32":"https://addons.cdn.mozilla.net/static/img/addon-icons/default-32.png","64":"https://addons.cdn.mozilla.net/static/img/addon-icons/default-64.png"},"id":"0242d093-ee25-41de-881c-2bc751ce50be","last_modified":1639085655218,"name":"Facebook Pixel Hunt","schema":1639080500197,"schemaNamespace":"rally-markup-fb-pixel-hunt","studyDetailsLink":"https://github.com/mozilla-rally/facebook-pixel-hunt/blob/main/docs/metrics.md#metrics","studyEnded":false,"studyPaused":false,"tags":["misinformation","social media"],"version":"0.1.5"}
+{
+  "addonId": "facebook-pixel-hunt@rally.mozilla.org",
+  "authors": {
+    "name": "Rally Developers and The Markup",
+    "url": "https://addons.mozilla.org/en-US/firefox/addon/facebook-pixel-hunt/"
+  },
+  "dataCollectionDetails": [
+    "Facebook tracking pixels",
+    "User journey"
+  ],
+  "description": "Study purpose: Finding Facebook pixel trackers.",
+  "downloadLink": "https://github.com/mozilla-rally/facebook-pixel-hunt/releases/download/v0.1.5/facebook_pixel_hunt-0.1.5.xpi",
+  "endDate": "2022-04-04",
+  "icons": {
+    "128": "https://addons.cdn.mozilla.net/static/img/addon-icons/default-128.png",
+    "32": "https://addons.cdn.mozilla.net/static/img/addon-icons/default-32.png",
+    "64": "https://addons.cdn.mozilla.net/static/img/addon-icons/default-64.png"
+  },
+  "id": "0242d093-ee25-41de-881c-2bc751ce50be",
+  "last_modified": 1639085655218,
+  "name": "Facebook Pixel Hunt",
+  "schema": 1639080500197,
+  "schemaNamespace": "rally-markup-fb-pixel-hunt",
+  "studyDetailsLink": "https://github.com/mozilla-rally/facebook-pixel-hunt/blob/main/docs/metrics.md#metrics",
+  "studyEnded": false,
+  "studyPaused": false,
+  "tags": [
+    "misinformation",
+    "social media"
+  ],
+  "version": "0.1.5"
+}

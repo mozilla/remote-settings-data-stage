@@ -1,1 +1,32 @@
-{"addonId":"rally-study-01@mozilla.org","authors":{"name":"Mozilla Rally Team"},"dataCollectionDetails":["Specific actions you take while browsing the web: loading a new URL, changing a tab, watching a video, or listening to audio (we do not collect the audio you are listening to, just that you have performed that action)","The domains you visit as you browse the web (e.g., wikipedia.org) and the title, description, and type of page that you're on (e.g., article, video, website)","The time spent on each page and how far you scroll down a page"],"description":"When you participate in this study you are helping Rally discover how our community browses the internet. We will explore interesting online patterns like \"doomscrolling\" \u2013 the popular term for browsing outrageous or sad online news for a long period of time. Our findings will lead to new Rally features or blog posts about aggregate online behavior.","downloadLink":"https://addons.mozilla.org/firefox/downloads/latest/time-online-and-doomscrolling","endDate":"2021-10-13","icons":{"128":"https://addons.cdn.mozilla.net/user-media/addon_icons/2695/2695892-128.png","32":"https://addons.cdn.mozilla.net/user-media/addon_icons/2695/2695892-32.png","64":"https://addons.cdn.mozilla.net/user-media/addon_icons/2695/2695892-64.png"},"id":"7608c5c1-2ea5-4fc7-b177-ea309af58d52","last_modified":1634141562914,"name":"Your Time Online and \"Doomscrolling\"","schema":1634141350236,"schemaNamespace":"rally-zero-one","studyDetailsLink":"https://rally.mozilla.org/current-studies/your-time-online-and-doomscrolling/","studyEnded":false,"studyPaused":true,"tags":["community insights","product discovery"],"version":"0.1.3"}
+{
+  "addonId": "rally-study-01@mozilla.org",
+  "authors": {
+    "name": "Mozilla Rally Team"
+  },
+  "dataCollectionDetails": [
+    "Specific actions you take while browsing the web: loading a new URL, changing a tab, watching a video, or listening to audio (we do not collect the audio you are listening to, just that you have performed that action)",
+    "The domains you visit as you browse the web (e.g., wikipedia.org) and the title, description, and type of page that you're on (e.g., article, video, website)",
+    "The time spent on each page and how far you scroll down a page"
+  ],
+  "description": "When you participate in this study you are helping Rally discover how our community browses the internet. We will explore interesting online patterns like \"doomscrolling\" \u2013 the popular term for browsing outrageous or sad online news for a long period of time. Our findings will lead to new Rally features or blog posts about aggregate online behavior.",
+  "downloadLink": "https://addons.mozilla.org/firefox/downloads/latest/time-online-and-doomscrolling",
+  "endDate": "2021-10-13",
+  "icons": {
+    "128": "https://addons.cdn.mozilla.net/user-media/addon_icons/2695/2695892-128.png",
+    "32": "https://addons.cdn.mozilla.net/user-media/addon_icons/2695/2695892-32.png",
+    "64": "https://addons.cdn.mozilla.net/user-media/addon_icons/2695/2695892-64.png"
+  },
+  "id": "7608c5c1-2ea5-4fc7-b177-ea309af58d52",
+  "last_modified": 1634141562914,
+  "name": "Your Time Online and \"Doomscrolling\"",
+  "schema": 1634141350236,
+  "schemaNamespace": "rally-zero-one",
+  "studyDetailsLink": "https://rally.mozilla.org/current-studies/your-time-online-and-doomscrolling/",
+  "studyEnded": false,
+  "studyPaused": true,
+  "tags": [
+    "community insights",
+    "product discovery"
+  ],
+  "version": "0.1.3"
+}
