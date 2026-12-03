@@ -1,1 +1,155 @@
-{"codeParamName":"client","components":[{"included":{"children":[{"countChildren":true,"selector":"[data-slide-index]"}],"parent":{"selector":"[data-testid='pam.container']"}},"type":"ad_image_row"},{"included":{"parent":{"selector":"[data-testid='adResult']"}},"type":"ad_link"},{"included":{"children":[{"selector":"input[type='search']"}],"parent":{"selector":"._1zdrb._1cR1n"},"related":{"selector":"#search-suggestions"}},"topDown":true,"type":"incontent_searchbox"},{"default":true,"type":"ad_link"}],"defaultPageQueryParam":{"key":"t","value":"web"},"extraAdServersRegexps":["^https://www\\.bing\\.com/acli?c?k","^https://api\\.qwant\\.com/v3/r/","^https://fdn\\.qwant\\.com/v3/r/"],"filter_expression":"env.version|versionCompare(\"124.0a1\")>=0","followOnParamNames":[],"id":"19c434a3-d173-4871-9743-290ac92a3f6b","impressionAttributes":[{"key":"is_shopping_page","url":{"regexp":"t=shopping"}},{"element":{"attributeName":"href","component":{"countImpressions":true,"type":"shopping_tab"},"regexp":"t=shopping","selector":"[data-testid='shoppingNavItem']"},"key":"shopping_tab_displayed"},{"key":"has_ai_summary","value":"false"}],"isSPA":true,"last_modified":1774193172988,"organicCodes":[],"pageTypeParam":{"enableSPAHandling":true,"keys":["t"],"pageTypes":[{"enabled":true,"isDefault":true,"name":"web","target":"default_tab","values":["web"]},{"enabled":false,"name":"images","values":["images"]},{"enabled":false,"name":"videos","values":["videos"]},{"enabled":false,"name":"news","values":["news"]},{"enabled":true,"name":"shopping","target":"shopping_tab","values":["shopping"]}]},"queryParamName":"q","queryParamNames":["q"],"schema":1773153259243,"searchPageMatches":["https://www.qwant.com/*"],"searchPageRegexp":"^https://www\\.qwant\\.com/","shoppingTab":{"inspectRegexpInSERP":true,"regexp":"t=shopping","selector":"[data-testid='shoppingNavItem']"},"subframes":[],"taggedCodes":["ff_android","ff_ios","brz-moz","firefoxqwant"],"telemetryId":"qwant"}
+{
+  "codeParamName": "client",
+  "components": [
+    {
+      "included": {
+        "children": [
+          {
+            "countChildren": true,
+            "selector": "[data-slide-index]"
+          }
+        ],
+        "parent": {
+          "selector": "[data-testid='pam.container']"
+        }
+      },
+      "type": "ad_image_row"
+    },
+    {
+      "included": {
+        "parent": {
+          "selector": "[data-testid='adResult']"
+        }
+      },
+      "type": "ad_link"
+    },
+    {
+      "included": {
+        "children": [
+          {
+            "selector": "input[type='search']"
+          }
+        ],
+        "parent": {
+          "selector": "._1zdrb._1cR1n"
+        },
+        "related": {
+          "selector": "#search-suggestions"
+        }
+      },
+      "topDown": true,
+      "type": "incontent_searchbox"
+    },
+    {
+      "default": true,
+      "type": "ad_link"
+    }
+  ],
+  "defaultPageQueryParam": {
+    "key": "t",
+    "value": "web"
+  },
+  "extraAdServersRegexps": [
+    "^https://www\\.bing\\.com/acli?c?k",
+    "^https://api\\.qwant\\.com/v3/r/",
+    "^https://fdn\\.qwant\\.com/v3/r/"
+  ],
+  "filter_expression": "env.version|versionCompare(\"124.0a1\")>=0",
+  "followOnParamNames": [],
+  "id": "19c434a3-d173-4871-9743-290ac92a3f6b",
+  "impressionAttributes": [
+    {
+      "key": "is_shopping_page",
+      "url": {
+        "regexp": "t=shopping"
+      }
+    },
+    {
+      "element": {
+        "attributeName": "href",
+        "component": {
+          "countImpressions": true,
+          "type": "shopping_tab"
+        },
+        "regexp": "t=shopping",
+        "selector": "[data-testid='shoppingNavItem']"
+      },
+      "key": "shopping_tab_displayed"
+    },
+    {
+      "key": "has_ai_summary",
+      "value": "false"
+    }
+  ],
+  "isSPA": true,
+  "last_modified": 1774193172988,
+  "organicCodes": [],
+  "pageTypeParam": {
+    "enableSPAHandling": true,
+    "keys": [
+      "t"
+    ],
+    "pageTypes": [
+      {
+        "enabled": true,
+        "isDefault": true,
+        "name": "web",
+        "target": "default_tab",
+        "values": [
+          "web"
+        ]
+      },
+      {
+        "enabled": false,
+        "name": "images",
+        "values": [
+          "images"
+        ]
+      },
+      {
+        "enabled": false,
+        "name": "videos",
+        "values": [
+          "videos"
+        ]
+      },
+      {
+        "enabled": false,
+        "name": "news",
+        "values": [
+          "news"
+        ]
+      },
+      {
+        "enabled": true,
+        "name": "shopping",
+        "target": "shopping_tab",
+        "values": [
+          "shopping"
+        ]
+      }
+    ]
+  },
+  "queryParamName": "q",
+  "queryParamNames": [
+    "q"
+  ],
+  "schema": 1773153259243,
+  "searchPageMatches": [
+    "https://www.qwant.com/*"
+  ],
+  "searchPageRegexp": "^https://www\\.qwant\\.com/",
+  "shoppingTab": {
+    "inspectRegexpInSERP": true,
+    "regexp": "t=shopping",
+    "selector": "[data-testid='shoppingNavItem']"
+  },
+  "subframes": [],
+  "taggedCodes": [
+    "ff_android",
+    "ff_ios",
+    "brz-moz",
+    "firefoxqwant"
+  ],
+  "telemetryId": "qwant"
+}

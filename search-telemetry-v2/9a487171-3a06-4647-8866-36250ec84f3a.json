@@ -1,1 +1,117 @@
-{"codeParamName":"tt","components":[{"included":{"children":[{"countChildren":true,"selector":".product-ads-carousel__item"}],"parent":{"selector":".product-ads-carousel"},"related":{"selector":".snippet__control"}},"type":"ad_carousel"},{"included":{"children":[{"selector":".result__extra-content .deep-links--descriptions","type":"ad_sitelink"}],"parent":{"selector":".ad-result"}},"type":"ad_link"},{"included":{"children":[{"selector":".search-form__input, .search-form__submit"}],"parent":{"selector":"form.search-form"},"related":{"selector":".search-form__suggestions"}},"topDown":true,"type":"incontent_searchbox"},{"default":true,"type":"ad_link"}],"expectedOrganicCodes":[],"extraAdServersRegexps":["^https://www\\.bing\\.com/acli?c?k","^https://syndicatedsearch\\.goog/aclk\\?","^https://www\\.googleadservices\\.com/pagead/aclk\\?"],"filter_expression":"env.version|versionCompare(\"110.0a1\")>=0","id":"9a487171-3a06-4647-8866-36250ec84f3a","impressionAttributes":[{"key":"is_shopping_page","url":{"regexp":"/shopping?"}},{"element":{"attributeName":"href","component":{"countImpressions":true,"type":"shopping_tab"},"regexp":"/shopping?","selector":"nav li[data-test-id='search-navigation-item-shopping'] a"},"key":"shopping_tab_displayed"},{"key":"has_ai_summary","value":"false"}],"last_modified":1774193173000,"organicCodes":[],"queryParamName":"q","queryParamNames":["q"],"schema":1773153262911,"searchPageMatches":["https://www.ecosia.org/*"],"searchPageRegexp":"^https://www\\.ecosia\\.org/","shoppingTab":{"regexp":"/shopping?","selector":"nav li[data-test-id='search-navigation-item-shopping'] a"},"subframes":[{"inspectRegexpInParent":true,"inspectRegexpInSERP":true,"regexp":"^https://syndicatedsearch\\.goog/afs/ads"}],"taggedCodes":["mzl","813cf1dd","16eeffc4"],"telemetryId":"ecosia"}
+{
+  "codeParamName": "tt",
+  "components": [
+    {
+      "included": {
+        "children": [
+          {
+            "countChildren": true,
+            "selector": ".product-ads-carousel__item"
+          }
+        ],
+        "parent": {
+          "selector": ".product-ads-carousel"
+        },
+        "related": {
+          "selector": ".snippet__control"
+        }
+      },
+      "type": "ad_carousel"
+    },
+    {
+      "included": {
+        "children": [
+          {
+            "selector": ".result__extra-content .deep-links--descriptions",
+            "type": "ad_sitelink"
+          }
+        ],
+        "parent": {
+          "selector": ".ad-result"
+        }
+      },
+      "type": "ad_link"
+    },
+    {
+      "included": {
+        "children": [
+          {
+            "selector": ".search-form__input, .search-form__submit"
+          }
+        ],
+        "parent": {
+          "selector": "form.search-form"
+        },
+        "related": {
+          "selector": ".search-form__suggestions"
+        }
+      },
+      "topDown": true,
+      "type": "incontent_searchbox"
+    },
+    {
+      "default": true,
+      "type": "ad_link"
+    }
+  ],
+  "expectedOrganicCodes": [],
+  "extraAdServersRegexps": [
+    "^https://www\\.bing\\.com/acli?c?k",
+    "^https://syndicatedsearch\\.goog/aclk\\?",
+    "^https://www\\.googleadservices\\.com/pagead/aclk\\?"
+  ],
+  "filter_expression": "env.version|versionCompare(\"110.0a1\")>=0",
+  "id": "9a487171-3a06-4647-8866-36250ec84f3a",
+  "impressionAttributes": [
+    {
+      "key": "is_shopping_page",
+      "url": {
+        "regexp": "/shopping?"
+      }
+    },
+    {
+      "element": {
+        "attributeName": "href",
+        "component": {
+          "countImpressions": true,
+          "type": "shopping_tab"
+        },
+        "regexp": "/shopping?",
+        "selector": "nav li[data-test-id='search-navigation-item-shopping'] a"
+      },
+      "key": "shopping_tab_displayed"
+    },
+    {
+      "key": "has_ai_summary",
+      "value": "false"
+    }
+  ],
+  "last_modified": 1774193173000,
+  "organicCodes": [],
+  "queryParamName": "q",
+  "queryParamNames": [
+    "q"
+  ],
+  "schema": 1773153262911,
+  "searchPageMatches": [
+    "https://www.ecosia.org/*"
+  ],
+  "searchPageRegexp": "^https://www\\.ecosia\\.org/",
+  "shoppingTab": {
+    "regexp": "/shopping?",
+    "selector": "nav li[data-test-id='search-navigation-item-shopping'] a"
+  },
+  "subframes": [
+    {
+      "inspectRegexpInParent": true,
+      "inspectRegexpInSERP": true,
+      "regexp": "^https://syndicatedsearch\\.goog/afs/ads"
+    }
+  ],
+  "taggedCodes": [
+    "mzl",
+    "813cf1dd",
+    "16eeffc4"
+  ],
+  "telemetryId": "ecosia"
+}

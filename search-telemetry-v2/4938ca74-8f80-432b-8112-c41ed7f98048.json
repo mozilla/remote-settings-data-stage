@@ -1,1 +1,233 @@
-{"codeParamName":"t","components":[{"included":{"children":[{"countChildren":true,"selector":".module--carousel__item"}],"parent":{"selector":".module--carousel"},"related":{"selector":".module--carousel__left, .module--carousel__right"}},"type":"ad_carousel"},{"excluded":{"parent":{"selector":".js-results-sidebar"}},"included":{"children":[{"selector":"ul","type":"ad_sitelink"}],"parent":{"selector":"article[data-testid='ad']"}},"type":"ad_link"},{"included":{"children":[{"selector":" input#search_form_input"}],"parent":{"selector":"form#search_form"},"related":{"selector":"input#search_button, .search__autocomplete"}},"topDown":true,"type":"incontent_searchbox"},{"included":{"children":[{"countChildren":true,"selector":"article[data-testid='ad']"}],"parent":{"selector":".js-results-sidebar"}},"type":"ad_sidebar"},{"default":true,"type":"ad_link"}],"domainExtraction":{"ads":[{"method":"href","options":{"queryParamKey":"ad_domain"},"selectors":".products-carousel a.js-carousel-item-title, [data-testid='ad'] a[data-testid='result-title-a']"}],"nonAds":[{"method":"href","selectors":"[data-layout='organic'] a[data-testid='result-title-a']"}]},"expectedOrganicCodes":["h_","ha","hb","hc","hd","he","hf","hg","hh","hi","hj","hk","hl","hm","hn","ho","hp","hq","hr","hs","ht","hu","hv","hw","hx","hy","hz"],"extraAdServersRegexps":["^https://duckduckgo.com/y\\.js?.*ad_provider\\=","^https://www\\.amazon\\.(?:[a-z.]{2,24}).*(?:tag=duckduckgo-)","^https://links\\.duckduckgo\\.com/m\\.js\\?dsl=1"],"id":"4938ca74-8f80-432b-8112-c41ed7f98048","impressionAttributes":[{"key":"is_shopping_page","url":{"regexp":"&ia=shopping&iax=shopping|&iax=shopping&ia=shopping"}},{"element":{"component":{"countImpressions":true,"type":"shopping_tab"},"selector":"nav > ul > li > a[href*='ia=shopping']"},"key":"shopping_tab_displayed"},{"element":{"selector":".zHmKXya03lRu_br7aWAj"},"key":"has_ai_summary"}],"last_modified":1774193172997,"organicCodes":[],"pageTypeParam":{"enableSPAHandling":true,"keys":["ia"],"pageTypes":[{"enabled":true,"isDefault":true,"name":"web","target":"default_tab","values":["web"]},{"enabled":false,"name":"images","values":["images"]},{"enabled":true,"name":"shopping","target":"shopping_tab","values":["shopping"]},{"enabled":false,"name":"videos","values":["videos"]},{"enabled":false,"name":"news","values":["news"]}]},"queryParamName":"q","queryParamNames":["q"],"schema":1773153260534,"searchPageMatches":["https://duckduckgo.com/*"],"searchPageRegexp":"^https://duckduckgo\\.com/","shoppingTab":{"inspectRegexpInSERP":true,"regexp":"&ia=shopping&iax=shopping|&iax=shopping&ia=shopping","selector":".SnptgjT2zdOhGYfNng6g"},"subframes":[],"taggedCodes":["ffab","ffcm","ffhp","ffip","ffit","ffnt","ffocus","ffos","ffsb","fpas","fpsa","ftas","ftsa","lm","newext"],"telemetryId":"duckduckgo"}
+{
+  "codeParamName": "t",
+  "components": [
+    {
+      "included": {
+        "children": [
+          {
+            "countChildren": true,
+            "selector": ".module--carousel__item"
+          }
+        ],
+        "parent": {
+          "selector": ".module--carousel"
+        },
+        "related": {
+          "selector": ".module--carousel__left, .module--carousel__right"
+        }
+      },
+      "type": "ad_carousel"
+    },
+    {
+      "excluded": {
+        "parent": {
+          "selector": ".js-results-sidebar"
+        }
+      },
+      "included": {
+        "children": [
+          {
+            "selector": "ul",
+            "type": "ad_sitelink"
+          }
+        ],
+        "parent": {
+          "selector": "article[data-testid='ad']"
+        }
+      },
+      "type": "ad_link"
+    },
+    {
+      "included": {
+        "children": [
+          {
+            "selector": " input#search_form_input"
+          }
+        ],
+        "parent": {
+          "selector": "form#search_form"
+        },
+        "related": {
+          "selector": "input#search_button, .search__autocomplete"
+        }
+      },
+      "topDown": true,
+      "type": "incontent_searchbox"
+    },
+    {
+      "included": {
+        "children": [
+          {
+            "countChildren": true,
+            "selector": "article[data-testid='ad']"
+          }
+        ],
+        "parent": {
+          "selector": ".js-results-sidebar"
+        }
+      },
+      "type": "ad_sidebar"
+    },
+    {
+      "default": true,
+      "type": "ad_link"
+    }
+  ],
+  "domainExtraction": {
+    "ads": [
+      {
+        "method": "href",
+        "options": {
+          "queryParamKey": "ad_domain"
+        },
+        "selectors": ".products-carousel a.js-carousel-item-title, [data-testid='ad'] a[data-testid='result-title-a']"
+      }
+    ],
+    "nonAds": [
+      {
+        "method": "href",
+        "selectors": "[data-layout='organic'] a[data-testid='result-title-a']"
+      }
+    ]
+  },
+  "expectedOrganicCodes": [
+    "h_",
+    "ha",
+    "hb",
+    "hc",
+    "hd",
+    "he",
+    "hf",
+    "hg",
+    "hh",
+    "hi",
+    "hj",
+    "hk",
+    "hl",
+    "hm",
+    "hn",
+    "ho",
+    "hp",
+    "hq",
+    "hr",
+    "hs",
+    "ht",
+    "hu",
+    "hv",
+    "hw",
+    "hx",
+    "hy",
+    "hz"
+  ],
+  "extraAdServersRegexps": [
+    "^https://duckduckgo.com/y\\.js?.*ad_provider\\=",
+    "^https://www\\.amazon\\.(?:[a-z.]{2,24}).*(?:tag=duckduckgo-)",
+    "^https://links\\.duckduckgo\\.com/m\\.js\\?dsl=1"
+  ],
+  "id": "4938ca74-8f80-432b-8112-c41ed7f98048",
+  "impressionAttributes": [
+    {
+      "key": "is_shopping_page",
+      "url": {
+        "regexp": "&ia=shopping&iax=shopping|&iax=shopping&ia=shopping"
+      }
+    },
+    {
+      "element": {
+        "component": {
+          "countImpressions": true,
+          "type": "shopping_tab"
+        },
+        "selector": "nav > ul > li > a[href*='ia=shopping']"
+      },
+      "key": "shopping_tab_displayed"
+    },
+    {
+      "element": {
+        "selector": ".zHmKXya03lRu_br7aWAj"
+      },
+      "key": "has_ai_summary"
+    }
+  ],
+  "last_modified": 1774193172997,
+  "organicCodes": [],
+  "pageTypeParam": {
+    "enableSPAHandling": true,
+    "keys": [
+      "ia"
+    ],
+    "pageTypes": [
+      {
+        "enabled": true,
+        "isDefault": true,
+        "name": "web",
+        "target": "default_tab",
+        "values": [
+          "web"
+        ]
+      },
+      {
+        "enabled": false,
+        "name": "images",
+        "values": [
+          "images"
+        ]
+      },
+      {
+        "enabled": true,
+        "name": "shopping",
+        "target": "shopping_tab",
+        "values": [
+          "shopping"
+        ]
+      },
+      {
+        "enabled": false,
+        "name": "videos",
+        "values": [
+          "videos"
+        ]
+      },
+      {
+        "enabled": false,
+        "name": "news",
+        "values": [
+          "news"
+        ]
+      }
+    ]
+  },
+  "queryParamName": "q",
+  "queryParamNames": [
+    "q"
+  ],
+  "schema": 1773153260534,
+  "searchPageMatches": [
+    "https://duckduckgo.com/*"
+  ],
+  "searchPageRegexp": "^https://duckduckgo\\.com/",
+  "shoppingTab": {
+    "inspectRegexpInSERP": true,
+    "regexp": "&ia=shopping&iax=shopping|&iax=shopping&ia=shopping",
+    "selector": ".SnptgjT2zdOhGYfNng6g"
+  },
+  "subframes": [],
+  "taggedCodes": [
+    "ffab",
+    "ffcm",
+    "ffhp",
+    "ffip",
+    "ffit",
+    "ffnt",
+    "ffocus",
+    "ffos",
+    "ffsb",
+    "fpas",
+    "fpsa",
+    "ftas",
+    "ftsa",
+    "lm",
+    "newext"
+  ],
+  "telemetryId": "duckduckgo"
+}
