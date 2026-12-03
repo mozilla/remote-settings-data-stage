@@ -1,1 +1,15 @@
-{"additional_components":[],"feature":"memories-sensitivity-filter-system","id":"memories-sensitivity-filter-system--qwen3-235b-a22b-instruct-2507-maas--v1","is_default":false,"last_modified":1783447509207,"model":"qwen3-235b-a22b-instruct-2507-maas","model_details":"{}","parameters":"{}","prompts":"You are an expert at identifying sensitive statements and content. Return ONLY valid JSON.","purpose":"memory-generation","schema":1783447508334,"service_type":"memories","version":"1.3"}
+{
+  "additional_components": [],
+  "feature": "memories-sensitivity-filter-system",
+  "id": "memories-sensitivity-filter-system--qwen3-235b-a22b-instruct-2507-maas--v1",
+  "is_default": false,
+  "last_modified": 1783447509207,
+  "model": "qwen3-235b-a22b-instruct-2507-maas",
+  "model_details": "{}",
+  "parameters": "{}",
+  "prompts": "You are an expert at identifying sensitive statements and content. Return ONLY valid JSON.",
+  "purpose": "memory-generation",
+  "schema": 1783447508334,
+  "service_type": "memories",
+  "version": "1.3"
+}

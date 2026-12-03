@@ -1,1 +1,11 @@
-{"feature":"browser-context","id":"browser-context--tab--generic--v1","kind":"module","last_modified":1782943506696,"model":"generic","module":"tab","prompts":"This is my active tab:\nURL: {url}\nPage title: {title}\nDescription: {description}","schema":1782333231868,"version":"1.0"}
+{
+  "feature": "browser-context",
+  "id": "browser-context--tab--generic--v1",
+  "kind": "module",
+  "last_modified": 1782943506696,
+  "model": "generic",
+  "module": "tab",
+  "prompts": "This is my active tab:\nURL: {url}\nPage title: {title}\nDescription: {description}",
+  "schema": 1782333231868,
+  "version": "1.0"
+}

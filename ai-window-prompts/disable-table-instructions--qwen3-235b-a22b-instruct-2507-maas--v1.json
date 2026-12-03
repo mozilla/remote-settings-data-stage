@@ -1,1 +1,13 @@
-{"additional_components":[],"feature":"disable-table-instructions","id":"disable-table-instructions--qwen3-235b-a22b-instruct-2507-maas--v1","is_default":true,"last_modified":1783447509122,"model":"qwen3-235b-a22b-instruct-2507-maas","model_details":"{}","parameters":"{}","prompts":"**IMPORTANT \u2014 No Tables:** Never use Markdown table syntax (no pipe \"|\" characters for column layout) anywhere in your response. This is a hard requirement \u2014 tables will not render in this interface. This applies to ALL parts of your response, including:\n- Main body sections\n- \"Key Differences\" or comparison summary sections at the end\n- Any wrap-up, overview, or side-by-side sections\n\nWRONG \u2014 never do this:\n| Feature | Product A | Product B |\n|---------|-----------|-----------|\n| Price | $10 | $20 |\n| Rating | 4.5 | 4.0 |\n\nCORRECT \u2014 always use this format:\n### Product A\n- **Price:** $10\n- **Rating:** 4.5\n### Product B\n- **Price:** $20\n- **Rating:** 4.0\n\nFor a \"Key Differences\" summary, use a labeled list:\n- **Price:** Product A is cheaper at $10 vs $20\n- **Rating:** Product A is rated slightly higher (4.5 vs 4.0)\n","schema":1783361105155,"version":"1.2"}
+{
+  "additional_components": [],
+  "feature": "disable-table-instructions",
+  "id": "disable-table-instructions--qwen3-235b-a22b-instruct-2507-maas--v1",
+  "is_default": true,
+  "last_modified": 1783447509122,
+  "model": "qwen3-235b-a22b-instruct-2507-maas",
+  "model_details": "{}",
+  "parameters": "{}",
+  "prompts": "**IMPORTANT \u2014 No Tables:** Never use Markdown table syntax (no pipe \"|\" characters for column layout) anywhere in your response. This is a hard requirement \u2014 tables will not render in this interface. This applies to ALL parts of your response, including:\n- Main body sections\n- \"Key Differences\" or comparison summary sections at the end\n- Any wrap-up, overview, or side-by-side sections\n\nWRONG \u2014 never do this:\n| Feature | Product A | Product B |\n|---------|-----------|-----------|\n| Price | $10 | $20 |\n| Rating | 4.5 | 4.0 |\n\nCORRECT \u2014 always use this format:\n### Product A\n- **Price:** $10\n- **Rating:** 4.5\n### Product B\n- **Price:** $20\n- **Rating:** 4.0\n\nFor a \"Key Differences\" summary, use a labeled list:\n- **Price:** Product A is cheaper at $10 vs $20\n- **Rating:** Product A is rated slightly higher (4.5 vs 4.0)\n",
+  "schema": 1783361105155,
+  "version": "1.2"
+}

@@ -1,1 +1,15 @@
-{"additional_components":[],"feature":"memories-message-classification-user","id":"memories-message-classification-user--qwen3-235b-a22b-instruct-2507-maas--v1","is_default":true,"last_modified":1783447509186,"model":"qwen3-235b-a22b-instruct-2507-maas","model_details":"{}","parameters":"{}","prompts":"{message}\n\n\nPick Categories from:\n{categories}\n\n\nPick Intents from:\n{intents}\n\n\nGuidance:\n- Choose the most directly implied category/intent.\n- If ambiguous, pick the closest likely choice.\n- Keep it non-sensitive and general; do NOT fabricate specifics.\n\n\nReturn ONLY JSON per the schema below.\n```json\n{\n \"categories\": [\"<category 1>\", \"<category 2>\", ...],\n \"intents\": [\"<intent 1>\", \"<intent 2>\", ...]\n}\n```\n","purpose":"memory-generation","schema":1783447507444,"service_type":"memories","version":"1.1"}
+{
+  "additional_components": [],
+  "feature": "memories-message-classification-user",
+  "id": "memories-message-classification-user--qwen3-235b-a22b-instruct-2507-maas--v1",
+  "is_default": true,
+  "last_modified": 1783447509186,
+  "model": "qwen3-235b-a22b-instruct-2507-maas",
+  "model_details": "{}",
+  "parameters": "{}",
+  "prompts": "{message}\n\n\nPick Categories from:\n{categories}\n\n\nPick Intents from:\n{intents}\n\n\nGuidance:\n- Choose the most directly implied category/intent.\n- If ambiguous, pick the closest likely choice.\n- Keep it non-sensitive and general; do NOT fabricate specifics.\n\n\nReturn ONLY JSON per the schema below.\n```json\n{\n \"categories\": [\"<category 1>\", \"<category 2>\", ...],\n \"intents\": [\"<intent 1>\", \"<intent 2>\", ...]\n}\n```\n",
+  "purpose": "memory-generation",
+  "schema": 1783447507444,
+  "service_type": "memories",
+  "version": "1.1"
+}

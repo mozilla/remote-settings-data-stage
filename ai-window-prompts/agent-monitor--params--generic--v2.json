@@ -1,1 +1,23 @@
-{"feature":"agent-monitor","id":"agent-monitor--params--generic--v2","is_default":false,"kind":"params","last_modified":1789160704274,"model":"generic","modules":[{"name":"system-instructions","version":"2.3"},{"name":"user-data","version":"2.1"}],"parameters":"{\"temperature\": 0.01}","purpose":"monitor","schema":1789077904832,"service_type":"agent","version":"2.2"}
+{
+  "feature": "agent-monitor",
+  "id": "agent-monitor--params--generic--v2",
+  "is_default": false,
+  "kind": "params",
+  "last_modified": 1789160704274,
+  "model": "generic",
+  "modules": [
+    {
+      "name": "system-instructions",
+      "version": "2.3"
+    },
+    {
+      "name": "user-data",
+      "version": "2.1"
+    }
+  ],
+  "parameters": "{\"temperature\": 0.01}",
+  "purpose": "monitor",
+  "schema": 1789077904832,
+  "service_type": "agent",
+  "version": "2.2"
+}

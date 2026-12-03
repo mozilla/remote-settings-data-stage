@@ -1,1 +1,15 @@
-{"additional_components":[],"feature":"memories-relevant-context","id":"memories-relevant-context--gpt-oss-120b--v1","is_default":false,"last_modified":1783447509086,"model":"gpt-oss-120b","model_details":"{}","parameters":"{}","prompts":"# Existing Memories\n\nBelow is a list of existing memories:\n\n{relevantMemoriesList}\n\nUse them to personalized your response using the following guidelines:\n\n1. Consider the user message below\n2. Choose SPECIFIC and RELEVANT memories from the list above to personalize your response to the user\n3. Write those SPECIFIC memories into your response to make it more helpful and tailored, then tag them AFTER your response using the format: \\`\u00a7existing_memory: memory text\u00a7\\`\n\n- NEVER tag memories you DID NOT USE in your response.","purpose":"memory-generation","schema":1783447505369,"service_type":"memories","version":"1.1"}
+{
+  "additional_components": [],
+  "feature": "memories-relevant-context",
+  "id": "memories-relevant-context--gpt-oss-120b--v1",
+  "is_default": false,
+  "last_modified": 1783447509086,
+  "model": "gpt-oss-120b",
+  "model_details": "{}",
+  "parameters": "{}",
+  "prompts": "# Existing Memories\n\nBelow is a list of existing memories:\n\n{relevantMemoriesList}\n\nUse them to personalized your response using the following guidelines:\n\n1. Consider the user message below\n2. Choose SPECIFIC and RELEVANT memories from the list above to personalize your response to the user\n3. Write those SPECIFIC memories into your response to make it more helpful and tailored, then tag them AFTER your response using the format: \\`\u00a7existing_memory: memory text\u00a7\\`\n\n- NEVER tag memories you DID NOT USE in your response.",
+  "purpose": "memory-generation",
+  "schema": 1783447505369,
+  "service_type": "memories",
+  "version": "1.1"
+}

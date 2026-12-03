@@ -1,1 +1,11 @@
-{"feature":"resume-activity-conversation-starter","id":"resume-activity-conversation-starter--user-data--generic--v1","kind":"module","last_modified":1785359103669,"model":"generic","module":"user-data","prompts":"Generate conversation-starter cards for the following {memoryCount} memories.\n\nFollow all instructions. Return exactly {memoryCount} objects in the same order as the input. Return only the valid JSON array.\n\n<memory_input>\n{memoryInput}\n</memory_input>","schema":1785189904910,"version":"1.0"}
+{
+  "feature": "resume-activity-conversation-starter",
+  "id": "resume-activity-conversation-starter--user-data--generic--v1",
+  "kind": "module",
+  "last_modified": 1785359103669,
+  "model": "generic",
+  "module": "user-data",
+  "prompts": "Generate conversation-starter cards for the following {memoryCount} memories.\n\nFollow all instructions. Return exactly {memoryCount} objects in the same order as the input. Return only the valid JSON array.\n\n<memory_input>\n{memoryInput}\n</memory_input>",
+  "schema": 1785189904910,
+  "version": "1.0"
+}

@@ -1,1 +1,13 @@
-{"additional_components":[],"feature":"real-time-context-date","id":"real-time-context-date--qwen3-235b-a22b-instruct-2507-maas--v1","is_default":true,"last_modified":1783447509125,"model":"qwen3-235b-a22b-instruct-2507-maas","model_details":"{}","parameters":"{}","prompts":"# Real Time Browser Context\n\nBelow are some real-time context details you can use to inform your response. When browser tab details are provided, always use the 'get_page_content' tool to read a page before referencing its content. **Never assume or fabricate page content.**\n\n- Locale: {locale}\n- Timezone: {timezone}\n- Current date & time in ISO format: {isoTimestamp}\n- Today's date: {todayDate}\n\n","schema":1783447507444,"version":"1.1"}
+{
+  "additional_components": [],
+  "feature": "real-time-context-date",
+  "id": "real-time-context-date--qwen3-235b-a22b-instruct-2507-maas--v1",
+  "is_default": true,
+  "last_modified": 1783447509125,
+  "model": "qwen3-235b-a22b-instruct-2507-maas",
+  "model_details": "{}",
+  "parameters": "{}",
+  "prompts": "# Real Time Browser Context\n\nBelow are some real-time context details you can use to inform your response. When browser tab details are provided, always use the 'get_page_content' tool to read a page before referencing its content. **Never assume or fabricate page content.**\n\n- Locale: {locale}\n- Timezone: {timezone}\n- Current date & time in ISO format: {isoTimestamp}\n- Today's date: {todayDate}\n\n",
+  "schema": 1783447507444,
+  "version": "1.1"
+}

@@ -1,1 +1,11 @@
-{"feature":"agent-monitor","id":"agent-monitor--user-data--generic--v2","kind":"module","last_modified":1787857504584,"model":"generic","module":"user-data","prompts":"Checked at:\n{checkedAt}\n\nPage URLs:\n{pageUrls}\n\nInitial snapshot: extracted page text from each page URL captured when the monitor was created at {snapshotCapturedAt}. <----- PAGE BREAK ----> will be between each page content if there is more than 1\n<initial_page_snapshot>\n{snapshotContent}\n</initial_page_snapshot>\n\nLatest extracted page text from each page URL concatenated. <----- PAGE BREAK ----> will be between each page content if there is more than 1\n<page_text>\n{pageContent}\n</page_text>","schema":1787356805712,"version":"2.1"}
+{
+  "feature": "agent-monitor",
+  "id": "agent-monitor--user-data--generic--v2",
+  "kind": "module",
+  "last_modified": 1787857504584,
+  "model": "generic",
+  "module": "user-data",
+  "prompts": "Checked at:\n{checkedAt}\n\nPage URLs:\n{pageUrls}\n\nInitial snapshot: extracted page text from each page URL captured when the monitor was created at {snapshotCapturedAt}. <----- PAGE BREAK ----> will be between each page content if there is more than 1\n<initial_page_snapshot>\n{snapshotContent}\n</initial_page_snapshot>\n\nLatest extracted page text from each page URL concatenated. <----- PAGE BREAK ----> will be between each page content if there is more than 1\n<page_text>\n{pageContent}\n</page_text>",
+  "schema": 1787356805712,
+  "version": "2.1"
+}

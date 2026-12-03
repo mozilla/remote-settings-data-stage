@@ -1,1 +1,55 @@
-{"feature":"chat","id":"chat--params--auto--v12","inference_model":"qwen38-flash-next","is_default":true,"kind":"params","last_modified":1796141107243,"model":"auto","model_choice_id":"4","model_details":"{\"model\": \"qwen38-flash-next\", \"ownerName\": \"Alibaba\", \"labelId\": \"allpurpose\", \"shortName\": \"Qwen3.8-Flash-Next\", \"brandName\": \"Qwen\"}","modules":[{"name":"identity","version":"1.0"},{"name":"language","version":"1.2"},{"name":"model-details","version":"1.0"},{"name":"style","version":"1.2"},{"name":"skills","version":"1.0"},{"name":"trust-and-safety","version":"1.2"},{"name":"response-rules","version":"1.6"},{"name":"pages","version":"1.6"},{"name":"browser-context","version":"1.2"}],"owner_name":"AutoModel","parameters":"{\"temperature\": 1.0}","purpose":"chat","schema":1796116153366,"service_type":"ai","version":"12.6"}
+{
+  "feature": "chat",
+  "id": "chat--params--auto--v12",
+  "inference_model": "qwen38-flash-next",
+  "is_default": true,
+  "kind": "params",
+  "last_modified": 1796141107243,
+  "model": "auto",
+  "model_choice_id": "4",
+  "model_details": "{\"model\": \"qwen38-flash-next\", \"ownerName\": \"Alibaba\", \"labelId\": \"allpurpose\", \"shortName\": \"Qwen3.8-Flash-Next\", \"brandName\": \"Qwen\"}",
+  "modules": [
+    {
+      "name": "identity",
+      "version": "1.0"
+    },
+    {
+      "name": "language",
+      "version": "1.2"
+    },
+    {
+      "name": "model-details",
+      "version": "1.0"
+    },
+    {
+      "name": "style",
+      "version": "1.2"
+    },
+    {
+      "name": "skills",
+      "version": "1.0"
+    },
+    {
+      "name": "trust-and-safety",
+      "version": "1.2"
+    },
+    {
+      "name": "response-rules",
+      "version": "1.6"
+    },
+    {
+      "name": "pages",
+      "version": "1.6"
+    },
+    {
+      "name": "browser-context",
+      "version": "1.2"
+    }
+  ],
+  "owner_name": "AutoModel",
+  "parameters": "{\"temperature\": 1.0}",
+  "purpose": "chat",
+  "schema": 1796116153366,
+  "service_type": "ai",
+  "version": "12.6"
+}

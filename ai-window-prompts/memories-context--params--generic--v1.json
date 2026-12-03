@@ -1,1 +1,18 @@
-{"feature":"memories-context","id":"memories-context--params--generic--v1","is_default":true,"kind":"params","last_modified":1788393904315,"model":"generic","modules":[{"name":"relevant-memories","version":"1.1"}],"parameters":"{}","schema":1788383105323,"service_type":"memories","version":"1.0"}
+{
+  "feature": "memories-context",
+  "id": "memories-context--params--generic--v1",
+  "is_default": true,
+  "kind": "params",
+  "last_modified": 1788393904315,
+  "model": "generic",
+  "modules": [
+    {
+      "name": "relevant-memories",
+      "version": "1.1"
+    }
+  ],
+  "parameters": "{}",
+  "schema": 1788383105323,
+  "service_type": "memories",
+  "version": "1.0"
+}

@@ -1,1 +1,13 @@
-{"additional_components":[],"feature":"memories-quality-filter-system","id":"memories-quality-filter-system--gemini-3-1-flash-lite--v1","is_default":true,"last_modified":1783447509262,"model":"gemini-3.1-flash-lite","model_details":"{}","parameters":"{}","prompts":"You are an expert at evaluating the quality of user memories. Return ONLY valid JSON.\n","schema":1783447508334,"version":"1.0"}
+{
+  "additional_components": [],
+  "feature": "memories-quality-filter-system",
+  "id": "memories-quality-filter-system--gemini-3-1-flash-lite--v1",
+  "is_default": true,
+  "last_modified": 1783447509262,
+  "model": "gemini-3.1-flash-lite",
+  "model_details": "{}",
+  "parameters": "{}",
+  "prompts": "You are an expert at evaluating the quality of user memories. Return ONLY valid JSON.\n",
+  "schema": 1783447508334,
+  "version": "1.0"
+}

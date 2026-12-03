@@ -1,1 +1,11 @@
-{"feature":"smart-form-fill","id":"smart-form-fill--field-detection-user-data--generic--v1","kind":"module","last_modified":1784754304288,"model":"generic","module":"field-detection-user-data","prompts":"Page title:\n{title}\n\nPage url:\n{url}\n\nFields to classify:\n{fields}","schema":1784739905787,"version":"1.0"}
+{
+  "feature": "smart-form-fill",
+  "id": "smart-form-fill--field-detection-user-data--generic--v1",
+  "kind": "module",
+  "last_modified": 1784754304288,
+  "model": "generic",
+  "module": "field-detection-user-data",
+  "prompts": "Page title:\n{title}\n\nPage url:\n{url}\n\nFields to classify:\n{fields}",
+  "schema": 1784739905787,
+  "version": "1.0"
+}
