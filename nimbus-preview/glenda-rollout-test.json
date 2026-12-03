@@ -1,0 +1,65 @@
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "dapIncrementality",
+          "value": {
+            "advertiser": "test",
+            "length": 3,
+            "measurementType": "test",
+            "taskId": "1234",
+            "timePrecision": 3600
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 100,
+    "namespace": "firefox-desktop-dapIncrementality-release-no_targeting-rollout-group_id-1",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "dapIncrementality"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": null,
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": null,
+  "firefoxLabsTitle": null,
+  "id": "glenda-rollout-test",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1796326986509,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": null,
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "glenda-rollout-test",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"release\"]) && ((experiment.slug in activeRollouts) || ((version|versionCompare('151.3.0') >= 0)))",
+  "userFacingDescription": "test",
+  "userFacingName": "Glenda rollout test"
+}
