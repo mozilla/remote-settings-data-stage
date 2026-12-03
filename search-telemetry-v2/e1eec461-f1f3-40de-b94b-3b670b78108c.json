@@ -159,7 +159,7 @@
       "name": "SRCHS"
     }
   ],
-  "id": "f6b89815-bf4c-446b-992b-9b2c0a6b684a",
+  "id": "e1eec461-f1f3-40de-b94b-3b670b78108c",
   "impressionAttributes": [
     {
       "key": "is_shopping_page",
@@ -184,7 +184,7 @@
       "key": "has_ai_summary"
     }
   ],
-  "last_modified": 1786632244101,
+  "last_modified": 1796311331817,
   "nonAdsLinkRegexps": [
     "^https://(?:cn|www).bing.com/ck/a"
   ],
@@ -193,9 +193,9 @@
   "queryParamNames": [
     "q"
   ],
-  "schema": 1785807229355,
+  "schema": 1796309437519,
   "searchPageMatches": [
-    "https://(?:cn|www).bing.com/search*"
+    "https://*/search*"
   ],
   "searchPageRegexp": "^https://(?:cn|www)\\.bing\\.com/search",
   "shoppingTab": {

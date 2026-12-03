@@ -3,19 +3,20 @@
   "extraAdServersRegexps": [
     "^https?://www\\.baidu\\.com/baidu\\.php?"
   ],
+  "filter_expression": "env.version|versionCompare(\"160.0a1\")<0",
   "followOnParamNames": [
     "oq"
   ],
-  "id": "21a44553-82cb-41b9-808c-cc49b0fa4aff",
+  "id": "19c434a3-d173-4871-9743-290ac92a3f6a",
   "impressionAttributes": [],
-  "last_modified": 1792068618917,
+  "last_modified": 1796311331789,
   "organicCodes": [],
   "queryParamName": "wd",
   "queryParamNames": [
     "wd",
     "word"
   ],
-  "schema": 1791904229795,
+  "schema": 1796309437945,
   "searchPageMatches": [
     "https://m.baidu.com/s*",
     "https://m.baidu.com/baidu*",
