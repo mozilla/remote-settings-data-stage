@@ -1,1 +1,82 @@
-{"appId":"firefox-desktop","appName":"firefox_desktop","application":"firefox-desktop","arguments":{},"branches":[{"feature":{"enabled":false,"featureId":"this-is-included-for-desktop-pre-95-support","value":{}},"features":[{"enabled":true,"featureId":"fxaButtonVisibility","value":{}}],"firefoxLabsTitle":null,"ratio":1,"slug":"control"},{"feature":{"enabled":false,"featureId":"this-is-included-for-desktop-pre-95-support","value":{}},"features":[{"enabled":true,"featureId":"fxaButtonVisibility","value":{"monitorEnabled":true}}],"firefoxLabsTitle":null,"ratio":1,"slug":"treatment-a"}],"bucketConfig":{"count":10000,"namespace":"firefox-desktop-fxaButtonVisibility-beta-nightly-release-group_id-1","randomizationUnit":"group_id","start":0,"total":10000},"channel":"","endDate":null,"enrollmentEndDate":null,"featureIds":["fxaButtonVisibility"],"featureValidationOptOut":false,"firefoxLabsDescription":"","firefoxLabsDescriptionLinks":null,"firefoxLabsGroup":"","firefoxLabsTitle":"","id":"ac-outer-thing-copy","isEnrollmentPaused":false,"isFirefoxLabsOptIn":false,"isRollout":false,"last_modified":1772523345334,"locales":null,"localizations":null,"outcomes":[],"probeSets":[],"proposedDuration":28,"proposedEnrollment":7,"publishedDate":"2026-03-03T07:35:21.595156Z","referenceBranch":"control","requiresRestart":false,"schemaVersion":"1.12.0","slug":"ac-outer-thing-copy","startDate":null,"targeting":"(browserSettings.update.channel in [\"beta\", \"nightly\", \"release\"]) && (version|versionCompare('158.*') <= 0) && (version|versionCompare('140.!') >= 0)","userFacingDescription":"tryagain","userFacingName":"[ac] outer thing"}
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "application": "firefox-desktop",
+  "arguments": {},
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "fxaButtonVisibility",
+          "value": {}
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    },
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "fxaButtonVisibility",
+          "value": {
+            "monitorEnabled": true
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "treatment-a"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "firefox-desktop-fxaButtonVisibility-beta-nightly-release-group_id-1",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "fxaButtonVisibility"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": "",
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": "",
+  "firefoxLabsTitle": "",
+  "id": "ac-outer-thing-copy",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": false,
+  "last_modified": 1772523345334,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "probeSets": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": "2026-03-03T07:35:21.595156Z",
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "ac-outer-thing-copy",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"beta\", \"nightly\", \"release\"]) && (version|versionCompare('158.*') <= 0) && (version|versionCompare('140.!') >= 0)",
+  "userFacingDescription": "tryagain",
+  "userFacingName": "[ac] outer thing"
+}

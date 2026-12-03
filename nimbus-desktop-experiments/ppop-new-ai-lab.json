@@ -1,1 +1,69 @@
-{"appId":"firefox-desktop","appName":"firefox_desktop","application":"firefox-desktop","arguments":{},"branches":[{"feature":{"enabled":false,"featureId":"this-is-included-for-desktop-pre-95-support","value":{}},"features":[{"enabled":true,"featureId":"newtabWidgets","value":{"enabled":true,"listsEnabled":true,"timerEnabled":true}}],"firefoxLabsTitle":null,"ratio":1,"slug":"control"}],"bucketConfig":{"count":10000,"namespace":"firefox-desktop-newtabWidgets-beta-no_targeting-rollout-group_id-1","randomizationUnit":"group_id","start":0,"total":10000},"channel":"","endDate":null,"enrollmentEndDate":null,"featureIds":["newtabWidgets"],"featureValidationOptOut":false,"firefoxLabsDescription":"experimental-features-newtab-widget-lists-and-timer-description","firefoxLabsDescriptionLinks":{"connect":"https://connect.mozilla.org/t5/firefox-labs/new-in-firefox-labs-nightly-and-beta-to-start-productivity/td-p/103581"},"firefoxLabsGroup":"experimental-features-group-customize-browsing","firefoxLabsTitle":"experimental-features-newtab-widget-lists-and-timer","id":"ppop-new-ai-lab","isEnrollmentPaused":false,"isFirefoxLabsOptIn":true,"isRollout":true,"last_modified":1778752214248,"locales":null,"localizations":null,"outcomes":[],"probeSets":[],"proposedDuration":28,"proposedEnrollment":7,"publishedDate":"2026-05-14T09:47:50.535332Z","referenceBranch":"control","requiresRestart":false,"schemaVersion":"1.12.0","slug":"ppop-new-ai-lab","startDate":null,"targeting":"(browserSettings.update.channel in [\"beta\"]) && (version|versionCompare('150.!') >= 0) && ('browser.ai.control.default'|preferenceValue == 'available')","userFacingDescription":"test","userFacingName":"[ppop] new AI lab"}
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "application": "firefox-desktop",
+  "arguments": {},
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "newtabWidgets",
+          "value": {
+            "enabled": true,
+            "listsEnabled": true,
+            "timerEnabled": true
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "firefox-desktop-newtabWidgets-beta-no_targeting-rollout-group_id-1",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "newtabWidgets"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": "experimental-features-newtab-widget-lists-and-timer-description",
+  "firefoxLabsDescriptionLinks": {
+    "connect": "https://connect.mozilla.org/t5/firefox-labs/new-in-firefox-labs-nightly-and-beta-to-start-productivity/td-p/103581"
+  },
+  "firefoxLabsGroup": "experimental-features-group-customize-browsing",
+  "firefoxLabsTitle": "experimental-features-newtab-widget-lists-and-timer",
+  "id": "ppop-new-ai-lab",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": true,
+  "isRollout": true,
+  "last_modified": 1778752214248,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "probeSets": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": "2026-05-14T09:47:50.535332Z",
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "ppop-new-ai-lab",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"beta\"]) && (version|versionCompare('150.!') >= 0) && ('browser.ai.control.default'|preferenceValue == 'available')",
+  "userFacingDescription": "test",
+  "userFacingName": "[ppop] new AI lab"
+}

@@ -1,1 +1,87 @@
-{"appId":"firefox-desktop","appName":"firefox_desktop","application":"firefox-desktop","arguments":{},"branches":[{"feature":{"enabled":false,"featureId":"this-is-included-for-desktop-pre-95-support","value":{}},"features":[{"enabled":true,"featureId":"auto-pip","value":{"enabled":false}}],"firefoxLabsTitle":null,"ratio":1,"slug":"control"},{"feature":{"enabled":false,"featureId":"this-is-included-for-desktop-pre-95-support","value":{}},"features":[{"enabled":true,"featureId":"auto-pip","value":{"enabled":true}}],"firefoxLabsTitle":null,"ratio":1,"slug":"treatment-a"}],"bucketConfig":{"count":3000,"namespace":"firefox-desktop-auto-pip-beta-nightly-release-group_id-2","randomizationUnit":"group_id","start":0,"total":10000},"channel":"","endDate":null,"enrollmentEndDate":null,"featureIds":["auto-pip"],"featureValidationOptOut":false,"firefoxLabsDescription":"","firefoxLabsDescriptionLinks":null,"firefoxLabsGroup":"","firefoxLabsTitle":"","id":"first-experiment","isEnrollmentPaused":false,"isFirefoxLabsOptIn":false,"isRollout":false,"last_modified":1771236025792,"locales":["en-CA","en-US"],"localizations":null,"outcomes":[],"probeSets":[],"proposedDuration":28,"proposedEnrollment":7,"publishedDate":"2026-02-16T09:59:40.588278Z","referenceBranch":"control","requiresRestart":false,"schemaVersion":"1.12.0","slug":"first-experiment","startDate":null,"targeting":"(browserSettings.update.channel in [\"beta\", \"nightly\", \"release\"]) && (version|versionCompare('149.*') <= 0) && ((experiment.slug in activeExperiments) || ((version|versionCompare('147.!') >= 0) && (locale in ['en-CA', 'en-US']))) && ((experiment.slug in activeExperiments) || ((!('media.videocontrols.picture-in-picture.enable-when-switching-tabs.enabled'|preferenceIsUserSet))))","userFacingDescription":"first","userFacingName":"first experiment"}
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "application": "firefox-desktop",
+  "arguments": {},
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "auto-pip",
+          "value": {
+            "enabled": false
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    },
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "auto-pip",
+          "value": {
+            "enabled": true
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "treatment-a"
+    }
+  ],
+  "bucketConfig": {
+    "count": 3000,
+    "namespace": "firefox-desktop-auto-pip-beta-nightly-release-group_id-2",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "auto-pip"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": "",
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": "",
+  "firefoxLabsTitle": "",
+  "id": "first-experiment",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": false,
+  "last_modified": 1771236025792,
+  "locales": [
+    "en-CA",
+    "en-US"
+  ],
+  "localizations": null,
+  "outcomes": [],
+  "probeSets": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": "2026-02-16T09:59:40.588278Z",
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "first-experiment",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"beta\", \"nightly\", \"release\"]) && (version|versionCompare('149.*') <= 0) && ((experiment.slug in activeExperiments) || ((version|versionCompare('147.!') >= 0) && (locale in ['en-CA', 'en-US']))) && ((experiment.slug in activeExperiments) || ((!('media.videocontrols.picture-in-picture.enable-when-switching-tabs.enabled'|preferenceIsUserSet))))",
+  "userFacingDescription": "first",
+  "userFacingName": "first experiment"
+}
