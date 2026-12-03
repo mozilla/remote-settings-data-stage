@@ -5,14 +5,21 @@
       "collection": "nimbus-preview",
       "host": "firefox.settings.services.allizom.org",
       "id": "f601c04c-531e-95b1-5733-878e87b5602d",
-      "last_modified": 1796327386981
+      "last_modified": 1796327452240
     },
     {
       "bucket": "main-preview",
       "collection": "nimbus-preview",
       "host": "firefox.settings.services.allizom.org",
       "id": "ae506501-c3df-01d0-38ce-415b4f61faa3",
-      "last_modified": 1796327386801
+      "last_modified": 1796327451991
+    },
+    {
+      "bucket": "main",
+      "collection": "nimbus-desktop-experiments",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "cd7288be-ddf8-46d7-4545-0e668fd5a1ec",
+      "last_modified": 1796327419761
     },
     {
       "bucket": "main-preview",
@@ -125,13 +132,6 @@
       "host": "firefox.settings.services.allizom.org",
       "id": "ac615377-64d7-b38a-da01-27329640233a",
       "last_modified": 1796234471758
-    },
-    {
-      "bucket": "main",
-      "collection": "nimbus-desktop-experiments",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "cd7288be-ddf8-46d7-4545-0e668fd5a1ec",
-      "last_modified": 1796200469730
     },
     {
       "bucket": "main",
@@ -1677,5 +1677,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796327386981
+  "timestamp": 1796327452240
 }
