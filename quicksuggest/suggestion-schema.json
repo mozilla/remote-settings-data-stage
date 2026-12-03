@@ -1,1 +1,98 @@
-{"id":"suggestion-schema","last_modified":1693941292045,"schema":1693938730813,"suggestion schema":{"$schema":"https://json-schema.org/draft/2020-12/schema","description":"The schema for QuickSuggest suggestion on Remote Settings","properties":{"advertiser":{"description":"The advertiser name of the suggestion","type":"string"},"click_url":{"description":"The click reporting URL of the suggestion. This is for data reporting only, not be confused with `url`","type":"string"},"full_keywords":{"description":"Running length encoding array for maps key words to full keywords","items":{"items":{"oneOf":[{"description":"The full keyword for a list of queries & partials","type":"string"},{"description":"The total number of queries that share this full keyword","type":"integer"}]},"type":"array"},"minItems":1,"type":"array","uniqueItems":false},"iab_category":{"description":"The IAB category identifier of the suggestion","enum":["5 - Education","22 - Shopping"],"type":"string"},"icon":{"description":"The name of the suggestion icon","type":"string"},"id":{"description":"The identifier of the suggestion","type":"integer"},"impression_url":{"description":"The impression reporting URL of the suggestion","type":"string"},"keywords":{"description":"The search keywords for the suggestion","items":{"type":"string"},"minItems":1,"type":"array","uniqueItems":true},"score":{"description":"The score of the suggestion ranged from 0 to 1 inclusive","maximum":1,"minimum":0,"type":"number"},"title":{"description":"The title of the suggestion","type":"string"},"url":{"description":"The landing URL of the suggestion","type":"string"}},"required":["id","url","impression_url","click_url","iab_category","icon","advertiser","title","keywords","full_keywords"],"title":"Suggestion","type":"object"},"type":"suggestion schema"}
+{
+  "id": "suggestion-schema",
+  "last_modified": 1693941292045,
+  "schema": 1693938730813,
+  "suggestion schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "description": "The schema for QuickSuggest suggestion on Remote Settings",
+    "properties": {
+      "advertiser": {
+        "description": "The advertiser name of the suggestion",
+        "type": "string"
+      },
+      "click_url": {
+        "description": "The click reporting URL of the suggestion. This is for data reporting only, not be confused with `url`",
+        "type": "string"
+      },
+      "full_keywords": {
+        "description": "Running length encoding array for maps key words to full keywords",
+        "items": {
+          "items": {
+            "oneOf": [
+              {
+                "description": "The full keyword for a list of queries & partials",
+                "type": "string"
+              },
+              {
+                "description": "The total number of queries that share this full keyword",
+                "type": "integer"
+              }
+            ]
+          },
+          "type": "array"
+        },
+        "minItems": 1,
+        "type": "array",
+        "uniqueItems": false
+      },
+      "iab_category": {
+        "description": "The IAB category identifier of the suggestion",
+        "enum": [
+          "5 - Education",
+          "22 - Shopping"
+        ],
+        "type": "string"
+      },
+      "icon": {
+        "description": "The name of the suggestion icon",
+        "type": "string"
+      },
+      "id": {
+        "description": "The identifier of the suggestion",
+        "type": "integer"
+      },
+      "impression_url": {
+        "description": "The impression reporting URL of the suggestion",
+        "type": "string"
+      },
+      "keywords": {
+        "description": "The search keywords for the suggestion",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1,
+        "type": "array",
+        "uniqueItems": true
+      },
+      "score": {
+        "description": "The score of the suggestion ranged from 0 to 1 inclusive",
+        "maximum": 1,
+        "minimum": 0,
+        "type": "number"
+      },
+      "title": {
+        "description": "The title of the suggestion",
+        "type": "string"
+      },
+      "url": {
+        "description": "The landing URL of the suggestion",
+        "type": "string"
+      }
+    },
+    "required": [
+      "id",
+      "url",
+      "impression_url",
+      "click_url",
+      "iab_category",
+      "icon",
+      "advertiser",
+      "title",
+      "keywords",
+      "full_keywords"
+    ],
+    "title": "Suggestion",
+    "type": "object"
+  },
+  "type": "suggestion schema"
+}
