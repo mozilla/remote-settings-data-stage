@@ -1,1 +1,21 @@
-{"attachment":{"filename":"20261202-1-default.filter","hash":"b0e829e0f98a72b40403a83b272d00cfa42faac104703492a01f7a3bf858aa3f","location":"security-state-staging/cert-revocations/20261202034705--495309af-7289-484d-925c-e7ffd888494a--f441cbc8-a01e-427d-a553-702d2c2f6217.filter","mimetype":"application/x-protobuf","size":6976016},"channel":"default","coverage":[],"details":{"name":"2026-12-02T01:01:57+00:00Z-full"},"effectiveTimestamp":1796173317000,"enrolledIssuers":[],"filter_expression":"env.version|versionCompare('133.!') >= 0 && 'default' == 'security.pki.crlite_channel'|preferenceValue('none')","id":"495309af-7289-484d-925c-e7ffd888494a","incremental":false,"last_modified":1796183226125,"schema":1796183224689}
+{
+  "attachment": {
+    "filename": "20261202-1-default.filter",
+    "hash": "b0e829e0f98a72b40403a83b272d00cfa42faac104703492a01f7a3bf858aa3f",
+    "location": "security-state-staging/cert-revocations/20261202034705--495309af-7289-484d-925c-e7ffd888494a--f441cbc8-a01e-427d-a553-702d2c2f6217.filter",
+    "mimetype": "application/x-protobuf",
+    "size": 6976016
+  },
+  "channel": "default",
+  "coverage": [],
+  "details": {
+    "name": "2026-12-02T01:01:57+00:00Z-full"
+  },
+  "effectiveTimestamp": 1796173317000,
+  "enrolledIssuers": [],
+  "filter_expression": "env.version|versionCompare('133.!') >= 0 && 'default' == 'security.pki.crlite_channel'|preferenceValue('none')",
+  "id": "495309af-7289-484d-925c-e7ffd888494a",
+  "incremental": false,
+  "last_modified": 1796183226125,
+  "schema": 1796183224689
+}
