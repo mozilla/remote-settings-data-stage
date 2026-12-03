@@ -1,1 +1,6 @@
-{"Domain":"id.nfpa.org","id":"835bca43-82de-4b58-99b2-67ad896a1d26","last_modified":1764684465049,"password-rules":"minlength: 8; maxlength: 16; required: lower; required: upper; required: digit; required: [-\"^#$%&'()*+:=@[_|{}~]];"}
+{
+  "Domain": "id.nfpa.org",
+  "id": "835bca43-82de-4b58-99b2-67ad896a1d26",
+  "last_modified": 1764684465049,
+  "password-rules": "minlength: 8; maxlength: 16; required: lower; required: upper; required: digit; required: [-\"^#$%&'()*+:=@[_|{}~]];"
+}

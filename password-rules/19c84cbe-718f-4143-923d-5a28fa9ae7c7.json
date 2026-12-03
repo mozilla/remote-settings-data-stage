@@ -1,1 +1,6 @@
-{"Domain":"paypal.com","id":"19c84cbe-718f-4143-923d-5a28fa9ae7c7","last_modified":1738430652551,"password-rules":"minlength: 8; maxlength: 20; max-consecutive: 3; required: lower, upper; required: digit, [!@#$%^&*()];"}
+{
+  "Domain": "paypal.com",
+  "id": "19c84cbe-718f-4143-923d-5a28fa9ae7c7",
+  "last_modified": 1738430652551,
+  "password-rules": "minlength: 8; maxlength: 20; max-consecutive: 3; required: lower, upper; required: digit, [!@#$%^&*()];"
+}

@@ -1,1 +1,6 @@
-{"Domain":"hertz.fi","id":"65e1c647-c86c-41f4-8d53-ba8c883c2834","last_modified":1738430651911,"password-rules":"minlength: 8; maxlength: 30; max-consecutive: 3; required: lower; required: upper; required: digit; required: [#$%^&!@];"}
+{
+  "Domain": "hertz.fi",
+  "id": "65e1c647-c86c-41f4-8d53-ba8c883c2834",
+  "last_modified": 1738430651911,
+  "password-rules": "minlength: 8; maxlength: 30; max-consecutive: 3; required: lower; required: upper; required: digit; required: [#$%^&!@];"
+}

@@ -1,1 +1,6 @@
-{"Domain":"vince.com","id":"58de8b55-cd3f-46e6-8471-f5ed991a0f38","last_modified":1738430651771,"password-rules":"minlength: 8; required: digit; required: lower; required: upper; required: [$%/(){}=?!.,_*|+~#[]];"}
+{
+  "Domain": "vince.com",
+  "id": "58de8b55-cd3f-46e6-8471-f5ed991a0f38",
+  "last_modified": 1738430651771,
+  "password-rules": "minlength: 8; required: digit; required: lower; required: upper; required: [$%/(){}=?!.,_*|+~#[]];"
+}

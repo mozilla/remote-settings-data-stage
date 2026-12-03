@@ -1,1 +1,6 @@
-{"Domain":"key.harvard.edu","id":"2c39b06f-9b2c-4b45-8c8f-85f04692ec06","last_modified":1738430652654,"password-rules":"minlength: 10; maxlength: 100; required: lower; required: upper; required: digit; allowed: [-@_#!&$`%*+()./,;~:{}|?>=<^[']];"}
+{
+  "Domain": "key.harvard.edu",
+  "id": "2c39b06f-9b2c-4b45-8c8f-85f04692ec06",
+  "last_modified": 1738430652654,
+  "password-rules": "minlength: 10; maxlength: 100; required: lower; required: upper; required: digit; allowed: [-@_#!&$`%*+()./,;~:{}|?>=<^[']];"
+}

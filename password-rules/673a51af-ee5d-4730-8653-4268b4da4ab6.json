@@ -1,1 +1,6 @@
-{"Domain":"equifax.com","id":"673a51af-ee5d-4730-8653-4268b4da4ab6","last_modified":1738430652262,"password-rules":"minlength: 8; maxlength: 20; required: lower; required: upper; required: digit; required: [!$*+@];"}
+{
+  "Domain": "equifax.com",
+  "id": "673a51af-ee5d-4730-8653-4268b4da4ab6",
+  "last_modified": 1738430652262,
+  "password-rules": "minlength: 8; maxlength: 20; required: lower; required: upper; required: digit; required: [!$*+@];"
+}
