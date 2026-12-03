@@ -1,1 +1,20 @@
-{"click":{"optIn":"a#consent_prompt_submit","presence":"div#__tealiumGDPRecModal"},"cookies":{"optOut":[{"name":"CONSENTMGR","value":"c1:0%7Cc6:0%7Cts:1666183304450%7Cconsent:false"}]},"domains":["telenor.no"],"id":"4ed03d1e-155c-45fa-a8c9-fbccc9ac0f33","last_modified":1676900234802,"schema":1676900228955}
+{
+  "click": {
+    "optIn": "a#consent_prompt_submit",
+    "presence": "div#__tealiumGDPRecModal"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "CONSENTMGR",
+        "value": "c1:0%7Cc6:0%7Cts:1666183304450%7Cconsent:false"
+      }
+    ]
+  },
+  "domains": [
+    "telenor.no"
+  ],
+  "id": "4ed03d1e-155c-45fa-a8c9-fbccc9ac0f33",
+  "last_modified": 1676900234802,
+  "schema": 1676900228955
+}

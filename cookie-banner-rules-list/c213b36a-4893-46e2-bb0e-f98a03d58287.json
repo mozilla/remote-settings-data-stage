@@ -1,1 +1,23 @@
-{"click":{},"cookies":{"optIn":[{"name":"trackingconsent","value":"{\"marketingenabled\":true}"}],"optOut":[{"name":"trackingconsent","value":"{\"marketingenabled\":false}"}]},"domains":["abc.net.au"],"id":"c213b36a-4893-46e2-bb0e-f98a03d58287","last_modified":1676900235094,"schema":1676900226637}
+{
+  "click": {},
+  "cookies": {
+    "optIn": [
+      {
+        "name": "trackingconsent",
+        "value": "{\"marketingenabled\":true}"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "trackingconsent",
+        "value": "{\"marketingenabled\":false}"
+      }
+    ]
+  },
+  "domains": [
+    "abc.net.au"
+  ],
+  "id": "c213b36a-4893-46e2-bb0e-f98a03d58287",
+  "last_modified": 1676900235094,
+  "schema": 1676900226637
+}

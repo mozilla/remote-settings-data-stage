@@ -1,1 +1,21 @@
-{"click":{"optIn":"button#accept-all","optOut":"button#accept-essential","presence":"div.actions"},"cookies":{"optOut":[{"name":"policy_level","value":"%7B%22essential%22%3A%22true%22%2C%22performance%22%3A%22false%22%2C%22preference%22%3A%22false%22%2C%22targeting%22%3A%22false%22%7D"}]},"domains":["skroutz.gr"],"id":"fc149ac6-5a51-49fb-bb14-2c2dce8f6628","last_modified":1670460509364,"schema":1670460474441}
+{
+  "click": {
+    "optIn": "button#accept-all",
+    "optOut": "button#accept-essential",
+    "presence": "div.actions"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "policy_level",
+        "value": "%7B%22essential%22%3A%22true%22%2C%22performance%22%3A%22false%22%2C%22preference%22%3A%22false%22%2C%22targeting%22%3A%22false%22%7D"
+      }
+    ]
+  },
+  "domains": [
+    "skroutz.gr"
+  ],
+  "id": "fc149ac6-5a51-49fb-bb14-2c2dce8f6628",
+  "last_modified": 1670460509364,
+  "schema": 1670460474441
+}

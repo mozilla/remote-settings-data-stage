@@ -1,1 +1,21 @@
-{"click":{"optIn":"button#popin_tc_privacy_button_2","presence":"div#popin_tc_privacy_container_button"},"cookies":{"optIn":[],"optOut":[{"name":"TC_PRIVACY","value":"1@006%7C86%7C3315@@@1665406595598%2C1665406595598%2C1680958595598@"}]},"domains":["sparkasse.at"],"id":"850ca0e7-372f-4c9f-bfbd-76d38a076cf7","last_modified":1714780807839,"schema":1714780805698}
+{
+  "click": {
+    "optIn": "button#popin_tc_privacy_button_2",
+    "presence": "div#popin_tc_privacy_container_button"
+  },
+  "cookies": {
+    "optIn": [],
+    "optOut": [
+      {
+        "name": "TC_PRIVACY",
+        "value": "1@006%7C86%7C3315@@@1665406595598%2C1665406595598%2C1680958595598@"
+      }
+    ]
+  },
+  "domains": [
+    "sparkasse.at"
+  ],
+  "id": "850ca0e7-372f-4c9f-bfbd-76d38a076cf7",
+  "last_modified": 1714780807839,
+  "schema": 1714780805698
+}

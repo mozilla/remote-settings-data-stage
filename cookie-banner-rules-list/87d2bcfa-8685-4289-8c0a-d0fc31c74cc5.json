@@ -1,1 +1,20 @@
-{"click":{"optIn":"a.btn","presence":"div#gdpr-box"},"cookies":{"optIn":[{"name":"privacy_accepted","value":"1"}]},"domains":["naslovi.net"],"id":"87d2bcfa-8685-4289-8c0a-d0fc31c74cc5","last_modified":1676900235168,"schema":1676828302802}
+{
+  "click": {
+    "optIn": "a.btn",
+    "presence": "div#gdpr-box"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "privacy_accepted",
+        "value": "1"
+      }
+    ]
+  },
+  "domains": [
+    "naslovi.net"
+  ],
+  "id": "87d2bcfa-8685-4289-8c0a-d0fc31c74cc5",
+  "last_modified": 1676900235168,
+  "schema": 1676828302802
+}

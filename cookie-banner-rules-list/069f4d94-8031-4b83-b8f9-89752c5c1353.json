@@ -1,1 +1,40 @@
-{"click":{"optIn":"[data-t=\"acceptAllBtn\"]","optOut":"[data-t=\"continueWithoutAcceptingBtn\"]","presence":"[data-t=\"cookiesMessage\"]"},"cookies":{"optOut":[{"name":"cookie_policy_agreement","value":"3"},{"name":"dont-track","value":"1"},{"name":"f_c","value":"0"},{"name":"g_p","value":"0"}]},"domains":["chollometro.com","dealabs.com","hotukdeals.com","mydealz.de","pepper.com","pepper.it","pepper.pl","preisjaeger.at"],"id":"069f4d94-8031-4b83-b8f9-89752c5c1353","last_modified":1714780807915,"schema":1714780805698}
+{
+  "click": {
+    "optIn": "[data-t=\"acceptAllBtn\"]",
+    "optOut": "[data-t=\"continueWithoutAcceptingBtn\"]",
+    "presence": "[data-t=\"cookiesMessage\"]"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "cookie_policy_agreement",
+        "value": "3"
+      },
+      {
+        "name": "dont-track",
+        "value": "1"
+      },
+      {
+        "name": "f_c",
+        "value": "0"
+      },
+      {
+        "name": "g_p",
+        "value": "0"
+      }
+    ]
+  },
+  "domains": [
+    "chollometro.com",
+    "dealabs.com",
+    "hotukdeals.com",
+    "mydealz.de",
+    "pepper.com",
+    "pepper.it",
+    "pepper.pl",
+    "preisjaeger.at"
+  ],
+  "id": "069f4d94-8031-4b83-b8f9-89752c5c1353",
+  "last_modified": 1714780807915,
+  "schema": 1714780805698
+}

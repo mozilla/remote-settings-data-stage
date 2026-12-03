@@ -1,1 +1,14 @@
-{"click":{"optIn":"button[data-component-name=\"consent\"]","optOut":"button[data-component-name=\"reject\"]","presence":".cookie-notice-banner"},"cookies":{},"domains":["shopify.com"],"id":"531324c9-83ba-4ba3-a488-3ebde87b10af","last_modified":1701388805215,"schema":1700826147999}
+{
+  "click": {
+    "optIn": "button[data-component-name=\"consent\"]",
+    "optOut": "button[data-component-name=\"reject\"]",
+    "presence": ".cookie-notice-banner"
+  },
+  "cookies": {},
+  "domains": [
+    "shopify.com"
+  ],
+  "id": "531324c9-83ba-4ba3-a488-3ebde87b10af",
+  "last_modified": 1701388805215,
+  "schema": 1700826147999
+}

@@ -1,1 +1,14 @@
-{"click":{"optIn":"[data-testid=\"cookie-wall-accept\"]","optOut":"[data-testid=\"cookie-wall-reject\"]","presence":"[data-testid=\"cookie-wall-modal\"]"},"cookies":{},"domains":["change.org"],"id":"1c3ab910-8635-4007-8ea3-8aeea0c56143","last_modified":1700784005642,"schema":1700784004340}
+{
+  "click": {
+    "optIn": "[data-testid=\"cookie-wall-accept\"]",
+    "optOut": "[data-testid=\"cookie-wall-reject\"]",
+    "presence": "[data-testid=\"cookie-wall-modal\"]"
+  },
+  "cookies": {},
+  "domains": [
+    "change.org"
+  ],
+  "id": "1c3ab910-8635-4007-8ea3-8aeea0c56143",
+  "last_modified": 1700784005642,
+  "schema": 1700784004340
+}

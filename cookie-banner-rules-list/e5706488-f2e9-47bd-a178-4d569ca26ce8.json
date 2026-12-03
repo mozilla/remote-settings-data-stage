@@ -1,1 +1,20 @@
-{"click":{"optIn":"div#gdpr-single-choice-overlay","presence":"button.wt-btn--filled"},"cookies":{"optOut":[{"name":"p","value":"eyJnZHByX3RwIjoxLCJnZHByX3AiOjF9"}]},"domains":["etsy.com"],"id":"e5706488-f2e9-47bd-a178-4d569ca26ce8","last_modified":1674521292977,"schema":1674521289727}
+{
+  "click": {
+    "optIn": "div#gdpr-single-choice-overlay",
+    "presence": "button.wt-btn--filled"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "p",
+        "value": "eyJnZHByX3RwIjoxLCJnZHByX3AiOjF9"
+      }
+    ]
+  },
+  "domains": [
+    "etsy.com"
+  ],
+  "id": "e5706488-f2e9-47bd-a178-4d569ca26ce8",
+  "last_modified": 1674521292977,
+  "schema": 1674521289727
+}

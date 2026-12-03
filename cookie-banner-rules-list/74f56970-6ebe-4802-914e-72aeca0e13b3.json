@@ -1,1 +1,21 @@
-{"click":{"optIn":"a.cookies-banner-button","presence":"div#cookies-banner"},"cookies":{"optIn":[{"name":"cookiesAgreement","value":"1"}],"optOut":[]},"domains":["dnevnik.bg"],"id":"74f56970-6ebe-4802-914e-72aeca0e13b3","last_modified":1670460508657,"schema":1670460488479}
+{
+  "click": {
+    "optIn": "a.cookies-banner-button",
+    "presence": "div#cookies-banner"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "cookiesAgreement",
+        "value": "1"
+      }
+    ],
+    "optOut": []
+  },
+  "domains": [
+    "dnevnik.bg"
+  ],
+  "id": "74f56970-6ebe-4802-914e-72aeca0e13b3",
+  "last_modified": 1670460508657,
+  "schema": 1670460488479
+}

@@ -1,1 +1,20 @@
-{"click":{"optIn":"span#banner-cookie--button","presence":"div#banner-cookie"},"cookies":{"optIn":[{"name":"cookie_banner","value":"1"}]},"domains":["bitly.com"],"id":"84a097a3-5cd1-448a-afcf-4be950bc5756","last_modified":1676900234734,"schema":1676900226637}
+{
+  "click": {
+    "optIn": "span#banner-cookie--button",
+    "presence": "div#banner-cookie"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "cookie_banner",
+        "value": "1"
+      }
+    ]
+  },
+  "domains": [
+    "bitly.com"
+  ],
+  "id": "84a097a3-5cd1-448a-afcf-4be950bc5756",
+  "last_modified": 1676900234734,
+  "schema": 1676900226637
+}

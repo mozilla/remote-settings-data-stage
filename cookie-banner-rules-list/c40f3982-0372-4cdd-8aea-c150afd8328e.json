@@ -1,1 +1,15 @@
-{"click":{"optIn":"[data-testid=\"uc-accept-all-button\"]","optOut":"[data-testid=\"uc-deny-all-button\"]","presence":"#focus-lock-id"},"domains":["magenta.at","post.ch","rts.ch"],"id":"c40f3982-0372-4cdd-8aea-c150afd8328e","last_modified":1714780807891,"schema":1714780805698}
+{
+  "click": {
+    "optIn": "[data-testid=\"uc-accept-all-button\"]",
+    "optOut": "[data-testid=\"uc-deny-all-button\"]",
+    "presence": "#focus-lock-id"
+  },
+  "domains": [
+    "magenta.at",
+    "post.ch",
+    "rts.ch"
+  ],
+  "id": "c40f3982-0372-4cdd-8aea-c150afd8328e",
+  "last_modified": 1714780807891,
+  "schema": 1714780805698
+}

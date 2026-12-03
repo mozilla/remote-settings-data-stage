@@ -1,1 +1,21 @@
-{"click":{"optIn":"button#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll","optOut":"button#CybotCookiebotDialogBodyButtonDecline","presence":"div#CybotCookiebotDialog"},"cookies":{"optOut":[{"name":"CookieConsent","value":"{stamp:%27hd4jdgROnfr2iNroDX0BfGjqyNhsMI7fLXjrkfZEp9hRGFDoFPyv7w==%27%2Cnecessary:true%2Cpreferences:false%2Cstatistics:false%2Cmarketing:false%2Cmethod:%27explicit%27%2Cver:1%2Cutc:1674227765106%2Cregion:%27ro%27}"}]},"domains":["profesia.sk"],"id":"346b2412-6aef-4eea-b2d5-8b74b4917f4a","last_modified":1674521293050,"schema":1674521291026}
+{
+  "click": {
+    "optIn": "button#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll",
+    "optOut": "button#CybotCookiebotDialogBodyButtonDecline",
+    "presence": "div#CybotCookiebotDialog"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "CookieConsent",
+        "value": "{stamp:%27hd4jdgROnfr2iNroDX0BfGjqyNhsMI7fLXjrkfZEp9hRGFDoFPyv7w==%27%2Cnecessary:true%2Cpreferences:false%2Cstatistics:false%2Cmarketing:false%2Cmethod:%27explicit%27%2Cver:1%2Cutc:1674227765106%2Cregion:%27ro%27}"
+      }
+    ]
+  },
+  "domains": [
+    "profesia.sk"
+  ],
+  "id": "346b2412-6aef-4eea-b2d5-8b74b4917f4a",
+  "last_modified": 1674521293050,
+  "schema": 1674521291026
+}

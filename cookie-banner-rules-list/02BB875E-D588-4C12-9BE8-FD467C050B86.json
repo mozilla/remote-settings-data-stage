@@ -1,1 +1,25 @@
-{"click":{"optIn":".js-disc-cp-accept-all","optOut":".js-disc-cp-deny-all","presence":".disc-cp-modal__modal"},"cookies":{"optOut":[{"name":"obiConsent","value":"c1-1|c2-0|c3-0|c4-0|c5-0|ts-4127464398701|consent-true"},{"name":"miCookieOptOut","value":"1"}]},"domains":["obi.de"],"id":"02BB875E-D588-4C12-9BE8-FD467C050B86","last_modified":1697673750687,"schema":1697557001227}
+{
+  "click": {
+    "optIn": ".js-disc-cp-accept-all",
+    "optOut": ".js-disc-cp-deny-all",
+    "presence": ".disc-cp-modal__modal"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "obiConsent",
+        "value": "c1-1|c2-0|c3-0|c4-0|c5-0|ts-4127464398701|consent-true"
+      },
+      {
+        "name": "miCookieOptOut",
+        "value": "1"
+      }
+    ]
+  },
+  "domains": [
+    "obi.de"
+  ],
+  "id": "02BB875E-D588-4C12-9BE8-FD467C050B86",
+  "last_modified": 1697673750687,
+  "schema": 1697557001227
+}

@@ -1,1 +1,20 @@
-{"click":{"optIn":".cookielaw-banner .btn-default","presence":".cookielaw-banner"},"cookies":{"optIn":[{"name":"cookielaw","value":"1"}]},"domains":["openwrt.org"],"id":"14ea41fa-68ac-4c12-b906-7d2a259d5fb7","last_modified":1700265605340,"schema":1700130292773}
+{
+  "click": {
+    "optIn": ".cookielaw-banner .btn-default",
+    "presence": ".cookielaw-banner"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "cookielaw",
+        "value": "1"
+      }
+    ]
+  },
+  "domains": [
+    "openwrt.org"
+  ],
+  "id": "14ea41fa-68ac-4c12-b906-7d2a259d5fb7",
+  "last_modified": 1700265605340,
+  "schema": 1700130292773
+}

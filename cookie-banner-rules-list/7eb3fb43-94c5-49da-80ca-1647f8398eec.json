@@ -1,1 +1,24 @@
-{"click":{"optIn":"button.blue","presence":"div.cookie-popup"},"cookies":{"optIn":[{"name":"marketing","value":"1"},{"name":"analytic","value":"1"}]},"domains":["supersport.hr"],"id":"7eb3fb43-94c5-49da-80ca-1647f8398eec","last_modified":1670460508759,"schema":1670460490184}
+{
+  "click": {
+    "optIn": "button.blue",
+    "presence": "div.cookie-popup"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "marketing",
+        "value": "1"
+      },
+      {
+        "name": "analytic",
+        "value": "1"
+      }
+    ]
+  },
+  "domains": [
+    "supersport.hr"
+  ],
+  "id": "7eb3fb43-94c5-49da-80ca-1647f8398eec",
+  "last_modified": 1670460508759,
+  "schema": 1670460490184
+}

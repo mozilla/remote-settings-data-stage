@@ -1,1 +1,20 @@
-{"click":{"optIn":"button.js-cookies-hide","presence":"div.cookie-label__btn-set"},"cookies":{"optIn":[{"name":"cookieApprove","value":"true"}]},"domains":["nv.ua"],"id":"e8aa7447-2f27-4b65-bbdb-dcecc30c6c1f","last_modified":1670460508547,"schema":1670460486730}
+{
+  "click": {
+    "optIn": "button.js-cookies-hide",
+    "presence": "div.cookie-label__btn-set"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "cookieApprove",
+        "value": "true"
+      }
+    ]
+  },
+  "domains": [
+    "nv.ua"
+  ],
+  "id": "e8aa7447-2f27-4b65-bbdb-dcecc30c6c1f",
+  "last_modified": 1670460508547,
+  "schema": 1670460486730
+}

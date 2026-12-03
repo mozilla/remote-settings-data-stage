@@ -1,1 +1,24 @@
-{"click":{"optIn":".js-accept","optOut":".js-decline","presence":"#fancybox-container-1"},"cookies":{"optOut":[{"name":"ConsentChecked","value":"{\"userHasSetCookies\":true,\"functionalityCookies\":false,\"statisticCookies\":false,\"marketingCookies\":false}"}]},"domains":["intersport.bg","intersport.com.cy","intersport.gr","intersport.ro"],"id":"a8a9ddf7-1cf3-4252-b4f6-6d396e4c7ba7","last_modified":1714780807966,"schema":1714780805698}
+{
+  "click": {
+    "optIn": ".js-accept",
+    "optOut": ".js-decline",
+    "presence": "#fancybox-container-1"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "ConsentChecked",
+        "value": "{\"userHasSetCookies\":true,\"functionalityCookies\":false,\"statisticCookies\":false,\"marketingCookies\":false}"
+      }
+    ]
+  },
+  "domains": [
+    "intersport.bg",
+    "intersport.com.cy",
+    "intersport.gr",
+    "intersport.ro"
+  ],
+  "id": "a8a9ddf7-1cf3-4252-b4f6-6d396e4c7ba7",
+  "last_modified": 1714780807966,
+  "schema": 1714780805698
+}

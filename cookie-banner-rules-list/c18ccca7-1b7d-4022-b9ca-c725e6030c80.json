@@ -1,1 +1,21 @@
-{"click":{"optIn":".agree-button.eu-cookie-compliance-default-button","optOut":".eu-cookie-compliance-default-button.eu-cookie-compliance-reject-button","presence":".eu-cookie-compliance-banner.eu-cookie-compliance-banner-info.eu-cookie-compliance-banner--categories"},"cookies":{"optIn":[{"name":"_hjFirstSeen","value":"1"}]},"domains":["nokia.com"],"id":"c18ccca7-1b7d-4022-b9ca-c725e6030c80","last_modified":1700784005651,"schema":1700784004340}
+{
+  "click": {
+    "optIn": ".agree-button.eu-cookie-compliance-default-button",
+    "optOut": ".eu-cookie-compliance-default-button.eu-cookie-compliance-reject-button",
+    "presence": ".eu-cookie-compliance-banner.eu-cookie-compliance-banner-info.eu-cookie-compliance-banner--categories"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "_hjFirstSeen",
+        "value": "1"
+      }
+    ]
+  },
+  "domains": [
+    "nokia.com"
+  ],
+  "id": "c18ccca7-1b7d-4022-b9ca-c725e6030c80",
+  "last_modified": 1700784005651,
+  "schema": 1700784004340
+}

@@ -1,1 +1,35 @@
-{"click":{"optIn":".cookie-accept","optOut":"#cookie-accept-technical","presence":".cookie-banner"},"cookies":{"optIn":[{"name":"_CookiePolicyHint","value":"true"},{"name":"cookie_functional","value":"on"},{"name":"cookie_marketing","value":"on"}],"optOut":[{"name":"_CookiePolicyHint","value":"true"}]},"domains":["bequiet.com"],"id":"de38e8a0-25d2-42d2-974d-04684e54b7ce","last_modified":1702598407563,"schema":1702080005752}
+{
+  "click": {
+    "optIn": ".cookie-accept",
+    "optOut": "#cookie-accept-technical",
+    "presence": ".cookie-banner"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "_CookiePolicyHint",
+        "value": "true"
+      },
+      {
+        "name": "cookie_functional",
+        "value": "on"
+      },
+      {
+        "name": "cookie_marketing",
+        "value": "on"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "_CookiePolicyHint",
+        "value": "true"
+      }
+    ]
+  },
+  "domains": [
+    "bequiet.com"
+  ],
+  "id": "de38e8a0-25d2-42d2-974d-04684e54b7ce",
+  "last_modified": 1702598407563,
+  "schema": 1702080005752
+}

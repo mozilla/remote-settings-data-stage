@@ -1,1 +1,20 @@
-{"click":{"optIn":"button.sfc-button--primary-white","presence":"div.sfc-col-lg-3"},"cookies":{"optOut":[{"name":"RABO_PSL","value":"1"}]},"domains":["rabobank.nl"],"id":"fe8a3adb-ce3c-4dd6-83db-772e71674da3","last_modified":1676900234866,"schema":1676900227808}
+{
+  "click": {
+    "optIn": "button.sfc-button--primary-white",
+    "presence": "div.sfc-col-lg-3"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "RABO_PSL",
+        "value": "1"
+      }
+    ]
+  },
+  "domains": [
+    "rabobank.nl"
+  ],
+  "id": "fe8a3adb-ce3c-4dd6-83db-772e71674da3",
+  "last_modified": 1676900234866,
+  "schema": 1676900227808
+}

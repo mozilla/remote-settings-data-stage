@@ -1,1 +1,27 @@
-{"click":{"optIn":"#pwa-consent-layer-accept-all-button","optOut":"[data-test=\"pwa-consent-layer-deny-all\"]","presence":"[data-test=\"mms-privacy-layer\"]"},"cookies":{"optOut":[{"name":"pwaconsent","value":"v:1.0~required:1&clf:1,cli:1,gfb:1,gtm:1,jot:1,ocx:1|comfort:0&baz:0,cne:0,con:0,fix:0,gfa:0,goa:0,gom:0,grc:0,grv:0,inm:0,lib:0,lob:0,opt:0,orc:0,ore:0,pcl:0,sen:0,sis:0,spe:0,sst:0,swo:0,twi:0,usw:0,usz:0,yte:0|marketing:0&cri:0,eam:0,fab:0,fbc:0,fcm:0,gac:0,gad:0,gcl:0,gcm:0,gdv:0,gos:0,gse:0,msb:0,omp:0,pin:0,ttd:0,twt:0|"}]},"domains":["mediamarkt.at","mediamarkt.be","mediamarkt.de","mediamarkt.es","mediamarkt.nl","mediamarkt.pl","saturn.de"],"id":"2a2b8102-d276-4ece-afbd-005e8e917d18","last_modified":1714780808002,"schema":1714435207589}
+{
+  "click": {
+    "optIn": "#pwa-consent-layer-accept-all-button",
+    "optOut": "[data-test=\"pwa-consent-layer-deny-all\"]",
+    "presence": "[data-test=\"mms-privacy-layer\"]"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "pwaconsent",
+        "value": "v:1.0~required:1&clf:1,cli:1,gfb:1,gtm:1,jot:1,ocx:1|comfort:0&baz:0,cne:0,con:0,fix:0,gfa:0,goa:0,gom:0,grc:0,grv:0,inm:0,lib:0,lob:0,opt:0,orc:0,ore:0,pcl:0,sen:0,sis:0,spe:0,sst:0,swo:0,twi:0,usw:0,usz:0,yte:0|marketing:0&cri:0,eam:0,fab:0,fbc:0,fcm:0,gac:0,gad:0,gcl:0,gcm:0,gdv:0,gos:0,gse:0,msb:0,omp:0,pin:0,ttd:0,twt:0|"
+      }
+    ]
+  },
+  "domains": [
+    "mediamarkt.at",
+    "mediamarkt.be",
+    "mediamarkt.de",
+    "mediamarkt.es",
+    "mediamarkt.nl",
+    "mediamarkt.pl",
+    "saturn.de"
+  ],
+  "id": "2a2b8102-d276-4ece-afbd-005e8e917d18",
+  "last_modified": 1714780808002,
+  "schema": 1714435207589
+}

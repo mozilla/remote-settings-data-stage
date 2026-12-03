@@ -1,1 +1,26 @@
-{"click":{"optIn":"a#et_cookie_consent_allow","presence":"div.et_cookie_consent"},"cookies":{"optIn":[{"name":"et_cookies","value":"on"}],"optOut":[{"name":"et_cookies","value":"off"}]},"domains":["elegantthemes.com"],"id":"ae4a00ba-e49c-4376-a5a7-67d9b647342d","last_modified":1670460510082,"schema":1670460469453}
+{
+  "click": {
+    "optIn": "a#et_cookie_consent_allow",
+    "presence": "div.et_cookie_consent"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "et_cookies",
+        "value": "on"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "et_cookies",
+        "value": "off"
+      }
+    ]
+  },
+  "domains": [
+    "elegantthemes.com"
+  ],
+  "id": "ae4a00ba-e49c-4376-a5a7-67d9b647342d",
+  "last_modified": 1670460510082,
+  "schema": 1670460469453
+}

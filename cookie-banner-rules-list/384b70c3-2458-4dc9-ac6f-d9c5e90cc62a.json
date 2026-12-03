@@ -1,1 +1,30 @@
-{"click":{"optIn":"button.cb_accept","presence":"[data-module=\"cookieBanner\"]"},"cookies":{"optIn":[{"host":"ok.ru","name":"cookieChoice","unsetValue":"\"\"","value":"\"PRIVACY,1,2,3\""}],"optOut":[{"host":"ok.ru","name":"cookieChoice","unsetValue":"\"\"","value":"PRIVACY"}]},"domains":["ok.ru"],"id":"384b70c3-2458-4dc9-ac6f-d9c5e90cc62a","last_modified":1700784005535,"schema":1700784004340}
+{
+  "click": {
+    "optIn": "button.cb_accept",
+    "presence": "[data-module=\"cookieBanner\"]"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "host": "ok.ru",
+        "name": "cookieChoice",
+        "unsetValue": "\"\"",
+        "value": "\"PRIVACY,1,2,3\""
+      }
+    ],
+    "optOut": [
+      {
+        "host": "ok.ru",
+        "name": "cookieChoice",
+        "unsetValue": "\"\"",
+        "value": "PRIVACY"
+      }
+    ]
+  },
+  "domains": [
+    "ok.ru"
+  ],
+  "id": "384b70c3-2458-4dc9-ac6f-d9c5e90cc62a",
+  "last_modified": 1700784005535,
+  "schema": 1700784004340
+}

@@ -1,1 +1,20 @@
-{"click":{"optIn":"button.accept-consent","presence":"section#cookieconsentpopup"},"cookies":{"optIn":[{"name":"consent_cookie","value":"1"}]},"domains":["worldbank.org"],"id":"efe049ac-d21c-4fa6-b559-5c47b5ce307b","last_modified":1670460510337,"schema":1670460466343}
+{
+  "click": {
+    "optIn": "button.accept-consent",
+    "presence": "section#cookieconsentpopup"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "consent_cookie",
+        "value": "1"
+      }
+    ]
+  },
+  "domains": [
+    "worldbank.org"
+  ],
+  "id": "efe049ac-d21c-4fa6-b559-5c47b5ce307b",
+  "last_modified": 1670460510337,
+  "schema": 1670460466343
+}

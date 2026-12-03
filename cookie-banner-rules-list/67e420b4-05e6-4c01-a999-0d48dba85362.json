@@ -1,1 +1,26 @@
-{"click":{"optIn":"a#kmcc-accept-all-cookies","presence":"div.kmcc-cookie-bar__footer__preferences__second"},"cookies":{"optIn":[{"name":"legal_cookie","value":"%7B%22cookies%22%3A%7B%22functional_cookie%22%3A%22true%22%2C%22analyzing_cookie%22%3A%22true%22%7D%2C%22cookie_log_id%22%3A%2225634502%22%2C%22cookie_version%22%3A20200608%7D"}],"optOut":[{"name":"legal_cookie","value":"%7B%22cookies%22%3A%7B%22functional_cookie%22%3A%22true%22%2C%22analyzing_cookie%22%3A%22false%22%2C%22marketing_cookie%22%3A%22false%22%7D%2C%22cookie_log_id%22%3A%2225634476%22%2C%22cookie_version%22%3A20200608%7D"}]},"domains":["meteo.be"],"id":"67e420b4-05e6-4c01-a999-0d48dba85362","last_modified":1670460508452,"schema":1670460486730}
+{
+  "click": {
+    "optIn": "a#kmcc-accept-all-cookies",
+    "presence": "div.kmcc-cookie-bar__footer__preferences__second"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "legal_cookie",
+        "value": "%7B%22cookies%22%3A%7B%22functional_cookie%22%3A%22true%22%2C%22analyzing_cookie%22%3A%22true%22%7D%2C%22cookie_log_id%22%3A%2225634502%22%2C%22cookie_version%22%3A20200608%7D"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "legal_cookie",
+        "value": "%7B%22cookies%22%3A%7B%22functional_cookie%22%3A%22true%22%2C%22analyzing_cookie%22%3A%22false%22%2C%22marketing_cookie%22%3A%22false%22%7D%2C%22cookie_log_id%22%3A%2225634476%22%2C%22cookie_version%22%3A20200608%7D"
+      }
+    ]
+  },
+  "domains": [
+    "meteo.be"
+  ],
+  "id": "67e420b4-05e6-4c01-a999-0d48dba85362",
+  "last_modified": 1670460508452,
+  "schema": 1670460486730
+}

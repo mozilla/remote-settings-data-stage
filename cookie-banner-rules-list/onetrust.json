@@ -1,1 +1,11 @@
-{"click":{"optIn":".banner-actions-container > #onetrust-accept-btn-handler, #onetrust-button-group > #onetrust-accept-btn-handler, .onetrust-banner-options > #onetrust-accept-btn-handler","optOut":".banner-actions-container > #onetrust-reject-all-handler, #onetrust-button-group > #onetrust-reject-all-handler, .onetrust-banner-options > #onetrust-reject-all-handler","presence":"#onetrust-consent-sdk"},"domains":[],"id":"onetrust","last_modified":1700092803951,"schema":1699660805055}
+{
+  "click": {
+    "optIn": ".banner-actions-container > #onetrust-accept-btn-handler, #onetrust-button-group > #onetrust-accept-btn-handler, .onetrust-banner-options > #onetrust-accept-btn-handler",
+    "optOut": ".banner-actions-container > #onetrust-reject-all-handler, #onetrust-button-group > #onetrust-reject-all-handler, .onetrust-banner-options > #onetrust-reject-all-handler",
+    "presence": "#onetrust-consent-sdk"
+  },
+  "domains": [],
+  "id": "onetrust",
+  "last_modified": 1700092803951,
+  "schema": 1699660805055
+}

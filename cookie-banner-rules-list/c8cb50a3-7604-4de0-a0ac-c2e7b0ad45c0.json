@@ -1,1 +1,32 @@
-{"click":{"optIn":"#Cookies_consent_btn","optOut":"#Cookies_consent_internal_btn","presence":"#qkies_info"},"cookies":{"optIn":[{"name":"cookiesconsent","value":"true"}],"optOut":[{"name":"cookiesconsent","value":"internal"}]},"domains":["dreammachines.by","dreammachines.eu","dreammachines.io","dreammachines.nl","dreammachines.pl","dreammachines.ru"],"id":"c8cb50a3-7604-4de0-a0ac-c2e7b0ad45c0","last_modified":1702598407554,"schema":1702080005752}
+{
+  "click": {
+    "optIn": "#Cookies_consent_btn",
+    "optOut": "#Cookies_consent_internal_btn",
+    "presence": "#qkies_info"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "cookiesconsent",
+        "value": "true"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "cookiesconsent",
+        "value": "internal"
+      }
+    ]
+  },
+  "domains": [
+    "dreammachines.by",
+    "dreammachines.eu",
+    "dreammachines.io",
+    "dreammachines.nl",
+    "dreammachines.pl",
+    "dreammachines.ru"
+  ],
+  "id": "c8cb50a3-7604-4de0-a0ac-c2e7b0ad45c0",
+  "last_modified": 1702598407554,
+  "schema": 1702080005752
+}

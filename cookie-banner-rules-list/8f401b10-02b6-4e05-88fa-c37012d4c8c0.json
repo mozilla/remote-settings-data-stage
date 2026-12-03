@@ -1,1 +1,53 @@
-{"click":{"optIn":".cc-btn.cc-allow","optOut":".cc-btn.cc-deny","presence":".cc-window.cc-banner"},"cookies":{"optOut":[{"name":"cookieconsent_status","value":"deny"}]},"domains":["decathlon.nc","decathlon.re","magnite.com","mecklenburg-vorpommern.de","omv.com","omv.at","omv.bg","omv.de","omv.nz","omv.no","omv.ro","omv.co.rs","omv.sk","omv.cz","omv.tn","omv.ae","omv.hu","omv.si","omv-gas.com","omv-gas.at","omv-gas.be","omv-gas.de","omv-gas.hu","omv-gas.nl","omv-gas.com.tr","omv-gas-storage.com","omvpetrom.com","petrom.ro","petrom.md","avanti.at","avanti-tankstellen.de","diskonttanken.at","tocimceneje.si"],"id":"8f401b10-02b6-4e05-88fa-c37012d4c8c0","last_modified":1714780807836,"schema":1714780806710}
+{
+  "click": {
+    "optIn": ".cc-btn.cc-allow",
+    "optOut": ".cc-btn.cc-deny",
+    "presence": ".cc-window.cc-banner"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "cookieconsent_status",
+        "value": "deny"
+      }
+    ]
+  },
+  "domains": [
+    "decathlon.nc",
+    "decathlon.re",
+    "magnite.com",
+    "mecklenburg-vorpommern.de",
+    "omv.com",
+    "omv.at",
+    "omv.bg",
+    "omv.de",
+    "omv.nz",
+    "omv.no",
+    "omv.ro",
+    "omv.co.rs",
+    "omv.sk",
+    "omv.cz",
+    "omv.tn",
+    "omv.ae",
+    "omv.hu",
+    "omv.si",
+    "omv-gas.com",
+    "omv-gas.at",
+    "omv-gas.be",
+    "omv-gas.de",
+    "omv-gas.hu",
+    "omv-gas.nl",
+    "omv-gas.com.tr",
+    "omv-gas-storage.com",
+    "omvpetrom.com",
+    "petrom.ro",
+    "petrom.md",
+    "avanti.at",
+    "avanti-tankstellen.de",
+    "diskonttanken.at",
+    "tocimceneje.si"
+  ],
+  "id": "8f401b10-02b6-4e05-88fa-c37012d4c8c0",
+  "last_modified": 1714780807836,
+  "schema": 1714780806710
+}

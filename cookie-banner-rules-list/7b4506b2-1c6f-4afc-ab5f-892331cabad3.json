@@ -1,1 +1,33 @@
-{"click":{"optIn":"#acceptAllQuick","optOut":"#rejectAllQuick","presence":"#gdpr-component"},"cookies":{"optOut":[{"name":"cookieConsent","value":"%7B%22strictlyNecessary%22:true,%22preferences%22:false,%22marketing%22:false,%22statistics%22:false%7D"},{"name":"cookieConsentVersion","value":"V3"},{"name":"purpose_cookie","value":"1"},{"name":"receiver_cookie","value":"14"}]},"domains":["telekom.sk"],"id":"7b4506b2-1c6f-4afc-ab5f-892331cabad3","last_modified":1714780808009,"schema":1714435207589}
+{
+  "click": {
+    "optIn": "#acceptAllQuick",
+    "optOut": "#rejectAllQuick",
+    "presence": "#gdpr-component"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "cookieConsent",
+        "value": "%7B%22strictlyNecessary%22:true,%22preferences%22:false,%22marketing%22:false,%22statistics%22:false%7D"
+      },
+      {
+        "name": "cookieConsentVersion",
+        "value": "V3"
+      },
+      {
+        "name": "purpose_cookie",
+        "value": "1"
+      },
+      {
+        "name": "receiver_cookie",
+        "value": "14"
+      }
+    ]
+  },
+  "domains": [
+    "telekom.sk"
+  ],
+  "id": "7b4506b2-1c6f-4afc-ab5f-892331cabad3",
+  "last_modified": 1714780808009,
+  "schema": 1714435207589
+}

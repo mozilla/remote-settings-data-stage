@@ -1,1 +1,15 @@
-{"click":{"optIn":"#accept_all_cookies_button","optOut":"#decline_cookies_button","presence":"#ccpa_consent_banner","runContext":"child"},"cookies":{},"domains":["dropbox.com"],"id":"7f82a27a-eaf8-4c16-b15e-66b5efe62fa2","last_modified":1700784005655,"schema":1700313536322}
+{
+  "click": {
+    "optIn": "#accept_all_cookies_button",
+    "optOut": "#decline_cookies_button",
+    "presence": "#ccpa_consent_banner",
+    "runContext": "child"
+  },
+  "cookies": {},
+  "domains": [
+    "dropbox.com"
+  ],
+  "id": "7f82a27a-eaf8-4c16-b15e-66b5efe62fa2",
+  "last_modified": 1700784005655,
+  "schema": 1700313536322
+}

@@ -1,1 +1,26 @@
-{"click":{"optIn":"[name=\"accept\"]","presence":".ck-notiz"},"cookies":{"optIn":[{"name":"cookieSettings","value":"%7B%22necessary%22%3Atrue%2C%22analytics%22%3Atrue%2C%22thirdParty%22%3Atrue%2C%22dismissed%22%3Atrue%7D"}],"optOut":[{"name":"cookieSettings","value":"%7B%22necessary%22%3Atrue%2C%22analytics%22%3Afalse%2C%22thirdParty%22%3Afalse%2C%22dismissed%22%3Atrue%7D"}]},"domains":["creative.com"],"id":"32fc1292-e26f-49c8-8de8-c41966c0bd34","last_modified":1702598407559,"schema":1702080005752}
+{
+  "click": {
+    "optIn": "[name=\"accept\"]",
+    "presence": ".ck-notiz"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "cookieSettings",
+        "value": "%7B%22necessary%22%3Atrue%2C%22analytics%22%3Atrue%2C%22thirdParty%22%3Atrue%2C%22dismissed%22%3Atrue%7D"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "cookieSettings",
+        "value": "%7B%22necessary%22%3Atrue%2C%22analytics%22%3Afalse%2C%22thirdParty%22%3Afalse%2C%22dismissed%22%3Atrue%7D"
+      }
+    ]
+  },
+  "domains": [
+    "creative.com"
+  ],
+  "id": "32fc1292-e26f-49c8-8de8-c41966c0bd34",
+  "last_modified": 1702598407559,
+  "schema": 1702080005752
+}

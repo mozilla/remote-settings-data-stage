@@ -1,1 +1,30 @@
-{"click":{"optIn":"button.button-accept-cookie","presence":"div.banner-overlay"},"cookies":{"optIn":[{"name":"analytics_accepted","value":"true"},{"name":"cookie_accepted","value":"true"}],"optOut":[{"name":"cookies_denied","value":"true"}]},"domains":["aboutcookies.org"],"id":"2de3ce99-ba76-417e-851c-87e0c4035180","last_modified":1670460510012,"schema":1670460469453}
+{
+  "click": {
+    "optIn": "button.button-accept-cookie",
+    "presence": "div.banner-overlay"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "analytics_accepted",
+        "value": "true"
+      },
+      {
+        "name": "cookie_accepted",
+        "value": "true"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "cookies_denied",
+        "value": "true"
+      }
+    ]
+  },
+  "domains": [
+    "aboutcookies.org"
+  ],
+  "id": "2de3ce99-ba76-417e-851c-87e0c4035180",
+  "last_modified": 1670460510012,
+  "schema": 1670460469453
+}

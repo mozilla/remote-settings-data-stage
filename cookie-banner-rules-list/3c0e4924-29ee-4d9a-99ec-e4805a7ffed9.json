@@ -1,1 +1,51 @@
-{"click":{"optIn":"#btn-allowAllCookie","optOut":"#btn-rejectAllCookie","presence":"#cc-window"},"cookies":{"optIn":[{"name":"_youtube_vimeo_vid","value":"allow"},{"name":"cookieControllerStatus","value":"allow"},{"name":"functionalCookieStatus","value":"allow"},{"name":"googleAnalyticsCookieStatus","value":"allow"}],"optOut":[{"name":"_youtube_vimeo_vid","value":"deny"},{"name":"cookieControllerStatus","value":"deny"},{"name":"functionalCookieStatus","value":"deny"},{"name":"googleAnalyticsCookieStatus","value":"deny"}]},"domains":["verbatim.co.il"],"id":"3c0e4924-29ee-4d9a-99ec-e4805a7ffed9","last_modified":1710288005925,"schema":1710174279312}
+{
+  "click": {
+    "optIn": "#btn-allowAllCookie",
+    "optOut": "#btn-rejectAllCookie",
+    "presence": "#cc-window"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "_youtube_vimeo_vid",
+        "value": "allow"
+      },
+      {
+        "name": "cookieControllerStatus",
+        "value": "allow"
+      },
+      {
+        "name": "functionalCookieStatus",
+        "value": "allow"
+      },
+      {
+        "name": "googleAnalyticsCookieStatus",
+        "value": "allow"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "_youtube_vimeo_vid",
+        "value": "deny"
+      },
+      {
+        "name": "cookieControllerStatus",
+        "value": "deny"
+      },
+      {
+        "name": "functionalCookieStatus",
+        "value": "deny"
+      },
+      {
+        "name": "googleAnalyticsCookieStatus",
+        "value": "deny"
+      }
+    ]
+  },
+  "domains": [
+    "verbatim.co.il"
+  ],
+  "id": "3c0e4924-29ee-4d9a-99ec-e4805a7ffed9",
+  "last_modified": 1710288005925,
+  "schema": 1710174279312
+}

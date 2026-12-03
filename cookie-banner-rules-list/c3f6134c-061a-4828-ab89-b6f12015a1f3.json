@@ -1,1 +1,27 @@
-{"click":{"optIn":"button.eu-cookie-compliance-secondary-button","optOut":"button.eu-cookie-compliance-default-button","presence":"div#popup-buttons"},"cookies":{"optIn":[{"name":"cookie-agreed","value":"1"}],"optOut":[{"name":"cookie-agreed","value":"0"}]},"domains":["gsis.gr"],"id":"c3f6134c-061a-4828-ab89-b6f12015a1f3","last_modified":1670460507818,"schema":1670460477960}
+{
+  "click": {
+    "optIn": "button.eu-cookie-compliance-secondary-button",
+    "optOut": "button.eu-cookie-compliance-default-button",
+    "presence": "div#popup-buttons"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "cookie-agreed",
+        "value": "1"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "cookie-agreed",
+        "value": "0"
+      }
+    ]
+  },
+  "domains": [
+    "gsis.gr"
+  ],
+  "id": "c3f6134c-061a-4828-ab89-b6f12015a1f3",
+  "last_modified": 1670460507818,
+  "schema": 1670460477960
+}

@@ -1,1 +1,21 @@
-{"click":{"optIn":"#modals #accept-all","optOut":"#modals #decline-all","presence":"#modals"},"cookies":{"optOut":[{"name":"cookies","value":"%7B%22submitted%22%3A%222050-01-01T00%3A00%3A00Z%22%2C%22consent%22%3A%7B%22statistics%22%3Afalse%2C%22marketing%22%3Afalse%7D%7D"}]},"domains":["deutschetelekomitsolutions.sk"],"id":"2f9c701b-8b1f-4f44-82cc-e79d717e390f","last_modified":1714780808021,"schema":1714435207589}
+{
+  "click": {
+    "optIn": "#modals #accept-all",
+    "optOut": "#modals #decline-all",
+    "presence": "#modals"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "cookies",
+        "value": "%7B%22submitted%22%3A%222050-01-01T00%3A00%3A00Z%22%2C%22consent%22%3A%7B%22statistics%22%3Afalse%2C%22marketing%22%3Afalse%7D%7D"
+      }
+    ]
+  },
+  "domains": [
+    "deutschetelekomitsolutions.sk"
+  ],
+  "id": "2f9c701b-8b1f-4f44-82cc-e79d717e390f",
+  "last_modified": 1714780808021,
+  "schema": 1714435207589
+}

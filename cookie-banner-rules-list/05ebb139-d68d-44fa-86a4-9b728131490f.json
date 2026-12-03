@@ -1,1 +1,20 @@
-{"click":{"optIn":"a.info-link-close","presence":"div#privacy-policy-link-wrapper"},"cookies":{"optIn":[{"name":"PRIVACY_POLICY_INFO_2018_OPT_OUT","value":"yes"}]},"domains":["uio.no"],"id":"05ebb139-d68d-44fa-86a4-9b728131490f","last_modified":1670460507143,"schema":1670460498744}
+{
+  "click": {
+    "optIn": "a.info-link-close",
+    "presence": "div#privacy-policy-link-wrapper"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "PRIVACY_POLICY_INFO_2018_OPT_OUT",
+        "value": "yes"
+      }
+    ]
+  },
+  "domains": [
+    "uio.no"
+  ],
+  "id": "05ebb139-d68d-44fa-86a4-9b728131490f",
+  "last_modified": 1670460507143,
+  "schema": 1670460498744
+}

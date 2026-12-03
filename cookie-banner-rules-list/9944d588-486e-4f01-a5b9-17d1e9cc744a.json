@@ -1,1 +1,20 @@
-{"click":{"optIn":"button.cookie-close","presence":"div#cookiesBar"},"cookies":{"optIn":[{"name":"cookieBarSeen","value":"true"}]},"domains":["olx.ua"],"id":"9944d588-486e-4f01-a5b9-17d1e9cc744a","last_modified":1670460509527,"schema":1670460476250}
+{
+  "click": {
+    "optIn": "button.cookie-close",
+    "presence": "div#cookiesBar"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "cookieBarSeen",
+        "value": "true"
+      }
+    ]
+  },
+  "domains": [
+    "olx.ua"
+  ],
+  "id": "9944d588-486e-4f01-a5b9-17d1e9cc744a",
+  "last_modified": 1670460509527,
+  "schema": 1670460476250
+}

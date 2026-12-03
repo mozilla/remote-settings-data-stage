@@ -1,1 +1,27 @@
-{"click":{"optIn":"button.orejime-Notice-saveButton","optOut":"button.orejime-Notice-declineButton","presence":"div.orejime-Notice"},"cookies":{"optIn":[{"name":"fedconsent","value":"{\"essential\":true,\"functional\":true,\"matomo\":true}"}],"optOut":[{"name":"fedconsent","value":"{\"essential\":true,\"functional\":true,\"matomo\":false}"}]},"domains":["belgium.be"],"id":"98fcb883-013a-4858-a181-28c87e399c42","last_modified":1670460508235,"schema":1670460483211}
+{
+  "click": {
+    "optIn": "button.orejime-Notice-saveButton",
+    "optOut": "button.orejime-Notice-declineButton",
+    "presence": "div.orejime-Notice"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "fedconsent",
+        "value": "{\"essential\":true,\"functional\":true,\"matomo\":true}"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "fedconsent",
+        "value": "{\"essential\":true,\"functional\":true,\"matomo\":false}"
+      }
+    ]
+  },
+  "domains": [
+    "belgium.be"
+  ],
+  "id": "98fcb883-013a-4858-a181-28c87e399c42",
+  "last_modified": 1670460508235,
+  "schema": 1670460483211
+}

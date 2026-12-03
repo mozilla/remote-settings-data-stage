@@ -1,1 +1,27 @@
-{"click":{"optIn":".cc-dismiss","optOut":".cc-deny","presence":".cc-window"},"cookies":{"optIn":[{"name":"cookieconsent_status","value":"dismiss"}],"optOut":[{"name":"cookieconsent_status","value":"deny"}]},"domains":["zotac.com"],"id":"4159a3d2-f331-4d56-b051-a753c7e1308a","last_modified":1702598407507,"schema":1702080005752}
+{
+  "click": {
+    "optIn": ".cc-dismiss",
+    "optOut": ".cc-deny",
+    "presence": ".cc-window"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "cookieconsent_status",
+        "value": "dismiss"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "cookieconsent_status",
+        "value": "deny"
+      }
+    ]
+  },
+  "domains": [
+    "zotac.com"
+  ],
+  "id": "4159a3d2-f331-4d56-b051-a753c7e1308a",
+  "last_modified": 1702598407507,
+  "schema": 1702080005752
+}

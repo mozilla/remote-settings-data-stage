@@ -1,1 +1,20 @@
-{"click":{"optIn":"a.button--default","presence":"div#cookie-notification"},"cookies":{"optIn":[{"name":"mdpi_cookies_accepted","value":"1"}]},"domains":["mdpi.com"],"id":"4f9c6403-4953-48aa-a8d7-d7acf177d437","last_modified":1670460510167,"schema":1670460467881}
+{
+  "click": {
+    "optIn": "a.button--default",
+    "presence": "div#cookie-notification"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "mdpi_cookies_accepted",
+        "value": "1"
+      }
+    ]
+  },
+  "domains": [
+    "mdpi.com"
+  ],
+  "id": "4f9c6403-4953-48aa-a8d7-d7acf177d437",
+  "last_modified": 1670460510167,
+  "schema": 1670460467881
+}

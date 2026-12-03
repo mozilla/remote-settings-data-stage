@@ -1,1 +1,24 @@
-{"click":{"optIn":".btn--primary","presence":"div#cookie-consent"},"cookies":{"optIn":[{"name":"cookie_consent_essential","value":"true"},{"name":"cookie_consent_marketing","value":"true"}]},"domains":["opera.com"],"id":"09884f7b-ef06-45dd-9bda-960b5c6b7232","last_modified":1670460509610,"schema":1670460472729}
+{
+  "click": {
+    "optIn": ".btn--primary",
+    "presence": "div#cookie-consent"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "cookie_consent_essential",
+        "value": "true"
+      },
+      {
+        "name": "cookie_consent_marketing",
+        "value": "true"
+      }
+    ]
+  },
+  "domains": [
+    "opera.com"
+  ],
+  "id": "09884f7b-ef06-45dd-9bda-960b5c6b7232",
+  "last_modified": 1670460509610,
+  "schema": 1670460472729
+}

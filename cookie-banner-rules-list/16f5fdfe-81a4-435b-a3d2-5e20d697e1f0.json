@@ -1,1 +1,34 @@
-{"click":{"optIn":"button.rounded-button--tertiary","presence":"div.legal-consent"},"cookies":{"optIn":[{"name":"mal_consent_gdpr_remarketing","value":"t"},{"name":"mal_consent_gdpr_personalization","value":"t"}],"optOut":[{"name":"mal_consent_gdpr_remarketing","value":"f"},{"name":"mal_consent_gdpr_personalization","value":"f"}]},"domains":["mall.sk"],"id":"16f5fdfe-81a4-435b-a3d2-5e20d697e1f0","last_modified":1670460507003,"schema":1670460497058}
+{
+  "click": {
+    "optIn": "button.rounded-button--tertiary",
+    "presence": "div.legal-consent"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "mal_consent_gdpr_remarketing",
+        "value": "t"
+      },
+      {
+        "name": "mal_consent_gdpr_personalization",
+        "value": "t"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "mal_consent_gdpr_remarketing",
+        "value": "f"
+      },
+      {
+        "name": "mal_consent_gdpr_personalization",
+        "value": "f"
+      }
+    ]
+  },
+  "domains": [
+    "mall.sk"
+  ],
+  "id": "16f5fdfe-81a4-435b-a3d2-5e20d697e1f0",
+  "last_modified": 1670460507003,
+  "schema": 1670460497058
+}

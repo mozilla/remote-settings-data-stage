@@ -1,1 +1,20 @@
-{"click":{"optIn":"div.boton_cookies","presence":"div#popup_cookies"},"cookies":{"optIn":[{"name":"accept_cookies","value":"ok"}]},"domains":["aemet.es"],"id":"60ea2eca-10af-47d1-a240-cbdf44519e9d","last_modified":1676900234818,"schema":1676900228955}
+{
+  "click": {
+    "optIn": "div.boton_cookies",
+    "presence": "div#popup_cookies"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "accept_cookies",
+        "value": "ok"
+      }
+    ]
+  },
+  "domains": [
+    "aemet.es"
+  ],
+  "id": "60ea2eca-10af-47d1-a240-cbdf44519e9d",
+  "last_modified": 1676900234818,
+  "schema": 1676900228955
+}

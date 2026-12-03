@@ -1,1 +1,20 @@
-{"click":{"optIn":"button.cookie-banner__button","presence":"div#cookie-banner"},"cookies":{"optIn":[{"name":"tv2samtykke","value":"1"}]},"domains":["tv2.no"],"id":"b2a31215-49cc-4edb-801d-09d6ec435848","last_modified":1670460507735,"schema":1670460476250}
+{
+  "click": {
+    "optIn": "button.cookie-banner__button",
+    "presence": "div#cookie-banner"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "tv2samtykke",
+        "value": "1"
+      }
+    ]
+  },
+  "domains": [
+    "tv2.no"
+  ],
+  "id": "b2a31215-49cc-4edb-801d-09d6ec435848",
+  "last_modified": 1670460507735,
+  "schema": 1670460476250
+}
