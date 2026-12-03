@@ -1,1 +1,100 @@
-{"attachment":{"enabled":false,"required":false},"bucket":"main-preview","displayFields":["width","name","height","pixelRatio","touch","userAgent","featured"],"id":"devtools-devices","last_modified":1796142341072,"schema":{"properties":{"featured":{"description":"Whether or not the device will be displayed in Responsive Design devices list","title":"Featured","type":"boolean"},"height":{"description":"The viewport height of the device","title":"Height","type":"integer"},"name":{"description":"The name of the device (e.g. Nexus 5X, \u2026)","title":"Name","type":"string"},"pixelRatio":{"description":"Pixel ratio of the device","pattern":"^\\d*\\.?\\d*$","title":"DPR","type":"string"},"touch":{"description":"Indicate if the device has touch capabilities","title":"Touch Screen","type":"boolean"},"type":{"description":"The type of the device (one of phones, tablets, laptops, televisions)","enum":["phones","tablets","laptops","televisions"],"title":"Type","type":"string"},"userAgent":{"description":"The user agent that will be applied when selecting the device","title":"User Agent","type":"string"},"width":{"description":"The viewport width of the device","title":"Width","type":"integer"}},"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"3t9mtpsdy7itm18miecrrnnsbu","signature":"auKeVfU4JRVdbhp0tF-OfCk_Ab8sxAeDee10buGmmd6zA7lIz-kZbQM1cyJOY8-RzUqlukG0GFMGzfFSs8QWW0-a4oKYiAtxdrS9eo92KGwROeLtnkTP8W5kXCcliwqC","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"3t9mtpsdy7itm18miecrrnnsbu","signature":"auKeVfU4JRVdbhp0tF-OfCk_Ab8sxAeDee10buGmmd6zA7lIz-kZbQM1cyJOY8-RzUqlukG0GFMGzfFSs8QWW0-a4oKYiAtxdrS9eo92KGwROeLtnkTP8W5kXCcliwqC","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"3vsraobcjclqz379dkd3zyxngq","signature":"0dlP_cHJ8sIy9-B2vxKFsZKBXo6fUi6O6EcFQi4bvt2dm8_CbQSUEX1DS19SwepVIsvoTFkQKpGXZqWjE7zE_pSwi2KdSX2kZwmVsCLeCnQADf6MyWE_xMwmVGRI1Q6_","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}],"sort":"-last_modified"}
+{
+  "attachment": {
+    "enabled": false,
+    "required": false
+  },
+  "bucket": "main-preview",
+  "displayFields": [
+    "width",
+    "name",
+    "height",
+    "pixelRatio",
+    "touch",
+    "userAgent",
+    "featured"
+  ],
+  "id": "devtools-devices",
+  "last_modified": 1796142341072,
+  "schema": {
+    "properties": {
+      "featured": {
+        "description": "Whether or not the device will be displayed in Responsive Design devices list",
+        "title": "Featured",
+        "type": "boolean"
+      },
+      "height": {
+        "description": "The viewport height of the device",
+        "title": "Height",
+        "type": "integer"
+      },
+      "name": {
+        "description": "The name of the device (e.g. Nexus 5X, \u2026)",
+        "title": "Name",
+        "type": "string"
+      },
+      "pixelRatio": {
+        "description": "Pixel ratio of the device",
+        "pattern": "^\\d*\\.?\\d*$",
+        "title": "DPR",
+        "type": "string"
+      },
+      "touch": {
+        "description": "Indicate if the device has touch capabilities",
+        "title": "Touch Screen",
+        "type": "boolean"
+      },
+      "type": {
+        "description": "The type of the device (one of phones, tablets, laptops, televisions)",
+        "enum": [
+          "phones",
+          "tablets",
+          "laptops",
+          "televisions"
+        ],
+        "title": "Type",
+        "type": "string"
+      },
+      "userAgent": {
+        "description": "The user agent that will be applied when selecting the device",
+        "title": "User Agent",
+        "type": "string"
+      },
+      "width": {
+        "description": "The viewport width of the device",
+        "title": "Width",
+        "type": "integer"
+      }
+    },
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "3t9mtpsdy7itm18miecrrnnsbu",
+    "signature": "auKeVfU4JRVdbhp0tF-OfCk_Ab8sxAeDee10buGmmd6zA7lIz-kZbQM1cyJOY8-RzUqlukG0GFMGzfFSs8QWW0-a4oKYiAtxdrS9eo92KGwROeLtnkTP8W5kXCcliwqC",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "3t9mtpsdy7itm18miecrrnnsbu",
+      "signature": "auKeVfU4JRVdbhp0tF-OfCk_Ab8sxAeDee10buGmmd6zA7lIz-kZbQM1cyJOY8-RzUqlukG0GFMGzfFSs8QWW0-a4oKYiAtxdrS9eo92KGwROeLtnkTP8W5kXCcliwqC",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "3vsraobcjclqz379dkd3zyxngq",
+      "signature": "0dlP_cHJ8sIy9-B2vxKFsZKBXo6fUi6O6EcFQi4bvt2dm8_CbQSUEX1DS19SwepVIsvoTFkQKpGXZqWjE7zE_pSwi2KdSX2kZwmVsCLeCnQADf6MyWE_xMwmVGRI1Q6_",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ],
+  "sort": "-last_modified"
+}
