@@ -1,1 +1,6 @@
-{"Domain":"hetzner.com","id":"d7b2bdd7-3853-4244-aec9-e84044fc36b0","last_modified":1747328500125,"password-rules":"minlength: 8; required: lower; required: upper; required: digit; required: [-^!$%/()=?+#.,;:~*@{}_&[]];"}
+{
+  "Domain": "hetzner.com",
+  "id": "d7b2bdd7-3853-4244-aec9-e84044fc36b0",
+  "last_modified": 1747328500125,
+  "password-rules": "minlength: 8; required: lower; required: upper; required: digit; required: [-^!$%/()=?+#.,;:~*@{}_&[]];"
+}

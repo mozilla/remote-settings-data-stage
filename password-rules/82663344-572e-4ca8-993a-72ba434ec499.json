@@ -1,1 +1,6 @@
-{"Domain":"aeon.co.jp","id":"82663344-572e-4ca8-993a-72ba434ec499","last_modified":1729591442342,"password-rules":"minlength: 8; maxlength: 8; max-consecutive: 3; required: digit; required: upper,lower,[#$+./:=?@[^_|~]];"}
+{
+  "Domain": "aeon.co.jp",
+  "id": "82663344-572e-4ca8-993a-72ba434ec499",
+  "last_modified": 1729591442342,
+  "password-rules": "minlength: 8; maxlength: 8; max-consecutive: 3; required: digit; required: upper,lower,[#$+./:=?@[^_|~]];"
+}

@@ -1,1 +1,6 @@
-{"Domain":"splunk.com","id":"5dcd0175-76e4-479c-aa66-a21fff5cfbe5","last_modified":1624479191650,"password-rules":"minlength: 8; maxlength: 64; required: lower; required: upper; required: digit; required: [-!@#$%&*_+=<>];"}
+{
+  "Domain": "splunk.com",
+  "id": "5dcd0175-76e4-479c-aa66-a21fff5cfbe5",
+  "last_modified": 1624479191650,
+  "password-rules": "minlength: 8; maxlength: 64; required: lower; required: upper; required: digit; required: [-!@#$%&*_+=<>];"
+}

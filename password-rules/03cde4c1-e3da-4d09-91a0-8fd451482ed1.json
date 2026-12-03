@@ -1,1 +1,6 @@
-{"Domain":"mailbox.org","id":"03cde4c1-e3da-4d09-91a0-8fd451482ed1","last_modified":1624479191810,"password-rules":"minlength: 8; required: lower; required: upper; required: digit; allowed: [-!$\"%&/()=*+#.,;:@?{}[]];"}
+{
+  "Domain": "mailbox.org",
+  "id": "03cde4c1-e3da-4d09-91a0-8fd451482ed1",
+  "last_modified": 1624479191810,
+  "password-rules": "minlength: 8; required: lower; required: upper; required: digit; allowed: [-!$\"%&/()=*+#.,;:@?{}[]];"
+}

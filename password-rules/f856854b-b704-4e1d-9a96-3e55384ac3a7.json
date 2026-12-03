@@ -1,1 +1,6 @@
-{"Domain":"themovingportal.co.uk","id":"f856854b-b704-4e1d-9a96-3e55384ac3a7","last_modified":1751389213417,"password-rules":"minlength: 8; maxlength: 16; required: lower; required: upper; required: digit; allowed: [-@#$%^&*_+={}|\\:',?/'~\" ();.[]];"}
+{
+  "Domain": "themovingportal.co.uk",
+  "id": "f856854b-b704-4e1d-9a96-3e55384ac3a7",
+  "last_modified": 1751389213417,
+  "password-rules": "minlength: 8; maxlength: 16; required: lower; required: upper; required: digit; allowed: [-@#$%^&*_+={}|\\:',?/'~\" ();.[]];"
+}

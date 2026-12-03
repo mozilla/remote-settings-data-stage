@@ -1,1 +1,6 @@
-{"Domain":"subscribe.free.fr","id":"c786c4d8-3517-4cd6-ab62-3304fa4842e5","last_modified":1729591442094,"password-rules":"minlength: 8; maxlength: 16; required: lower; required: upper; required: digit; required: [!#&()*+/@[_]];"}
+{
+  "Domain": "subscribe.free.fr",
+  "id": "c786c4d8-3517-4cd6-ab62-3304fa4842e5",
+  "last_modified": 1729591442094,
+  "password-rules": "minlength: 8; maxlength: 16; required: lower; required: upper; required: digit; required: [!#&()*+/@[_]];"
+}

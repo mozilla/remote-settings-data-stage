@@ -1,1 +1,6 @@
-{"Domain":"milogin.michigan.gov","id":"84b726af-8b91-412d-acb3-7c843a5c0d02","last_modified":1729591442110,"password-rules":"minlength: 8; required: lower; required: upper; required: digit; required: [@#$!~&];"}
+{
+  "Domain": "milogin.michigan.gov",
+  "id": "84b726af-8b91-412d-acb3-7c843a5c0d02",
+  "last_modified": 1729591442110,
+  "password-rules": "minlength: 8; required: lower; required: upper; required: digit; required: [@#$!~&];"
+}
