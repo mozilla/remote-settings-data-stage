@@ -1,1 +1,27 @@
-{"excludeParams":[{"key":"iax"},{"key":"iar"},{"key":"iaxm"}],"id":"7425d45c-54e2-433b-81e1-fc72b782800f","includeParams":[{"canBeMissing":true,"key":"ia","values":["web"]}],"last_modified":1719431628448,"providerId":"duckduckgo","schema":1719431238780,"searchPageRegexp":"^https://duckduckgo\\.com/"}
+{
+  "excludeParams": [
+    {
+      "key": "iax"
+    },
+    {
+      "key": "iar"
+    },
+    {
+      "key": "iaxm"
+    }
+  ],
+  "id": "7425d45c-54e2-433b-81e1-fc72b782800f",
+  "includeParams": [
+    {
+      "canBeMissing": true,
+      "key": "ia",
+      "values": [
+        "web"
+      ]
+    }
+  ],
+  "last_modified": 1719431628448,
+  "providerId": "duckduckgo",
+  "schema": 1719431238780,
+  "searchPageRegexp": "^https://duckduckgo\\.com/"
+}

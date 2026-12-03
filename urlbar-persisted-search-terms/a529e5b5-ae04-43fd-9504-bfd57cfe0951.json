@@ -1,1 +1,19 @@
-{"excludeParams":[{"key":"udm","values":[]},{"key":"tbm","values":[]}],"filter_expression":"env.version|versionCompare(\"148.0a1\")>=0","id":"a529e5b5-ae04-43fd-9504-bfd57cfe0951","includeParams":[],"last_modified":1774539927232,"providerId":"google","schema":1774397596312,"searchPageRegexp":"^https://www\\.google\\.[^/]+/search\\b"}
+{
+  "excludeParams": [
+    {
+      "key": "udm",
+      "values": []
+    },
+    {
+      "key": "tbm",
+      "values": []
+    }
+  ],
+  "filter_expression": "env.version|versionCompare(\"148.0a1\")>=0",
+  "id": "a529e5b5-ae04-43fd-9504-bfd57cfe0951",
+  "includeParams": [],
+  "last_modified": 1774539927232,
+  "providerId": "google",
+  "schema": 1774397596312,
+  "searchPageRegexp": "^https://www\\.google\\.[^/]+/search\\b"
+}
