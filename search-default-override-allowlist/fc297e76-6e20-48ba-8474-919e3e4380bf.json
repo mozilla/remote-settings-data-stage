@@ -1,1 +1,14 @@
-{"engineName":"Qwant","id":"fc297e76-6e20-48ba-8474-919e3e4380bf","last_modified":1720805719030,"overridesAppIdv2":"qwant","overridesId":"qwant@search.mozilla.org","schema":1720805608344,"thirdPartyId":"opensearch@search.mozilla.org","urls":[{"search_url":"https://www.qwant.com?q={searchTerms}&client=opensearch"}]}
+{
+  "engineName": "Qwant",
+  "id": "fc297e76-6e20-48ba-8474-919e3e4380bf",
+  "last_modified": 1720805719030,
+  "overridesAppIdv2": "qwant",
+  "overridesId": "qwant@search.mozilla.org",
+  "schema": 1720805608344,
+  "thirdPartyId": "opensearch@search.mozilla.org",
+  "urls": [
+    {
+      "search_url": "https://www.qwant.com?q={searchTerms}&client=opensearch"
+    }
+  ]
+}

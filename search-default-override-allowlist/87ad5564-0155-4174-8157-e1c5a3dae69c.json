@@ -1,1 +1,41 @@
-{"engineName":"Startpage","id":"87ad5564-0155-4174-8157-e1c5a3dae69c","last_modified":1784177605451,"overridesAppIdv2":"startpage","overridesId":"startpage@search.mozilla.org","schema":1783900812578,"thirdPartyId":"{20fc2e06-e3e4-4b2b-812b-ab431220cada}","urls":[{"search_url":"https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=english"},{"search_url":"https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=espanol"},{"search_url":"https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=francais"},{"search_url":"https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=dansk"},{"search_url":"https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=deutsch"},{"search_url":"https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=nederlands"},{"search_url":"https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=norsk"},{"search_url":"https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=portugues"},{"search_url":"https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=svenska"},{"search_url":"https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=polski"}]}
+{
+  "engineName": "Startpage",
+  "id": "87ad5564-0155-4174-8157-e1c5a3dae69c",
+  "last_modified": 1784177605451,
+  "overridesAppIdv2": "startpage",
+  "overridesId": "startpage@search.mozilla.org",
+  "schema": 1783900812578,
+  "thirdPartyId": "{20fc2e06-e3e4-4b2b-812b-ab431220cada}",
+  "urls": [
+    {
+      "search_url": "https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=english"
+    },
+    {
+      "search_url": "https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=espanol"
+    },
+    {
+      "search_url": "https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=francais"
+    },
+    {
+      "search_url": "https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=dansk"
+    },
+    {
+      "search_url": "https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=deutsch"
+    },
+    {
+      "search_url": "https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=nederlands"
+    },
+    {
+      "search_url": "https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=norsk"
+    },
+    {
+      "search_url": "https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=portugues"
+    },
+    {
+      "search_url": "https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=svenska"
+    },
+    {
+      "search_url": "https://www.startpage.com/do/dsearch?q={searchTerms}&cat=web&language=polski"
+    }
+  ]
+}

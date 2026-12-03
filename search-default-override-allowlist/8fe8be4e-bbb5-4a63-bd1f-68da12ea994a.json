@@ -1,1 +1,13 @@
-{"id":"8fe8be4e-bbb5-4a63-bd1f-68da12ea994a","last_modified":1744387986791,"overridesAppIdv2":"bing","overridesId":"bing@search.mozilla.org","schema":1744385448087,"thirdPartyId":"bingsearch_HIBF@microsoft.com","urls":[{"search_url":"https://www.bing.com/search?FORM=HIBFDF&PC=HIBF&q={searchTerms}"}]}
+{
+  "id": "8fe8be4e-bbb5-4a63-bd1f-68da12ea994a",
+  "last_modified": 1744387986791,
+  "overridesAppIdv2": "bing",
+  "overridesId": "bing@search.mozilla.org",
+  "schema": 1744385448087,
+  "thirdPartyId": "bingsearch_HIBF@microsoft.com",
+  "urls": [
+    {
+      "search_url": "https://www.bing.com/search?FORM=HIBFDF&PC=HIBF&q={searchTerms}"
+    }
+  ]
+}

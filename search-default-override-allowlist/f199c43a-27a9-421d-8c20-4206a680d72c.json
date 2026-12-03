@@ -1,1 +1,13 @@
-{"id":"f199c43a-27a9-421d-8c20-4206a680d72c","last_modified":1744387986780,"overridesAppIdv2":"bing","overridesId":"bing@search.mozilla.org","schema":1744385447655,"thirdPartyId":"bingwallpaperdse@microsoft.com","urls":[{"search_url":"https://www.bing.com/search?FORM=BWMFDF&PC=W250&q={searchTerms}"}]}
+{
+  "id": "f199c43a-27a9-421d-8c20-4206a680d72c",
+  "last_modified": 1744387986780,
+  "overridesAppIdv2": "bing",
+  "overridesId": "bing@search.mozilla.org",
+  "schema": 1744385447655,
+  "thirdPartyId": "bingwallpaperdse@microsoft.com",
+  "urls": [
+    {
+      "search_url": "https://www.bing.com/search?FORM=BWMFDF&PC=W250&q={searchTerms}"
+    }
+  ]
+}

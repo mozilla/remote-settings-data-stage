@@ -1,1 +1,14 @@
-{"engineName":"Ecosia","id":"a5f64364-3fdf-426e-94cf-b499460a58c9","last_modified":1720805719028,"overridesAppIdv2":"ecosia","overridesId":"ecosia@search.mozilla.org","schema":1720805229960,"thirdPartyId":"opensearch@search.mozilla.org","urls":[{"search_url":"https://www.ecosia.org/search?q={searchTerms}&addon=opensearch"}]}
+{
+  "engineName": "Ecosia",
+  "id": "a5f64364-3fdf-426e-94cf-b499460a58c9",
+  "last_modified": 1720805719028,
+  "overridesAppIdv2": "ecosia",
+  "overridesId": "ecosia@search.mozilla.org",
+  "schema": 1720805229960,
+  "thirdPartyId": "opensearch@search.mozilla.org",
+  "urls": [
+    {
+      "search_url": "https://www.ecosia.org/search?q={searchTerms}&addon=opensearch"
+    }
+  ]
+}
