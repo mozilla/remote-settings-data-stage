@@ -1,1 +1,126 @@
-{"attachment":{"enabled":true,"required":true},"bucket":"main-preview","displayFields":["engineIdentifiers","imageSize","filter_expression"],"id":"search-config-icons","last_modified":1796142336062,"schema":{"description":"This schema contains the structure of data for search engine icons which built\nfrom search-config-v2. The associated remote settings collection is\nsearch-config-icons.","properties":{"attachment":{"additionalProperties":false,"description":"Information about the attached file.","properties":{"filename":{"title":"Filename","type":"string"},"hash":{"title":"Hash","type":"string"},"location":{"title":"URL","type":"string"},"mimetype":{"title":"MIME type","type":"string"},"original":{"additionalProperties":false,"properties":{"filename":{"title":"Filename","type":"string"},"hash":{"title":"Hash","type":"string"},"mimetype":{"title":"MIME type","type":"string"},"size":{"title":"Size (bytes)","type":"number"}},"title":"Pre-gzipped file","type":"object"},"size":{"title":"Size (bytes)","type":"number"}},"title":"The attachment itself","type":"object"},"engineIdentifiers":{"description":"An array of search engine identifiers that the attached icon is for. If an\nindividual entry is suffixed with a star, matching is applied on a \"starts with\"\nbasis.","items":{"pattern":"^[a-zA-Z0-9-_]*\\*?$","type":"string"},"title":"Engine Identifiers","type":"array"},"filter_expression":{"description":"A JEXL to filter records. See\nhttps://remote-settings.readthedocs.io/en/latest/target-filters.html#how","pattern":"^[a-zA-Z0-9-_=!\"'{} .<>|&()+*/[\\]:,\\\\^%]*$","title":"Filter Expression","type":"string"},"imageSize":{"description":"The image size in pixels. May be used to choose the most appropriate image for\nthe display.","title":"Image Size","type":"number"}},"required":["engineIdentifiers","imageSize"],"title":"Search Engine Icons Schema","type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"1mqikf6weegnt4ekegb5xlorm","signature":"PsbL5bSFMD5WPGjl4jjUOFfuM9CkWMlwuMIi3S7WJJepj1Ups6B26HqGHqB55oiCoix_a7_npoRJHHOOLz_iCNFnCrIv80GssBOAVxZbdEUmWUfU5w_XnXnF2aYGf2kM","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"1mqikf6weegnt4ekegb5xlorm","signature":"PsbL5bSFMD5WPGjl4jjUOFfuM9CkWMlwuMIi3S7WJJepj1Ups6B26HqGHqB55oiCoix_a7_npoRJHHOOLz_iCNFnCrIv80GssBOAVxZbdEUmWUfU5w_XnXnF2aYGf2kM","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"11q5dcc0b0omf1rr8vmam9ig9y","signature":"hCoaG8k1HbRJ03zk-hfN6VVZBEbCGL6IHkmSr0sgqIGWwCi14EJ8u3FQecvU8l5iJvHnfv-EOe34PVTCDHEH3dgAY1vz1wgojiZd0Yjw4BdC9HcdzeRX0G1Mv9kxbHgG","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}],"sort":"-last_modified"}
+{
+  "attachment": {
+    "enabled": true,
+    "required": true
+  },
+  "bucket": "main-preview",
+  "displayFields": [
+    "engineIdentifiers",
+    "imageSize",
+    "filter_expression"
+  ],
+  "id": "search-config-icons",
+  "last_modified": 1796142336062,
+  "schema": {
+    "description": "This schema contains the structure of data for search engine icons which built\nfrom search-config-v2. The associated remote settings collection is\nsearch-config-icons.",
+    "properties": {
+      "attachment": {
+        "additionalProperties": false,
+        "description": "Information about the attached file.",
+        "properties": {
+          "filename": {
+            "title": "Filename",
+            "type": "string"
+          },
+          "hash": {
+            "title": "Hash",
+            "type": "string"
+          },
+          "location": {
+            "title": "URL",
+            "type": "string"
+          },
+          "mimetype": {
+            "title": "MIME type",
+            "type": "string"
+          },
+          "original": {
+            "additionalProperties": false,
+            "properties": {
+              "filename": {
+                "title": "Filename",
+                "type": "string"
+              },
+              "hash": {
+                "title": "Hash",
+                "type": "string"
+              },
+              "mimetype": {
+                "title": "MIME type",
+                "type": "string"
+              },
+              "size": {
+                "title": "Size (bytes)",
+                "type": "number"
+              }
+            },
+            "title": "Pre-gzipped file",
+            "type": "object"
+          },
+          "size": {
+            "title": "Size (bytes)",
+            "type": "number"
+          }
+        },
+        "title": "The attachment itself",
+        "type": "object"
+      },
+      "engineIdentifiers": {
+        "description": "An array of search engine identifiers that the attached icon is for. If an\nindividual entry is suffixed with a star, matching is applied on a \"starts with\"\nbasis.",
+        "items": {
+          "pattern": "^[a-zA-Z0-9-_]*\\*?$",
+          "type": "string"
+        },
+        "title": "Engine Identifiers",
+        "type": "array"
+      },
+      "filter_expression": {
+        "description": "A JEXL to filter records. See\nhttps://remote-settings.readthedocs.io/en/latest/target-filters.html#how",
+        "pattern": "^[a-zA-Z0-9-_=!\"'{} .<>|&()+*/[\\]:,\\\\^%]*$",
+        "title": "Filter Expression",
+        "type": "string"
+      },
+      "imageSize": {
+        "description": "The image size in pixels. May be used to choose the most appropriate image for\nthe display.",
+        "title": "Image Size",
+        "type": "number"
+      }
+    },
+    "required": [
+      "engineIdentifiers",
+      "imageSize"
+    ],
+    "title": "Search Engine Icons Schema",
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "1mqikf6weegnt4ekegb5xlorm",
+    "signature": "PsbL5bSFMD5WPGjl4jjUOFfuM9CkWMlwuMIi3S7WJJepj1Ups6B26HqGHqB55oiCoix_a7_npoRJHHOOLz_iCNFnCrIv80GssBOAVxZbdEUmWUfU5w_XnXnF2aYGf2kM",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "1mqikf6weegnt4ekegb5xlorm",
+      "signature": "PsbL5bSFMD5WPGjl4jjUOFfuM9CkWMlwuMIi3S7WJJepj1Ups6B26HqGHqB55oiCoix_a7_npoRJHHOOLz_iCNFnCrIv80GssBOAVxZbdEUmWUfU5w_XnXnF2aYGf2kM",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "11q5dcc0b0omf1rr8vmam9ig9y",
+      "signature": "hCoaG8k1HbRJ03zk-hfN6VVZBEbCGL6IHkmSr0sgqIGWwCi14EJ8u3FQecvU8l5iJvHnfv-EOe34PVTCDHEH3dgAY1vz1wgojiZd0Yjw4BdC9HcdzeRX0G1Mv9kxbHgG",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ],
+  "sort": "-last_modified"
+}
