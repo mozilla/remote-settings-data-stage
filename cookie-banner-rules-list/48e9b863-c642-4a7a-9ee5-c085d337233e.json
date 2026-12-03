@@ -1,1 +1,30 @@
-{"click":{"optIn":".tp-cookie-accept-all","presence":"#tp-cookie"},"cookies":{"optIn":[{"name":"tp_privacy_base","value":"1"},{"name":"tp_privacy_marketing","value":"1"}],"optOut":[{"name":"tp_privacy_base","value":"1"}]},"domains":["tp-link.com"],"id":"48e9b863-c642-4a7a-9ee5-c085d337233e","last_modified":1702633276949,"schema":1702080005752}
+{
+  "click": {
+    "optIn": ".tp-cookie-accept-all",
+    "presence": "#tp-cookie"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "tp_privacy_base",
+        "value": "1"
+      },
+      {
+        "name": "tp_privacy_marketing",
+        "value": "1"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "tp_privacy_base",
+        "value": "1"
+      }
+    ]
+  },
+  "domains": [
+    "tp-link.com"
+  ],
+  "id": "48e9b863-c642-4a7a-9ee5-c085d337233e",
+  "last_modified": 1702633276949,
+  "schema": 1702080005752
+}

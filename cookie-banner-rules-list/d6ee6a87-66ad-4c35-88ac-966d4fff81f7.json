@@ -1,1 +1,20 @@
-{"click":{"optIn":"a#cn-accept-cookie","presence":"div#cookie-notice"},"cookies":{"optIn":[{"name":"cookie_notice_accepted","value":"true"}]},"domains":["danas.rs"],"id":"d6ee6a87-66ad-4c35-88ac-966d4fff81f7","last_modified":1670497591826,"schema":1670460486730}
+{
+  "click": {
+    "optIn": "a#cn-accept-cookie",
+    "presence": "div#cookie-notice"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "cookie_notice_accepted",
+        "value": "true"
+      }
+    ]
+  },
+  "domains": [
+    "danas.rs"
+  ],
+  "id": "d6ee6a87-66ad-4c35-88ac-966d4fff81f7",
+  "last_modified": 1670497591826,
+  "schema": 1670460486730
+}

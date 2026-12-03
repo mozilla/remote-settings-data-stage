@@ -1,1 +1,21 @@
-{"click":{"optIn":"#CybotCookiebotDialogBodyButtonAccept","optOut":"#CybotCookiebotDialogBodyButtonDecline","presence":"#CybotCookiebotDialog"},"cookies":{"optOut":[{"name":"CookieConsent","value":"{necessary:true%2Cpreferences:false%2Cstatistics:false%2Cmarketing:false%2Cmethod:%27explicit%27%2Cver:1%2Cutc:2524608000000%2Cregion:%27zz%27}"}]},"domains":["intersport.be"],"id":"9c762187-68bd-4d9b-b16c-014236082550","last_modified":1714811657824,"schema":1714780805698}
+{
+  "click": {
+    "optIn": "#CybotCookiebotDialogBodyButtonAccept",
+    "optOut": "#CybotCookiebotDialogBodyButtonDecline",
+    "presence": "#CybotCookiebotDialog"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "CookieConsent",
+        "value": "{necessary:true%2Cpreferences:false%2Cstatistics:false%2Cmarketing:false%2Cmethod:%27explicit%27%2Cver:1%2Cutc:2524608000000%2Cregion:%27zz%27}"
+      }
+    ]
+  },
+  "domains": [
+    "intersport.be"
+  ],
+  "id": "9c762187-68bd-4d9b-b16c-014236082550",
+  "last_modified": 1714811657824,
+  "schema": 1714780805698
+}

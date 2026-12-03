@@ -1,1 +1,13 @@
-{"click":{"optIn":"[onclick*=\"cookie_Agree()\"]","optOut":"[onclick*=\"cookie_Disagree()\"]","presence":"#legal_notice"},"domains":["transcend-info.com"],"id":"5e0387bb-1f19-4f61-b587-49d995a691c9","last_modified":1702633276945,"schema":1702080005752}
+{
+  "click": {
+    "optIn": "[onclick*=\"cookie_Agree()\"]",
+    "optOut": "[onclick*=\"cookie_Disagree()\"]",
+    "presence": "#legal_notice"
+  },
+  "domains": [
+    "transcend-info.com"
+  ],
+  "id": "5e0387bb-1f19-4f61-b587-49d995a691c9",
+  "last_modified": 1702633276945,
+  "schema": 1702080005752
+}

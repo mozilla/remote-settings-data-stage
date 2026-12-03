@@ -1,1 +1,22 @@
-{"click":{"hide":"div#onetrust-consent-sdk","optIn":"button#onetrust-accept-btn-handler","optOut":"button.ot-pc-refuse-all-handler","presence":"div#onetrust-banner-sdk"},"cookies":{"optOut":[{"name":"OptanonAlertBoxClosed","value":"2022-08-09T16:49:23.845Z"}]},"domains":["getpocket.com"],"id":"c2f6b05e-73dc-4df4-bb54-68215bb9f176","last_modified":1670497592964,"schema":1670460471079}
+{
+  "click": {
+    "hide": "div#onetrust-consent-sdk",
+    "optIn": "button#onetrust-accept-btn-handler",
+    "optOut": "button.ot-pc-refuse-all-handler",
+    "presence": "div#onetrust-banner-sdk"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "OptanonAlertBoxClosed",
+        "value": "2022-08-09T16:49:23.845Z"
+      }
+    ]
+  },
+  "domains": [
+    "getpocket.com"
+  ],
+  "id": "c2f6b05e-73dc-4df4-bb54-68215bb9f176",
+  "last_modified": 1670497592964,
+  "schema": 1670460471079
+}

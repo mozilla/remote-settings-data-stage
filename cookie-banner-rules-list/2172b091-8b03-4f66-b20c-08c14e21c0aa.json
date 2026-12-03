@@ -1,1 +1,20 @@
-{"click":{"optIn":"#consent_prompt_submit","presence":"#__tealiumGDPRecModal"},"cookies":{"optOut":[{"name":"CONSENTMGR","value":"c1:0%7Cc6:0%7Cc9:0%7Cts:2524608000000%7Cconsent:false"}]},"domains":["orange.be"],"id":"2172b091-8b03-4f66-b20c-08c14e21c0aa","last_modified":1714811657803,"schema":1714780805698}
+{
+  "click": {
+    "optIn": "#consent_prompt_submit",
+    "presence": "#__tealiumGDPRecModal"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "CONSENTMGR",
+        "value": "c1:0%7Cc6:0%7Cc9:0%7Cts:2524608000000%7Cconsent:false"
+      }
+    ]
+  },
+  "domains": [
+    "orange.be"
+  ],
+  "id": "2172b091-8b03-4f66-b20c-08c14e21c0aa",
+  "last_modified": 1714811657803,
+  "schema": 1714780805698
+}

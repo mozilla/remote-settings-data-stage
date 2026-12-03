@@ -1,1 +1,21 @@
-{"click":{"optIn":"a.cookies-button","presence":"div#cookies-overlay"},"cookies":{"optIn":[{"name":"approve","value":"yes"}],"optOut":[]},"domains":["linker.hr"],"id":"10b58019-5dce-4018-b83d-8eef8c7564a7","last_modified":1670497592076,"schema":1670460488479}
+{
+  "click": {
+    "optIn": "a.cookies-button",
+    "presence": "div#cookies-overlay"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "approve",
+        "value": "yes"
+      }
+    ],
+    "optOut": []
+  },
+  "domains": [
+    "linker.hr"
+  ],
+  "id": "10b58019-5dce-4018-b83d-8eef8c7564a7",
+  "last_modified": 1670497592076,
+  "schema": 1670460488479
+}

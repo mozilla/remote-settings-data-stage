@@ -1,1 +1,25 @@
-{"click":{"optIn":"#cookiesModal #all-cookies-btn","optOut":"#cookiesModal #required-cookies-btn","presence":"#cookiesModal"},"cookies":{"optOut":[{"name":"cookieConsent","value":"%7B%22strictlyNecessary%22%3Atrue%2C%22marketing%22%3Afalse%2C%22statistics%22%3Afalse%2C%22preferences%22%3Afalse%7D"},{"name":"gdpr","value":"0"}]},"domains":["telekom.mk"],"id":"2858c963-0a13-4c5b-b7e8-c3f9b79c5b8d","last_modified":1714811657871,"schema":1714435207589}
+{
+  "click": {
+    "optIn": "#cookiesModal #all-cookies-btn",
+    "optOut": "#cookiesModal #required-cookies-btn",
+    "presence": "#cookiesModal"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "cookieConsent",
+        "value": "%7B%22strictlyNecessary%22%3Atrue%2C%22marketing%22%3Afalse%2C%22statistics%22%3Afalse%2C%22preferences%22%3Afalse%7D"
+      },
+      {
+        "name": "gdpr",
+        "value": "0"
+      }
+    ]
+  },
+  "domains": [
+    "telekom.mk"
+  ],
+  "id": "2858c963-0a13-4c5b-b7e8-c3f9b79c5b8d",
+  "last_modified": 1714811657871,
+  "schema": 1714435207589
+}

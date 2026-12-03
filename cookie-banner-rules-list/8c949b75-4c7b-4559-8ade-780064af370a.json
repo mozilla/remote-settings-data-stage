@@ -1,1 +1,25 @@
-{"click":{"optIn":".btn-ok","optOut":".btn-reject","presence":"#cookie-policy-info"},"cookies":{"optOut":[{"name":"isReadCookiePolicyDNT","value":"No"},{"name":"isReadCookiePolicyDNTAa","value":"false"}]},"domains":["asus.com"],"id":"8c949b75-4c7b-4559-8ade-780064af370a","last_modified":1713281900262,"schema":1713199676752}
+{
+  "click": {
+    "optIn": ".btn-ok",
+    "optOut": ".btn-reject",
+    "presence": "#cookie-policy-info"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "isReadCookiePolicyDNT",
+        "value": "No"
+      },
+      {
+        "name": "isReadCookiePolicyDNTAa",
+        "value": "false"
+      }
+    ]
+  },
+  "domains": [
+    "asus.com"
+  ],
+  "id": "8c949b75-4c7b-4559-8ade-780064af370a",
+  "last_modified": 1713281900262,
+  "schema": 1713199676752
+}

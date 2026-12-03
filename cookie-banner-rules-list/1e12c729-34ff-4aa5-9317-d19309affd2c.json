@@ -1,1 +1,21 @@
-{"click":{"optIn":".allow","optOut":".deny","presence":"#tarteaucitronWelcome"},"cookies":{"optOut":[{"name":"cookie_manager","value":"!atinternet=false!recaptcha=false!addthis=false!twitter=false!ezplatform=true!youtube=false!hidebanner=true"}]},"domains":["credit-agricole.de"],"id":"1e12c729-34ff-4aa5-9317-d19309affd2c","last_modified":1714811657844,"schema":1714435207589}
+{
+  "click": {
+    "optIn": ".allow",
+    "optOut": ".deny",
+    "presence": "#tarteaucitronWelcome"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "cookie_manager",
+        "value": "!atinternet=false!recaptcha=false!addthis=false!twitter=false!ezplatform=true!youtube=false!hidebanner=true"
+      }
+    ]
+  },
+  "domains": [
+    "credit-agricole.de"
+  ],
+  "id": "1e12c729-34ff-4aa5-9317-d19309affd2c",
+  "last_modified": 1714811657844,
+  "schema": 1714435207589
+}

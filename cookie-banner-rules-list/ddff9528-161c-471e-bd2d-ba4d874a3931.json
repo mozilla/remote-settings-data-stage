@@ -1,1 +1,26 @@
-{"click":{"optIn":".modal-box__buttons--save-all","presence":".new-policy-box"},"cookies":{"optIn":[{"name":"polityka15","value":"security_storage%3Dtrue%26functionality_storage%3Dtrue%26analytics_storage%3Dtrue%26personalization_storage%3Dtrue%26ad_storage%3Dtrue"}],"optOut":[{"name":"polityka15","value":"security_storage%3Dtrue%26functionality_storage%3Dfalse%26analytics_storage%3Dfalse%26personalization_storage%3Dfalse%26ad_storage%3Dfalse"}]},"domains":["nazwa.pl"],"id":"ddff9528-161c-471e-bd2d-ba4d874a3931","last_modified":1702633276928,"schema":1702080005752}
+{
+  "click": {
+    "optIn": ".modal-box__buttons--save-all",
+    "presence": ".new-policy-box"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "polityka15",
+        "value": "security_storage%3Dtrue%26functionality_storage%3Dtrue%26analytics_storage%3Dtrue%26personalization_storage%3Dtrue%26ad_storage%3Dtrue"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "polityka15",
+        "value": "security_storage%3Dtrue%26functionality_storage%3Dfalse%26analytics_storage%3Dfalse%26personalization_storage%3Dfalse%26ad_storage%3Dfalse"
+      }
+    ]
+  },
+  "domains": [
+    "nazwa.pl"
+  ],
+  "id": "ddff9528-161c-471e-bd2d-ba4d874a3931",
+  "last_modified": 1702633276928,
+  "schema": 1702080005752
+}

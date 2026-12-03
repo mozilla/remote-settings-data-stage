@@ -1,1 +1,21 @@
-{"click":{"optIn":"#c-bns #c-p-bn","optOut":"#c-bns button.grey","presence":"#cm"},"cookies":{"optOut":[{"name":"cc_cookie","value":"{\"level\":[\"necessary\"],\"revision\":0,\"data\":null,\"rfc_cookie\":false}"}]},"domains":["yazio.com"],"id":"B8CB497B-9E12-49A7-BA2A-B7842CAEDFC3","last_modified":1711550974861,"schema":1711038944512}
+{
+  "click": {
+    "optIn": "#c-bns #c-p-bn",
+    "optOut": "#c-bns button.grey",
+    "presence": "#cm"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "cc_cookie",
+        "value": "{\"level\":[\"necessary\"],\"revision\":0,\"data\":null,\"rfc_cookie\":false}"
+      }
+    ]
+  },
+  "domains": [
+    "yazio.com"
+  ],
+  "id": "B8CB497B-9E12-49A7-BA2A-B7842CAEDFC3",
+  "last_modified": 1711550974861,
+  "schema": 1711038944512
+}

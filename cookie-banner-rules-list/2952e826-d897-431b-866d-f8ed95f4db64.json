@@ -1,1 +1,20 @@
-{"click":{"optIn":"button.cu-privacy-notice-close","presence":"div#cu-privacy-notice"},"cookies":{"optIn":[{"name":"cuPivacyNotice","value":"1"}]},"domains":["columbia.edu"],"id":"2952e826-d897-431b-866d-f8ed95f4db64","last_modified":1670497593554,"schema":1670460466343}
+{
+  "click": {
+    "optIn": "button.cu-privacy-notice-close",
+    "presence": "div#cu-privacy-notice"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "cuPivacyNotice",
+        "value": "1"
+      }
+    ]
+  },
+  "domains": [
+    "columbia.edu"
+  ],
+  "id": "2952e826-d897-431b-866d-f8ed95f4db64",
+  "last_modified": 1670497593554,
+  "schema": 1670460466343
+}

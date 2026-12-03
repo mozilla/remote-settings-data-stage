@@ -1,1 +1,20 @@
-{"click":{"optIn":"button#cx_button_close","presence":"div#cx_bottom_banner"},"cookies":{"optIn":[{"name":"show_gdpr_consent_messaging","value":"1"}]},"domains":["nbcnews.com"],"id":"fecfb874-fff9-4d91-af27-885729a4556d","last_modified":1670497593657,"schema":1670460464804}
+{
+  "click": {
+    "optIn": "button#cx_button_close",
+    "presence": "div#cx_bottom_banner"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "show_gdpr_consent_messaging",
+        "value": "1"
+      }
+    ]
+  },
+  "domains": [
+    "nbcnews.com"
+  ],
+  "id": "fecfb874-fff9-4d91-af27-885729a4556d",
+  "last_modified": 1670497593657,
+  "schema": 1670460464804
+}

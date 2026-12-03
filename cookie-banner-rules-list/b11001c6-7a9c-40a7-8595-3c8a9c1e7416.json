@@ -1,1 +1,26 @@
-{"click":{"optIn":"button#cookie-policy-button-accept","presence":"div#modal"},"cookies":{"optIn":[{"name":"_cookies_accepted","value":"all"}],"optOut":[{"name":"_cookies_accepted","value":"essential"}]},"domains":["ubuntu.com"],"id":"b11001c6-7a9c-40a7-8595-3c8a9c1e7416","last_modified":1670497593470,"schema":1670460466343}
+{
+  "click": {
+    "optIn": "button#cookie-policy-button-accept",
+    "presence": "div#modal"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "_cookies_accepted",
+        "value": "all"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "_cookies_accepted",
+        "value": "essential"
+      }
+    ]
+  },
+  "domains": [
+    "ubuntu.com"
+  ],
+  "id": "b11001c6-7a9c-40a7-8595-3c8a9c1e7416",
+  "last_modified": 1670497593470,
+  "schema": 1670460466343
+}

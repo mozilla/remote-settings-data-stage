@@ -1,1 +1,20 @@
-{"click":{"optIn":"button#grantPermissionButton","presence":"div#cookie-bar"},"cookies":{"optOut":[{"name":"CookiePermissionInfo","value":"%7B%22LastModifiedDate%22%3A%22%5C%2FDate(1666257491849)%5C%2F%22%2C%22ExpirationDate%22%3A%22%5C%2FDate(1697793491849)%5C%2F%22%2C%22Allow%22%3Afalse%2C%22CategoryPermission%22%3A%5B%7B%22Category%22%3A%22Cat.8%22%2C%22Permission%22%3Atrue%7D%2C%7B%22Category%22%3A%22Cat.9%22%2C%22Permission%22%3Atrue%7D%2C%7B%22Category%22%3A%22Cat.10%22%2C%22Permission%22%3Afalse%7D%2C%7B%22Category%22%3A%22Cat.11%22%2C%22Permission%22%3Afalse%7D%2C%7B%22Category%22%3A%22Cat.12%22%2C%22Permission%22%3Afalse%7D%5D%7D"}]},"domains":["postnl.nl"],"id":"e4a9e084-a37e-4f10-969c-c872f578dd15","last_modified":1676906155157,"schema":1676900230076}
+{
+  "click": {
+    "optIn": "button#grantPermissionButton",
+    "presence": "div#cookie-bar"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "CookiePermissionInfo",
+        "value": "%7B%22LastModifiedDate%22%3A%22%5C%2FDate(1666257491849)%5C%2F%22%2C%22ExpirationDate%22%3A%22%5C%2FDate(1697793491849)%5C%2F%22%2C%22Allow%22%3Afalse%2C%22CategoryPermission%22%3A%5B%7B%22Category%22%3A%22Cat.8%22%2C%22Permission%22%3Atrue%7D%2C%7B%22Category%22%3A%22Cat.9%22%2C%22Permission%22%3Atrue%7D%2C%7B%22Category%22%3A%22Cat.10%22%2C%22Permission%22%3Afalse%7D%2C%7B%22Category%22%3A%22Cat.11%22%2C%22Permission%22%3Afalse%7D%2C%7B%22Category%22%3A%22Cat.12%22%2C%22Permission%22%3Afalse%7D%5D%7D"
+      }
+    ]
+  },
+  "domains": [
+    "postnl.nl"
+  ],
+  "id": "e4a9e084-a37e-4f10-969c-c872f578dd15",
+  "last_modified": 1676906155157,
+  "schema": 1676900230076
+}

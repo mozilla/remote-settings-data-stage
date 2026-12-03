@@ -1,1 +1,28 @@
-{"click":{"optIn":"#consentAcceptAll","optOut":"#rejectAll","presence":"#__tealiumGDPRecModal"},"cookies":{"optOut":[{"name":"CONSENTMGR","value":"c1:0%7Cc3:0%7Cc7:0%7Cts:2524608000000%7Cconsent:false"}]},"domains":["magentacloud.de","magentasport.de","t-systems.com","t-systems.jobs","telekom-hauptstadtrepraesentanz.com","telekom.com","telekom.de","telekom.jobs"],"id":"8907164e-17d8-4d27-b0a3-edda59f53dbe","last_modified":1714811657874,"schema":1714435207589}
+{
+  "click": {
+    "optIn": "#consentAcceptAll",
+    "optOut": "#rejectAll",
+    "presence": "#__tealiumGDPRecModal"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "CONSENTMGR",
+        "value": "c1:0%7Cc3:0%7Cc7:0%7Cts:2524608000000%7Cconsent:false"
+      }
+    ]
+  },
+  "domains": [
+    "magentacloud.de",
+    "magentasport.de",
+    "t-systems.com",
+    "t-systems.jobs",
+    "telekom-hauptstadtrepraesentanz.com",
+    "telekom.com",
+    "telekom.de",
+    "telekom.jobs"
+  ],
+  "id": "8907164e-17d8-4d27-b0a3-edda59f53dbe",
+  "last_modified": 1714811657874,
+  "schema": 1714435207589
+}

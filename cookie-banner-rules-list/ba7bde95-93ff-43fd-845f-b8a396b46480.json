@@ -1,1 +1,21 @@
-{"click":{"optIn":"[value=\"allowAll\"]","optOut":"[value=\"saveNecessarily\"]","presence":".vfcc__overlay"},"cookies":{"optOut":[{"name":"vfconsents","value":"\"cvx:5|vt:2524608000000|vn:1|ci:1|funa:o|mktg:o|cond:1|dldt:2524608000000|cvd:5|cvu:5|cdd:2524608000000|vind:1\""}]},"domains":["vodafone.cz"],"id":"ba7bde95-93ff-43fd-845f-b8a396b46480","last_modified":1714811657916,"schema":1714435207589}
+{
+  "click": {
+    "optIn": "[value=\"allowAll\"]",
+    "optOut": "[value=\"saveNecessarily\"]",
+    "presence": ".vfcc__overlay"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "vfconsents",
+        "value": "\"cvx:5|vt:2524608000000|vn:1|ci:1|funa:o|mktg:o|cond:1|dldt:2524608000000|cvd:5|cvu:5|cdd:2524608000000|vind:1\""
+      }
+    ]
+  },
+  "domains": [
+    "vodafone.cz"
+  ],
+  "id": "ba7bde95-93ff-43fd-845f-b8a396b46480",
+  "last_modified": 1714811657916,
+  "schema": 1714435207589
+}

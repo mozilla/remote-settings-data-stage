@@ -1,1 +1,21 @@
-{"click":{"optIn":"button#bnp_btn_accept","optOut":"button#bnp_btn_reject","presence":"div#bnp_cookie_banner"},"cookies":{"optOut":[{"name":"BCP","value":"AD=0&AL=0&SM=0"}]},"domains":["bing.com"],"id":"31dc6160-3495-4f4e-8c67-594527bd4051","last_modified":1678276225512,"schema":1678092840230}
+{
+  "click": {
+    "optIn": "button#bnp_btn_accept",
+    "optOut": "button#bnp_btn_reject",
+    "presence": "div#bnp_cookie_banner"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "BCP",
+        "value": "AD=0&AL=0&SM=0"
+      }
+    ]
+  },
+  "domains": [
+    "bing.com"
+  ],
+  "id": "31dc6160-3495-4f4e-8c67-594527bd4051",
+  "last_modified": 1678276225512,
+  "schema": 1678092840230
+}

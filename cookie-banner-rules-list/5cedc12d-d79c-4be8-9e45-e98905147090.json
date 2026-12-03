@@ -1,1 +1,20 @@
-{"click":{"optIn":"a#cookie_action_close_header","presence":"div#cookie-law-info-bar"},"cookies":{"optIn":[{"name":"viewed_cookie_policy","value":"yes"}]},"domains":["usc.edu"],"id":"5cedc12d-d79c-4be8-9e45-e98905147090","last_modified":1670497593149,"schema":1670460469453}
+{
+  "click": {
+    "optIn": "a#cookie_action_close_header",
+    "presence": "div#cookie-law-info-bar"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "viewed_cookie_policy",
+        "value": "yes"
+      }
+    ]
+  },
+  "domains": [
+    "usc.edu"
+  ],
+  "id": "5cedc12d-d79c-4be8-9e45-e98905147090",
+  "last_modified": 1670497593149,
+  "schema": 1670460469453
+}

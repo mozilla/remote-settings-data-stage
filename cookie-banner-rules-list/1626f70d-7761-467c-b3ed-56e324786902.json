@@ -1,1 +1,21 @@
-{"click":{"optIn":"#consent_optin","optOut":"#consent_optout","presence":"#__tealiumGDPRecModal"},"cookies":{"optOut":[{"name":"CONSENTMGR","value":"c1:0%7Cc2:0%7Cc3:0%7Cc4:0%7Cc5:0%7Cc6:0%7Cc7:0%7Cc8:0%7Cc9:0%7Cc10:0%7Cc11:0%7Cc12:0%7Cc13:0%7Cc14:0%7Cc15:0%7Cts:2524608000000%7Cconsent:false"}]},"domains":["orange.es"],"id":"1626f70d-7761-467c-b3ed-56e324786902","last_modified":1714811657799,"schema":1714780805698}
+{
+  "click": {
+    "optIn": "#consent_optin",
+    "optOut": "#consent_optout",
+    "presence": "#__tealiumGDPRecModal"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "CONSENTMGR",
+        "value": "c1:0%7Cc2:0%7Cc3:0%7Cc4:0%7Cc5:0%7Cc6:0%7Cc7:0%7Cc8:0%7Cc9:0%7Cc10:0%7Cc11:0%7Cc12:0%7Cc13:0%7Cc14:0%7Cc15:0%7Cts:2524608000000%7Cconsent:false"
+      }
+    ]
+  },
+  "domains": [
+    "orange.es"
+  ],
+  "id": "1626f70d-7761-467c-b3ed-56e324786902",
+  "last_modified": 1714811657799,
+  "schema": 1714780805698
+}

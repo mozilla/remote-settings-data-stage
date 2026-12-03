@@ -1,1 +1,21 @@
-{"click":{"optIn":".allowAll","optOut":".denyAll","presence":".cookiesjsr-banner"},"cookies":{"optOut":[{"name":"cookiesjsr","value":"%7B%22functional%22%3Afalse%2C%22recaptcha%22%3Afalse%2C%22video%22%3Afalse%7D"}]},"domains":["mediamarktsaturn.com"],"id":"6f85da65-e44e-4d58-b87c-3e31861de3e0","last_modified":1714811657855,"schema":1714435207589}
+{
+  "click": {
+    "optIn": ".allowAll",
+    "optOut": ".denyAll",
+    "presence": ".cookiesjsr-banner"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "cookiesjsr",
+        "value": "%7B%22functional%22%3Afalse%2C%22recaptcha%22%3Afalse%2C%22video%22%3Afalse%7D"
+      }
+    ]
+  },
+  "domains": [
+    "mediamarktsaturn.com"
+  ],
+  "id": "6f85da65-e44e-4d58-b87c-3e31861de3e0",
+  "last_modified": 1714811657855,
+  "schema": 1714435207589
+}

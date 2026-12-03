@@ -1,1 +1,21 @@
-{"click":{"optIn":".t_cm_ec_continue_button","optOut":".t_cm_ec_reject_button","presence":"#__tealiumGDPRecModal"},"cookies":{"optOut":[{"name":"CONSENTMGR","value":"c1:0%7Cc2:0%7Cc3:0%7Cc4:0%7Cc5:0%7Cc6:0%7Cc7:0%7Cc8:0%7Cc9:0%7Cc10:0%7Cc11:0%7Cc12:0%7Cc13:0%7Cc14:0%7Cc15:0%7Cts:2524608000000%7Cconsent:false"}]},"domains":["vodafone.com"],"id":"a4cb7b9f-0a47-4fc8-ac4c-5e9d0d598531","last_modified":1714811657779,"schema":1714780805698}
+{
+  "click": {
+    "optIn": ".t_cm_ec_continue_button",
+    "optOut": ".t_cm_ec_reject_button",
+    "presence": "#__tealiumGDPRecModal"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "CONSENTMGR",
+        "value": "c1:0%7Cc2:0%7Cc3:0%7Cc4:0%7Cc5:0%7Cc6:0%7Cc7:0%7Cc8:0%7Cc9:0%7Cc10:0%7Cc11:0%7Cc12:0%7Cc13:0%7Cc14:0%7Cc15:0%7Cts:2524608000000%7Cconsent:false"
+      }
+    ]
+  },
+  "domains": [
+    "vodafone.com"
+  ],
+  "id": "a4cb7b9f-0a47-4fc8-ac4c-5e9d0d598531",
+  "last_modified": 1714811657779,
+  "schema": 1714780805698
+}

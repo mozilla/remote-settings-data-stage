@@ -1,1 +1,37 @@
-{"click":{"optIn":".cc-allow","optOut":".cc-deny","presence":".cc-window"},"cookies":{"optIn":[{"name":"eclipse_cookieconsent_status","value":"allow"}],"optOut":[{"name":"eclipse_cookieconsent_status","value":"deny"}]},"domains":["adoptium.net","eclipse.dev","eclipse.org","glassfish.org","jakarta.ee","mbse-capella.org","oniroproject.org","open-vsx.org","openmdm.org","osgi.org","planeteclipse.org"],"id":"92361e84-664e-46b3-ae55-95bc185dc88e","last_modified":1710331201791,"schema":1710174279312}
+{
+  "click": {
+    "optIn": ".cc-allow",
+    "optOut": ".cc-deny",
+    "presence": ".cc-window"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "eclipse_cookieconsent_status",
+        "value": "allow"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "eclipse_cookieconsent_status",
+        "value": "deny"
+      }
+    ]
+  },
+  "domains": [
+    "adoptium.net",
+    "eclipse.dev",
+    "eclipse.org",
+    "glassfish.org",
+    "jakarta.ee",
+    "mbse-capella.org",
+    "oniroproject.org",
+    "open-vsx.org",
+    "openmdm.org",
+    "osgi.org",
+    "planeteclipse.org"
+  ],
+  "id": "92361e84-664e-46b3-ae55-95bc185dc88e",
+  "last_modified": 1710331201791,
+  "schema": 1710174279312
+}

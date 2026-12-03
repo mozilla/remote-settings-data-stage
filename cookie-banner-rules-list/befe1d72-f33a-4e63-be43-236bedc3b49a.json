@@ -1,1 +1,20 @@
-{"click":{"optIn":"button.primary","presence":"div#camus-cookie-disclaimer"},"cookies":{"optIn":[{"name":"accepts-cookies","value":"true"}]},"domains":["milenio.com"],"id":"befe1d72-f33a-4e63-be43-236bedc3b49a","last_modified":1676906155033,"schema":1676900231219}
+{
+  "click": {
+    "optIn": "button.primary",
+    "presence": "div#camus-cookie-disclaimer"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "accepts-cookies",
+        "value": "true"
+      }
+    ]
+  },
+  "domains": [
+    "milenio.com"
+  ],
+  "id": "befe1d72-f33a-4e63-be43-236bedc3b49a",
+  "last_modified": 1676906155033,
+  "schema": 1676900231219
+}

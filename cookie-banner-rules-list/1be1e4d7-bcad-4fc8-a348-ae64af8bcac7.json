@@ -1,1 +1,27 @@
-{"click":{"optIn":".moove-gdpr-infobar-allow-all","optOut":".moove-gdpr-infobar-reject-btn","presence":"#moove_gdpr_cookie_info_bar"},"cookies":{"optIn":[{"name":"moove_gdpr_popup","value":"%7B%22strict%22%3A%221%22%2C%22thirdparty%22%3A%221%22%2C%22advanced%22%3A%221%22%7D"}],"optOut":[{"name":"moove_gdpr_popup","value":"%7B%22strict%22%3A%221%22%2C%22thirdparty%22%3A%220%22%2C%22advanced%22%3A%220%22%7D"}]},"domains":["endorfy.com"],"id":"1be1e4d7-bcad-4fc8-a348-ae64af8bcac7","last_modified":1710331201851,"schema":1710174279312}
+{
+  "click": {
+    "optIn": ".moove-gdpr-infobar-allow-all",
+    "optOut": ".moove-gdpr-infobar-reject-btn",
+    "presence": "#moove_gdpr_cookie_info_bar"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "moove_gdpr_popup",
+        "value": "%7B%22strict%22%3A%221%22%2C%22thirdparty%22%3A%221%22%2C%22advanced%22%3A%221%22%7D"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "moove_gdpr_popup",
+        "value": "%7B%22strict%22%3A%221%22%2C%22thirdparty%22%3A%220%22%2C%22advanced%22%3A%220%22%7D"
+      }
+    ]
+  },
+  "domains": [
+    "endorfy.com"
+  ],
+  "id": "1be1e4d7-bcad-4fc8-a348-ae64af8bcac7",
+  "last_modified": 1710331201851,
+  "schema": 1710174279312
+}

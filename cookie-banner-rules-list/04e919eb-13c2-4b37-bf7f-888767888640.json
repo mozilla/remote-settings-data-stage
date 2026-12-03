@@ -1,1 +1,22 @@
-{"click":{"optIn":"#wt-cli-accept-all-btn","presence":"#cookie-law-info-bar"},"cookies":{"optOut":[{"name":"viewed_cookie_policy","value":"yes"}]},"domains":["krux.tech","silentiumpc.com","spcgear.com"],"id":"04e919eb-13c2-4b37-bf7f-888767888640","last_modified":1710331201771,"schema":1710174279312}
+{
+  "click": {
+    "optIn": "#wt-cli-accept-all-btn",
+    "presence": "#cookie-law-info-bar"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "viewed_cookie_policy",
+        "value": "yes"
+      }
+    ]
+  },
+  "domains": [
+    "krux.tech",
+    "silentiumpc.com",
+    "spcgear.com"
+  ],
+  "id": "04e919eb-13c2-4b37-bf7f-888767888640",
+  "last_modified": 1710331201771,
+  "schema": 1710174279312
+}

@@ -1,1 +1,34 @@
-{"click":{"optIn":"#gdpr-cookie-accept","presence":"#gdpr-cookie-message"},"cookies":{"optIn":[{"name":"cookieControl","value":"true"},{"name":"cookieControlPrefs","value":"[\"analytics\",\"marketing\"]"}],"optOut":[{"name":"cookieControl","value":"true"},{"name":"cookieControlPrefs","value":"[]"}]},"domains":["teamspeak.com"],"id":"8005fd7b-26ec-43c0-ad94-1c6834cc7905","last_modified":1702633276907,"schema":1702598406463}
+{
+  "click": {
+    "optIn": "#gdpr-cookie-accept",
+    "presence": "#gdpr-cookie-message"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "cookieControl",
+        "value": "true"
+      },
+      {
+        "name": "cookieControlPrefs",
+        "value": "[\"analytics\",\"marketing\"]"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "cookieControl",
+        "value": "true"
+      },
+      {
+        "name": "cookieControlPrefs",
+        "value": "[]"
+      }
+    ]
+  },
+  "domains": [
+    "teamspeak.com"
+  ],
+  "id": "8005fd7b-26ec-43c0-ad94-1c6834cc7905",
+  "last_modified": 1702633276907,
+  "schema": 1702598406463
+}

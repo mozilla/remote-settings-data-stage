@@ -1,1 +1,24 @@
-{"click":{"optIn":"button.rounded-button--tertiary","presence":"div.legal-consent"},"cookies":{"optOut":[{"name":"mal_consent_gdpr_remarketing","value":"f"},{"name":"mal_consent_gdpr_personalization","value":"f"}]},"domains":["mall.cz"],"id":"6bc9ceec-b225-4284-b924-589c3ff4f249","last_modified":1676906155164,"schema":1676900230076}
+{
+  "click": {
+    "optIn": "button.rounded-button--tertiary",
+    "presence": "div.legal-consent"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "mal_consent_gdpr_remarketing",
+        "value": "f"
+      },
+      {
+        "name": "mal_consent_gdpr_personalization",
+        "value": "f"
+      }
+    ]
+  },
+  "domains": [
+    "mall.cz"
+  ],
+  "id": "6bc9ceec-b225-4284-b924-589c3ff4f249",
+  "last_modified": 1676906155164,
+  "schema": 1676900230076
+}

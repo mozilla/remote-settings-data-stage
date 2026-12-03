@@ -1,1 +1,35 @@
-{"click":{"optIn":"#cookiesPrivacyPolicyAllowBtn","optOut":"#cookiesPrivacyPolicyDenyBtn","presence":"#cookiesPrivacyPolicyContainerWrapper"},"cookies":{"optIn":[{"name":"cookiesPrivacyPolicy","value":"1"},{"name":"cookiesPrivacyPolicyExtended","value":"1"}],"optOut":[{"name":"cookiesPrivacyPolicy","value":"1"},{"name":"cookiesPrivacyPolicyExtended","value":"0"}]},"domains":["akyga.com"],"id":"3bf04e3c-efe8-49af-bf80-506f12ba2da4","last_modified":1702633276988,"schema":1702080005752}
+{
+  "click": {
+    "optIn": "#cookiesPrivacyPolicyAllowBtn",
+    "optOut": "#cookiesPrivacyPolicyDenyBtn",
+    "presence": "#cookiesPrivacyPolicyContainerWrapper"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "cookiesPrivacyPolicy",
+        "value": "1"
+      },
+      {
+        "name": "cookiesPrivacyPolicyExtended",
+        "value": "1"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "cookiesPrivacyPolicy",
+        "value": "1"
+      },
+      {
+        "name": "cookiesPrivacyPolicyExtended",
+        "value": "0"
+      }
+    ]
+  },
+  "domains": [
+    "akyga.com"
+  ],
+  "id": "3bf04e3c-efe8-49af-bf80-506f12ba2da4",
+  "last_modified": 1702633276988,
+  "schema": 1702080005752
+}

@@ -1,1 +1,21 @@
-{"click":{"optIn":"button[name=accept_cookie]","optOut":"button[name=decline_cookie]","presence":".js-cookie-notification__form"},"cookies":{"optOut":[{"name":"cookie-preferences","value":"eyJmdW5jdGlvbmFsIjp0cnVlLCJhbmFseXRpY2FsIjp0cnVlLCJtYXJrZXRpbmciOmZhbHNlfQ%3D%3D"}]},"domains":["coolblue.nl"],"id":"1bf6fa4e-7882-41cf-b5e1-ef3c91485006","last_modified":1670497589855,"schema":1670460495411}
+{
+  "click": {
+    "optIn": "button[name=accept_cookie]",
+    "optOut": "button[name=decline_cookie]",
+    "presence": ".js-cookie-notification__form"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "cookie-preferences",
+        "value": "eyJmdW5jdGlvbmFsIjp0cnVlLCJhbmFseXRpY2FsIjp0cnVlLCJtYXJrZXRpbmciOmZhbHNlfQ%3D%3D"
+      }
+    ]
+  },
+  "domains": [
+    "coolblue.nl"
+  ],
+  "id": "1bf6fa4e-7882-41cf-b5e1-ef3c91485006",
+  "last_modified": 1670497589855,
+  "schema": 1670460495411
+}

@@ -1,1 +1,21 @@
-{"click":{"optIn":"button.button--primary","presence":"div.modal__body"},"cookies":{"optIn":[{"name":"CONSENTMGR","value":"c1:1%7Cc6:1%7Cc7:1%7Cc15:1%7Cconsent:true%7Cts:1665653237583"}],"optOut":[]},"domains":["swisscom.ch"],"id":"3c03e0ec-aa84-48a1-83ca-0bf07d24e20e","last_modified":1670497591952,"schema":1670460488479}
+{
+  "click": {
+    "optIn": "button.button--primary",
+    "presence": "div.modal__body"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "CONSENTMGR",
+        "value": "c1:1%7Cc6:1%7Cc7:1%7Cc15:1%7Cconsent:true%7Cts:1665653237583"
+      }
+    ],
+    "optOut": []
+  },
+  "domains": [
+    "swisscom.ch"
+  ],
+  "id": "3c03e0ec-aa84-48a1-83ca-0bf07d24e20e",
+  "last_modified": 1670497591952,
+  "schema": 1670460488479
+}

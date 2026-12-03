@@ -1,1 +1,21 @@
-{"click":{"optIn":"button#ccc-notify-accept","optOut":"button#ccc-notify-dismiss","presence":"div#ccc"},"cookies":{"optIn":[{"name":"_hjFirstSeen","value":"1"}]},"domains":["ox.ac.uk"],"id":"982a2a33-f052-4acd-936e-d3b0f7bf7596","last_modified":1670497593446,"schema":1670460466343}
+{
+  "click": {
+    "optIn": "button#ccc-notify-accept",
+    "optOut": "button#ccc-notify-dismiss",
+    "presence": "div#ccc"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "_hjFirstSeen",
+        "value": "1"
+      }
+    ]
+  },
+  "domains": [
+    "ox.ac.uk"
+  ],
+  "id": "982a2a33-f052-4acd-936e-d3b0f7bf7596",
+  "last_modified": 1670497593446,
+  "schema": 1670460466343
+}

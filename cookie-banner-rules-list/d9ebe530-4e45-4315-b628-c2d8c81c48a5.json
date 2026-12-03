@@ -1,1 +1,20 @@
-{"click":{"optIn":"button#gdpr-modal-agree","presence":"div.modal-window"},"cookies":{"optIn":[{"name":"gdpr_agreed","value":"4"}]},"domains":["usnews.com"],"id":"d9ebe530-4e45-4315-b628-c2d8c81c48a5","last_modified":1670497593610,"schema":1670460464804}
+{
+  "click": {
+    "optIn": "button#gdpr-modal-agree",
+    "presence": "div.modal-window"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "gdpr_agreed",
+        "value": "4"
+      }
+    ]
+  },
+  "domains": [
+    "usnews.com"
+  ],
+  "id": "d9ebe530-4e45-4315-b628-c2d8c81c48a5",
+  "last_modified": 1670497593610,
+  "schema": 1670460464804
+}

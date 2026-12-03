@@ -1,1 +1,25 @@
-{"click":{"optIn":"button#cookie-banner-initial-accept-all","presence":"div.cookie-initial-buttons"},"cookies":{"optIn":[{"name":"SSLB","value":"1"},{"name":"s_cc","value":"true"}],"optOut":[]},"domains":["swedbank.se"],"id":"f3afe889-1fbe-4c24-b62d-ca1bd6c5f636","last_modified":1670497589861,"schema":1670460495411}
+{
+  "click": {
+    "optIn": "button#cookie-banner-initial-accept-all",
+    "presence": "div.cookie-initial-buttons"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "SSLB",
+        "value": "1"
+      },
+      {
+        "name": "s_cc",
+        "value": "true"
+      }
+    ],
+    "optOut": []
+  },
+  "domains": [
+    "swedbank.se"
+  ],
+  "id": "f3afe889-1fbe-4c24-b62d-ca1bd6c5f636",
+  "last_modified": 1670497589861,
+  "schema": 1670460495411
+}

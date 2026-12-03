@@ -1,1 +1,20 @@
-{"click":{"optIn":"button.mat-button-base","presence":"section#cookie-banner"},"cookies":{"optIn":[{"name":"cookie-banner-acceptance-state","value":"true"}]},"domains":["migros.ch"],"id":"cd670e2a-b764-4722-8ff2-a136350a60d8","last_modified":1670497592526,"schema":1670460493683}
+{
+  "click": {
+    "optIn": "button.mat-button-base",
+    "presence": "section#cookie-banner"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "cookie-banner-acceptance-state",
+        "value": "true"
+      }
+    ]
+  },
+  "domains": [
+    "migros.ch"
+  ],
+  "id": "cd670e2a-b764-4722-8ff2-a136350a60d8",
+  "last_modified": 1670497592526,
+  "schema": 1670460493683
+}

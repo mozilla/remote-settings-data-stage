@@ -1,1 +1,21 @@
-{"click":{"hide":"section[aria-label=\"GDPR\"]","optOut":"#cancel","presence":"#gdpr"},"cookies":{"optOut":[{"name":"cookies_ok","value":"false"}]},"domains":["project529.com"],"id":"a029bf7e-3274-4877-967e-e7517457ac18","last_modified":1700313536089,"schema":1700130292773}
+{
+  "click": {
+    "hide": "section[aria-label=\"GDPR\"]",
+    "optOut": "#cancel",
+    "presence": "#gdpr"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "cookies_ok",
+        "value": "false"
+      }
+    ]
+  },
+  "domains": [
+    "project529.com"
+  ],
+  "id": "a029bf7e-3274-4877-967e-e7517457ac18",
+  "last_modified": 1700313536089,
+  "schema": 1700130292773
+}

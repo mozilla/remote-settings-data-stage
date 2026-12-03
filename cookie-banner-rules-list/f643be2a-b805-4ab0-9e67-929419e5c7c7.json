@@ -1,1 +1,21 @@
-{"click":{"optIn":"#popin_tc_privacy_button_2","optOut":"#popin_tc_privacy_button_3","presence":"#tc-privacy-wrapper"},"cookies":{"optOut":[{"name":"TC_PRIVACY","value":"1%40006%7C86%7C3315%40%40%402524608000000%2C2524608000000%2C2524608000000%40"}]},"domains":["credit-agricole.fr"],"id":"f643be2a-b805-4ab0-9e67-929419e5c7c7","last_modified":1714811657840,"schema":1714435207589}
+{
+  "click": {
+    "optIn": "#popin_tc_privacy_button_2",
+    "optOut": "#popin_tc_privacy_button_3",
+    "presence": "#tc-privacy-wrapper"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "TC_PRIVACY",
+        "value": "1%40006%7C86%7C3315%40%40%402524608000000%2C2524608000000%2C2524608000000%40"
+      }
+    ]
+  },
+  "domains": [
+    "credit-agricole.fr"
+  ],
+  "id": "f643be2a-b805-4ab0-9e67-929419e5c7c7",
+  "last_modified": 1714811657840,
+  "schema": 1714435207589
+}

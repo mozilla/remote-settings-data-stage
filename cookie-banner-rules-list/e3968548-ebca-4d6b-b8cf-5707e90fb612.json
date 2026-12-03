@@ -1,1 +1,21 @@
-{"click":{"optIn":"button[data-testid=\"cookie-banner-strict-accept-all\"]","optOut":"button[data-testid=\"cookie-banner-strict-accept-selected\"]","presence":"div[data-testid=\"dl-cookieBanner\"]"},"cookies":{"optOut":[{"name":"privacySettings","value":"%7B%22v%22%3A%221%22%2C%22t%22%3A4127362064%2C%22m%22%3A%22STRICT%22%2C%22consent%22%3A%5B%22NECESSARY%22%5D%7D"}]},"domains":["deepl.com"],"id":"e3968548-ebca-4d6b-b8cf-5707e90fb612","last_modified":1697710949259,"schema":1697557001227}
+{
+  "click": {
+    "optIn": "button[data-testid=\"cookie-banner-strict-accept-all\"]",
+    "optOut": "button[data-testid=\"cookie-banner-strict-accept-selected\"]",
+    "presence": "div[data-testid=\"dl-cookieBanner\"]"
+  },
+  "cookies": {
+    "optOut": [
+      {
+        "name": "privacySettings",
+        "value": "%7B%22v%22%3A%221%22%2C%22t%22%3A4127362064%2C%22m%22%3A%22STRICT%22%2C%22consent%22%3A%5B%22NECESSARY%22%5D%7D"
+      }
+    ]
+  },
+  "domains": [
+    "deepl.com"
+  ],
+  "id": "e3968548-ebca-4d6b-b8cf-5707e90fb612",
+  "last_modified": 1697710949259,
+  "schema": 1697557001227
+}

@@ -1,1 +1,27 @@
-{"click":{"optIn":".btn_accept","presence":".syno_cookie_element"},"cookies":{"optIn":[{"name":"syno_confirm_v4_answer","value":"{\"necessary\":true,\"performance\":true,\"functionality\":true,\"targeting\":true}"}],"optOut":[{"name":"syno_confirm_v4_answer","value":"{\"necessary\":true,\"performance\":false,\"functionality\":false,\"targeting\":false}"}]},"domains":["synology.cn","synology.com"],"id":"d01204bd-8a94-4e6e-8ce4-d155b0681053","last_modified":1702633276957,"schema":1702080005752}
+{
+  "click": {
+    "optIn": ".btn_accept",
+    "presence": ".syno_cookie_element"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "syno_confirm_v4_answer",
+        "value": "{\"necessary\":true,\"performance\":true,\"functionality\":true,\"targeting\":true}"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "syno_confirm_v4_answer",
+        "value": "{\"necessary\":true,\"performance\":false,\"functionality\":false,\"targeting\":false}"
+      }
+    ]
+  },
+  "domains": [
+    "synology.cn",
+    "synology.com"
+  ],
+  "id": "d01204bd-8a94-4e6e-8ce4-d155b0681053",
+  "last_modified": 1702633276957,
+  "schema": 1702080005752
+}

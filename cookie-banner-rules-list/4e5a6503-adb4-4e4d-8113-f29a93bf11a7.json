@@ -1,1 +1,20 @@
-{"click":{"optIn":"button#usage_notice_button","presence":"div.button"},"cookies":{"optIn":[{"name":"_accept_usage","value":"1"}]},"domains":["censor.net"],"id":"4e5a6503-adb4-4e4d-8113-f29a93bf11a7","last_modified":1670497590744,"schema":1670460476250}
+{
+  "click": {
+    "optIn": "button#usage_notice_button",
+    "presence": "div.button"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "_accept_usage",
+        "value": "1"
+      }
+    ]
+  },
+  "domains": [
+    "censor.net"
+  ],
+  "id": "4e5a6503-adb4-4e4d-8113-f29a93bf11a7",
+  "last_modified": 1670497590744,
+  "schema": 1670460476250
+}

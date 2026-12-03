@@ -1,1 +1,21 @@
-{"click":{"optIn":"a#startsiden-gdpr-disclaimer-confirm","presence":"div#startsiden-gdpr-disclaimer"},"cookies":{"optIn":[{"name":"startsiden-gdpr-disclaimer","value":"true"}]},"domains":["startsiden.no","abcnyheter.no"],"id":"00e9de62-0fc4-4266-8e8c-106da3a624c0","last_modified":1670497591340,"schema":1670460481387}
+{
+  "click": {
+    "optIn": "a#startsiden-gdpr-disclaimer-confirm",
+    "presence": "div#startsiden-gdpr-disclaimer"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "startsiden-gdpr-disclaimer",
+        "value": "true"
+      }
+    ]
+  },
+  "domains": [
+    "startsiden.no",
+    "abcnyheter.no"
+  ],
+  "id": "00e9de62-0fc4-4266-8e8c-106da3a624c0",
+  "last_modified": 1670497591340,
+  "schema": 1670460481387
+}

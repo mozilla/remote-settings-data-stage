@@ -1,1 +1,14 @@
-{"click":{"optIn":"div.global-alert-banner button[action-type=ACCEPT]","optOut":"div.global-alert-banner button[action-type=DENY]","presence":"div.global-alert-banner"},"cookies":{},"domains":["linkedin.com"],"id":"f1ddc6f6-8927-4205-8003-1f6e84ae22b0","last_modified":1670497592925,"schema":1670460471079}
+{
+  "click": {
+    "optIn": "div.global-alert-banner button[action-type=ACCEPT]",
+    "optOut": "div.global-alert-banner button[action-type=DENY]",
+    "presence": "div.global-alert-banner"
+  },
+  "cookies": {},
+  "domains": [
+    "linkedin.com"
+  ],
+  "id": "f1ddc6f6-8927-4205-8003-1f6e84ae22b0",
+  "last_modified": 1670497592925,
+  "schema": 1670460471079
+}

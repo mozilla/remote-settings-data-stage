@@ -1,1 +1,27 @@
-{"click":{"optIn":"#cp-yes","optOut":"#cp-no","presence":"#cp-overlay"},"cookies":{"optIn":[{"name":"cookiepermission","value":"yes"}],"optOut":[{"name":"cookiepermission","value":"no"}]},"domains":["seasonic.com"],"id":"6c9b123a-ec42-4128-91a2-a4cdd65059bc","last_modified":1702633276961,"schema":1702080005752}
+{
+  "click": {
+    "optIn": "#cp-yes",
+    "optOut": "#cp-no",
+    "presence": "#cp-overlay"
+  },
+  "cookies": {
+    "optIn": [
+      {
+        "name": "cookiepermission",
+        "value": "yes"
+      }
+    ],
+    "optOut": [
+      {
+        "name": "cookiepermission",
+        "value": "no"
+      }
+    ]
+  },
+  "domains": [
+    "seasonic.com"
+  ],
+  "id": "6c9b123a-ec42-4128-91a2-a4cdd65059bc",
+  "last_modified": 1702633276961,
+  "schema": 1702080005752
+}
