@@ -238,7 +238,7 @@
     "ved",
     "ei"
   ],
-  "id": "4169d839-cf23-4aa5-aca7-1fe41c10f204",
+  "id": "635a3325-1995-42d6-be09-dbe4b2a95453",
   "ignoreLinkRegexps": [
     "^https?://consent\\.google\\.(?:.+)/d\\?continue\\="
   ],
@@ -263,12 +263,12 @@
     },
     {
       "element": {
-        "selector": ".OZ9ddf.WAUd4"
+        "selector": "div[data-aioc]"
       },
       "key": "has_ai_summary"
     }
   ],
-  "last_modified": 1792151847266,
+  "last_modified": 1796309478551,
   "nonAdsLinkQueryParamNames": [
     "url"
   ],
@@ -281,12 +281,12 @@
     "q",
     "lns_mode"
   ],
-  "schema": 1792068619017,
+  "schema": 1796309437097,
   "searchMode": {
     "lns_mode": "image_search"
   },
   "searchPageMatches": [
-    "https://{host}/search*"
+    "https://*/search*"
   ],
   "searchPageRegexp": "^https://www\\.google\\.(?:.+)/search",
   "shoppingTab": {

@@ -37,7 +37,7 @@
     "https://www\\.bing\\.com/aclick"
   ],
   "filter_expression": "env.version|versionCompare(\"152.0a1\")>=0",
-  "id": "f0ff74fd-c430-4cc6-9828-2e249884782e",
+  "id": "233cb5cb-0225-43d1-8ffb-205ef2d8b0ca",
   "impressionAttributes": [
     {
       "key": "is_shopping_page",
@@ -62,7 +62,7 @@
       "key": "has_ai_summary"
     }
   ],
-  "last_modified": 1790175959861,
+  "last_modified": 1796309478555,
   "organicCodes": [
     "startpage.udog"
   ],
@@ -71,7 +71,7 @@
     "q",
     "query"
   ],
-  "schema": 1790110909170,
+  "schema": 1796309438793,
   "searchPageMatches": [
     "https://www.startpage.com/sp/search*"
   ],
