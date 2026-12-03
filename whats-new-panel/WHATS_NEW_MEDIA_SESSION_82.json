@@ -1,1 +1,27 @@
-{"content":{"body":{"string_id":"cfr-whatsnew-media-keys-body"},"bucket_id":"WHATS_NEW_MEDIA_SESSION_82","cta_type":"OPEN_URL","cta_url":"https://support.mozilla.org/1/firefox/%VERSION%/%OS%/%LOCALE%/media-keyboard-control","icon_alt":"Media buttons","icon_url":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiI+PGcgZGF0YS1uYW1lPSJMYXllciAzIj48cmVjdCB4PSIuMDciIHk9Ii4wOCIgd2lkdGg9IjMxLjg2IiBoZWlnaHQ9IjMxLjg2IiByeD0iNiIgZmlsbD0iIzE1MTQxYSIvPjxyZWN0IHg9Ii4wNyIgd2lkdGg9IjMxLjg2IiBoZWlnaHQ9IjI5LjczIiByeD0iNiIgZmlsbD0iIzRhNGE1NSIvPjxwYXRoIGQ9Ik0yNS45MyAwSDYuMDdhNiA2IDAgMCAwLTYgNnYyYTYgNiAwIDAgMSA2LTZoMTkuODZhNiA2IDAgMCAxIDYgNlY2YTYgNiAwIDAgMC02LTZ6IiBmaWxsPSIjNWI1YjY2Ii8+PHBhdGggZD0iTTYuNjIgOC41NHYxM2EuNS41IDAgMCAwIC44LjRsOS41Mi02LjkyLTkuNTItNi44OGEuNTEuNTEgMCAwIDAtLjguNHptMTIuMTMtMWgtLjgxYTEgMSAwIDAgMC0xIDF2MTNhMSAxIDAgMCAwIDEgMWguODFhMSAxIDAgMCAwIDEtMXYtMTNhMSAxIDAgMCAwLTEtLjk4em01LjYzIDBoLS44MmExIDEgMCAwIDAtMSAxdjEzYTEgMSAwIDAgMCAxIDFoLjgyYTEgMSAwIDAgMCAxLTF2LTEzYTEgMSAwIDAgMC0xLS45OHoiIGZpbGw9IiM1NGZmYmQiLz48L2c+PC9zdmc+","link_text":{"string_id":"cfr-whatsnew-media-keys-button"},"published_date":1603152000000,"title":{"string_id":"cfr-whatsnew-media-keys-header"}},"id":"WHATS_NEW_MEDIA_SESSION_82","last_modified":1617889677368,"order":3,"targeting":"firefoxVersion >= 82","template":"whatsnew_panel_message","trigger":{"id":"whatsNewPanelOpened"}}
+{
+  "content": {
+    "body": {
+      "string_id": "cfr-whatsnew-media-keys-body"
+    },
+    "bucket_id": "WHATS_NEW_MEDIA_SESSION_82",
+    "cta_type": "OPEN_URL",
+    "cta_url": "https://support.mozilla.org/1/firefox/%VERSION%/%OS%/%LOCALE%/media-keyboard-control",
+    "icon_alt": "Media buttons",
+    "icon_url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiI+PGcgZGF0YS1uYW1lPSJMYXllciAzIj48cmVjdCB4PSIuMDciIHk9Ii4wOCIgd2lkdGg9IjMxLjg2IiBoZWlnaHQ9IjMxLjg2IiByeD0iNiIgZmlsbD0iIzE1MTQxYSIvPjxyZWN0IHg9Ii4wNyIgd2lkdGg9IjMxLjg2IiBoZWlnaHQ9IjI5LjczIiByeD0iNiIgZmlsbD0iIzRhNGE1NSIvPjxwYXRoIGQ9Ik0yNS45MyAwSDYuMDdhNiA2IDAgMCAwLTYgNnYyYTYgNiAwIDAgMSA2LTZoMTkuODZhNiA2IDAgMCAxIDYgNlY2YTYgNiAwIDAgMC02LTZ6IiBmaWxsPSIjNWI1YjY2Ii8+PHBhdGggZD0iTTYuNjIgOC41NHYxM2EuNS41IDAgMCAwIC44LjRsOS41Mi02LjkyLTkuNTItNi44OGEuNTEuNTEgMCAwIDAtLjguNHptMTIuMTMtMWgtLjgxYTEgMSAwIDAgMC0xIDF2MTNhMSAxIDAgMCAwIDEgMWguODFhMSAxIDAgMCAwIDEtMXYtMTNhMSAxIDAgMCAwLTEtLjk4em01LjYzIDBoLS44MmExIDEgMCAwIDAtMSAxdjEzYTEgMSAwIDAgMCAxIDFoLjgyYTEgMSAwIDAgMCAxLTF2LTEzYTEgMSAwIDAgMC0xLS45OHoiIGZpbGw9IiM1NGZmYmQiLz48L2c+PC9zdmc+",
+    "link_text": {
+      "string_id": "cfr-whatsnew-media-keys-button"
+    },
+    "published_date": 1603152000000,
+    "title": {
+      "string_id": "cfr-whatsnew-media-keys-header"
+    }
+  },
+  "id": "WHATS_NEW_MEDIA_SESSION_82",
+  "last_modified": 1617889677368,
+  "order": 3,
+  "targeting": "firefoxVersion >= 82",
+  "template": "whatsnew_panel_message",
+  "trigger": {
+    "id": "whatsNewPanelOpened"
+  }
+}
