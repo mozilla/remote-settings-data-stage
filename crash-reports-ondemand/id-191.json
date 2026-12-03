@@ -1,15 +1,13 @@
 {
-  "description": "content (Windows nightly): XPCJSContext::NewXPCJSContext",
+  "description": "gpu (Android release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::ipc::BigBuffer>::Read | mozilla::detail::MaybeStorage<T>::~MaybeStorage",
   "hashes": [
-    "8ef363377d639aa5377accf8ec77b25a9dc7876c104d46c93308b891023c4598",
-    "4b7de054043a0458ba718de474079a0c92713670c6c2b1797748fbbe1165f8a9",
-    "c4b7a04fbd1a50db23c95107abe5fc514f4f796c4321373add817dbfcc4a193d",
-    "679daa3caf66991722d233e13c3adf3b2ac3b71610108c56cf023a7fd7d2642b",
-    "5ba80a46baa7053fe70be83b62f458361638125c4583d9bade3c114f399cf7d7",
-    "a08313372c40fef574ecaa6f924789dfb77dbcd69afb34128531629c404c90cf",
-    "a14ddb08c548d7fffef6d12912bfccc71695af7ebe23169299a442f41f81bd83"
+    "eb483b420bf9875b0fa3d502d152615c6928bcb02341ee00730c15e348b844ef",
+    "240348e8b98d418488977ad7959ecfae2e14db7b386770fb5c7473b8d08c0181",
+    "fa83d69a42dc495d9666205d4f1819ac4d4085203431bbdb2cdb18bff8e6412e",
+    "122b270a99b379bf5233e0bac7c69a3f9b1e0a42bc7cf825157b3cad13139172",
+    "ea75c80ea9c9d98397567d70ff3f8d04bd323cc21e38070a8afc3ce46ea6d154"
   ],
   "id": "id-191",
-  "last_modified": 1796200884579,
-  "schema": 1796200496607
+  "last_modified": 1796289045378,
+  "schema": 1796288668439
 }

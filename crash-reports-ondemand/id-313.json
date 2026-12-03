@@ -1,9 +1,11 @@
 {
-  "description": "content (Mac beta): mozilla::dom::TypedArray_base<T>::ProcessFixedData<T>",
+  "description": "utility (Mac release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | _ZN3IPC9ReadParamIN7mozilla25ArrayOfRemoteMediaRawData18RemoteMediaRawDataEEENS_10ReadRes...",
   "hashes": [
-    "1ef751a2dfdaed268907a4634147bcec1852875b0586faea7d7ca47597c0409d"
+    "7e4a79b34d86cf152110a415fe90929bb545c6bd98f99240276e938d30d51e53",
+    "50397d82bc9c405fb54b2cdc2a420594846ef563ba7267c96a729c1c29475359",
+    "631eb6c4cc4682c359da0a464ad36c2c63ed74d3c819dfd1dca31ea24c12fd44"
   ],
   "id": "id-313",
-  "last_modified": 1796200885185,
-  "schema": 1796200661924
+  "last_modified": 1796289045929,
+  "schema": 1796288828911
 }

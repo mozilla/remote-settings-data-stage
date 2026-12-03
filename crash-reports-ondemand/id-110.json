@@ -1,13 +1,11 @@
 {
-  "description": "content (Windows nightly): mozilla::detail::InvalidArrayIndex_CRASH | mozilla::Array<T>::operator[]",
+  "description": "rdd (Windows beta): NtUserMsgWaitForMultipleObjectsEx",
   "hashes": [
-    "e61e503b00a52661c091e4c58f646894763d6a47c4ac4b5a33d4650a418f21bd",
-    "ffde1634d4bcf3af5d2f4c1b716441d9bd274694023dcc5543f762bb3a2fe90d",
-    "69f342f63449674b7e0f1ca39e752d8087f3ccb7a3b0fcf12e63a8e207f5c0d6",
-    "786fa2c9f34d33a028fba05fe9ae7f51e3948171daebf11cc2dda3da08b32734",
-    "d83c0f38475583934b3908913f7a931633020d498201a5df5b41693972f4b8f0"
+    "334d6b70af09162514f6e92cc669d565b255be0c2f8ea37ed27c78f6fe8e39d1",
+    "da0671866e4af3bbf17d047469e39926b3564d73b047b102a9f43693d007adb2",
+    "ca73e0dc85e9f4853d7409d444744a22c0c1f164eec5edece65a9e87e1a0332a"
   ],
   "id": "id-110",
-  "last_modified": 1796200885879,
-  "schema": 1796200380589
+  "last_modified": 1796289046455,
+  "schema": 1796288561701
 }
