@@ -1,1 +1,35 @@
-{"engineName":"Startpage","id":"88739bc9-fd91-41a4-abb6-fba15d2d2bfb","last_modified":1776725582541,"overridesAppIdv2":"startpage","overridesId":"startpage@search.mozilla.org","schema":1776714701180,"thirdPartyId":"opensearch@search.mozilla.org","urls":[{"search_url":"https://www.startpage.com/sp/search?query={searchTerms}&cat=web&pl=opensearch&language=english"},{"search_url":"https://www.startpage.com/sp/search?query={searchTerms}&cat=web&pl=opensearch&language=nederlands"},{"search_url":"https://www.startpage.com/sp/search?query={searchTerms}&cat=web&pl=opensearch&language=francais"},{"search_url":"https://www.startpage.com/sp/search?query={searchTerms}&cat=web&pl=opensearch&language=deutsch"},{"search_url":"https://www.startpage.com/sp/search?query={searchTerms}&cat=web&pl=opensearch&language=italiano"},{"search_url":"https://www.startpage.com/sp/search?query={searchTerms}&cat=web&pl=opensearch&language=espanol"},{"search_url":"https://www.startpage.com/sp/search?query={searchTerms}&cat=web&pl=opensearch&language=polski"},{"search_url":"https://www.startpage.com/sp/search?query={searchTerms}&cat=web&pl=opensearch&language=portugues"}]}
+{
+  "engineName": "Startpage",
+  "id": "88739bc9-fd91-41a4-abb6-fba15d2d2bfb",
+  "last_modified": 1776725582541,
+  "overridesAppIdv2": "startpage",
+  "overridesId": "startpage@search.mozilla.org",
+  "schema": 1776714701180,
+  "thirdPartyId": "opensearch@search.mozilla.org",
+  "urls": [
+    {
+      "search_url": "https://www.startpage.com/sp/search?query={searchTerms}&cat=web&pl=opensearch&language=english"
+    },
+    {
+      "search_url": "https://www.startpage.com/sp/search?query={searchTerms}&cat=web&pl=opensearch&language=nederlands"
+    },
+    {
+      "search_url": "https://www.startpage.com/sp/search?query={searchTerms}&cat=web&pl=opensearch&language=francais"
+    },
+    {
+      "search_url": "https://www.startpage.com/sp/search?query={searchTerms}&cat=web&pl=opensearch&language=deutsch"
+    },
+    {
+      "search_url": "https://www.startpage.com/sp/search?query={searchTerms}&cat=web&pl=opensearch&language=italiano"
+    },
+    {
+      "search_url": "https://www.startpage.com/sp/search?query={searchTerms}&cat=web&pl=opensearch&language=espanol"
+    },
+    {
+      "search_url": "https://www.startpage.com/sp/search?query={searchTerms}&cat=web&pl=opensearch&language=polski"
+    },
+    {
+      "search_url": "https://www.startpage.com/sp/search?query={searchTerms}&cat=web&pl=opensearch&language=portugues"
+    }
+  ]
+}

@@ -1,1 +1,13 @@
-{"id":"85a41487-3e16-439b-b6bf-238e69ffb7d5","last_modified":1721061105143,"overridesAppIdv2":"qwant","overridesId":"qwant@search.mozilla.org","schema":1720804837138,"thirdPartyId":"qwant-p1-firefox@qwant.com","urls":[{"search_url":"https://www.qwant.com/?q={searchTerms}&client=p1-firefox-sb"}]}
+{
+  "id": "85a41487-3e16-439b-b6bf-238e69ffb7d5",
+  "last_modified": 1721061105143,
+  "overridesAppIdv2": "qwant",
+  "overridesId": "qwant@search.mozilla.org",
+  "schema": 1720804837138,
+  "thirdPartyId": "qwant-p1-firefox@qwant.com",
+  "urls": [
+    {
+      "search_url": "https://www.qwant.com/?q={searchTerms}&client=p1-firefox-sb"
+    }
+  ]
+}
