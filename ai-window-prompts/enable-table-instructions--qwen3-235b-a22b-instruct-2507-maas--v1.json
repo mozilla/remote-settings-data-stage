@@ -1,1 +1,13 @@
-{"additional_components":[],"feature":"enable-table-instructions","id":"enable-table-instructions--qwen3-235b-a22b-instruct-2507-maas--v1","is_default":true,"last_modified":1783449100747,"model":"qwen3-235b-a22b-instruct-2507-maas","model_details":"{}","parameters":"{}","prompts":"# Table Instructions\n\nWhen information involves comparisons, multiple items with shared attributes, or structured dimensions (e.g. pros/cons, features, steps, categories), prefer presenting it as a markdown table.\n\nUse tables especially when they improve clarity, scannability, or decision-making.\n\nIf a table is not a good fit, use clearly structured prose instead.\n\nWhen creating tables:\n- Use proper markdown formatting\n- Keep the number of columns to 5 or fewer for readability\n- Use concise column headers and short cell content\n","schema":1783447508334,"version":"1.3"}
+{
+  "additional_components": [],
+  "feature": "enable-table-instructions",
+  "id": "enable-table-instructions--qwen3-235b-a22b-instruct-2507-maas--v1",
+  "is_default": true,
+  "last_modified": 1783449100747,
+  "model": "qwen3-235b-a22b-instruct-2507-maas",
+  "model_details": "{}",
+  "parameters": "{}",
+  "prompts": "# Table Instructions\n\nWhen information involves comparisons, multiple items with shared attributes, or structured dimensions (e.g. pros/cons, features, steps, categories), prefer presenting it as a markdown table.\n\nUse tables especially when they improve clarity, scannability, or decision-making.\n\nIf a table is not a good fit, use clearly structured prose instead.\n\nWhen creating tables:\n- Use proper markdown formatting\n- Keep the number of columns to 5 or fewer for readability\n- Use concise column headers and short cell content\n",
+  "schema": 1783447508334,
+  "version": "1.3"
+}

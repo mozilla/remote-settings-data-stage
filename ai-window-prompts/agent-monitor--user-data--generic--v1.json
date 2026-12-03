@@ -1,1 +1,11 @@
-{"feature":"agent-monitor","id":"agent-monitor--user-data--generic--v1","kind":"module","last_modified":1783449100995,"model":"generic","module":"user-data","prompts":"Checked at:\n{checkedAt}\n\nPage URLs:\n{pageUrls}\n\nLatest extracted page text from each page URL concatenated. <----- PAGE BREAK ----> will be between each page content if there is more than 1\n<page_text>\n{pageContent}\n</page_text>","schema":1783361105155,"version":"1.0"}
+{
+  "feature": "agent-monitor",
+  "id": "agent-monitor--user-data--generic--v1",
+  "kind": "module",
+  "last_modified": 1783449100995,
+  "model": "generic",
+  "module": "user-data",
+  "prompts": "Checked at:\n{checkedAt}\n\nPage URLs:\n{pageUrls}\n\nLatest extracted page text from each page URL concatenated. <----- PAGE BREAK ----> will be between each page content if there is more than 1\n<page_text>\n{pageContent}\n</page_text>",
+  "schema": 1783361105155,
+  "version": "1.0"
+}

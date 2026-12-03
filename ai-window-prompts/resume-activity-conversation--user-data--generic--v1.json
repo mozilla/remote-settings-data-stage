@@ -1,1 +1,11 @@
-{"feature":"resume-activity-conversation","id":"resume-activity-conversation--user-data--generic--v1","kind":"module","last_modified":1786131260426,"model":"generic","module":"user-data","prompts":"Help me resume the selected activity using the context below.\n<resume_activity_context>\n<memory>\n{memoryInput}\n</memory>\n<conversation_starter>\n{conversationStarter}\n</conversation_starter>\n</resume_activity_context>\n","schema":1786125905292,"version":"1.0"}
+{
+  "feature": "resume-activity-conversation",
+  "id": "resume-activity-conversation--user-data--generic--v1",
+  "kind": "module",
+  "last_modified": 1786131260426,
+  "model": "generic",
+  "module": "user-data",
+  "prompts": "Help me resume the selected activity using the context below.\n<resume_activity_context>\n<memory>\n{memoryInput}\n</memory>\n<conversation_starter>\n{conversationStarter}\n</conversation_starter>\n</resume_activity_context>\n",
+  "schema": 1786125905292,
+  "version": "1.0"
+}

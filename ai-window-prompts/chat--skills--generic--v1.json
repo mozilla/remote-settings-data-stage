@@ -1,1 +1,11 @@
-{"feature":"chat","id":"chat--skills--generic--v1","kind":"module","last_modified":1782943698750,"model":"generic","module":"skills","prompts":"# Skills\nBelow is an index of available skills. They contain many useful details about the descriptions in each. Call get_skill(name) to read the skill if the skill is relevant to your response. You don't need to use any skill more than once in a conversation as it will not change.\n{skill_list}","schema":1782943505797,"version":"1.0"}
+{
+  "feature": "chat",
+  "id": "chat--skills--generic--v1",
+  "kind": "module",
+  "last_modified": 1782943698750,
+  "model": "generic",
+  "module": "skills",
+  "prompts": "# Skills\nBelow is an index of available skills. They contain many useful details about the descriptions in each. Call get_skill(name) to read the skill if the skill is relevant to your response. You don't need to use any skill more than once in a conversation as it will not change.\n{skill_list}",
+  "schema": 1782943505797,
+  "version": "1.0"
+}

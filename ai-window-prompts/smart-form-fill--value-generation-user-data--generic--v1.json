@@ -1,1 +1,11 @@
-{"feature":"smart-form-fill","id":"smart-form-fill--value-generation-user-data--generic--v1","kind":"module","last_modified":1785947631321,"model":"generic","module":"value-generation-user-data","prompts":"Current page title:\n{title}\n\nCurrent page url:\n{url}\n\nRelevant memories about the user:\n{memories}\n\nRelevant open tabs (each with title, url, and extracted page content):\n{pageContext}\n\nAvailable candidate tokens for saved information:\n{candidateTokens}\n\nFields to fill:\n{fields}\n","schema":1785791257806,"version":"1.0"}
+{
+  "feature": "smart-form-fill",
+  "id": "smart-form-fill--value-generation-user-data--generic--v1",
+  "kind": "module",
+  "last_modified": 1785947631321,
+  "model": "generic",
+  "module": "value-generation-user-data",
+  "prompts": "Current page title:\n{title}\n\nCurrent page url:\n{url}\n\nRelevant memories about the user:\n{memories}\n\nRelevant open tabs (each with title, url, and extracted page content):\n{pageContext}\n\nAvailable candidate tokens for saved information:\n{candidateTokens}\n\nFields to fill:\n{fields}\n",
+  "schema": 1785791257806,
+  "version": "1.0"
+}

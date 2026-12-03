@@ -1,1 +1,22 @@
-{"feature":"resume-activity-conversation-starter","id":"resume-activity-conversation-starter--params--generic--v1","is_default":true,"kind":"params","last_modified":1788450515887,"model":"generic","modules":[{"name":"system-instructions","version":"1.1"},{"name":"user-data","version":"1.0"}],"parameters":"{}","schema":1788290227493,"service_type":"ai","version":"1.0"}
+{
+  "feature": "resume-activity-conversation-starter",
+  "id": "resume-activity-conversation-starter--params--generic--v1",
+  "is_default": true,
+  "kind": "params",
+  "last_modified": 1788450515887,
+  "model": "generic",
+  "modules": [
+    {
+      "name": "system-instructions",
+      "version": "1.1"
+    },
+    {
+      "name": "user-data",
+      "version": "1.0"
+    }
+  ],
+  "parameters": "{}",
+  "schema": 1788290227493,
+  "service_type": "ai",
+  "version": "1.0"
+}

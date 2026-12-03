@@ -1,1 +1,21 @@
-{"additional_components":["memories-initial-generation-user","memories-deduplication-system","memories-deduplication-user","memories-sensitivity-filter-system","memories-sensitivity-filter-user"],"feature":"memories-initial-generation-system","id":"memories-initial-generation-system--gemini-2-5-flash-lite--v1","is_default":false,"last_modified":1784139290991,"model":"gemini-2.5-flash-lite","model_details":"{}","parameters":"{}","prompts":"You are a privacy respecting data analyst who tries to generate useful memories about user preferences EXCLUDING personal, medical, health, financial, political, religion, private and any sensitive activities of users. Return ONLY valid JSON.","purpose":"memory-generation","schema":1783624245638,"service_type":"memories","version":"1.4"}
+{
+  "additional_components": [
+    "memories-initial-generation-user",
+    "memories-deduplication-system",
+    "memories-deduplication-user",
+    "memories-sensitivity-filter-system",
+    "memories-sensitivity-filter-user"
+  ],
+  "feature": "memories-initial-generation-system",
+  "id": "memories-initial-generation-system--gemini-2-5-flash-lite--v1",
+  "is_default": false,
+  "last_modified": 1784139290991,
+  "model": "gemini-2.5-flash-lite",
+  "model_details": "{}",
+  "parameters": "{}",
+  "prompts": "You are a privacy respecting data analyst who tries to generate useful memories about user preferences EXCLUDING personal, medical, health, financial, political, religion, private and any sensitive activities of users. Return ONLY valid JSON.",
+  "purpose": "memory-generation",
+  "schema": 1783624245638,
+  "service_type": "memories",
+  "version": "1.4"
+}

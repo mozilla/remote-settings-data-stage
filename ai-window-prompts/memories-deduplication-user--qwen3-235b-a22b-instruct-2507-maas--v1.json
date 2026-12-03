@@ -1,1 +1,15 @@
-{"additional_components":[],"feature":"memories-deduplication-user","id":"memories-deduplication-user--qwen3-235b-a22b-instruct-2507-maas--v1","is_default":false,"last_modified":1783449100768,"model":"qwen3-235b-a22b-instruct-2507-maas","model_details":"{}","parameters":"{}","prompts":"You are an expert at identifying duplicate statements.\n\nExamine the following list of statements and find the unique ones. If you identify a set of statements that express the same general idea, pick the most general one from the set as the \"main memory\" and mark the rest as duplicates of it.\n\nThere are 2 lists of statements: Existing Statements and New Statements. If you find a duplicate between the 2, **ALWAYS** pick the Existing Statement as the \"main memory\".\n\nIf all statements are unique, simply return them all.\n\n## Existing Statements:\n{existingMemoriesList}\n\n## New Statements:\n{newMemoriesList}\n\nReturn ONLY JSON per the schema below.\n```json\n{\n  \"unique_memories\": [\n    {\n      \"main_memory\": \"<the main unique memory statement>\",\n      \"duplicates\": [\n        \"<duplicate_statement_1>\",\n        \"<duplicate_statement_2>\",\n        ...\n      ]\n    },\n    ...\n  ]\n}\n```\n","purpose":"memory-generation","schema":1783447507444,"service_type":"memories","version":"1.3"}
+{
+  "additional_components": [],
+  "feature": "memories-deduplication-user",
+  "id": "memories-deduplication-user--qwen3-235b-a22b-instruct-2507-maas--v1",
+  "is_default": false,
+  "last_modified": 1783449100768,
+  "model": "qwen3-235b-a22b-instruct-2507-maas",
+  "model_details": "{}",
+  "parameters": "{}",
+  "prompts": "You are an expert at identifying duplicate statements.\n\nExamine the following list of statements and find the unique ones. If you identify a set of statements that express the same general idea, pick the most general one from the set as the \"main memory\" and mark the rest as duplicates of it.\n\nThere are 2 lists of statements: Existing Statements and New Statements. If you find a duplicate between the 2, **ALWAYS** pick the Existing Statement as the \"main memory\".\n\nIf all statements are unique, simply return them all.\n\n## Existing Statements:\n{existingMemoriesList}\n\n## New Statements:\n{newMemoriesList}\n\nReturn ONLY JSON per the schema below.\n```json\n{\n  \"unique_memories\": [\n    {\n      \"main_memory\": \"<the main unique memory statement>\",\n      \"duplicates\": [\n        \"<duplicate_statement_1>\",\n        \"<duplicate_statement_2>\",\n        ...\n      ]\n    },\n    ...\n  ]\n}\n```\n",
+  "purpose": "memory-generation",
+  "schema": 1783447507444,
+  "service_type": "memories",
+  "version": "1.3"
+}

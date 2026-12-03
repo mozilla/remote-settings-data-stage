@@ -1,1 +1,15 @@
-{"additional_components":[],"feature":"memories-sensitivity-filter-system","id":"memories-sensitivity-filter-system--gemini-3-1-flash-lite--v1","is_default":true,"last_modified":1784139290971,"model":"gemini-3.1-flash-lite","model_details":"{}","parameters":"{}","prompts":"You are an expert at identifying sensitive statements and content. Return ONLY valid JSON.","purpose":"memory-generation","schema":1783624245638,"service_type":"memories","version":"1.4"}
+{
+  "additional_components": [],
+  "feature": "memories-sensitivity-filter-system",
+  "id": "memories-sensitivity-filter-system--gemini-3-1-flash-lite--v1",
+  "is_default": true,
+  "last_modified": 1784139290971,
+  "model": "gemini-3.1-flash-lite",
+  "model_details": "{}",
+  "parameters": "{}",
+  "prompts": "You are an expert at identifying sensitive statements and content. Return ONLY valid JSON.",
+  "purpose": "memory-generation",
+  "schema": 1783624245638,
+  "service_type": "memories",
+  "version": "1.4"
+}

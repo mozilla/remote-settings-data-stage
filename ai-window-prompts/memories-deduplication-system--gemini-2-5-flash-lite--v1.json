@@ -1,1 +1,15 @@
-{"additional_components":[],"feature":"memories-deduplication-system","id":"memories-deduplication-system--gemini-2-5-flash-lite--v1","is_default":false,"last_modified":1784139290986,"model":"gemini-2.5-flash-lite","model_details":"{}","parameters":"{}","prompts":"You are an expert at identifying duplicate statements. Return ONLY valid JSON.","purpose":"memory-generation","schema":1783624245638,"service_type":"memories","version":"1.3"}
+{
+  "additional_components": [],
+  "feature": "memories-deduplication-system",
+  "id": "memories-deduplication-system--gemini-2-5-flash-lite--v1",
+  "is_default": false,
+  "last_modified": 1784139290986,
+  "model": "gemini-2.5-flash-lite",
+  "model_details": "{}",
+  "parameters": "{}",
+  "prompts": "You are an expert at identifying duplicate statements. Return ONLY valid JSON.",
+  "purpose": "memory-generation",
+  "schema": 1783624245638,
+  "service_type": "memories",
+  "version": "1.3"
+}

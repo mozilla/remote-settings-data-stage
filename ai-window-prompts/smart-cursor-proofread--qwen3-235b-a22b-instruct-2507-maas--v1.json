@@ -1,1 +1,13 @@
-{"additional_components":[],"feature":"smart-cursor-proofread","id":"smart-cursor-proofread--qwen3-235b-a22b-instruct-2507-maas--v1","is_default":true,"last_modified":1783449100634,"model":"qwen3-235b-a22b-instruct-2507-maas","model_details":"{}","parameters":"{}","prompts":"Proofread: {textSelection}","schema":1783361105155,"version":"1.0"}
+{
+  "additional_components": [],
+  "feature": "smart-cursor-proofread",
+  "id": "smart-cursor-proofread--qwen3-235b-a22b-instruct-2507-maas--v1",
+  "is_default": true,
+  "last_modified": 1783449100634,
+  "model": "qwen3-235b-a22b-instruct-2507-maas",
+  "model_details": "{}",
+  "parameters": "{}",
+  "prompts": "Proofread: {textSelection}",
+  "schema": 1783361105155,
+  "version": "1.0"
+}
