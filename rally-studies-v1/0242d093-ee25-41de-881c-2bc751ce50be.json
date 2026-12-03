@@ -1,1 +1,35 @@
-{"addonId":"facebook-pixel-hunt@rally.mozilla.org","authors":{"name":"Mozilla Rally and the Markup","url":"https://addons.mozilla.org/en-US/firefox/addon/facebook-pixel-hunt/"},"dataCollectionDetails":["The data sent to Facebook through Facebook Pixels","The URLs of the web pages you browse","The time you spend browsing pages","The presence of Facebook login cookies in your browser","A study survey that the user completes"],"description":"According to its own policy, Facebook may collect information about you across the web even if you don\u2019t have a Facebook account. One way Facebook performs this tracking is through a network of \u201cpixels\u201d that may be installed on many of the sites you visit. By joining this study, you will help Rally and The Markup investigate and report on where Facebook is tracking you and what kind of information they are collecting.","downloadLink":"https://addons.mozilla.org/firefox/downloads/latest/facebook-pixel-hunt","endDate":"2022-07-13","icons":{"128":"https://addons.mozilla.org/user-media/addon_icons/2732/2732005-128.png","32":"https://addons.mozilla.org/user-media/addon_icons/2732/2732005-32.png","64":"https://addons.mozilla.org/user-media/addon_icons/2732/2732005-64.png"},"id":"0242d093-ee25-41de-881c-2bc751ce50be","last_modified":1641835183106,"name":"Facebook Pixel Hunt","privacyPolicyLink":"https://example.com","schema":1641803318869,"schemaNamespace":"rally-markup-legacy-fb-pixel-hunt","studyDetailsLink":"https://github.com/mozilla-rally/facebook-pixel-hunt/blob/main/docs/metrics.md#metrics","studyEnded":false,"studyPaused":false,"tags":["social media"],"version":"0.1.6"}
+{
+  "addonId": "facebook-pixel-hunt@rally.mozilla.org",
+  "authors": {
+    "name": "Mozilla Rally and the Markup",
+    "url": "https://addons.mozilla.org/en-US/firefox/addon/facebook-pixel-hunt/"
+  },
+  "dataCollectionDetails": [
+    "The data sent to Facebook through Facebook Pixels",
+    "The URLs of the web pages you browse",
+    "The time you spend browsing pages",
+    "The presence of Facebook login cookies in your browser",
+    "A study survey that the user completes"
+  ],
+  "description": "According to its own policy, Facebook may collect information about you across the web even if you don\u2019t have a Facebook account. One way Facebook performs this tracking is through a network of \u201cpixels\u201d that may be installed on many of the sites you visit. By joining this study, you will help Rally and The Markup investigate and report on where Facebook is tracking you and what kind of information they are collecting.",
+  "downloadLink": "https://addons.mozilla.org/firefox/downloads/latest/facebook-pixel-hunt",
+  "endDate": "2022-07-13",
+  "icons": {
+    "128": "https://addons.mozilla.org/user-media/addon_icons/2732/2732005-128.png",
+    "32": "https://addons.mozilla.org/user-media/addon_icons/2732/2732005-32.png",
+    "64": "https://addons.mozilla.org/user-media/addon_icons/2732/2732005-64.png"
+  },
+  "id": "0242d093-ee25-41de-881c-2bc751ce50be",
+  "last_modified": 1641835183106,
+  "name": "Facebook Pixel Hunt",
+  "privacyPolicyLink": "https://example.com",
+  "schema": 1641803318869,
+  "schemaNamespace": "rally-markup-legacy-fb-pixel-hunt",
+  "studyDetailsLink": "https://github.com/mozilla-rally/facebook-pixel-hunt/blob/main/docs/metrics.md#metrics",
+  "studyEnded": false,
+  "studyPaused": false,
+  "tags": [
+    "social media"
+  ],
+  "version": "0.1.6"
+}
