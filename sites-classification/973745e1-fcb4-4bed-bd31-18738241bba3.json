@@ -1,1 +1,53 @@
-{"criteria":[{"params":[{"key":"client","prefix":"firefox"}],"sld":"google"},{"hostname":"duckduckgo.com","params":[{"key":"t","prefix":"ff"}]},{"hostname":"baidu.com","params":[{"key":"tn","prefix":"monline_dg"}]},{"hostname":"bing.com","params":[{"key":"pc","prefix":"MOZ"}]},{"hostname":"bing.com","params":[{"key":"pc","prefix":"MZ"}]}],"id":"973745e1-fcb4-4bed-bd31-18738241bba3","last_modified":1539303259758,"type":"search-engine-mozilla-tag","weight":4}
+{
+  "criteria": [
+    {
+      "params": [
+        {
+          "key": "client",
+          "prefix": "firefox"
+        }
+      ],
+      "sld": "google"
+    },
+    {
+      "hostname": "duckduckgo.com",
+      "params": [
+        {
+          "key": "t",
+          "prefix": "ff"
+        }
+      ]
+    },
+    {
+      "hostname": "baidu.com",
+      "params": [
+        {
+          "key": "tn",
+          "prefix": "monline_dg"
+        }
+      ]
+    },
+    {
+      "hostname": "bing.com",
+      "params": [
+        {
+          "key": "pc",
+          "prefix": "MOZ"
+        }
+      ]
+    },
+    {
+      "hostname": "bing.com",
+      "params": [
+        {
+          "key": "pc",
+          "prefix": "MZ"
+        }
+      ]
+    }
+  ],
+  "id": "973745e1-fcb4-4bed-bd31-18738241bba3",
+  "last_modified": 1539303259758,
+  "type": "search-engine-mozilla-tag",
+  "weight": 4
+}

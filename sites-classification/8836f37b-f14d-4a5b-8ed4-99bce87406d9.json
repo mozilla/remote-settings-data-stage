@@ -1,1 +1,56 @@
-{"criteria":[{"params":[{"key":"client"}],"sld":"google"},{"hostname":"duckduckgo.com","params":[{"key":"t"}]},{"hostname":"baidu.com","params":[{"key":"tn"}]},{"hostname":"bing.com","params":[{"key":"pc"}]},{"hostname":"search.yahoo.com","params":[{"key":"fr"}]},{"hostname":"search.yahoo.com","params":[{"key":"hsimp"}]}],"id":"8836f37b-f14d-4a5b-8ed4-99bce87406d9","last_modified":1539303249543,"type":"search-engine-other-tag","weight":3}
+{
+  "criteria": [
+    {
+      "params": [
+        {
+          "key": "client"
+        }
+      ],
+      "sld": "google"
+    },
+    {
+      "hostname": "duckduckgo.com",
+      "params": [
+        {
+          "key": "t"
+        }
+      ]
+    },
+    {
+      "hostname": "baidu.com",
+      "params": [
+        {
+          "key": "tn"
+        }
+      ]
+    },
+    {
+      "hostname": "bing.com",
+      "params": [
+        {
+          "key": "pc"
+        }
+      ]
+    },
+    {
+      "hostname": "search.yahoo.com",
+      "params": [
+        {
+          "key": "fr"
+        }
+      ]
+    },
+    {
+      "hostname": "search.yahoo.com",
+      "params": [
+        {
+          "key": "hsimp"
+        }
+      ]
+    }
+  ],
+  "id": "8836f37b-f14d-4a5b-8ed4-99bce87406d9",
+  "last_modified": 1539303249543,
+  "type": "search-engine-other-tag",
+  "weight": 3
+}

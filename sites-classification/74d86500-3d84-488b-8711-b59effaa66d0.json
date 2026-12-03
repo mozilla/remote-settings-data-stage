@@ -1,1 +1,38 @@
-{"criteria":[{"sld":"amazon"},{"sld":"ebay"},{"hostname":"alibaba.com"},{"hostname":"walmart.com"},{"hostname":"taobao.com"},{"hostname":"tmall.com"},{"hostname":"flipkart.com"},{"hostname":"snapdeal.com"},{"hostname":"bestbuy.com"},{"hostname":"jabong.com"}],"id":"74d86500-3d84-488b-8711-b59effaa66d0","last_modified":1539302679658,"type":"ecommerce","weight":1}
+{
+  "criteria": [
+    {
+      "sld": "amazon"
+    },
+    {
+      "sld": "ebay"
+    },
+    {
+      "hostname": "alibaba.com"
+    },
+    {
+      "hostname": "walmart.com"
+    },
+    {
+      "hostname": "taobao.com"
+    },
+    {
+      "hostname": "tmall.com"
+    },
+    {
+      "hostname": "flipkart.com"
+    },
+    {
+      "hostname": "snapdeal.com"
+    },
+    {
+      "hostname": "bestbuy.com"
+    },
+    {
+      "hostname": "jabong.com"
+    }
+  ],
+  "id": "74d86500-3d84-488b-8711-b59effaa66d0",
+  "last_modified": 1539302679658,
+  "type": "ecommerce",
+  "weight": 1
+}

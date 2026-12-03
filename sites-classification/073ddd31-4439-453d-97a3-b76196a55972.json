@@ -1,1 +1,26 @@
-{"criteria":[{"sld":"google"},{"hostname":"duckduckgo.com"},{"hostname":"baidu.com"},{"hostname":"bing.com"},{"hostname":"search.yahoo.com"},{"sld":"yandex"}],"id":"073ddd31-4439-453d-97a3-b76196a55972","last_modified":1539302812620,"type":"search-engine","weight":2}
+{
+  "criteria": [
+    {
+      "sld": "google"
+    },
+    {
+      "hostname": "duckduckgo.com"
+    },
+    {
+      "hostname": "baidu.com"
+    },
+    {
+      "hostname": "bing.com"
+    },
+    {
+      "hostname": "search.yahoo.com"
+    },
+    {
+      "sld": "yandex"
+    }
+  ],
+  "id": "073ddd31-4439-453d-97a3-b76196a55972",
+  "last_modified": 1539302812620,
+  "type": "search-engine",
+  "weight": 2
+}
