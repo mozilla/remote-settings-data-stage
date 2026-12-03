@@ -1,1 +1,40 @@
-{"blockID":"p332","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=854550","created":"2013-03-26T09:46:14Z","name":"Adobe Flash for Linux 11.0 to 11.1.* (click-to-play)","who":"All Firefox users who have these versions of the Adobe Flash Player plugin installed.","why":"Old versions of the Adobe Flash Player plugin are potentially insecure and unstable. All users are recommended to visit our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check</a> to check for updates."},"enabled":true,"id":"38797744-cb92-1a49-4c81-2a900691fdba","infoURL":"https://get.adobe.com/flashplayer/","last_modified":1483007082426,"matchDescription":"^Shockwave Flash 11.(0|1) r[0-9]{1,3}$","matchFilename":"libflashplayer\\.so","schema":1483007071853,"versionRange":[{"severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"19.0a1"},{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"*","minVersion":"2.16a1"},{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"17.0.*","minVersion":"17.0.4"}],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p332",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=854550",
+    "created": "2013-03-26T09:46:14Z",
+    "name": "Adobe Flash for Linux 11.0 to 11.1.* (click-to-play)",
+    "who": "All Firefox users who have these versions of the Adobe Flash Player plugin installed.",
+    "why": "Old versions of the Adobe Flash Player plugin are potentially insecure and unstable. All users are recommended to visit our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check</a> to check for updates."
+  },
+  "enabled": true,
+  "id": "38797744-cb92-1a49-4c81-2a900691fdba",
+  "infoURL": "https://get.adobe.com/flashplayer/",
+  "last_modified": 1483007082426,
+  "matchDescription": "^Shockwave Flash 11.(0|1) r[0-9]{1,3}$",
+  "matchFilename": "libflashplayer\\.so",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "19.0a1"
+        },
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "*",
+          "minVersion": "2.16a1"
+        },
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "17.0.*",
+          "minVersion": "17.0.4"
+        }
+      ],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

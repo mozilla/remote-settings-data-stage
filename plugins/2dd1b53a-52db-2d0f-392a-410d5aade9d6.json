@@ -1,1 +1,28 @@
-{"blockID":"p254","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=830410","created":"2013-01-15T11:54:24Z","name":"PDF Browser Plugin 2.4.2 and below","who":"All Firefox users on Mac OS X who are using the affected versions of the PDF Browser Plugin.","why":"The PDF Browser Plugin is causing frequent crashes on Firefox 18 and above. All users are recommended to keep the plugin disabled and update it if a new version becomes available."},"enabled":true,"id":"2dd1b53a-52db-2d0f-392a-410d5aade9d6","last_modified":1470403690335,"matchFilename":"PDF Browser Plugin\\.plugin","versionRange":[{"maxVersion":"2.4.2","minVersion":"0","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"18.0a1"}]}]}
+{
+  "blockID": "p254",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=830410",
+    "created": "2013-01-15T11:54:24Z",
+    "name": "PDF Browser Plugin 2.4.2 and below",
+    "who": "All Firefox users on Mac OS X who are using the affected versions of the PDF Browser Plugin.",
+    "why": "The PDF Browser Plugin is causing frequent crashes on Firefox 18 and above. All users are recommended to keep the plugin disabled and update it if a new version becomes available."
+  },
+  "enabled": true,
+  "id": "2dd1b53a-52db-2d0f-392a-410d5aade9d6",
+  "last_modified": 1470403690335,
+  "matchFilename": "PDF Browser Plugin\\.plugin",
+  "versionRange": [
+    {
+      "maxVersion": "2.4.2",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "18.0a1"
+        }
+      ]
+    }
+  ]
+}

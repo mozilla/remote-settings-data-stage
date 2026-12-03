@@ -1,1 +1,25 @@
-{"blockID":"p1053","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1222130","created":"2015-11-12T09:07:04Z","name":"Real Player for Windows, 17.0.10.7 and lower, click-to-play","who":"All users who have these versions of the Real Player plugin. Affected users can visit our <a href=\"http://www.mozilla.org/plugincheck/\">plugin check page</a> and check for updates.","why":"Old versions of the Real Player plugin have serious security problems that could lead to system compromise."},"enabled":true,"id":"2a6a7300-fac0-6518-c44a-35b3c4c714c3","infoURL":"https://real.com/","last_modified":1483007086173,"matchFilename":"nprpplugin\\.dll","schema":1483007071853,"versionRange":[{"maxVersion":"17.0.10.7","minVersion":"0","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p1053",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1222130",
+    "created": "2015-11-12T09:07:04Z",
+    "name": "Real Player for Windows, 17.0.10.7 and lower, click-to-play",
+    "who": "All users who have these versions of the Real Player plugin. Affected users can visit our <a href=\"http://www.mozilla.org/plugincheck/\">plugin check page</a> and check for updates.",
+    "why": "Old versions of the Real Player plugin have serious security problems that could lead to system compromise."
+  },
+  "enabled": true,
+  "id": "2a6a7300-fac0-6518-c44a-35b3c4c714c3",
+  "infoURL": "https://real.com/",
+  "last_modified": 1483007086173,
+  "matchFilename": "nprpplugin\\.dll",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "17.0.10.7",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

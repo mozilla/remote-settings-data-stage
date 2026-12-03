@@ -1,1 +1,29 @@
-{"blockID":"p242","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=821422","created":"2012-12-21T13:32:36Z","name":"Flip4Mac WMV Plugin","who":"All Firefox (18 and above) users on Mac OS X who have installed a version of Flip4Mac older than 2.4.4.","why":"Old versions of the Flip4Mac WMV plugin are causing significant stability problems in Firefox 18 and above. Users are encouraged update to the latest version of the plugin, available at <a href=\"http://www.telestream.net/flip4mac/overview.htm\">the Flip4Mac site</a>."},"enabled":true,"id":"cef6f402-bdf8-0ba6-66d8-8ac42c72d4be","last_modified":1470403688918,"matchDescription":"Flip4Mac","os":"Darwin","versionRange":[{"maxVersion":"2.4.3.999","minVersion":"0","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"18.0a1"}]}]}
+{
+  "blockID": "p242",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=821422",
+    "created": "2012-12-21T13:32:36Z",
+    "name": "Flip4Mac WMV Plugin",
+    "who": "All Firefox (18 and above) users on Mac OS X who have installed a version of Flip4Mac older than 2.4.4.",
+    "why": "Old versions of the Flip4Mac WMV plugin are causing significant stability problems in Firefox 18 and above. Users are encouraged update to the latest version of the plugin, available at <a href=\"http://www.telestream.net/flip4mac/overview.htm\">the Flip4Mac site</a>."
+  },
+  "enabled": true,
+  "id": "cef6f402-bdf8-0ba6-66d8-8ac42c72d4be",
+  "last_modified": 1470403688918,
+  "matchDescription": "Flip4Mac",
+  "os": "Darwin",
+  "versionRange": [
+    {
+      "maxVersion": "2.4.3.999",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "18.0a1"
+        }
+      ]
+    }
+  ]
+}

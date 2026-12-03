@@ -1,1 +1,35 @@
-{"blockID":"p94","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=754723","created":"2012-05-23T09:15:23Z","name":"Flash Player Plugin","who":"All Firefox users who have a version of the Flash Player Plugin older than 10.2.159.1.","why":"Old versions of the Flash Player plugin are targeted by known security vulnerabilities, and cause frequent Firefox crashes. We strongly recommend all users to visit <a href=\"http://get.adobe.com/flashplayer/\">the Flash Player homepage</a> to download and install the latest available version of this plugin.\r\n\r\nThis is not an ordinary block. It's just an upgrade notification that will be shown to all users who have these old versions installed, asking them to download the latest version. If they choose to ignore the notification, the plugin will continue to work normally."},"enabled":true,"id":"2a741cac-32d7-a67e-0bf7-b5b53a0ff22b","infoURL":"https://get.adobe.com/flashplayer/","last_modified":1483007090782,"matchFilename":"Flash\\ Player\\.plugin","schema":1483007071853,"versionRange":[{"maxVersion":"10.2.159.1","minVersion":"0","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"17.0.1","minVersion":"0.1"},{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"2.13.*","minVersion":"0"}]}]}
+{
+  "blockID": "p94",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=754723",
+    "created": "2012-05-23T09:15:23Z",
+    "name": "Flash Player Plugin",
+    "who": "All Firefox users who have a version of the Flash Player Plugin older than 10.2.159.1.",
+    "why": "Old versions of the Flash Player plugin are targeted by known security vulnerabilities, and cause frequent Firefox crashes. We strongly recommend all users to visit <a href=\"http://get.adobe.com/flashplayer/\">the Flash Player homepage</a> to download and install the latest available version of this plugin.\r\n\r\nThis is not an ordinary block. It's just an upgrade notification that will be shown to all users who have these old versions installed, asking them to download the latest version. If they choose to ignore the notification, the plugin will continue to work normally."
+  },
+  "enabled": true,
+  "id": "2a741cac-32d7-a67e-0bf7-b5b53a0ff22b",
+  "infoURL": "https://get.adobe.com/flashplayer/",
+  "last_modified": 1483007090782,
+  "matchFilename": "Flash\\ Player\\.plugin",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "10.2.159.1",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "17.0.1",
+          "minVersion": "0.1"
+        },
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "2.13.*",
+          "minVersion": "0"
+        }
+      ]
+    }
+  ]
+}

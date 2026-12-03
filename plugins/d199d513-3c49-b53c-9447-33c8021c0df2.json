@@ -1,1 +1,34 @@
-{"blockID":"p458","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=927273","created":"2013-10-16T16:29:18Z","name":"Java Plugin 7 update 25 to 44 (click-to-play), Windows","who":"All users who have these versions of the plugin installed in Firefox.","why":"Old versions of the Java plugin are potentially insecure and unstable. All users are strongly recommended to update on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."},"enabled":true,"id":"d199d513-3c49-b53c-9447-33c8021c0df2","last_modified":1483007090339,"matchFilename":"npjp2\\.dll","matchName":"Java\\(TM\\) Platform SE 7 U(2[5-9]|3\\d|4[0-4])(\\s[^\\d\\._U]|$)","schema":1483007071853,"versionRange":[{"severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"17.0"},{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"*","minVersion":"2.14"}],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p458",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=927273",
+    "created": "2013-10-16T16:29:18Z",
+    "name": "Java Plugin 7 update 25 to 44 (click-to-play), Windows",
+    "who": "All users who have these versions of the plugin installed in Firefox.",
+    "why": "Old versions of the Java plugin are potentially insecure and unstable. All users are strongly recommended to update on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."
+  },
+  "enabled": true,
+  "id": "d199d513-3c49-b53c-9447-33c8021c0df2",
+  "last_modified": 1483007090339,
+  "matchFilename": "npjp2\\.dll",
+  "matchName": "Java\\(TM\\) Platform SE 7 U(2[5-9]|3\\d|4[0-4])(\\s[^\\d\\._U]|$)",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "17.0"
+        },
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "*",
+          "minVersion": "2.14"
+        }
+      ],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

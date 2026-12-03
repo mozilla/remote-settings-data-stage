@@ -1,1 +1,22 @@
-{"blockID":"p80","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=739955","created":"2012-04-02T15:18:50Z","name":"Java Plugin","who":"All Firefox users who have installed the Java plugin, JRE versions below 1.6.0_31 or between 1.7.0 and 1.7.0_2.","why":"Outdated versions of the Java plugin are vulnerable to an actively exploited security issue. All users are strongly encouraged to <a href=\"http://java.com/inc/BrowserRedirect1.jsp\">update their Java plugin</a>. For more information, please <a href=\"http://blog.mozilla.com/addons/2012/04/02/blocking-java/\">read our blog post</a> or <a href=\"http://www.oracle.com/technetwork/topics/security/javacpufeb2012-366318.html\">Oracle's Advisory</a>."},"enabled":true,"id":"34deed93-d9d9-81b4-7983-0594fb829ae7","last_modified":1470403688177,"matchDescription":"[^\\d\\._]((0(\\.\\d+(\\.\\d+([_\\.]\\d+)?)?)?)|(1\\.(([0-5](\\.\\d+([_\\.]\\d+)?)?)|(6(\\.0([_\\.](0?\\d|1\\d|2\\d|30))?)?)|(7(\\.0([_\\.][0-2])?)?))))([^\\d\\._]|$)","matchFilename":"(npjp2\\.dll)|(libnpjp2\\.so)","matchName":"\\(TM\\)","versionRange":[{"severity":1,"targetApplication":[]}]}
+{
+  "blockID": "p80",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=739955",
+    "created": "2012-04-02T15:18:50Z",
+    "name": "Java Plugin",
+    "who": "All Firefox users who have installed the Java plugin, JRE versions below 1.6.0_31 or between 1.7.0 and 1.7.0_2.",
+    "why": "Outdated versions of the Java plugin are vulnerable to an actively exploited security issue. All users are strongly encouraged to <a href=\"http://java.com/inc/BrowserRedirect1.jsp\">update their Java plugin</a>. For more information, please <a href=\"http://blog.mozilla.com/addons/2012/04/02/blocking-java/\">read our blog post</a> or <a href=\"http://www.oracle.com/technetwork/topics/security/javacpufeb2012-366318.html\">Oracle's Advisory</a>."
+  },
+  "enabled": true,
+  "id": "34deed93-d9d9-81b4-7983-0594fb829ae7",
+  "last_modified": 1470403688177,
+  "matchDescription": "[^\\d\\._]((0(\\.\\d+(\\.\\d+([_\\.]\\d+)?)?)?)|(1\\.(([0-5](\\.\\d+([_\\.]\\d+)?)?)|(6(\\.0([_\\.](0?\\d|1\\d|2\\d|30))?)?)|(7(\\.0([_\\.][0-2])?)?))))([^\\d\\._]|$)",
+  "matchFilename": "(npjp2\\.dll)|(libnpjp2\\.so)",
+  "matchName": "\\(TM\\)",
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

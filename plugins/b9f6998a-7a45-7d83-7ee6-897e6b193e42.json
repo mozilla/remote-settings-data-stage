@@ -1,1 +1,24 @@
-{"blockID":"p1250","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1045055","created":"2016-10-20T12:26:30Z","name":"PluginCosminblock","who":"123123123","why":"123123"},"enabled":true,"id":"b9f6998a-7a45-7d83-7ee6-897e6b193e42","last_modified":1483007086207,"matchFilename":"npctrl.dll","schema":1483007071853,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p1250",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1045055",
+    "created": "2016-10-20T12:26:30Z",
+    "name": "PluginCosminblock",
+    "who": "123123123",
+    "why": "123123"
+  },
+  "enabled": true,
+  "id": "b9f6998a-7a45-7d83-7ee6-897e6b193e42",
+  "last_modified": 1483007086207,
+  "matchFilename": "npctrl.dll",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

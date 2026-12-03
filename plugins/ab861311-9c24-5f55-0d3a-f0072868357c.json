@@ -1,1 +1,22 @@
-{"blockID":"p129","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=782672","created":"2012-08-22T10:37:12Z","name":"Silverlight for Mac OS X","who":"All Firefox users on Mac OS X who have old versions of the Silverlight plugin.","why":"Old versions of the Silverlight plugin for Mac OS X are causing serious stability problems in Firefox.  Affected users can visit <a href=\"https://www.microsoft.com/getsilverlight/Get-Started/Install/Default.aspx\">the official Silverlight page</a> and get the latest version of the Silverlight plugin to correct this problem."},"enabled":true,"id":"ab861311-9c24-5f55-0d3a-f0072868357c","last_modified":1470403689711,"matchFilename":"Silverlight\\.plugin","versionRange":[{"maxVersion":"5.0.99999","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "p129",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=782672",
+    "created": "2012-08-22T10:37:12Z",
+    "name": "Silverlight for Mac OS X",
+    "who": "All Firefox users on Mac OS X who have old versions of the Silverlight plugin.",
+    "why": "Old versions of the Silverlight plugin for Mac OS X are causing serious stability problems in Firefox.  Affected users can visit <a href=\"https://www.microsoft.com/getsilverlight/Get-Started/Install/Default.aspx\">the official Silverlight page</a> and get the latest version of the Silverlight plugin to correct this problem."
+  },
+  "enabled": true,
+  "id": "ab861311-9c24-5f55-0d3a-f0072868357c",
+  "last_modified": 1470403689711,
+  "matchFilename": "Silverlight\\.plugin",
+  "versionRange": [
+    {
+      "maxVersion": "5.0.99999",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

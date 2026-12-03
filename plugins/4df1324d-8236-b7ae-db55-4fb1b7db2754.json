@@ -1,1 +1,22 @@
-{"blockID":"p85","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=741592","created":"2012-04-16T13:58:43Z","name":"Java Plugin","who":"All Firefox users who have installed the Java plugin, JRE versions below 1.6.0_31 or between 1.7.0 and 1.7.0_2.","why":"Outdated versions of the Java plugin are vulnerable to an actively exploited security issue. All Mac OS X users are strongly encouraged to update their Java plugin through Software Update, or disable it if no alternatives are available. For more information, please <a href=\"http://blog.mozilla.org/addons/2012/04/30/java-block-complete-for-mac-os-x\">read our blog post</a> or <a href=\"http://www.oracle.com/technetwork/topics/security/javacpufeb2012-366318.html\">Oracle's Advisory</a>.\r\n\r\n"},"enabled":true,"id":"4df1324d-8236-b7ae-db55-4fb1b7db2754","last_modified":1470403689645,"matchFilename":"JavaPlugin2_NPAPI\\.plugin","versionRange":[{"maxVersion":"13.6.0","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "p85",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=741592",
+    "created": "2012-04-16T13:58:43Z",
+    "name": "Java Plugin",
+    "who": "All Firefox users who have installed the Java plugin, JRE versions below 1.6.0_31 or between 1.7.0 and 1.7.0_2.",
+    "why": "Outdated versions of the Java plugin are vulnerable to an actively exploited security issue. All Mac OS X users are strongly encouraged to update their Java plugin through Software Update, or disable it if no alternatives are available. For more information, please <a href=\"http://blog.mozilla.org/addons/2012/04/30/java-block-complete-for-mac-os-x\">read our blog post</a> or <a href=\"http://www.oracle.com/technetwork/topics/security/javacpufeb2012-366318.html\">Oracle's Advisory</a>.\r\n\r\n"
+  },
+  "enabled": true,
+  "id": "4df1324d-8236-b7ae-db55-4fb1b7db2754",
+  "last_modified": 1470403689645,
+  "matchFilename": "JavaPlugin2_NPAPI\\.plugin",
+  "versionRange": [
+    {
+      "maxVersion": "13.6.0",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

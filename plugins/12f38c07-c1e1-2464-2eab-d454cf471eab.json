@@ -1,1 +1,36 @@
-{"blockID":"p180","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=829111","created":"2012-10-30T14:29:51Z","name":"Java Plugin 7 update 10 and lower (click-to-play), Mac OS X","who":"All users who have these versions of the plugin installed in Firefox 17 and above.","why":"The Java plugin is causing significant security problems. All users are strongly recommended to keep the plugin disabled unless necessary."},"enabled":true,"id":"12f38c07-c1e1-2464-2eab-d454cf471eab","infoURL":"https://java.com/","last_modified":1483007090713,"matchFilename":"JavaAppletPlugin\\.plugin","schema":1483007071853,"versionRange":[{"maxVersion":"Java 7 Update 10","minVersion":"Java 7 Update 0","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"17.0"},{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"*","minVersion":"2.14"}],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p180",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=829111",
+    "created": "2012-10-30T14:29:51Z",
+    "name": "Java Plugin 7 update 10 and lower (click-to-play), Mac OS X",
+    "who": "All users who have these versions of the plugin installed in Firefox 17 and above.",
+    "why": "The Java plugin is causing significant security problems. All users are strongly recommended to keep the plugin disabled unless necessary."
+  },
+  "enabled": true,
+  "id": "12f38c07-c1e1-2464-2eab-d454cf471eab",
+  "infoURL": "https://java.com/",
+  "last_modified": 1483007090713,
+  "matchFilename": "JavaAppletPlugin\\.plugin",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "Java 7 Update 10",
+      "minVersion": "Java 7 Update 0",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "17.0"
+        },
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "*",
+          "minVersion": "2.14"
+        }
+      ],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

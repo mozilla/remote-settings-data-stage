@@ -1,1 +1,27 @@
-{"blockID":"p32","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=539282","created":"2011-03-31T16:28:26Z","name":"Viewpoint","who":"All users of the Viewpoint plugin for Firefox 3 and later.","why":"This plugin causes a high volume of Firefox crashes."},"enabled":true,"id":"1206e79a-4817-16e9-0f5e-7762a8d19216","last_modified":1483003752572,"matchFilename":"npViewpoint.dll","schema":1483003745844,"versionRange":[{"severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"3.0"}]}]}
+{
+  "blockID": "p32",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=539282",
+    "created": "2011-03-31T16:28:26Z",
+    "name": "Viewpoint",
+    "who": "All users of the Viewpoint plugin for Firefox 3 and later.",
+    "why": "This plugin causes a high volume of Firefox crashes."
+  },
+  "enabled": true,
+  "id": "1206e79a-4817-16e9-0f5e-7762a8d19216",
+  "last_modified": 1483003752572,
+  "matchFilename": "npViewpoint.dll",
+  "schema": 1483003745844,
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "3.0"
+        }
+      ]
+    }
+  ]
+}

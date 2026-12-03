@@ -1,1 +1,24 @@
-{"blockID":"p154","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=850744","created":"2012-10-05T10:35:55Z","name":"Silverlight 5.0 to 5.1.20124.*","who":"All Firefox users who have this plugin installed.","why":"This plugin is outdated and is potentially insecure. Affected users should go to  <a href=\"http://www.mozilla.com/plugincheck/\">the plugin check page</a> and update to the latest version."},"enabled":true,"id":"64b50946-53f8-182d-a239-bd585b0e0b0e","last_modified":1483007082527,"matchFilename":"npctrl\\.dll","schema":1483007071853,"versionRange":[{"maxVersion":"5.1.20124.9999","minVersion":"5.0","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p154",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=850744",
+    "created": "2012-10-05T10:35:55Z",
+    "name": "Silverlight 5.0 to 5.1.20124.*",
+    "who": "All Firefox users who have this plugin installed.",
+    "why": "This plugin is outdated and is potentially insecure. Affected users should go to  <a href=\"http://www.mozilla.com/plugincheck/\">the plugin check page</a> and update to the latest version."
+  },
+  "enabled": true,
+  "id": "64b50946-53f8-182d-a239-bd585b0e0b0e",
+  "last_modified": 1483007082527,
+  "matchFilename": "npctrl\\.dll",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "5.1.20124.9999",
+      "minVersion": "5.0",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

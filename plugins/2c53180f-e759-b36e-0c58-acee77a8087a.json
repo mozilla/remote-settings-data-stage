@@ -1,1 +1,25 @@
-{"blockID":"p1020","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1193001","created":"2015-09-25T14:51:38Z","name":"Flash Player Plugin 13.* (click-to-play)","who":"All users who have these versions of the Flash plugin installed.","why":"The 13.* branch of the Flash Player plugin has been discontinued by Adobe and has known vulnerabilities. All users are strongly recommended to check for updates on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."},"enabled":true,"id":"2c53180f-e759-b36e-0c58-acee77a8087a","infoURL":"https://get.adobe.com/flashplayer/","last_modified":1498674658323,"matchFilename":"(NPSWF32.*\\.dll)|(NPSWF64.*\\.dll)|(Flash\\ Player\\.plugin)","schema":1487178105642,"versionRange":[{"maxVersion":"13.*","minVersion":"13.0","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p1020",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1193001",
+    "created": "2015-09-25T14:51:38Z",
+    "name": "Flash Player Plugin 13.* (click-to-play)",
+    "who": "All users who have these versions of the Flash plugin installed.",
+    "why": "The 13.* branch of the Flash Player plugin has been discontinued by Adobe and has known vulnerabilities. All users are strongly recommended to check for updates on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."
+  },
+  "enabled": true,
+  "id": "2c53180f-e759-b36e-0c58-acee77a8087a",
+  "infoURL": "https://get.adobe.com/flashplayer/",
+  "last_modified": 1498674658323,
+  "matchFilename": "(NPSWF32.*\\.dll)|(NPSWF64.*\\.dll)|(Flash\\ Player\\.plugin)",
+  "schema": 1487178105642,
+  "versionRange": [
+    {
+      "maxVersion": "13.*",
+      "minVersion": "13.0",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

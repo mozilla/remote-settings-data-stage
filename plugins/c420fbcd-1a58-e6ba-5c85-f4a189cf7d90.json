@@ -1,1 +1,25 @@
-{"blockID":"p1075","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1235435","created":"2016-01-07T12:53:43Z","name":"Flash Player Plugin 18.0.0.262 to 18.0.0.268 (click-to-play)","who":"All users who have these versions of the Flash plugin installed.","why":"Old versions of the Flash Player plugin have known vulnerabilities. All users are strongly recommended to check for updates on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."},"enabled":true,"id":"c420fbcd-1a58-e6ba-5c85-f4a189cf7d90","infoURL":"https://get.adobe.com/flashplayer/","last_modified":1483007086034,"matchFilename":"(NPSWF32.*\\.dll)|(NPSWF64.*\\.dll)|(Flash\\ Player\\.plugin)","schema":1483007071853,"versionRange":[{"maxVersion":"18.0.0.268","minVersion":"18.0.0.262","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p1075",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1235435",
+    "created": "2016-01-07T12:53:43Z",
+    "name": "Flash Player Plugin 18.0.0.262 to 18.0.0.268 (click-to-play)",
+    "who": "All users who have these versions of the Flash plugin installed.",
+    "why": "Old versions of the Flash Player plugin have known vulnerabilities. All users are strongly recommended to check for updates on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."
+  },
+  "enabled": true,
+  "id": "c420fbcd-1a58-e6ba-5c85-f4a189cf7d90",
+  "infoURL": "https://get.adobe.com/flashplayer/",
+  "last_modified": 1483007086034,
+  "matchFilename": "(NPSWF32.*\\.dll)|(NPSWF64.*\\.dll)|(Flash\\ Player\\.plugin)",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "18.0.0.268",
+      "minVersion": "18.0.0.262",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

@@ -1,1 +1,22 @@
-{"blockID":"p248","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=829054","created":"2013-01-14T09:26:47Z","name":"Sibelius Scorch plugin","who":"All users who have Firefox 18 or above installed, and the Sibelius Scorch plugin.","why":"The Sibelius Scorch plugin is not compatible with Firefox 18 and above, and is crashing whenever loaded on affected versions of Firefox. "},"enabled":true,"id":"28b5baa1-6490-38e2-395f-53fc84aa12df","last_modified":1470403690351,"matchFilename":"Scorch\\.plugin","versionRange":[{"maxVersion":"6.2.0b88","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "p248",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=829054",
+    "created": "2013-01-14T09:26:47Z",
+    "name": "Sibelius Scorch plugin",
+    "who": "All users who have Firefox 18 or above installed, and the Sibelius Scorch plugin.",
+    "why": "The Sibelius Scorch plugin is not compatible with Firefox 18 and above, and is crashing whenever loaded on affected versions of Firefox. "
+  },
+  "enabled": true,
+  "id": "28b5baa1-6490-38e2-395f-53fc84aa12df",
+  "last_modified": 1470403690351,
+  "matchFilename": "Scorch\\.plugin",
+  "versionRange": [
+    {
+      "maxVersion": "6.2.0b88",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

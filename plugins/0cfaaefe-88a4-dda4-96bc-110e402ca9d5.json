@@ -1,1 +1,24 @@
-{"blockID":"p456","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=470936","created":"2013-09-30T14:35:07Z","name":"VLC Player plugin 2.0.5 and lower (click-to-play)","who":"All Firefox users who are using old versions of the VLC player plugin.","why":"Old versions of the VLC player are known to cause stability problems in Firefox. All users are recommended to update to the latest version of their VLC software."},"enabled":true,"id":"0cfaaefe-88a4-dda4-96bc-110e402ca9d5","last_modified":1483007090203,"matchFilename":"npvlc\\.dll","schema":1483007071853,"versionRange":[{"maxVersion":"2.0.5","minVersion":"0","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p456",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=470936",
+    "created": "2013-09-30T14:35:07Z",
+    "name": "VLC Player plugin 2.0.5 and lower (click-to-play)",
+    "who": "All Firefox users who are using old versions of the VLC player plugin.",
+    "why": "Old versions of the VLC player are known to cause stability problems in Firefox. All users are recommended to update to the latest version of their VLC software."
+  },
+  "enabled": true,
+  "id": "0cfaaefe-88a4-dda4-96bc-110e402ca9d5",
+  "last_modified": 1483007090203,
+  "matchFilename": "npvlc\\.dll",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "2.0.5",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

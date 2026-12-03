@@ -1,1 +1,34 @@
-{"blockID":"p186","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=829111","created":"2012-10-30T14:45:39Z","name":"Java Plugin 6 updates 31 through 38 (click-to-play), Windows","who":"All users who have these versions of the plugin installed in Firefox 17  and above.","why":"The Java plugin is causing significant security problems. All users are strongly recommended to keep the plugin disabled unless necessary."},"enabled":true,"id":"8488cdb0-1f00-1349-abfc-f50e85c9163b","last_modified":1483007082460,"matchFilename":"npjp2\\.dll","matchName":"Java\\(TM\\) Platform SE 6 U3[1-8](\\s[^\\d\\._U]|$)","schema":1483007071853,"versionRange":[{"severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"17.0"},{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"*","minVersion":"2.14"}],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p186",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=829111",
+    "created": "2012-10-30T14:45:39Z",
+    "name": "Java Plugin 6 updates 31 through 38 (click-to-play), Windows",
+    "who": "All users who have these versions of the plugin installed in Firefox 17  and above.",
+    "why": "The Java plugin is causing significant security problems. All users are strongly recommended to keep the plugin disabled unless necessary."
+  },
+  "enabled": true,
+  "id": "8488cdb0-1f00-1349-abfc-f50e85c9163b",
+  "last_modified": 1483007082460,
+  "matchFilename": "npjp2\\.dll",
+  "matchName": "Java\\(TM\\) Platform SE 6 U3[1-8](\\s[^\\d\\._U]|$)",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "17.0"
+        },
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "*",
+          "minVersion": "2.14"
+        }
+      ],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

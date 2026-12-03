@@ -1,1 +1,25 @@
-{"blockID":"p1054","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1218880","created":"2015-11-13T14:15:12Z","name":"Shockwave for Director 12.2.0.162 and earlier, Windows (click-to-play)","who":"All users who have these versions of this plugin installed.","why":"Versions 12.2.0.162 and earlier of this plugin are affected by a critical security vulnerability that puts users at risk."},"enabled":true,"id":"5cc4739b-ba83-7a19-4d85-c5362f5e0ccd","infoURL":"https://get.adobe.com/shockwave/","last_modified":1483007090305,"matchFilename":"np32dsw_[0-9]+\\.dll","schema":1483007071853,"versionRange":[{"maxVersion":"12.2.0.162","minVersion":"0","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p1054",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1218880",
+    "created": "2015-11-13T14:15:12Z",
+    "name": "Shockwave for Director 12.2.0.162 and earlier, Windows (click-to-play)",
+    "who": "All users who have these versions of this plugin installed.",
+    "why": "Versions 12.2.0.162 and earlier of this plugin are affected by a critical security vulnerability that puts users at risk."
+  },
+  "enabled": true,
+  "id": "5cc4739b-ba83-7a19-4d85-c5362f5e0ccd",
+  "infoURL": "https://get.adobe.com/shockwave/",
+  "last_modified": 1483007090305,
+  "matchFilename": "np32dsw_[0-9]+\\.dll",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "12.2.0.162",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

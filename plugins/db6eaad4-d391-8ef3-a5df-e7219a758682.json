@@ -1,1 +1,26 @@
-{"blockID":"p796","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1109795","created":"2014-12-11T12:17:01Z","name":"Flash Player Plugin on Linux 11.2.202.424 and lower (click-to-play)","who":"All users who have these versions of the plugin installed in Firefox.","why":"Old versions of the Flash Player plugin have known vulnerabilities (CVE-2014-9163). All users are strongly recommended to <a href=\"https://get.adobe.com/flashplayer/\">update their Flash plugin</a>."},"enabled":true,"id":"db6eaad4-d391-8ef3-a5df-e7219a758682","infoURL":"https://get.adobe.com/flashplayer/","last_modified":1483007086071,"matchFilename":"libflashplayer\\.so","os":"Linux","schema":1483007071853,"versionRange":[{"maxVersion":"11.2.202.424","minVersion":"0","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p796",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1109795",
+    "created": "2014-12-11T12:17:01Z",
+    "name": "Flash Player Plugin on Linux 11.2.202.424 and lower (click-to-play)",
+    "who": "All users who have these versions of the plugin installed in Firefox.",
+    "why": "Old versions of the Flash Player plugin have known vulnerabilities (CVE-2014-9163). All users are strongly recommended to <a href=\"https://get.adobe.com/flashplayer/\">update their Flash plugin</a>."
+  },
+  "enabled": true,
+  "id": "db6eaad4-d391-8ef3-a5df-e7219a758682",
+  "infoURL": "https://get.adobe.com/flashplayer/",
+  "last_modified": 1483007086071,
+  "matchFilename": "libflashplayer\\.so",
+  "os": "Linux",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "11.2.202.424",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

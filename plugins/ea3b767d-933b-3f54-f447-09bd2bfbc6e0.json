@@ -1,1 +1,22 @@
-{"blockID":"p113","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=778686","created":"2012-07-30T12:11:59Z","name":"Ubisoft Uplay","who":"All Firefox users who have this plugin installed.","why":"Version 1.0.0.0 of the Ubisoft Uplay plugin has a security vulnerability that can be exploited by malicious websites to gain control of the user's system."},"enabled":true,"id":"ea3b767d-933b-3f54-f447-09bd2bfbc6e0","last_modified":1470403689460,"matchFilename":"npuplaypc\\.dll","versionRange":[{"maxVersion":"1.0.0.0","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "p113",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=778686",
+    "created": "2012-07-30T12:11:59Z",
+    "name": "Ubisoft Uplay",
+    "who": "All Firefox users who have this plugin installed.",
+    "why": "Version 1.0.0.0 of the Ubisoft Uplay plugin has a security vulnerability that can be exploited by malicious websites to gain control of the user's system."
+  },
+  "enabled": true,
+  "id": "ea3b767d-933b-3f54-f447-09bd2bfbc6e0",
+  "last_modified": 1470403689460,
+  "matchFilename": "npuplaypc\\.dll",
+  "versionRange": [
+    {
+      "maxVersion": "1.0.0.0",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

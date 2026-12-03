@@ -1,1 +1,24 @@
-{"blockID":"p408","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=837377","created":"2013-06-28T09:52:37Z","name":"QuickTime Plugin 7.6.5 and lower (click-to-play), Mac OS X","who":"All Firefox users who have affected versions of the QuickTime plugin installed.","why":"Old versions of the QuickTime plugin are known to be insecure and cause stability problems. All users are recommended to update to the latest version available. You can check for updates in the <a href=\"http://www.mozilla.org/plugincheck/\">plugin check page</a>."},"enabled":true,"id":"4f39cd0f-976c-1f71-2d9c-2abe1b4706d9","last_modified":1483007086480,"matchFilename":"QuickTime Plugin\\.plugin","schema":1483007071853,"versionRange":[{"maxVersion":"7.6.5","minVersion":"0","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p408",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=837377",
+    "created": "2013-06-28T09:52:37Z",
+    "name": "QuickTime Plugin 7.6.5 and lower (click-to-play), Mac OS X",
+    "who": "All Firefox users who have affected versions of the QuickTime plugin installed.",
+    "why": "Old versions of the QuickTime plugin are known to be insecure and cause stability problems. All users are recommended to update to the latest version available. You can check for updates in the <a href=\"http://www.mozilla.org/plugincheck/\">plugin check page</a>."
+  },
+  "enabled": true,
+  "id": "4f39cd0f-976c-1f71-2d9c-2abe1b4706d9",
+  "last_modified": 1483007086480,
+  "matchFilename": "QuickTime Plugin\\.plugin",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "7.6.5",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

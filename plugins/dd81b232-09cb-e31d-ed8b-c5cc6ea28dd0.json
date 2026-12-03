@@ -1,1 +1,40 @@
-{"blockID":"p328","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=853629","created":"2013-03-26T09:35:05Z","name":"Silverlight for Mac OS X between 5.1 and 5.1.20124.* (click-to-play)","who":"All Firefox users who have these versions of the plugin installed.","why":"Old versions of this plugin are potentially insecure and unstable. All affected users should visit the <a href=\"http://www.mozilla.com/plugincheck/\">plugin check</a> page to look for updates for their Silverlight plugin."},"enabled":true,"id":"dd81b232-09cb-e31d-ed8b-c5cc6ea28dd0","last_modified":1483007078000,"matchFilename":"Silverlight\\.plugin","schema":1483007071853,"versionRange":[{"maxVersion":"5.1.20124.9999","minVersion":"5.1","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"19.0a1"},{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"*","minVersion":"2.16a1"},{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"17.0.*","minVersion":"17.0.4"}],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p328",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=853629",
+    "created": "2013-03-26T09:35:05Z",
+    "name": "Silverlight for Mac OS X between 5.1 and 5.1.20124.* (click-to-play)",
+    "who": "All Firefox users who have these versions of the plugin installed.",
+    "why": "Old versions of this plugin are potentially insecure and unstable. All affected users should visit the <a href=\"http://www.mozilla.com/plugincheck/\">plugin check</a> page to look for updates for their Silverlight plugin."
+  },
+  "enabled": true,
+  "id": "dd81b232-09cb-e31d-ed8b-c5cc6ea28dd0",
+  "last_modified": 1483007078000,
+  "matchFilename": "Silverlight\\.plugin",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "5.1.20124.9999",
+      "minVersion": "5.1",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "19.0a1"
+        },
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "*",
+          "minVersion": "2.16a1"
+        },
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "17.0.*",
+          "minVersion": "17.0.4"
+        }
+      ],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

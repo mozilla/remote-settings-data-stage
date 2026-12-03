@@ -1,1 +1,24 @@
-{"blockID":"p1002","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=974012","created":"2015-09-09T14:07:27Z","name":"Unity Web Player 5.0 to 5.0.3f1 (click-to-play), Windows","who":"All users who have these versions of the plugin installed.","why":"These versions of the Unity Web Player plugin have known vulnerabilities that can put users at risk."},"enabled":true,"id":"48e45eea-fd32-2304-2776-fe75211a69e5","last_modified":1483007085693,"matchFilename":"npUnity3D32\\.dll","schema":1483007071853,"versionRange":[{"maxVersion":"5.0.3f1","minVersion":"5.0","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p1002",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=974012",
+    "created": "2015-09-09T14:07:27Z",
+    "name": "Unity Web Player 5.0 to 5.0.3f1 (click-to-play), Windows",
+    "who": "All users who have these versions of the plugin installed.",
+    "why": "These versions of the Unity Web Player plugin have known vulnerabilities that can put users at risk."
+  },
+  "enabled": true,
+  "id": "48e45eea-fd32-2304-2776-fe75211a69e5",
+  "last_modified": 1483007085693,
+  "matchFilename": "npUnity3D32\\.dll",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "5.0.3f1",
+      "minVersion": "5.0",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

@@ -1,1 +1,33 @@
-{"blockID":"p212","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=812896","created":"2012-11-22T09:33:07Z","name":"Java Plugin 1.7u7 (Mac OS X)","who":"All Firefox users who have the Java 7 plugin, updates 7 and below.","why":"The Java 7 Runtime Environment, update version 7, has a <a href=\"http://www.oracle.com/technetwork/topics/security/javacpuoct2012-1515924.html\">serious security vulnerability</a> that is fixed in the latest update. All Firefox users are strongly encouraged to update as soon as possible. This can be done on the <a href=\"http://www.mozilla.com/plugincheck/\">Plugin Check</a> page."},"enabled":true,"id":"5ec1cd0f-d478-e6e0-989e-c91694b2a411","last_modified":1470403689678,"matchFilename":"JavaAppletPlugin\\.plugin","versionRange":[{"maxVersion":"Java 7 Update 07","minVersion":"Java 7 Update 07","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"17.*","minVersion":"0.1"},{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"2.14.*","minVersion":"0.1"}]}]}
+{
+  "blockID": "p212",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=812896",
+    "created": "2012-11-22T09:33:07Z",
+    "name": "Java Plugin 1.7u7 (Mac OS X)",
+    "who": "All Firefox users who have the Java 7 plugin, updates 7 and below.",
+    "why": "The Java 7 Runtime Environment, update version 7, has a <a href=\"http://www.oracle.com/technetwork/topics/security/javacpuoct2012-1515924.html\">serious security vulnerability</a> that is fixed in the latest update. All Firefox users are strongly encouraged to update as soon as possible. This can be done on the <a href=\"http://www.mozilla.com/plugincheck/\">Plugin Check</a> page."
+  },
+  "enabled": true,
+  "id": "5ec1cd0f-d478-e6e0-989e-c91694b2a411",
+  "last_modified": 1470403689678,
+  "matchFilename": "JavaAppletPlugin\\.plugin",
+  "versionRange": [
+    {
+      "maxVersion": "Java 7 Update 07",
+      "minVersion": "Java 7 Update 07",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "17.*",
+          "minVersion": "0.1"
+        },
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "2.14.*",
+          "minVersion": "0.1"
+        }
+      ]
+    }
+  ]
+}

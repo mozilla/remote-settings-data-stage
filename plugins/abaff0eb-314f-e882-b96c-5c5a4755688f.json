@@ -1,1 +1,40 @@
-{"blockID":"p330","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=854550","created":"2013-03-26T09:43:25Z","name":"Adobe Flash for Linux 10.3.182.* and lower (click-to-play)","who":"All Firefox users who have these versions on the Abode Flash plugin installed.","why":"Old versions of the Adobe Flash plugin are potentially insecure and unstable. All users are recommended to visit our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check</a> page and check for updates."},"enabled":true,"id":"abaff0eb-314f-e882-b96c-5c5a4755688f","infoURL":"https://get.adobe.com/flashplayer/","last_modified":1483007086343,"matchDescription":"^Shockwave Flash (([1-9]\\.[0-9]+)|(10\\.([0-2]|(3 r(([0-9][0-9]?)|1(([0-7][0-9])|8[0-2]))))))( |$)","matchFilename":"libflashplayer\\.so","schema":1483007071853,"versionRange":[{"severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"19.0a1"},{"guid":"{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}","maxVersion":"*","minVersion":"2.16a1"},{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"17.0.*","minVersion":"17.0.4"}],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p330",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=854550",
+    "created": "2013-03-26T09:43:25Z",
+    "name": "Adobe Flash for Linux 10.3.182.* and lower (click-to-play)",
+    "who": "All Firefox users who have these versions on the Abode Flash plugin installed.",
+    "why": "Old versions of the Adobe Flash plugin are potentially insecure and unstable. All users are recommended to visit our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check</a> page and check for updates."
+  },
+  "enabled": true,
+  "id": "abaff0eb-314f-e882-b96c-5c5a4755688f",
+  "infoURL": "https://get.adobe.com/flashplayer/",
+  "last_modified": 1483007086343,
+  "matchDescription": "^Shockwave Flash (([1-9]\\.[0-9]+)|(10\\.([0-2]|(3 r(([0-9][0-9]?)|1(([0-7][0-9])|8[0-2]))))))( |$)",
+  "matchFilename": "libflashplayer\\.so",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "19.0a1"
+        },
+        {
+          "guid": "{92650c4d-4b8e-4d2a-b7eb-24ecf4f6b63a}",
+          "maxVersion": "*",
+          "minVersion": "2.16a1"
+        },
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "17.0.*",
+          "minVersion": "17.0.4"
+        }
+      ],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

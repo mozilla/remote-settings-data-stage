@@ -1,1 +1,25 @@
-{"blockID":"p904","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1159917","created":"2015-05-19T09:01:42Z","name":"Java Plugin 8 update 44 and lower (click-to-play), Mac OS X","who":"All users who have these versions of the plugin installed in Firefox.","why":"Old versions of the Java plugin are potentially insecure and unstable. All users are strongly recommended to update on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."},"enabled":true,"id":"47f6217d-0aa6-1e39-a9c9-cc64d57bb91f","infoURL":"https://java.com/","last_modified":1483007093583,"matchFilename":"JavaAppletPlugin\\.plugin","schema":1483007071853,"versionRange":[{"maxVersion":"Java 8 Update 44","minVersion":"Java 8","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p904",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1159917",
+    "created": "2015-05-19T09:01:42Z",
+    "name": "Java Plugin 8 update 44 and lower (click-to-play), Mac OS X",
+    "who": "All users who have these versions of the plugin installed in Firefox.",
+    "why": "Old versions of the Java plugin are potentially insecure and unstable. All users are strongly recommended to update on our <a href=\"http://www.mozilla.com/plugincheck/\">plugin check page</a>."
+  },
+  "enabled": true,
+  "id": "47f6217d-0aa6-1e39-a9c9-cc64d57bb91f",
+  "infoURL": "https://java.com/",
+  "last_modified": 1483007093583,
+  "matchFilename": "JavaAppletPlugin\\.plugin",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "Java 8 Update 44",
+      "minVersion": "Java 8",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

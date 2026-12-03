@@ -1,1 +1,23 @@
-{"blockID":"p102","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=695927","created":"2012-06-07T17:43:57Z","name":"Mozilla ActiveX Plug-in","who":"All Firefox users who have this plugin installed.","why":"This plugin was discontinued years ago and only worked up to Firefox version 1.5. Because plugins aren't marked as incompatible, there are still many users who have it installed and have recently been experiencing crashes related to it."},"enabled":true,"id":"2e001e2f-483b-7595-8810-3672e0346950","last_modified":1483003752535,"matchFilename":"npmozax\\.dll","schema":1483003745844,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "p102",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=695927",
+    "created": "2012-06-07T17:43:57Z",
+    "name": "Mozilla ActiveX Plug-in",
+    "who": "All Firefox users who have this plugin installed.",
+    "why": "This plugin was discontinued years ago and only worked up to Firefox version 1.5. Because plugins aren't marked as incompatible, there are still many users who have it installed and have recently been experiencing crashes related to it."
+  },
+  "enabled": true,
+  "id": "2e001e2f-483b-7595-8810-3672e0346950",
+  "last_modified": 1483003752535,
+  "matchFilename": "npmozax\\.dll",
+  "schema": 1483003745844,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

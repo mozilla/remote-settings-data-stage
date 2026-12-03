@@ -1,1 +1,24 @@
-{"blockID":"p156","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=797378","created":"2012-10-05T10:38:46Z","name":"Adobe Reader 9.5.1 and lower","who":"All Firefox users who have this plugin installed.","why":"This plugin is outdated and is potentially insecure. Affected users should go to  <a href=\"http://www.mozilla.com/plugincheck/\">the plugin check page</a> and update to the latest version."},"enabled":true,"id":"0dce3611-19e7-e8e4-5b5c-13593230f83c","last_modified":1483007078784,"matchFilename":"nppdf32\\.dll","schema":1483007071853,"versionRange":[{"maxVersion":"9.5.1","minVersion":"0","severity":1,"targetApplication":[],"vulnerabilityStatus":1}]}
+{
+  "blockID": "p156",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=797378",
+    "created": "2012-10-05T10:38:46Z",
+    "name": "Adobe Reader 9.5.1 and lower",
+    "who": "All Firefox users who have this plugin installed.",
+    "why": "This plugin is outdated and is potentially insecure. Affected users should go to  <a href=\"http://www.mozilla.com/plugincheck/\">the plugin check page</a> and update to the latest version."
+  },
+  "enabled": true,
+  "id": "0dce3611-19e7-e8e4-5b5c-13593230f83c",
+  "last_modified": 1483007078784,
+  "matchFilename": "nppdf32\\.dll",
+  "schema": 1483007071853,
+  "versionRange": [
+    {
+      "maxVersion": "9.5.1",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [],
+      "vulnerabilityStatus": 1
+    }
+  ]
+}

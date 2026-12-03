@@ -1,1 +1,22 @@
-{"blockID":"p33","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=558584","created":"2010-04-16T17:52:32Z","name":"Java Deployment Toolkit","who":"Users of Java Deployment Toolkit versions 6.0.200.0 and older in all versions of Firefox.","why":"This plugin has publicly-known security vulnerabilities. For more information, please <a href=\"http://java.com/en/download/help/firefox_addons.xml\">visit the vendor page</a>."},"enabled":true,"id":"b12b4282-d327-06d6-6e62-4788ba2c4b2f","last_modified":1470403690029,"matchFilename":"npdeploytk.dll","matchName":"[0-6]\\.0\\.[01]\\d{2}\\.\\d+","versionRange":[{"maxVersion":"","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "p33",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=558584",
+    "created": "2010-04-16T17:52:32Z",
+    "name": "Java Deployment Toolkit",
+    "who": "Users of Java Deployment Toolkit versions 6.0.200.0 and older in all versions of Firefox.",
+    "why": "This plugin has publicly-known security vulnerabilities. For more information, please <a href=\"http://java.com/en/download/help/firefox_addons.xml\">visit the vendor page</a>."
+  },
+  "enabled": true,
+  "id": "b12b4282-d327-06d6-6e62-4788ba2c4b2f",
+  "last_modified": 1470403690029,
+  "matchFilename": "npdeploytk.dll",
+  "matchName": "[0-6]\\.0\\.[01]\\d{2}\\.\\d+",
+  "versionRange": [
+    {
+      "maxVersion": "",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}
