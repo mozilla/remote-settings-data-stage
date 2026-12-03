@@ -1,1 +1,52 @@
-{"appliesTo":[{"included":{"locales":{"matches":["es-AR"]}},"webExtension":{"locales":["ar"]}},{"included":{"locales":{"matches":["es-CL"]}},"webExtension":{"locales":["cl"]}},{"included":{"locales":{"matches":["es-MX"]}},"webExtension":{"locales":["mx"]}}],"id":"df070348-e771-4bd5-964e-d19d82c1384e","last_modified":1592576231183,"schema":1592576165790,"webExtension":{"id":"mercadolibre@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "es-AR"
+          ]
+        }
+      },
+      "webExtension": {
+        "locales": [
+          "ar"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "es-CL"
+          ]
+        }
+      },
+      "webExtension": {
+        "locales": [
+          "cl"
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "es-MX"
+          ]
+        }
+      },
+      "webExtension": {
+        "locales": [
+          "mx"
+        ]
+      }
+    }
+  ],
+  "id": "df070348-e771-4bd5-964e-d19d82c1384e",
+  "last_modified": 1592576231183,
+  "schema": 1592576165790,
+  "webExtension": {
+    "id": "mercadolibre@search.mozilla.org"
+  }
+}

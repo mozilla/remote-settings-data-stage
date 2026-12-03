@@ -1,1 +1,19 @@
-{"appliesTo":[{"included":{"locales":{"matches":["ko"]}}}],"id":"0cdc44be-173a-4ca8-96e3-43e3000da75d","last_modified":1592576231102,"schema":1592576137097,"webExtension":{"id":"daum-kr@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "ko"
+          ]
+        }
+      }
+    }
+  ],
+  "id": "0cdc44be-173a-4ca8-96e3-43e3000da75d",
+  "last_modified": 1592576231102,
+  "schema": 1592576137097,
+  "webExtension": {
+    "id": "daum-kr@search.mozilla.org"
+  }
+}

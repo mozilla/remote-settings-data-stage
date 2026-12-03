@@ -1,1 +1,21 @@
-{"appliesTo":[{"application":{"distributions":["1und1"]},"default":"yes","included":{"everywhere":true}}],"id":"e98c663d-408d-4901-9666-66e67a3084b4","last_modified":1592576231042,"schema":1592576112631,"webExtension":{"id":"1und1@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "application": {
+        "distributions": [
+          "1und1"
+        ]
+      },
+      "default": "yes",
+      "included": {
+        "everywhere": true
+      }
+    }
+  ],
+  "id": "e98c663d-408d-4901-9666-66e67a3084b4",
+  "last_modified": 1592576231042,
+  "schema": 1592576112631,
+  "webExtension": {
+    "id": "1und1@search.mozilla.org"
+  }
+}

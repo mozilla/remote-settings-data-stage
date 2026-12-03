@@ -1,1 +1,19 @@
-{"appliesTo":[{"included":{"locales":{"matches":["cs"]}}}],"id":"9a404348-0998-42c4-9d87-45ef47672c95","last_modified":1592576231174,"schema":1592576162699,"webExtension":{"id":"mapy-cz@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "cs"
+          ]
+        }
+      }
+    }
+  ],
+  "id": "9a404348-0998-42c4-9d87-45ef47672c95",
+  "last_modified": 1592576231174,
+  "schema": 1592576162699,
+  "webExtension": {
+    "id": "mapy-cz@search.mozilla.org"
+  }
+}

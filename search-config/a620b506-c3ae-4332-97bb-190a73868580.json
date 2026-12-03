@@ -1,1 +1,23 @@
-{"appliesTo":[{"included":{"regions":["jp"]},"telemetryId":"amazon-jp","webExtension":{"locales":["jp"]}}],"id":"a620b506-c3ae-4332-97bb-190a73868580","last_modified":1707480478852,"schema":1707478506860,"webExtension":{"id":"amazon@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "regions": [
+          "jp"
+        ]
+      },
+      "telemetryId": "amazon-jp",
+      "webExtension": {
+        "locales": [
+          "jp"
+        ]
+      }
+    }
+  ],
+  "id": "a620b506-c3ae-4332-97bb-190a73868580",
+  "last_modified": 1707480478852,
+  "schema": 1707478506860,
+  "webExtension": {
+    "id": "amazon@search.mozilla.org"
+  }
+}

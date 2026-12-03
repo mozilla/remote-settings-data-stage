@@ -1,1 +1,19 @@
-{"appliesTo":[{"included":{"locales":{"matches":["cs"]}}}],"id":"c50dcc87-0192-4461-bb88-17a55ba181c7","last_modified":1701711308227,"schema":1701711244352,"webExtension":{"id":"seznam-cz@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "cs"
+          ]
+        }
+      }
+    }
+  ],
+  "id": "c50dcc87-0192-4461-bb88-17a55ba181c7",
+  "last_modified": 1701711308227,
+  "schema": 1701711244352,
+  "webExtension": {
+    "id": "seznam-cz@search.mozilla.org"
+  }
+}

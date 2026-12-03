@@ -1,1 +1,19 @@
-{"appliesTo":[{"included":{"locales":{"matches":["zh-TW"]}}}],"id":"2d24515e-3e35-42ed-bf17-1388acfe80fa","last_modified":1592576231258,"schema":1592576192515,"webExtension":{"id":"readmoo@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "zh-TW"
+          ]
+        }
+      }
+    }
+  ],
+  "id": "2d24515e-3e35-42ed-bf17-1388acfe80fa",
+  "last_modified": 1592576231258,
+  "schema": 1592576192515,
+  "webExtension": {
+    "id": "readmoo@search.mozilla.org"
+  }
+}

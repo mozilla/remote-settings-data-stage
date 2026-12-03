@@ -1,1 +1,20 @@
-{"appliesTo":[{"included":{"locales":{"matches":["ja-JP-macos","ja"]}}}],"id":"8551c432-c68d-4934-836e-98513ae4b4a5","last_modified":1592576231057,"schema":1592576117337,"webExtension":{"id":"rakuten@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "ja-JP-macos",
+            "ja"
+          ]
+        }
+      }
+    }
+  ],
+  "id": "8551c432-c68d-4934-836e-98513ae4b4a5",
+  "last_modified": 1592576231057,
+  "schema": 1592576117337,
+  "webExtension": {
+    "id": "rakuten@search.mozilla.org"
+  }
+}

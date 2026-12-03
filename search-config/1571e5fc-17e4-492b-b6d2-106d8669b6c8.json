@@ -1,1 +1,75 @@
-{"appliesTo":[{"application":{"distributions":["gmx"]},"default":"yes","included":{"everywhere":true},"webExtension":{"locales":["de","shopping"]}},{"application":{"distributions":["gmxcouk"]},"default":"yes","included":{"everywhere":true},"webExtension":{"locales":["en-GB"]}},{"application":{"distributions":["gmxes"]},"default":"yes","included":{"everywhere":true},"webExtension":{"locales":["es"]}},{"application":{"distributions":["gmxfr"]},"default":"yes","included":{"everywhere":true},"webExtension":{"locales":["fr"]}}],"id":"1571e5fc-17e4-492b-b6d2-106d8669b6c8","last_modified":1595608103910,"schema":1595513726551,"webExtension":{"id":"gmx@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "application": {
+        "distributions": [
+          "gmx"
+        ]
+      },
+      "default": "yes",
+      "included": {
+        "everywhere": true
+      },
+      "webExtension": {
+        "locales": [
+          "de",
+          "shopping"
+        ]
+      }
+    },
+    {
+      "application": {
+        "distributions": [
+          "gmxcouk"
+        ]
+      },
+      "default": "yes",
+      "included": {
+        "everywhere": true
+      },
+      "webExtension": {
+        "locales": [
+          "en-GB"
+        ]
+      }
+    },
+    {
+      "application": {
+        "distributions": [
+          "gmxes"
+        ]
+      },
+      "default": "yes",
+      "included": {
+        "everywhere": true
+      },
+      "webExtension": {
+        "locales": [
+          "es"
+        ]
+      }
+    },
+    {
+      "application": {
+        "distributions": [
+          "gmxfr"
+        ]
+      },
+      "default": "yes",
+      "included": {
+        "everywhere": true
+      },
+      "webExtension": {
+        "locales": [
+          "fr"
+        ]
+      }
+    }
+  ],
+  "id": "1571e5fc-17e4-492b-b6d2-106d8669b6c8",
+  "last_modified": 1595608103910,
+  "schema": 1595513726551,
+  "webExtension": {
+    "id": "gmx@search.mozilla.org"
+  }
+}

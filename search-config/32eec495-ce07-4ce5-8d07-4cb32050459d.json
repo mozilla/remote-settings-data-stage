@@ -1,1 +1,19 @@
-{"appliesTo":[{"included":{"locales":{"matches":["sv-SE"]}}}],"id":"32eec495-ce07-4ce5-8d07-4cb32050459d","last_modified":1595608103943,"schema":1595514717279,"webExtension":{"id":"tyda-sv-SE@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "sv-SE"
+          ]
+        }
+      }
+    }
+  ],
+  "id": "32eec495-ce07-4ce5-8d07-4cb32050459d",
+  "last_modified": 1595608103943,
+  "schema": 1595514717279,
+  "webExtension": {
+    "id": "tyda-sv-SE@search.mozilla.org"
+  }
+}

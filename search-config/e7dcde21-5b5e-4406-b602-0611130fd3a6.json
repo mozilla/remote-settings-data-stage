@@ -1,1 +1,20 @@
-{"appliesTo":[{"included":{"locales":{"matches":["ltg","lv"]}}}],"id":"e7dcde21-5b5e-4406-b602-0611130fd3a6","last_modified":1592576231263,"schema":1592576195712,"webExtension":{"id":"salidzinilv@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "ltg",
+            "lv"
+          ]
+        }
+      }
+    }
+  ],
+  "id": "e7dcde21-5b5e-4406-b602-0611130fd3a6",
+  "last_modified": 1592576231263,
+  "schema": 1592576195712,
+  "webExtension": {
+    "id": "salidzinilv@search.mozilla.org"
+  }
+}

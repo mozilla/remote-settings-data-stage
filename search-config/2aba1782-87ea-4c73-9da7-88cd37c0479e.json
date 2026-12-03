@@ -1,1 +1,95 @@
-{"appliesTo":[{"application":{"distributions":["MozillaOnline"]},"default":"yes","orderHint":3000,"override":true,"params":{"searchUrlGetParams":[{"name":"ie","value":"utf-8"},{"name":"wd","value":"{searchTerms}"}],"suggestUrlGetParams":[{"name":"ie","value":"utf-8"},{"name":"action","value":"opensearch"},{"name":"wd","value":"{searchTerms}"}]}},{"included":{"locales":{"matches":["zh-CN"]}}},{"default":"yes","included":{"locales":{"matches":["zh-CN"]},"regions":["cn"]}}],"id":"2aba1782-87ea-4c73-9da7-88cd37c0479e","last_modified":1701711308224,"params":{"searchUrlGetParams":[{"name":"ie","value":"utf-8"},{"name":"wd","value":"{searchTerms}"}],"suggestUrlGetParams":[{"name":"ie","value":"utf-8"},{"name":"action","value":"opensearch"},{"name":"wd","value":"{searchTerms}"}]},"schema":1701711238699,"telemetryId":"baidu","webExtension":{"id":"baidu@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "application": {
+        "distributions": [
+          "MozillaOnline"
+        ]
+      },
+      "default": "yes",
+      "orderHint": 3000,
+      "override": true,
+      "params": {
+        "searchUrlGetParams": [
+          {
+            "name": "ie",
+            "value": "utf-8"
+          },
+          {
+            "name": "wd",
+            "value": "{searchTerms}"
+          }
+        ],
+        "suggestUrlGetParams": [
+          {
+            "name": "ie",
+            "value": "utf-8"
+          },
+          {
+            "name": "action",
+            "value": "opensearch"
+          },
+          {
+            "name": "wd",
+            "value": "{searchTerms}"
+          }
+        ]
+      }
+    },
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "zh-CN"
+          ]
+        }
+      }
+    },
+    {
+      "default": "yes",
+      "included": {
+        "locales": {
+          "matches": [
+            "zh-CN"
+          ]
+        },
+        "regions": [
+          "cn"
+        ]
+      }
+    }
+  ],
+  "id": "2aba1782-87ea-4c73-9da7-88cd37c0479e",
+  "last_modified": 1701711308224,
+  "params": {
+    "searchUrlGetParams": [
+      {
+        "name": "ie",
+        "value": "utf-8"
+      },
+      {
+        "name": "wd",
+        "value": "{searchTerms}"
+      }
+    ],
+    "suggestUrlGetParams": [
+      {
+        "name": "ie",
+        "value": "utf-8"
+      },
+      {
+        "name": "action",
+        "value": "opensearch"
+      },
+      {
+        "name": "wd",
+        "value": "{searchTerms}"
+      }
+    ]
+  },
+  "schema": 1701711238699,
+  "telemetryId": "baidu",
+  "webExtension": {
+    "id": "baidu@search.mozilla.org"
+  }
+}

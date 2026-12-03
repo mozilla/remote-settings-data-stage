@@ -1,1 +1,19 @@
-{"appliesTo":[{"included":{"locales":{"matches":["sv-SE"]}}}],"id":"8a7de784-efa5-428f-9193-a0d3368b80d4","last_modified":1595608103938,"schema":1595514716242,"webExtension":{"id":"prisjakt-sv-SE@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "sv-SE"
+          ]
+        }
+      }
+    }
+  ],
+  "id": "8a7de784-efa5-428f-9193-a0d3368b80d4",
+  "last_modified": 1595608103938,
+  "schema": 1595514716242,
+  "webExtension": {
+    "id": "prisjakt-sv-SE@search.mozilla.org"
+  }
+}

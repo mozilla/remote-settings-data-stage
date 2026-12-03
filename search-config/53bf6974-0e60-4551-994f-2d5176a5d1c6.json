@@ -1,1 +1,19 @@
-{"appliesTo":[{"included":{"locales":{"matches":["pt-BR"]}}}],"id":"53bf6974-0e60-4551-994f-2d5176a5d1c6","last_modified":1592576231188,"schema":1592576167539,"webExtension":{"id":"mercadolivre@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "pt-BR"
+          ]
+        }
+      }
+    }
+  ],
+  "id": "53bf6974-0e60-4551-994f-2d5176a5d1c6",
+  "last_modified": 1592576231188,
+  "schema": 1592576167539,
+  "webExtension": {
+    "id": "mercadolivre@search.mozilla.org"
+  }
+}

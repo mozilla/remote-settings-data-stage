@@ -1,1 +1,20 @@
-{"appliesTo":[{"included":{"locales":{"matches":["nn-NO","nb-NO"]}}}],"id":"f458e78b-9128-4027-b344-538f5661c148","last_modified":1595608103935,"schema":1595514715580,"webExtension":{"id":"gulesider-NO@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "nn-NO",
+            "nb-NO"
+          ]
+        }
+      }
+    }
+  ],
+  "id": "f458e78b-9128-4027-b344-538f5661c148",
+  "last_modified": 1595608103935,
+  "schema": 1595514715580,
+  "webExtension": {
+    "id": "gulesider-NO@search.mozilla.org"
+  }
+}

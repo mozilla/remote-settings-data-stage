@@ -1,1 +1,19 @@
-{"appliesTo":[{"included":{"locales":{"matches":["hr"]}}}],"id":"5cd4781c-2906-4fe7-9d4b-ea9ddbdc2c3b","last_modified":1592576231128,"schema":1592576145598,"webExtension":{"id":"eudict@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "hr"
+          ]
+        }
+      }
+    }
+  ],
+  "id": "5cd4781c-2906-4fe7-9d4b-ea9ddbdc2c3b",
+  "last_modified": 1592576231128,
+  "schema": 1592576145598,
+  "webExtension": {
+    "id": "eudict@search.mozilla.org"
+  }
+}

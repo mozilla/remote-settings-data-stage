@@ -1,1 +1,57 @@
-{"appliesTo":[{"included":{"locales":{"matches":["fr"]}}},{"application":{"minVersion":"124.0"},"included":{"regions":["be","ch","es","fr","it","nl"]}},{"application":{"distributions":["qwant-001","qwant-002"]},"default":"yes","orderHint":2000,"override":true,"params":{"searchUrlGetParams":[{"name":"client","value":"firefoxqwant"},{"name":"q","value":"{searchTerms}"}]}}],"id":"f59fddbc-580b-4672-9cda-32941ceec729","last_modified":1709572532492,"schema":1709150341964,"webExtension":{"id":"qwant@search.mozilla.org"}}
+{
+  "appliesTo": [
+    {
+      "included": {
+        "locales": {
+          "matches": [
+            "fr"
+          ]
+        }
+      }
+    },
+    {
+      "application": {
+        "minVersion": "124.0"
+      },
+      "included": {
+        "regions": [
+          "be",
+          "ch",
+          "es",
+          "fr",
+          "it",
+          "nl"
+        ]
+      }
+    },
+    {
+      "application": {
+        "distributions": [
+          "qwant-001",
+          "qwant-002"
+        ]
+      },
+      "default": "yes",
+      "orderHint": 2000,
+      "override": true,
+      "params": {
+        "searchUrlGetParams": [
+          {
+            "name": "client",
+            "value": "firefoxqwant"
+          },
+          {
+            "name": "q",
+            "value": "{searchTerms}"
+          }
+        ]
+      }
+    }
+  ],
+  "id": "f59fddbc-580b-4672-9cda-32941ceec729",
+  "last_modified": 1709572532492,
+  "schema": 1709150341964,
+  "webExtension": {
+    "id": "qwant@search.mozilla.org"
+  }
+}
