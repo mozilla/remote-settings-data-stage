@@ -1,1 +1,84 @@
-{"content":{"anchor_id":"PanelUI-menu-button","bucket_id":"CFR_FULL_VIDEO_SUPPORT_EN","buttons":{"primary":{"action":{"data":{"args":"https://support.mozilla.org/kb/update-firefox-latest-release","where":"tabshifted"},"type":"OPEN_URL"},"label":{"string_id":"cfr-doorhanger-video-support-primary-button"}},"secondary":[{"action":{"type":"CANCEL"},"label":{"string_id":"cfr-doorhanger-extension-cancel-button"}}]},"category":"cfrFeatures","heading_text":{"string_id":"cfr-doorhanger-video-support-header"},"info_icon":{"label":{"string_id":"cfr-doorhanger-extension-sumo-link"},"sumo_path":"extensionrecommendations"},"layout":"icon_and_message","notification_text":"Message from Firefox","persistent_doorhanger":true,"skip_address_bar_notifier":true,"text":{"string_id":"cfr-doorhanger-video-support-body"}},"frequency":{"lifetime":3},"groups":["cfr"],"id":"CFR_FULL_VIDEO_SUPPORT_EN","last_modified":1623165282912,"targeting":"firefoxVersion < 88 && firefoxVersion != 78 && localeLanguageCode in ['en', 'fr', 'de', 'ru', 'zh', 'es', 'it', 'pl']","template":"cfr_doorhanger","trigger":{"id":"openURL","params":["www.hulu.com","hulu.com","www.netflix.com","netflix.com","www.disneyplus.com","disneyplus.com","www.hbomax.com","hbomax.com","www.sho.com","sho.com","www.directv.com","directv.com","www.starzplay.com","starzplay.com","www.sling.com","sling.com","www.facebook.com","facebook.com"],"patterns":["https://*/Amazon-Video/*","https://*/Prime-Video/*"]}}
+{
+  "content": {
+    "anchor_id": "PanelUI-menu-button",
+    "bucket_id": "CFR_FULL_VIDEO_SUPPORT_EN",
+    "buttons": {
+      "primary": {
+        "action": {
+          "data": {
+            "args": "https://support.mozilla.org/kb/update-firefox-latest-release",
+            "where": "tabshifted"
+          },
+          "type": "OPEN_URL"
+        },
+        "label": {
+          "string_id": "cfr-doorhanger-video-support-primary-button"
+        }
+      },
+      "secondary": [
+        {
+          "action": {
+            "type": "CANCEL"
+          },
+          "label": {
+            "string_id": "cfr-doorhanger-extension-cancel-button"
+          }
+        }
+      ]
+    },
+    "category": "cfrFeatures",
+    "heading_text": {
+      "string_id": "cfr-doorhanger-video-support-header"
+    },
+    "info_icon": {
+      "label": {
+        "string_id": "cfr-doorhanger-extension-sumo-link"
+      },
+      "sumo_path": "extensionrecommendations"
+    },
+    "layout": "icon_and_message",
+    "notification_text": "Message from Firefox",
+    "persistent_doorhanger": true,
+    "skip_address_bar_notifier": true,
+    "text": {
+      "string_id": "cfr-doorhanger-video-support-body"
+    }
+  },
+  "frequency": {
+    "lifetime": 3
+  },
+  "groups": [
+    "cfr"
+  ],
+  "id": "CFR_FULL_VIDEO_SUPPORT_EN",
+  "last_modified": 1623165282912,
+  "targeting": "firefoxVersion < 88 && firefoxVersion != 78 && localeLanguageCode in ['en', 'fr', 'de', 'ru', 'zh', 'es', 'it', 'pl']",
+  "template": "cfr_doorhanger",
+  "trigger": {
+    "id": "openURL",
+    "params": [
+      "www.hulu.com",
+      "hulu.com",
+      "www.netflix.com",
+      "netflix.com",
+      "www.disneyplus.com",
+      "disneyplus.com",
+      "www.hbomax.com",
+      "hbomax.com",
+      "www.sho.com",
+      "sho.com",
+      "www.directv.com",
+      "directv.com",
+      "www.starzplay.com",
+      "starzplay.com",
+      "www.sling.com",
+      "sling.com",
+      "www.facebook.com",
+      "facebook.com"
+    ],
+    "patterns": [
+      "https://*/Amazon-Video/*",
+      "https://*/Prime-Video/*"
+    ]
+  }
+}

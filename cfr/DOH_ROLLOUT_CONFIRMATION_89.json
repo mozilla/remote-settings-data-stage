@@ -1,1 +1,56 @@
-{"content":{"bucket_id":"DOH_ROLLOUT_CONFIRMATION_89","buttons":[{"action":{"type":"ACCEPT_DOH"},"label":{"string_id":"cfr-doorhanger-doh-primary-button-2"},"primary":true},{"action":{"type":"DISABLE_DOH"},"label":{"string_id":"cfr-doorhanger-doh-secondary-button"}},{"action":{"type":"CANCEL"},"callback":null,"label":{"string_id":"notification-learnmore-default-label"},"supportPage":"dns-over-https"}],"category":"cfrFeatures","priority":3,"text":{"string_id":"cfr-doorhanger-doh-body"},"type":"global"},"frequency":{"lifetime":3},"groups":["cfr"],"id":"DOH_ROLLOUT_CONFIRMATION_89","last_modified":1655909065206,"targeting":"profileAgeCreated < 1572480000000 && ( 'doh-rollout.enabled'|preferenceValue || 'doh-rollout.self-enabled'|preferenceValue || 'doh-rollout.ru.enabled'|preferenceValue || 'doh-rollout.ua.enabled'|preferenceValue ) && !( 'doh-rollout.disable-heuristics'|preferenceValue || 'doh-rollout.skipHeuristicsCheck'|preferenceValue || 'doh-rollout.doorhanger-decision'|preferenceValue ) && firefoxVersion >= 89","template":"infobar","trigger":{"id":"openURL","patterns":["*://*/*"]}}
+{
+  "content": {
+    "bucket_id": "DOH_ROLLOUT_CONFIRMATION_89",
+    "buttons": [
+      {
+        "action": {
+          "type": "ACCEPT_DOH"
+        },
+        "label": {
+          "string_id": "cfr-doorhanger-doh-primary-button-2"
+        },
+        "primary": true
+      },
+      {
+        "action": {
+          "type": "DISABLE_DOH"
+        },
+        "label": {
+          "string_id": "cfr-doorhanger-doh-secondary-button"
+        }
+      },
+      {
+        "action": {
+          "type": "CANCEL"
+        },
+        "callback": null,
+        "label": {
+          "string_id": "notification-learnmore-default-label"
+        },
+        "supportPage": "dns-over-https"
+      }
+    ],
+    "category": "cfrFeatures",
+    "priority": 3,
+    "text": {
+      "string_id": "cfr-doorhanger-doh-body"
+    },
+    "type": "global"
+  },
+  "frequency": {
+    "lifetime": 3
+  },
+  "groups": [
+    "cfr"
+  ],
+  "id": "DOH_ROLLOUT_CONFIRMATION_89",
+  "last_modified": 1655909065206,
+  "targeting": "profileAgeCreated < 1572480000000 && ( 'doh-rollout.enabled'|preferenceValue || 'doh-rollout.self-enabled'|preferenceValue || 'doh-rollout.ru.enabled'|preferenceValue || 'doh-rollout.ua.enabled'|preferenceValue ) && !( 'doh-rollout.disable-heuristics'|preferenceValue || 'doh-rollout.skipHeuristicsCheck'|preferenceValue || 'doh-rollout.doorhanger-decision'|preferenceValue ) && firefoxVersion >= 89",
+  "template": "infobar",
+  "trigger": {
+    "id": "openURL",
+    "patterns": [
+      "*://*/*"
+    ]
+  }
+}

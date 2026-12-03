@@ -1,1 +1,22 @@
-{"content":{"action":{"data":{"expire":1638144000000,"url":"https://www.mozilla.org/firefox/welcome/9"},"id":"moments-wnp"},"bucket_id":"WNP_MOMENTS_9"},"groups":["moments-pages"],"id":"WNP_MOMENTS_9","last_modified":1637685634390,"targeting":"localeLanguageCode in [\"fr\", \"de\"] && region in [\"DE\", \"AT\", \"BE\", \"CA\", \"FR\", \"IE\", \"IT\", \"MY\", \"NL\", \"NZ\", \"SG\", \"ES\", \"CH\", \"US\", \"GB\"] && 'browser.newtabpage.activity-stream.asrouter.userprefs.cfr.features'|preferenceValue && 'browser.newtabpage.activity-stream.asrouter.userprefs.cfr.addons'|preferenceValue","template":"update_action","trigger":{"id":"momentsUpdate"}}
+{
+  "content": {
+    "action": {
+      "data": {
+        "expire": 1638144000000,
+        "url": "https://www.mozilla.org/firefox/welcome/9"
+      },
+      "id": "moments-wnp"
+    },
+    "bucket_id": "WNP_MOMENTS_9"
+  },
+  "groups": [
+    "moments-pages"
+  ],
+  "id": "WNP_MOMENTS_9",
+  "last_modified": 1637685634390,
+  "targeting": "localeLanguageCode in [\"fr\", \"de\"] && region in [\"DE\", \"AT\", \"BE\", \"CA\", \"FR\", \"IE\", \"IT\", \"MY\", \"NL\", \"NZ\", \"SG\", \"ES\", \"CH\", \"US\", \"GB\"] && 'browser.newtabpage.activity-stream.asrouter.userprefs.cfr.features'|preferenceValue && 'browser.newtabpage.activity-stream.asrouter.userprefs.cfr.addons'|preferenceValue",
+  "template": "update_action",
+  "trigger": {
+    "id": "momentsUpdate"
+  }
+}
