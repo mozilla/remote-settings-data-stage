@@ -1,1 +1,20 @@
-{"blockID":"g192","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=806991","created":"2012-11-02T16:33:13Z","name":"AMD DIRECT2D on Windows 8, [0x1002]","who":"All Firefox users.","why":"Crashes."},"devices":[],"driverVersion":"9.10.8.0","driverVersionComparator":"LESS_THAN_OR_EQUAL","enabled":true,"feature":"DIRECT2D","featureStatus":"BLOCKED_DRIVER_VERSION","id":"5e34680b-5279-4ffc-7382-b1bc661b3094","last_modified":1470403675920,"os":"WINNT 6.2","vendor":"0x1002"}
+{
+  "blockID": "g192",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=806991",
+    "created": "2012-11-02T16:33:13Z",
+    "name": "AMD DIRECT2D on Windows 8, [0x1002]",
+    "who": "All Firefox users.",
+    "why": "Crashes."
+  },
+  "devices": [],
+  "driverVersion": "9.10.8.0",
+  "driverVersionComparator": "LESS_THAN_OR_EQUAL",
+  "enabled": true,
+  "feature": "DIRECT2D",
+  "featureStatus": "BLOCKED_DRIVER_VERSION",
+  "id": "5e34680b-5279-4ffc-7382-b1bc661b3094",
+  "last_modified": 1470403675920,
+  "os": "WINNT 6.2",
+  "vendor": "0x1002"
+}

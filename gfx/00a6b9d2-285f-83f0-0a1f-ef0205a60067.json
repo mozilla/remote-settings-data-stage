@@ -1,1 +1,22 @@
-{"blockID":"g35","details":{"bug":"","created":"2011-03-01T12:13:40Z","name":"<BlocklistGfx: None: WINNT 6.1 : 0x10de : 0x0a6c>","who":"","why":""},"devices":["0x0a6c"],"driverVersion":"8.17.12.5896","driverVersionComparator":"LESS_THAN_OR_EQUAL","enabled":true,"feature":"DIRECT2D","featureStatus":"BLOCKED_DRIVER_VERSION","id":"00a6b9d2-285f-83f0-0a1f-ef0205a60067","last_modified":1470403675902,"os":"WINNT 6.1","vendor":"0x10de"}
+{
+  "blockID": "g35",
+  "details": {
+    "bug": "",
+    "created": "2011-03-01T12:13:40Z",
+    "name": "<BlocklistGfx: None: WINNT 6.1 : 0x10de : 0x0a6c>",
+    "who": "",
+    "why": ""
+  },
+  "devices": [
+    "0x0a6c"
+  ],
+  "driverVersion": "8.17.12.5896",
+  "driverVersionComparator": "LESS_THAN_OR_EQUAL",
+  "enabled": true,
+  "feature": "DIRECT2D",
+  "featureStatus": "BLOCKED_DRIVER_VERSION",
+  "id": "00a6b9d2-285f-83f0-0a1f-ef0205a60067",
+  "last_modified": 1470403675902,
+  "os": "WINNT 6.1",
+  "vendor": "0x10de"
+}

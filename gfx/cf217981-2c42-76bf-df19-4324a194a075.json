@@ -1,1 +1,23 @@
-{"blockID":"g1239","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=838845","created":"2016-10-18T09:29:16Z","name":"GFX1-Val","who":"test","why":"test"},"devices":["0x4396"],"driverVersion":"6.1.7601.18328","driverVersionComparator":"LESS_THAN_OR_EQUAL","enabled":true,"feature":"DIRECT3D_10_LAYERS","featureStatus":"BLOCKED_DRIVER_VERSION","id":"cf217981-2c42-76bf-df19-4324a194a075","last_modified":1480331863819,"os":"All","schema":1480331860267,"vendor":"0x1002"}
+{
+  "blockID": "g1239",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=838845",
+    "created": "2016-10-18T09:29:16Z",
+    "name": "GFX1-Val",
+    "who": "test",
+    "why": "test"
+  },
+  "devices": [
+    "0x4396"
+  ],
+  "driverVersion": "6.1.7601.18328",
+  "driverVersionComparator": "LESS_THAN_OR_EQUAL",
+  "enabled": true,
+  "feature": "DIRECT3D_10_LAYERS",
+  "featureStatus": "BLOCKED_DRIVER_VERSION",
+  "id": "cf217981-2c42-76bf-df19-4324a194a075",
+  "last_modified": 1480331863819,
+  "os": "All",
+  "schema": 1480331860267,
+  "vendor": "0x1002"
+}

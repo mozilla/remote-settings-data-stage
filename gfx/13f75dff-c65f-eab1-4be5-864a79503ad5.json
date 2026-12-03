@@ -1,1 +1,25 @@
-{"blockID":"g1073","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1207993","created":"2015-12-21T16:01:46Z","name":"Crash in igd10umd32.dll@0x18f35","who":".","why":"."},"devices":["0x2a42","0x2e22","0x2e12","0x2e32","0x0046"],"driverVersion":"8.15.10.1994","driverVersionComparator":"EQUAL","enabled":true,"featureStatus":"BLOCKED_DRIVER_VERSION","id":"13f75dff-c65f-eab1-4be5-864a79503ad5","last_modified":1470403676329,"os":"All","vendor":"0x8086"}
+{
+  "blockID": "g1073",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1207993",
+    "created": "2015-12-21T16:01:46Z",
+    "name": "Crash in igd10umd32.dll@0x18f35",
+    "who": ".",
+    "why": "."
+  },
+  "devices": [
+    "0x2a42",
+    "0x2e22",
+    "0x2e12",
+    "0x2e32",
+    "0x0046"
+  ],
+  "driverVersion": "8.15.10.1994",
+  "driverVersionComparator": "EQUAL",
+  "enabled": true,
+  "featureStatus": "BLOCKED_DRIVER_VERSION",
+  "id": "13f75dff-c65f-eab1-4be5-864a79503ad5",
+  "last_modified": 1470403676329,
+  "os": "All",
+  "vendor": "0x8086"
+}

@@ -1,1 +1,20 @@
-{"blockID":"g37","details":{"bug":"","created":"2011-03-14T14:11:51Z","name":"<BlocklistGfx: None: WINNT 5.1 : 0x10de : >","who":"","why":""},"devices":[],"driverVersion":"7.0.0.0","driverVersionComparator":"GREATER_THAN_OR_EQUAL","enabled":true,"feature":"DIRECT3D_9_LAYERS","featureStatus":"BLOCKED_DRIVER_VERSION","id":"fb507393-460e-685e-91de-1ce3b18ddbc0","last_modified":1470403675805,"os":"WINNT 5.1","vendor":"0x10de"}
+{
+  "blockID": "g37",
+  "details": {
+    "bug": "",
+    "created": "2011-03-14T14:11:51Z",
+    "name": "<BlocklistGfx: None: WINNT 5.1 : 0x10de : >",
+    "who": "",
+    "why": ""
+  },
+  "devices": [],
+  "driverVersion": "7.0.0.0",
+  "driverVersionComparator": "GREATER_THAN_OR_EQUAL",
+  "enabled": true,
+  "feature": "DIRECT3D_9_LAYERS",
+  "featureStatus": "BLOCKED_DRIVER_VERSION",
+  "id": "fb507393-460e-685e-91de-1ce3b18ddbc0",
+  "last_modified": 1470403675805,
+  "os": "WINNT 5.1",
+  "vendor": "0x10de"
+}

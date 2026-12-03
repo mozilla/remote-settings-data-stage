@@ -1,1 +1,25 @@
-{"blockID":"g1124","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1170143","created":"2016-02-22T23:40:14Z","name":"Intel Driver 8.15.10.2086","who":".","why":"."},"devices":["0x2a42","0x2e22","0x2e12","0x2e32","0x0046"],"driverVersion":"8.15.10.2086","driverVersionComparator":"EQUAL","enabled":true,"featureStatus":"BLOCKED_DRIVER_VERSION","id":"851c8fcb-5763-bf89-813d-0f98cdd6f8c1","last_modified":1470403676378,"os":"All","vendor":"0x8086"}
+{
+  "blockID": "g1124",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1170143",
+    "created": "2016-02-22T23:40:14Z",
+    "name": "Intel Driver 8.15.10.2086",
+    "who": ".",
+    "why": "."
+  },
+  "devices": [
+    "0x2a42",
+    "0x2e22",
+    "0x2e12",
+    "0x2e32",
+    "0x0046"
+  ],
+  "driverVersion": "8.15.10.2086",
+  "driverVersionComparator": "EQUAL",
+  "enabled": true,
+  "featureStatus": "BLOCKED_DRIVER_VERSION",
+  "id": "851c8fcb-5763-bf89-813d-0f98cdd6f8c1",
+  "last_modified": 1470403676378,
+  "os": "All",
+  "vendor": "0x8086"
+}
