@@ -1,1 +1,119 @@
-{"attachment":{"enabled":false,"required":false},"bucket":"security-state-preview","displayFields":["enabled","blockID","issuerName","subject"],"id":"onecrl","last_modified":1796144452964,"schema":{"additionalProperties":false,"default":{"issuerName":"","serialNumber":""},"description":"A blocked certificate entry.","properties":{"blockID":{"description":"Original block id, eg. c111","pattern":"^c[0-9]+$","title":"Internal blocklist id","type":"string"},"details":{"properties":{"bug":{"title":"Bug","type":"string"},"created":{"format":"date-time","type":"string"},"name":{"title":"Name","type":"string"},"who":{"title":"Who","type":"string"},"why":{"title":"Why","type":"string"}},"required":["name","why"],"title":"Details","type":"object"},"enabled":{"default":true,"description":"blocking rule is enabled.","title":"Enabled","type":"boolean"},"issuerName":{"description":"The certificate issuer name.","title":"Issuer name","type":"string"},"pubKeyHash":{"description":"The certificate public key hash.","title":"Public Key Hash","type":"string"},"serialNumber":{"description":"The certificate serial number.","title":"Serial number","type":"string"},"subject":{"description":"The certificate subject.","title":"Subject","type":"string"}},"title":"Certificate","type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEbWkbrNkMJ4rAYje+SkQCU5F2k7vQbUzd2isWlwTJKtnY3xqL7BEXzXRB19BZbp7+MokUqz8Qh0q3r5sAoYB/SX0alCHUTIEJSCSn8lqqhyLMFtCuBuov7pcAnsaIPiY5","ref":"2o85zpnnnq7j3k8keifi008v7","signature":"Uoxw2w-wBqh_GcaAV-fHN83gS4iVd9m4WqbOWz2DvkumqQu3-MR95s-qZdfIm5jIMosGg13BdJyMfxHYXlyMZl9Lg-I1u1Pt8g1xG-PrnENeR9hNixBWPooNk7eRsN_9","signer_id":"cas_new_onecrl","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/onecrl.content-signature.mozilla.org-2027-01-09-18-02-32.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEbWkbrNkMJ4rAYje+SkQCU5F2k7vQbUzd2isWlwTJKtnY3xqL7BEXzXRB19BZbp7+MokUqz8Qh0q3r5sAoYB/SX0alCHUTIEJSCSn8lqqhyLMFtCuBuov7pcAnsaIPiY5","ref":"2o85zpnnnq7j3k8keifi008v7","signature":"Uoxw2w-wBqh_GcaAV-fHN83gS4iVd9m4WqbOWz2DvkumqQu3-MR95s-qZdfIm5jIMosGg13BdJyMfxHYXlyMZl9Lg-I1u1Pt8g1xG-PrnENeR9hNixBWPooNk7eRsN_9","signer_id":"cas_new_onecrl","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/onecrl.content-signature.mozilla.org-2027-01-09-18-02-32.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEbWkbrNkMJ4rAYje+SkQCU5F2k7vQbUzd2isWlwTJKtnY3xqL7BEXzXRB19BZbp7+MokUqz8Qh0q3r5sAoYB/SX0alCHUTIEJSCSn8lqqhyLMFtCuBuov7pcAnsaIPiY5","ref":"2t46j7fh2vmml339s63yixesw8","signature":"UA2LrAwQt7IxeI2MxdiMZWNoj3271xj6YljUzlizvHuX_4pZrHGqhtinAzEAy49Xusy2HqGN7_iEwPcuR8P8dvgfIrz1ZbiyxePpzLpxh5hsbCVy4g9KDsmi_HJz2W-9","signer_id":"cas_new_onecrl","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/onecrl.content-signature.mozilla.org-2027-01-09-18-02-32.chain"}],"sort":"-last_modified"}
+{
+  "attachment": {
+    "enabled": false,
+    "required": false
+  },
+  "bucket": "security-state-preview",
+  "displayFields": [
+    "enabled",
+    "blockID",
+    "issuerName",
+    "subject"
+  ],
+  "id": "onecrl",
+  "last_modified": 1796144452964,
+  "schema": {
+    "additionalProperties": false,
+    "default": {
+      "issuerName": "",
+      "serialNumber": ""
+    },
+    "description": "A blocked certificate entry.",
+    "properties": {
+      "blockID": {
+        "description": "Original block id, eg. c111",
+        "pattern": "^c[0-9]+$",
+        "title": "Internal blocklist id",
+        "type": "string"
+      },
+      "details": {
+        "properties": {
+          "bug": {
+            "title": "Bug",
+            "type": "string"
+          },
+          "created": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "who": {
+            "title": "Who",
+            "type": "string"
+          },
+          "why": {
+            "title": "Why",
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "why"
+        ],
+        "title": "Details",
+        "type": "object"
+      },
+      "enabled": {
+        "default": true,
+        "description": "blocking rule is enabled.",
+        "title": "Enabled",
+        "type": "boolean"
+      },
+      "issuerName": {
+        "description": "The certificate issuer name.",
+        "title": "Issuer name",
+        "type": "string"
+      },
+      "pubKeyHash": {
+        "description": "The certificate public key hash.",
+        "title": "Public Key Hash",
+        "type": "string"
+      },
+      "serialNumber": {
+        "description": "The certificate serial number.",
+        "title": "Serial number",
+        "type": "string"
+      },
+      "subject": {
+        "description": "The certificate subject.",
+        "title": "Subject",
+        "type": "string"
+      }
+    },
+    "title": "Certificate",
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEbWkbrNkMJ4rAYje+SkQCU5F2k7vQbUzd2isWlwTJKtnY3xqL7BEXzXRB19BZbp7+MokUqz8Qh0q3r5sAoYB/SX0alCHUTIEJSCSn8lqqhyLMFtCuBuov7pcAnsaIPiY5",
+    "ref": "2o85zpnnnq7j3k8keifi008v7",
+    "signature": "Uoxw2w-wBqh_GcaAV-fHN83gS4iVd9m4WqbOWz2DvkumqQu3-MR95s-qZdfIm5jIMosGg13BdJyMfxHYXlyMZl9Lg-I1u1Pt8g1xG-PrnENeR9hNixBWPooNk7eRsN_9",
+    "signer_id": "cas_new_onecrl",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/onecrl.content-signature.mozilla.org-2027-01-09-18-02-32.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEbWkbrNkMJ4rAYje+SkQCU5F2k7vQbUzd2isWlwTJKtnY3xqL7BEXzXRB19BZbp7+MokUqz8Qh0q3r5sAoYB/SX0alCHUTIEJSCSn8lqqhyLMFtCuBuov7pcAnsaIPiY5",
+      "ref": "2o85zpnnnq7j3k8keifi008v7",
+      "signature": "Uoxw2w-wBqh_GcaAV-fHN83gS4iVd9m4WqbOWz2DvkumqQu3-MR95s-qZdfIm5jIMosGg13BdJyMfxHYXlyMZl9Lg-I1u1Pt8g1xG-PrnENeR9hNixBWPooNk7eRsN_9",
+      "signer_id": "cas_new_onecrl",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/onecrl.content-signature.mozilla.org-2027-01-09-18-02-32.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEbWkbrNkMJ4rAYje+SkQCU5F2k7vQbUzd2isWlwTJKtnY3xqL7BEXzXRB19BZbp7+MokUqz8Qh0q3r5sAoYB/SX0alCHUTIEJSCSn8lqqhyLMFtCuBuov7pcAnsaIPiY5",
+      "ref": "2t46j7fh2vmml339s63yixesw8",
+      "signature": "UA2LrAwQt7IxeI2MxdiMZWNoj3271xj6YljUzlizvHuX_4pZrHGqhtinAzEAy49Xusy2HqGN7_iEwPcuR8P8dvgfIrz1ZbiyxePpzLpxh5hsbCVy4g9KDsmi_HJz2W-9",
+      "signer_id": "cas_new_onecrl",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/onecrl.content-signature.mozilla.org-2027-01-09-18-02-32.chain"
+    }
+  ],
+  "sort": "-last_modified"
+}
