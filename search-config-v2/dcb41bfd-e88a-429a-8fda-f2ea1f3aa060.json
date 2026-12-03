@@ -1,1 +1,46 @@
-{"base":{"aliases":["wikipedy","wikipedia"],"classification":"unknown","name":"Wikipedy (fy)","urls":{"search":{"base":"https://fy.wikipedia.org/wiki/Wiki:Sykje","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://fy.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"dcb41bfd-e88a-429a-8fda-f2ea1f3aa060","identifier":"wikipedia-fy-NL","last_modified":1728478318030,"recordType":"engine","schema":1728477760515,"variants":[{"environment":{"locales":["fy-NL"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedy",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedy (fy)",
+    "urls": {
+      "search": {
+        "base": "https://fy.wikipedia.org/wiki/Wiki:Sykje",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://fy.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "dcb41bfd-e88a-429a-8fda-f2ea1f3aa060",
+  "identifier": "wikipedia-fy-NL",
+  "last_modified": 1728478318030,
+  "recordType": "engine",
+  "schema": 1728477760515,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "fy-NL"
+        ]
+      }
+    }
+  ]
+}

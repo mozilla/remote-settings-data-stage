@@ -1,1 +1,50 @@
-{"base":{"classification":"unknown","name":"LEO Eng-Deu","urls":{"search":{"base":"https://dict.leo.org/englisch-deutsch/{searchTerms}"},"suggestions":{"base":"https://dict.leo.org/dictQuery/m-query/conf/ende/query.conf/strlist.json","params":[{"name":"sort","value":"PLa"},{"name":"shortQuery","value":"undefined"},{"name":"noDescription","value":"undefined"},{"name":"noQueryURLs","value":"undefined"}],"searchTermParamName":"q"}}},"id":"2501d764-ffe5-459c-8b63-16de9f2eb961","identifier":"leo_ende_de","last_modified":1702901654262,"recordType":"engine","schema":1702901536608,"variants":[{"environment":{"locales":["de","dsb","hsb","rm"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "LEO Eng-Deu",
+    "urls": {
+      "search": {
+        "base": "https://dict.leo.org/englisch-deutsch/{searchTerms}"
+      },
+      "suggestions": {
+        "base": "https://dict.leo.org/dictQuery/m-query/conf/ende/query.conf/strlist.json",
+        "params": [
+          {
+            "name": "sort",
+            "value": "PLa"
+          },
+          {
+            "name": "shortQuery",
+            "value": "undefined"
+          },
+          {
+            "name": "noDescription",
+            "value": "undefined"
+          },
+          {
+            "name": "noQueryURLs",
+            "value": "undefined"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "2501d764-ffe5-459c-8b63-16de9f2eb961",
+  "identifier": "leo_ende_de",
+  "last_modified": 1702901654262,
+  "recordType": "engine",
+  "schema": 1702901536608,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "de",
+          "dsb",
+          "hsb",
+          "rm"
+        ]
+      }
+    }
+  ]
+}

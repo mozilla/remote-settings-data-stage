@@ -1,1 +1,93 @@
-{"globalDefault":"google","id":"b3839836-b04c-4cdf-899b-2e3f4f3386bd","last_modified":1749770381845,"recordType":"defaultEngines","schema":1749743835516,"specificDefaults":[{"default":"baidu","environment":{"locales":["zh-CN"],"regions":["cn"]}},{"default":"baidu","environment":{"distributions":["MozillaOnline"]}},{"default":"1und1","environment":{"distributions":["1und1"]}},{"default":"webde","environment":{"distributions":["webde"]}},{"default":"mailcom","environment":{"distributions":["mail.com"]}},{"default":"qwant","environment":{"distributions":["qwant-001","qwant-002"]}},{"default":"gmx-de","environment":{"distributions":["gmx"]}},{"default":"gmx-en-GB","environment":{"distributions":["gmxcouk"]}},{"default":"gmx-es","environment":{"distributions":["gmxes"]}},{"default":"gmx-fr","environment":{"distributions":["gmxfr"]}}]}
+{
+  "globalDefault": "google",
+  "id": "b3839836-b04c-4cdf-899b-2e3f4f3386bd",
+  "last_modified": 1749770381845,
+  "recordType": "defaultEngines",
+  "schema": 1749743835516,
+  "specificDefaults": [
+    {
+      "default": "baidu",
+      "environment": {
+        "locales": [
+          "zh-CN"
+        ],
+        "regions": [
+          "cn"
+        ]
+      }
+    },
+    {
+      "default": "baidu",
+      "environment": {
+        "distributions": [
+          "MozillaOnline"
+        ]
+      }
+    },
+    {
+      "default": "1und1",
+      "environment": {
+        "distributions": [
+          "1und1"
+        ]
+      }
+    },
+    {
+      "default": "webde",
+      "environment": {
+        "distributions": [
+          "webde"
+        ]
+      }
+    },
+    {
+      "default": "mailcom",
+      "environment": {
+        "distributions": [
+          "mail.com"
+        ]
+      }
+    },
+    {
+      "default": "qwant",
+      "environment": {
+        "distributions": [
+          "qwant-001",
+          "qwant-002"
+        ]
+      }
+    },
+    {
+      "default": "gmx-de",
+      "environment": {
+        "distributions": [
+          "gmx"
+        ]
+      }
+    },
+    {
+      "default": "gmx-en-GB",
+      "environment": {
+        "distributions": [
+          "gmxcouk"
+        ]
+      }
+    },
+    {
+      "default": "gmx-es",
+      "environment": {
+        "distributions": [
+          "gmxes"
+        ]
+      }
+    },
+    {
+      "default": "gmx-fr",
+      "environment": {
+        "distributions": [
+          "gmxfr"
+        ]
+      }
+    }
+  ]
+}

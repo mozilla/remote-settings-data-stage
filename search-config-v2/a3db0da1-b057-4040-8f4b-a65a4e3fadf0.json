@@ -1,1 +1,27 @@
-{"base":{"classification":"unknown","name":"\u697d\u5929\u5e02\u5834","urls":{"search":{"base":"https://search.rakuten.co.jp/search/mall","searchTermParamName":"sitem"}}},"id":"a3db0da1-b057-4040-8f4b-a65a4e3fadf0","identifier":"rakuten","last_modified":1753368759658,"recordType":"engine","schema":1753236933409,"variants":[{"environment":{"locales":["ja","ja-JP-macos"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "\u697d\u5929\u5e02\u5834",
+    "urls": {
+      "search": {
+        "base": "https://search.rakuten.co.jp/search/mall",
+        "searchTermParamName": "sitem"
+      }
+    }
+  },
+  "id": "a3db0da1-b057-4040-8f4b-a65a4e3fadf0",
+  "identifier": "rakuten",
+  "last_modified": 1753368759658,
+  "recordType": "engine",
+  "schema": 1753236933409,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "ja",
+          "ja-JP-macos"
+        ]
+      }
+    }
+  ]
+}

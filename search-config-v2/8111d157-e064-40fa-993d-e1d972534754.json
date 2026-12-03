@@ -1,1 +1,26 @@
-{"base":{"classification":"unknown","name":"MercadoLibre Argentina","urls":{"search":{"base":"https://www.mercadolibre.com.ar/jm/search","searchTermParamName":"as_word"}}},"id":"8111d157-e064-40fa-993d-e1d972534754","identifier":"mercadolibre-ar","last_modified":1717086669035,"recordType":"engine","schema":1717054772551,"variants":[{"environment":{"locales":["es-AR"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "MercadoLibre Argentina",
+    "urls": {
+      "search": {
+        "base": "https://www.mercadolibre.com.ar/jm/search",
+        "searchTermParamName": "as_word"
+      }
+    }
+  },
+  "id": "8111d157-e064-40fa-993d-e1d972534754",
+  "identifier": "mercadolibre-ar",
+  "last_modified": 1717086669035,
+  "recordType": "engine",
+  "schema": 1717054772551,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "es-AR"
+        ]
+      }
+    }
+  ]
+}

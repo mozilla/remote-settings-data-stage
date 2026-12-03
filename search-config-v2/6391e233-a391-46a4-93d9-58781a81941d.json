@@ -1,1 +1,46 @@
-{"base":{"aliases":["wikipedija","wikipedia"],"classification":"unknown","name":"Wikipedija (sl)","urls":{"search":{"base":"https://sl.wikipedia.org/wiki/Posebno:Iskanje","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://sl.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"6391e233-a391-46a4-93d9-58781a81941d","identifier":"wikipedia-sl","last_modified":1728478318071,"recordType":"engine","schema":1728477789851,"variants":[{"environment":{"locales":["sl"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedija",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedija (sl)",
+    "urls": {
+      "search": {
+        "base": "https://sl.wikipedia.org/wiki/Posebno:Iskanje",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://sl.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "6391e233-a391-46a4-93d9-58781a81941d",
+  "identifier": "wikipedia-sl",
+  "last_modified": 1728478318071,
+  "recordType": "engine",
+  "schema": 1728477789851,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "sl"
+        ]
+      }
+    }
+  ]
+}

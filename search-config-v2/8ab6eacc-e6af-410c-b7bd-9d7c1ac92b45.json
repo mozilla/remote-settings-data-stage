@@ -1,1 +1,46 @@
-{"base":{"aliases":["wikipedija","wikipedia"],"classification":"unknown","name":"Wikipedija (hsb)","urls":{"search":{"base":"https://hsb.wikipedia.org/wiki/Specialnje:Pyta\u0107","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://hsb.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"8ab6eacc-e6af-410c-b7bd-9d7c1ac92b45","identifier":"wikipedia-hsb","last_modified":1728478318043,"recordType":"engine","schema":1728477770772,"variants":[{"environment":{"locales":["hsb"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedija",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedija (hsb)",
+    "urls": {
+      "search": {
+        "base": "https://hsb.wikipedia.org/wiki/Specialnje:Pyta\u0107",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://hsb.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "8ab6eacc-e6af-410c-b7bd-9d7c1ac92b45",
+  "identifier": "wikipedia-hsb",
+  "last_modified": 1728478318043,
+  "recordType": "engine",
+  "schema": 1728477770772,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "hsb"
+        ]
+      }
+    }
+  ]
+}

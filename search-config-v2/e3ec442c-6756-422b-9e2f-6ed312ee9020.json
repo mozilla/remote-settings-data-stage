@@ -1,1 +1,188 @@
-{"base":{"aliases":["bing"],"classification":"general","name":"Bing","partnerCode":"MOZI","urls":{"search":{"base":"https://www.bing.com/search","params":[{"name":"pc","value":"{partnerCode}"},{"name":"form","value":"MOZLBR"}],"searchTermParamName":"q"},"suggestions":{"base":"https://www.bing.com/osjson.aspx","params":[{"name":"form","value":"OSDJAS"}],"searchTermParamName":"query"},"trending":{"base":"https://www.bing.com/osjson.aspx"}}},"id":"e3ec442c-6756-422b-9e2f-6ed312ee9020","identifier":"bing","last_modified":1752903334361,"recordType":"engine","schema":1752891327571,"variants":[{"environment":{"allRegionsAndLocales":true,"applications":["firefox","firefox-android","firefox-ios"]},"subVariants":[{"environment":{"channels":["esr"]},"partnerCode":"MOZR","telemetrySuffix":"esr"},{"environment":{"applications":["firefox-android"]},"partnerCode":"MOZB","urls":{"search":{"params":[{"name":"pc","value":"{partnerCode}"},{"name":"form","value":"MOZMBA"}],"searchTermParamName":"q"}}},{"environment":{"applications":["firefox-ios"]},"partnerCode":"MOZW","urls":{"search":{"params":[{"name":"pc","value":"{partnerCode}"},{"name":"form","value":"MOZWSB"}],"searchTermParamName":"q"}}},{"environment":{"applications":["firefox-android"],"distributions":["dt-001"]},"partnerCode":"MZTOF","telemetrySuffix":"MZTOF","urls":{"search":{"params":[{"name":"pc","value":"{partnerCode}"},{"name":"form","value":"MZTOFO"}],"searchTermParamName":"q"}}},{"environment":{"applications":["firefox-android"],"distributions":["vivo-001"]},"partnerCode":"MZCP","telemetrySuffix":"MZCP","urls":{"search":{"params":[{"name":"pc","value":"{partnerCode}"},{"name":"form","value":"MZVIVO"}],"searchTermParamName":"q"}}},{"environment":{"experiment":"adblockers"},"partnerCode":"MZABT","urls":{"search":{"params":[{"name":"pc","value":"{partnerCode}"},{"name":"form","value":"ABT"}],"searchTermParamName":"q"}}}]}]}
+{
+  "base": {
+    "aliases": [
+      "bing"
+    ],
+    "classification": "general",
+    "name": "Bing",
+    "partnerCode": "MOZI",
+    "urls": {
+      "search": {
+        "base": "https://www.bing.com/search",
+        "params": [
+          {
+            "name": "pc",
+            "value": "{partnerCode}"
+          },
+          {
+            "name": "form",
+            "value": "MOZLBR"
+          }
+        ],
+        "searchTermParamName": "q"
+      },
+      "suggestions": {
+        "base": "https://www.bing.com/osjson.aspx",
+        "params": [
+          {
+            "name": "form",
+            "value": "OSDJAS"
+          }
+        ],
+        "searchTermParamName": "query"
+      },
+      "trending": {
+        "base": "https://www.bing.com/osjson.aspx"
+      }
+    }
+  },
+  "id": "e3ec442c-6756-422b-9e2f-6ed312ee9020",
+  "identifier": "bing",
+  "last_modified": 1752903334361,
+  "recordType": "engine",
+  "schema": 1752891327571,
+  "variants": [
+    {
+      "environment": {
+        "allRegionsAndLocales": true,
+        "applications": [
+          "firefox",
+          "firefox-android",
+          "firefox-ios"
+        ]
+      },
+      "subVariants": [
+        {
+          "environment": {
+            "channels": [
+              "esr"
+            ]
+          },
+          "partnerCode": "MOZR",
+          "telemetrySuffix": "esr"
+        },
+        {
+          "environment": {
+            "applications": [
+              "firefox-android"
+            ]
+          },
+          "partnerCode": "MOZB",
+          "urls": {
+            "search": {
+              "params": [
+                {
+                  "name": "pc",
+                  "value": "{partnerCode}"
+                },
+                {
+                  "name": "form",
+                  "value": "MOZMBA"
+                }
+              ],
+              "searchTermParamName": "q"
+            }
+          }
+        },
+        {
+          "environment": {
+            "applications": [
+              "firefox-ios"
+            ]
+          },
+          "partnerCode": "MOZW",
+          "urls": {
+            "search": {
+              "params": [
+                {
+                  "name": "pc",
+                  "value": "{partnerCode}"
+                },
+                {
+                  "name": "form",
+                  "value": "MOZWSB"
+                }
+              ],
+              "searchTermParamName": "q"
+            }
+          }
+        },
+        {
+          "environment": {
+            "applications": [
+              "firefox-android"
+            ],
+            "distributions": [
+              "dt-001"
+            ]
+          },
+          "partnerCode": "MZTOF",
+          "telemetrySuffix": "MZTOF",
+          "urls": {
+            "search": {
+              "params": [
+                {
+                  "name": "pc",
+                  "value": "{partnerCode}"
+                },
+                {
+                  "name": "form",
+                  "value": "MZTOFO"
+                }
+              ],
+              "searchTermParamName": "q"
+            }
+          }
+        },
+        {
+          "environment": {
+            "applications": [
+              "firefox-android"
+            ],
+            "distributions": [
+              "vivo-001"
+            ]
+          },
+          "partnerCode": "MZCP",
+          "telemetrySuffix": "MZCP",
+          "urls": {
+            "search": {
+              "params": [
+                {
+                  "name": "pc",
+                  "value": "{partnerCode}"
+                },
+                {
+                  "name": "form",
+                  "value": "MZVIVO"
+                }
+              ],
+              "searchTermParamName": "q"
+            }
+          }
+        },
+        {
+          "environment": {
+            "experiment": "adblockers"
+          },
+          "partnerCode": "MZABT",
+          "urls": {
+            "search": {
+              "params": [
+                {
+                  "name": "pc",
+                  "value": "{partnerCode}"
+                },
+                {
+                  "name": "form",
+                  "value": "ABT"
+                }
+              ],
+              "searchTermParamName": "q"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

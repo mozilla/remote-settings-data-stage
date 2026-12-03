@@ -1,1 +1,46 @@
-{"base":{"aliases":["vikipedio","wikipedia"],"classification":"unknown","name":"Vikipedio (eo)","urls":{"search":{"base":"https://eo.wikipedia.org/wiki/Speciala\u0135o:Ser\u0109i","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://eo.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"c10f14c0-4c1f-4280-bf36-1b5ad850fe9e","identifier":"wikipedia-eo","last_modified":1728478318023,"recordType":"engine","schema":1728477755357,"variants":[{"environment":{"locales":["eo"]}}]}
+{
+  "base": {
+    "aliases": [
+      "vikipedio",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Vikipedio (eo)",
+    "urls": {
+      "search": {
+        "base": "https://eo.wikipedia.org/wiki/Speciala\u0135o:Ser\u0109i",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://eo.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "c10f14c0-4c1f-4280-bf36-1b5ad850fe9e",
+  "identifier": "wikipedia-eo",
+  "last_modified": 1728478318023,
+  "recordType": "engine",
+  "schema": 1728477755357,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "eo"
+        ]
+      }
+    }
+  ]
+}

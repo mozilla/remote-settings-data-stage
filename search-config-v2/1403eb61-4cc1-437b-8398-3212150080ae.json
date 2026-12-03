@@ -1,1 +1,45 @@
-{"base":{"aliases":["wikipedia"],"classification":"unknown","name":"Wikipedia (sv)","urls":{"search":{"base":"https://sv.wikipedia.org/wiki/Special:S\u00f6k","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://sv.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"1403eb61-4cc1-437b-8398-3212150080ae","identifier":"wikipedia-sv-SE","last_modified":1702901654501,"recordType":"engine","schema":1702901487482,"variants":[{"environment":{"locales":["sv-SE"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedia (sv)",
+    "urls": {
+      "search": {
+        "base": "https://sv.wikipedia.org/wiki/Special:S\u00f6k",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://sv.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "1403eb61-4cc1-437b-8398-3212150080ae",
+  "identifier": "wikipedia-sv-SE",
+  "last_modified": 1702901654501,
+  "recordType": "engine",
+  "schema": 1702901487482,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "sv-SE"
+        ]
+      }
+    }
+  ]
+}

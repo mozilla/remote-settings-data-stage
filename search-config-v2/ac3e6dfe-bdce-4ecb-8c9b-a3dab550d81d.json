@@ -1,1 +1,37 @@
-{"base":{"charset":"ISO-8859-2","classification":"unknown","name":"Vatera.hu","urls":{"search":{"base":"https://www.vatera.hu/listings/index.php","params":[{"name":"c","value":"0"},{"name":"td","value":"on"}],"searchTermParamName":"q"}}},"id":"ac3e6dfe-bdce-4ecb-8c9b-a3dab550d81d","identifier":"vatera","last_modified":1702901654219,"recordType":"engine","schema":1702901545709,"variants":[{"environment":{"locales":["hu"]}}]}
+{
+  "base": {
+    "charset": "ISO-8859-2",
+    "classification": "unknown",
+    "name": "Vatera.hu",
+    "urls": {
+      "search": {
+        "base": "https://www.vatera.hu/listings/index.php",
+        "params": [
+          {
+            "name": "c",
+            "value": "0"
+          },
+          {
+            "name": "td",
+            "value": "on"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "ac3e6dfe-bdce-4ecb-8c9b-a3dab550d81d",
+  "identifier": "vatera",
+  "last_modified": 1702901654219,
+  "recordType": "engine",
+  "schema": 1702901545709,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "hu"
+        ]
+      }
+    }
+  ]
+}

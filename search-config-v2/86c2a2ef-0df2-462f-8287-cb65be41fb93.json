@@ -1,1 +1,26 @@
-{"base":{"classification":"unknown","name":"Pazaruvaj","urls":{"search":{"base":"https://www.pazaruvaj.com/CategorySearch.php","searchTermParamName":"st"}}},"id":"86c2a2ef-0df2-462f-8287-cb65be41fb93","identifier":"pazaruvaj","last_modified":1702901654235,"recordType":"engine","schema":1702901542053,"variants":[{"environment":{"locales":["bg"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "Pazaruvaj",
+    "urls": {
+      "search": {
+        "base": "https://www.pazaruvaj.com/CategorySearch.php",
+        "searchTermParamName": "st"
+      }
+    }
+  },
+  "id": "86c2a2ef-0df2-462f-8287-cb65be41fb93",
+  "identifier": "pazaruvaj",
+  "last_modified": 1702901654235,
+  "recordType": "engine",
+  "schema": 1702901542053,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "bg"
+        ]
+      }
+    }
+  ]
+}

@@ -1,1 +1,32 @@
-{"base":{"classification":"unknown","name":"Odpiralni \u010casi","urls":{"search":{"base":"https://www.odpiralnicasi.com/spots","params":[{"name":"source","value":"1"}],"searchTermParamName":"q"}}},"id":"d0ed45f4-38ad-47c9-a280-88178f0de09b","identifier":"odpiralni","last_modified":1702901654238,"recordType":"engine","schema":1702901541445,"variants":[{"environment":{"locales":["sl"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "Odpiralni \u010casi",
+    "urls": {
+      "search": {
+        "base": "https://www.odpiralnicasi.com/spots",
+        "params": [
+          {
+            "name": "source",
+            "value": "1"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "d0ed45f4-38ad-47c9-a280-88178f0de09b",
+  "identifier": "odpiralni",
+  "last_modified": 1702901654238,
+  "recordType": "engine",
+  "schema": 1702901541445,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "sl"
+        ]
+      }
+    }
+  ]
+}

@@ -1,1 +1,45 @@
-{"base":{"aliases":["wikipedia"],"classification":"unknown","name":"Wikipedia (nb)","urls":{"search":{"base":"https://no.wikipedia.org/wiki/Spesial:S\u00f8k","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://no.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"e365a23c-8024-4832-b6cf-8584923683cd","identifier":"wikipedia-NO","last_modified":1721667228366,"recordType":"engine","schema":1721667162768,"variants":[{"environment":{"locales":["nb-NO"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedia (nb)",
+    "urls": {
+      "search": {
+        "base": "https://no.wikipedia.org/wiki/Spesial:S\u00f8k",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://no.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "e365a23c-8024-4832-b6cf-8584923683cd",
+  "identifier": "wikipedia-NO",
+  "last_modified": 1721667228366,
+  "recordType": "engine",
+  "schema": 1721667162768,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "nb-NO"
+        ]
+      }
+    }
+  ]
+}

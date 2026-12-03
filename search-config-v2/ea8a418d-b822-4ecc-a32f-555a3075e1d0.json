@@ -1,1 +1,45 @@
-{"base":{"aliases":["wikipedia"],"classification":"unknown","name":"Wikipedia (bs)","urls":{"search":{"base":"https://bs.wikipedia.org/wiki/Posebno:Pretraga","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://bs.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"ea8a418d-b822-4ecc-a32f-555a3075e1d0","identifier":"wikipedia-bs","last_modified":1702901654636,"recordType":"engine","schema":1702901459015,"variants":[{"environment":{"locales":["bs"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedia (bs)",
+    "urls": {
+      "search": {
+        "base": "https://bs.wikipedia.org/wiki/Posebno:Pretraga",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://bs.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "ea8a418d-b822-4ecc-a32f-555a3075e1d0",
+  "identifier": "wikipedia-bs",
+  "last_modified": 1702901654636,
+  "recordType": "engine",
+  "schema": 1702901459015,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "bs"
+        ]
+      }
+    }
+  ]
+}

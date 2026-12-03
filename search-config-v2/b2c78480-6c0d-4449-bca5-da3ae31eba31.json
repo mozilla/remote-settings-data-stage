@@ -1,1 +1,103 @@
-{"base":{"aliases":["ebay"],"classification":"unknown","name":"eBay","partnerCode":"5338192028","urls":{"search":{"base":"https://www.ebay.nl/sch/","params":[{"name":"toolid","value":"20004"},{"name":"campid","value":"{partnerCode}"},{"name":"mkevt","value":"1"},{"name":"mkcid","value":"1"},{"name":"mkrid","value":"1346-53482-19255-0"}],"searchTermParamName":"kw"},"suggestions":{"base":"https://autosug.ebay.com/autosug","params":[{"name":"sId","value":"146"},{"name":"fmt","value":"osr"}],"searchTermParamName":"kwd"}}},"id":"b2c78480-6c0d-4449-bca5-da3ae31eba31","identifier":"ebay-nl","last_modified":1717430812651,"recordType":"engine","schema":1717430401991,"variants":[{"environment":{"excludedRegions":["be","pl"],"locales":["fy-NL","nl"]},"subVariants":[{"environment":{"applications":["firefox-android","focus-android"]},"partnerCode":"5338791379"}]},{"environment":{"locales":["en-US"],"regions":["nl"]},"subVariants":[{"environment":{"applications":["firefox-android","focus-android"]},"partnerCode":"5338791379"}]}]}
+{
+  "base": {
+    "aliases": [
+      "ebay"
+    ],
+    "classification": "unknown",
+    "name": "eBay",
+    "partnerCode": "5338192028",
+    "urls": {
+      "search": {
+        "base": "https://www.ebay.nl/sch/",
+        "params": [
+          {
+            "name": "toolid",
+            "value": "20004"
+          },
+          {
+            "name": "campid",
+            "value": "{partnerCode}"
+          },
+          {
+            "name": "mkevt",
+            "value": "1"
+          },
+          {
+            "name": "mkcid",
+            "value": "1"
+          },
+          {
+            "name": "mkrid",
+            "value": "1346-53482-19255-0"
+          }
+        ],
+        "searchTermParamName": "kw"
+      },
+      "suggestions": {
+        "base": "https://autosug.ebay.com/autosug",
+        "params": [
+          {
+            "name": "sId",
+            "value": "146"
+          },
+          {
+            "name": "fmt",
+            "value": "osr"
+          }
+        ],
+        "searchTermParamName": "kwd"
+      }
+    }
+  },
+  "id": "b2c78480-6c0d-4449-bca5-da3ae31eba31",
+  "identifier": "ebay-nl",
+  "last_modified": 1717430812651,
+  "recordType": "engine",
+  "schema": 1717430401991,
+  "variants": [
+    {
+      "environment": {
+        "excludedRegions": [
+          "be",
+          "pl"
+        ],
+        "locales": [
+          "fy-NL",
+          "nl"
+        ]
+      },
+      "subVariants": [
+        {
+          "environment": {
+            "applications": [
+              "firefox-android",
+              "focus-android"
+            ]
+          },
+          "partnerCode": "5338791379"
+        }
+      ]
+    },
+    {
+      "environment": {
+        "locales": [
+          "en-US"
+        ],
+        "regions": [
+          "nl"
+        ]
+      },
+      "subVariants": [
+        {
+          "environment": {
+            "applications": [
+              "firefox-android",
+              "focus-android"
+            ]
+          },
+          "partnerCode": "5338791379"
+        }
+      ]
+    }
+  ]
+}

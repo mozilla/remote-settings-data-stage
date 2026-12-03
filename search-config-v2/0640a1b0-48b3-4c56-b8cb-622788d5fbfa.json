@@ -1,1 +1,46 @@
-{"base":{"aliases":["\u0ea7\u0eb4\u0e81\u0eb4\u0e9e\u0eb5\u0ec0\u0e94\u0e8d","wikipedia"],"classification":"unknown","name":"\u0ea7\u0eb4\u0e81\u0eb4\u0e9e\u0eb5\u0ec0\u0e94\u0e8d (lo)","urls":{"search":{"base":"https://lo.wikipedia.org/wiki/\u0e9e\u0eb4\u0ec0\u0eaa\u0e94:\u0e8a\u0ead\u0e81\u0eab\u0eb2","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://lo.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"0640a1b0-48b3-4c56-b8cb-622788d5fbfa","identifier":"wikipedia-lo","last_modified":1728478318054,"recordType":"engine","schema":1728477778114,"variants":[{"environment":{"locales":["lo"]}}]}
+{
+  "base": {
+    "aliases": [
+      "\u0ea7\u0eb4\u0e81\u0eb4\u0e9e\u0eb5\u0ec0\u0e94\u0e8d",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "\u0ea7\u0eb4\u0e81\u0eb4\u0e9e\u0eb5\u0ec0\u0e94\u0e8d (lo)",
+    "urls": {
+      "search": {
+        "base": "https://lo.wikipedia.org/wiki/\u0e9e\u0eb4\u0ec0\u0eaa\u0e94:\u0e8a\u0ead\u0e81\u0eab\u0eb2",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://lo.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "0640a1b0-48b3-4c56-b8cb-622788d5fbfa",
+  "identifier": "wikipedia-lo",
+  "last_modified": 1728478318054,
+  "recordType": "engine",
+  "schema": 1728477778114,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "lo"
+        ]
+      }
+    }
+  ]
+}

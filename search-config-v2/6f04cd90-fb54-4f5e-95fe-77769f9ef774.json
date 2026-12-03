@@ -1,1 +1,46 @@
-{"base":{"aliases":["wikipedia"],"classification":"unknown","name":"Wikipedia (ja)","urls":{"search":{"base":"https://ja.wikipedia.org/wiki/\u7279\u5225:\u691c\u7d22","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://ja.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"6f04cd90-fb54-4f5e-95fe-77769f9ef774","identifier":"wikipedia-ja","last_modified":1702901654432,"recordType":"engine","schema":1702901501659,"variants":[{"environment":{"locales":["ja","ja-JP-macos"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedia (ja)",
+    "urls": {
+      "search": {
+        "base": "https://ja.wikipedia.org/wiki/\u7279\u5225:\u691c\u7d22",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://ja.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "6f04cd90-fb54-4f5e-95fe-77769f9ef774",
+  "identifier": "wikipedia-ja",
+  "last_modified": 1702901654432,
+  "recordType": "engine",
+  "schema": 1702901501659,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "ja",
+          "ja-JP-macos"
+        ]
+      }
+    }
+  ]
+}

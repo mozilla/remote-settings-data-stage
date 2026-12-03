@@ -1,1 +1,46 @@
-{"base":{"aliases":["wikipedija","wikipedia"],"classification":"unknown","name":"Wikipedija (dsb)","urls":{"search":{"base":"https://dsb.wikipedia.org/wiki/Specialne:Pyta\u015b","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://dsb.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"984f2141-c02f-4c5f-84f7-cdc5aa1b33f5","identifier":"wikipedia-dsb","last_modified":1728478318021,"recordType":"engine","schema":1728477751120,"variants":[{"environment":{"locales":["dsb"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedija",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedija (dsb)",
+    "urls": {
+      "search": {
+        "base": "https://dsb.wikipedia.org/wiki/Specialne:Pyta\u015b",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://dsb.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "984f2141-c02f-4c5f-84f7-cdc5aa1b33f5",
+  "identifier": "wikipedia-dsb",
+  "last_modified": 1728478318021,
+  "recordType": "engine",
+  "schema": 1728477751120,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "dsb"
+        ]
+      }
+    }
+  ]
+}

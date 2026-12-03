@@ -1,1 +1,27 @@
-{"base":{"charset":"ISO-8859-15","classification":"unknown","name":"Priberam","urls":{"search":{"base":"https://www.priberam.pt/dlpo/firefox.aspx","searchTermParamName":"pal"}}},"id":"ad738027-54cb-44f5-9494-e6187ed4be6c","identifier":"priberam","last_modified":1702901654232,"recordType":"engine","schema":1702901542649,"variants":[{"environment":{"locales":["pt-PT"]}}]}
+{
+  "base": {
+    "charset": "ISO-8859-15",
+    "classification": "unknown",
+    "name": "Priberam",
+    "urls": {
+      "search": {
+        "base": "https://www.priberam.pt/dlpo/firefox.aspx",
+        "searchTermParamName": "pal"
+      }
+    }
+  },
+  "id": "ad738027-54cb-44f5-9494-e6187ed4be6c",
+  "identifier": "priberam",
+  "last_modified": 1702901654232,
+  "recordType": "engine",
+  "schema": 1702901542649,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "pt-PT"
+        ]
+      }
+    }
+  ]
+}

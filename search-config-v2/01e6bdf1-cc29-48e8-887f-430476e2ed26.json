@@ -1,1 +1,108 @@
-{"base":{"aliases":["qwant"],"classification":"general","name":"Qwant","partnerCode":"brz-moz","urls":{"search":{"base":"https://www.qwant.com/","params":[{"name":"client","value":"{partnerCode}"}],"searchTermParamName":"q"},"suggestions":{"base":"https://api.qwant.com/api/suggest/","params":[{"name":"client","value":"opensearch"}],"searchTermParamName":"q"}}},"id":"01e6bdf1-cc29-48e8-887f-430476e2ed26","identifier":"qwant","last_modified":1717430812687,"recordType":"engine","schema":1717430409351,"variants":[{"environment":{"locales":["fr"]},"subVariants":[{"environment":{"applications":["firefox-android","focus-android"]},"partnerCode":"ff_android"},{"environment":{"applications":["firefox-ios","focus-ios"]},"partnerCode":"ff_ios"}]},{"environment":{"regions":["be","ch","es","fr","it","nl"]},"subVariants":[{"environment":{"applications":["firefox-android","focus-android"]},"partnerCode":"ff_android"},{"environment":{"applications":["firefox-ios","focus-ios"]},"partnerCode":"ff_ios"}]},{"environment":{"distributions":["qwant-001","qwant-002"]},"partnerCode":"firefoxqwant","telemetrySuffix":"qwant"}]}
+{
+  "base": {
+    "aliases": [
+      "qwant"
+    ],
+    "classification": "general",
+    "name": "Qwant",
+    "partnerCode": "brz-moz",
+    "urls": {
+      "search": {
+        "base": "https://www.qwant.com/",
+        "params": [
+          {
+            "name": "client",
+            "value": "{partnerCode}"
+          }
+        ],
+        "searchTermParamName": "q"
+      },
+      "suggestions": {
+        "base": "https://api.qwant.com/api/suggest/",
+        "params": [
+          {
+            "name": "client",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "01e6bdf1-cc29-48e8-887f-430476e2ed26",
+  "identifier": "qwant",
+  "last_modified": 1717430812687,
+  "recordType": "engine",
+  "schema": 1717430409351,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "fr"
+        ]
+      },
+      "subVariants": [
+        {
+          "environment": {
+            "applications": [
+              "firefox-android",
+              "focus-android"
+            ]
+          },
+          "partnerCode": "ff_android"
+        },
+        {
+          "environment": {
+            "applications": [
+              "firefox-ios",
+              "focus-ios"
+            ]
+          },
+          "partnerCode": "ff_ios"
+        }
+      ]
+    },
+    {
+      "environment": {
+        "regions": [
+          "be",
+          "ch",
+          "es",
+          "fr",
+          "it",
+          "nl"
+        ]
+      },
+      "subVariants": [
+        {
+          "environment": {
+            "applications": [
+              "firefox-android",
+              "focus-android"
+            ]
+          },
+          "partnerCode": "ff_android"
+        },
+        {
+          "environment": {
+            "applications": [
+              "firefox-ios",
+              "focus-ios"
+            ]
+          },
+          "partnerCode": "ff_ios"
+        }
+      ]
+    },
+    {
+      "environment": {
+        "distributions": [
+          "qwant-001",
+          "qwant-002"
+        ]
+      },
+      "partnerCode": "firefoxqwant",
+      "telemetrySuffix": "qwant"
+    }
+  ]
+}

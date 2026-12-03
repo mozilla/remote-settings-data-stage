@@ -1,1 +1,46 @@
-{"base":{"aliases":["\u0935\u093f\u0915\u093f\u092a\u093f\u0921\u093f\u092f\u093e","wikipedia"],"classification":"unknown","name":"\u0935\u093f\u0915\u093f\u092a\u093f\u0921\u093f\u092f\u093e (ne)","urls":{"search":{"base":"https://ne.wikipedia.org/wiki/\u0935\u093f\u0936\u0947\u0937:Search","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://ne.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"02075cb1-67e0-463e-a657-5e6c032300ed","identifier":"wikipedia-ne","last_modified":1728478318116,"recordType":"engine","schema":1728477784231,"variants":[{"environment":{"locales":["ne-NP"]}}]}
+{
+  "base": {
+    "aliases": [
+      "\u0935\u093f\u0915\u093f\u092a\u093f\u0921\u093f\u092f\u093e",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "\u0935\u093f\u0915\u093f\u092a\u093f\u0921\u093f\u092f\u093e (ne)",
+    "urls": {
+      "search": {
+        "base": "https://ne.wikipedia.org/wiki/\u0935\u093f\u0936\u0947\u0937:Search",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://ne.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "02075cb1-67e0-463e-a657-5e6c032300ed",
+  "identifier": "wikipedia-ne",
+  "last_modified": 1728478318116,
+  "recordType": "engine",
+  "schema": 1728477784231,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "ne-NP"
+        ]
+      }
+    }
+  ]
+}

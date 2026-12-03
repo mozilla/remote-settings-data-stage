@@ -1,1 +1,36 @@
-{"base":{"classification":"unknown","name":"GMX Shopping","urls":{"search":{"base":"https://shopping.gmx.net/","params":[{"name":"origin","value":"br_osd"}],"searchTermParamName":"q"},"suggestions":{"base":"https://shopping.gmx.net/suggest/ca/","searchTermParamName":"q"}}},"id":"1fb3601d-612d-4063-b7eb-173fc533f6e8","identifier":"gmx-shopping","last_modified":1702901654322,"recordType":"engine","schema":1702901524427,"variants":[{"environment":{"distributions":["gmx"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "GMX Shopping",
+    "urls": {
+      "search": {
+        "base": "https://shopping.gmx.net/",
+        "params": [
+          {
+            "name": "origin",
+            "value": "br_osd"
+          }
+        ],
+        "searchTermParamName": "q"
+      },
+      "suggestions": {
+        "base": "https://shopping.gmx.net/suggest/ca/",
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "1fb3601d-612d-4063-b7eb-173fc533f6e8",
+  "identifier": "gmx-shopping",
+  "last_modified": 1702901654322,
+  "recordType": "engine",
+  "schema": 1702901524427,
+  "variants": [
+    {
+      "environment": {
+        "distributions": [
+          "gmx"
+        ]
+      }
+    }
+  ]
+}

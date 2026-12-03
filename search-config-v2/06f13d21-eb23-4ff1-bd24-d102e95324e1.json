@@ -1,1 +1,30 @@
-{"base":{"classification":"unknown","name":"Prisjakt","urls":{"search":{"base":"https://www.prisjakt.nu/search","searchTermParamName":"search"},"suggestions":{"base":"https://www.prisjakt.nu/plugins/opensearch/suggestions.php","searchTermParamName":"search"}}},"id":"06f13d21-eb23-4ff1-bd24-d102e95324e1","identifier":"prisjakt-sv-SE","last_modified":1702901654229,"recordType":"engine","schema":1702901543260,"variants":[{"environment":{"locales":["sv-SE"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "Prisjakt",
+    "urls": {
+      "search": {
+        "base": "https://www.prisjakt.nu/search",
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://www.prisjakt.nu/plugins/opensearch/suggestions.php",
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "06f13d21-eb23-4ff1-bd24-d102e95324e1",
+  "identifier": "prisjakt-sv-SE",
+  "last_modified": 1702901654229,
+  "recordType": "engine",
+  "schema": 1702901543260,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "sv-SE"
+        ]
+      }
+    }
+  ]
+}

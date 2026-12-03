@@ -1,1 +1,46 @@
-{"base":{"aliases":["wikipedia"],"classification":"unknown","name":"Wikipedia (pl)","urls":{"search":{"base":"https://pl.wikipedia.org/wiki/Specjalna:Szukaj","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://pl.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"19a8d7a7-8300-4f1e-b87d-70805eef1abb","identifier":"wikipedia-pl","last_modified":1702901654412,"recordType":"engine","schema":1702901505782,"variants":[{"environment":{"locales":["pl","szl"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedia (pl)",
+    "urls": {
+      "search": {
+        "base": "https://pl.wikipedia.org/wiki/Specjalna:Szukaj",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://pl.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "19a8d7a7-8300-4f1e-b87d-70805eef1abb",
+  "identifier": "wikipedia-pl",
+  "last_modified": 1702901654412,
+  "recordType": "engine",
+  "schema": 1702901505782,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "pl",
+          "szl"
+        ]
+      }
+    }
+  ]
+}

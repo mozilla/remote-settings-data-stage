@@ -1,1 +1,37 @@
-{"base":{"classification":"unknown","name":"Gule sider","urls":{"search":{"base":"https://www.gulesider.no/search","params":[{"name":"what","value":"all"},{"name":"cmpid","value":"fre_partner_fire_gssbtop"}],"searchTermParamName":"q"}}},"id":"7a6d4673-15e1-4bbc-a907-b4e034cabf54","identifier":"gulesider-NO","last_modified":1702901654265,"recordType":"engine","schema":1702901536007,"variants":[{"environment":{"locales":["nb-NO","nn-NO"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "Gule sider",
+    "urls": {
+      "search": {
+        "base": "https://www.gulesider.no/search",
+        "params": [
+          {
+            "name": "what",
+            "value": "all"
+          },
+          {
+            "name": "cmpid",
+            "value": "fre_partner_fire_gssbtop"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "7a6d4673-15e1-4bbc-a907-b4e034cabf54",
+  "identifier": "gulesider-NO",
+  "last_modified": 1702901654265,
+  "recordType": "engine",
+  "schema": 1702901536007,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "nb-NO",
+          "nn-NO"
+        ]
+      }
+    }
+  ]
+}

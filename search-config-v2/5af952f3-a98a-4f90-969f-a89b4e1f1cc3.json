@@ -1,1 +1,46 @@
-{"base":{"aliases":["wikipedie","wikipedia"],"classification":"unknown","name":"Wikipedie (cs)","urls":{"search":{"base":"https://cs.wikipedia.org/wiki/Speci\u00e1ln\u00ed:Hled\u00e1n\u00ed","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://cs.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"5af952f3-a98a-4f90-969f-a89b4e1f1cc3","identifier":"wikipedia-cz","last_modified":1728478318103,"recordType":"engine","schema":1728477749731,"variants":[{"environment":{"locales":["cs"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedie",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedie (cs)",
+    "urls": {
+      "search": {
+        "base": "https://cs.wikipedia.org/wiki/Speci\u00e1ln\u00ed:Hled\u00e1n\u00ed",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://cs.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "5af952f3-a98a-4f90-969f-a89b4e1f1cc3",
+  "identifier": "wikipedia-cz",
+  "last_modified": 1728478318103,
+  "recordType": "engine",
+  "schema": 1728477749731,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "cs"
+        ]
+      }
+    }
+  ]
+}

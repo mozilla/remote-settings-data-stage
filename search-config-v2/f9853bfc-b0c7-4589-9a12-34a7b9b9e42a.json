@@ -1,1 +1,45 @@
-{"base":{"aliases":["wikipedia"],"classification":"unknown","name":"Wikipedia (ro)","urls":{"search":{"base":"https://ro.wikipedia.org/wiki/Special:C\u0103utare","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://ro.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"f9853bfc-b0c7-4589-9a12-34a7b9b9e42a","identifier":"wikipedia-ro","last_modified":1702901654521,"recordType":"engine","schema":1702901483263,"variants":[{"environment":{"locales":["ro"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedia (ro)",
+    "urls": {
+      "search": {
+        "base": "https://ro.wikipedia.org/wiki/Special:C\u0103utare",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://ro.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "f9853bfc-b0c7-4589-9a12-34a7b9b9e42a",
+  "identifier": "wikipedia-ro",
+  "last_modified": 1702901654521,
+  "recordType": "engine",
+  "schema": 1702901483263,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "ro"
+        ]
+      }
+    }
+  ]
+}

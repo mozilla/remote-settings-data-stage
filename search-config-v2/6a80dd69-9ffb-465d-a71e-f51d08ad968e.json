@@ -1,1 +1,50 @@
-{"base":{"classification":"unknown","name":"GMX - B\u00fasqueda web","urls":{"search":{"base":"https://go.gmx.es/br/moz_search_web/","params":[{"name":"enc","value":"UTF-8"}],"searchTermParamName":"q"},"suggestions":{"base":"https://suggestplugin.gmx.es/s","params":[{"name":"brand","value":"gmxes"},{"name":"origin","value":"moz_splugin_ff"},{"name":"enc","value":"UTF-8"}],"searchTermParamName":"q"}}},"id":"6a80dd69-9ffb-465d-a71e-f51d08ad968e","identifier":"gmx-es","last_modified":1702901654316,"recordType":"engine","schema":1702901525665,"variants":[{"environment":{"distributions":["gmxes"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "GMX - B\u00fasqueda web",
+    "urls": {
+      "search": {
+        "base": "https://go.gmx.es/br/moz_search_web/",
+        "params": [
+          {
+            "name": "enc",
+            "value": "UTF-8"
+          }
+        ],
+        "searchTermParamName": "q"
+      },
+      "suggestions": {
+        "base": "https://suggestplugin.gmx.es/s",
+        "params": [
+          {
+            "name": "brand",
+            "value": "gmxes"
+          },
+          {
+            "name": "origin",
+            "value": "moz_splugin_ff"
+          },
+          {
+            "name": "enc",
+            "value": "UTF-8"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "6a80dd69-9ffb-465d-a71e-f51d08ad968e",
+  "identifier": "gmx-es",
+  "last_modified": 1702901654316,
+  "recordType": "engine",
+  "schema": 1702901525665,
+  "variants": [
+    {
+      "environment": {
+        "distributions": [
+          "gmxes"
+        ]
+      }
+    }
+  ]
+}

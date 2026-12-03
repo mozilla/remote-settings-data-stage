@@ -1,1 +1,46 @@
-{"base":{"aliases":["wikip\u00e9dia","wikipedia"],"classification":"unknown","name":"Wikip\u00e9dia (sk)","urls":{"search":{"base":"https://sk.wikipedia.org/wiki/\u0160peci\u00e1lne:H\u013eadanie","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://sk.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"dbcdbd1e-ba9c-4abe-a971-c186798de2c0","identifier":"wikipedia-sk","last_modified":1728478318068,"recordType":"engine","schema":1728477789094,"variants":[{"environment":{"locales":["sk"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikip\u00e9dia",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikip\u00e9dia (sk)",
+    "urls": {
+      "search": {
+        "base": "https://sk.wikipedia.org/wiki/\u0160peci\u00e1lne:H\u013eadanie",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://sk.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "dbcdbd1e-ba9c-4abe-a971-c186798de2c0",
+  "identifier": "wikipedia-sk",
+  "last_modified": 1728478318068,
+  "recordType": "engine",
+  "schema": 1728477789094,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "sk"
+        ]
+      }
+    }
+  ]
+}

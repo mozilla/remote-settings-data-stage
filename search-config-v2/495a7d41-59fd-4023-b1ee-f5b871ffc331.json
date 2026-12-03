@@ -1,1 +1,46 @@
-{"base":{"aliases":["biquipedia","wikipedia"],"classification":"unknown","name":"Biquipedia (an)","urls":{"search":{"base":"https://an.wikipedia.org/wiki/Especial:Mirar","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://an.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"495a7d41-59fd-4023-b1ee-f5b871ffc331","identifier":"wikipedia-an","last_modified":1728478318008,"recordType":"engine","schema":1728291827972,"variants":[{"environment":{"locales":["an"]}}]}
+{
+  "base": {
+    "aliases": [
+      "biquipedia",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Biquipedia (an)",
+    "urls": {
+      "search": {
+        "base": "https://an.wikipedia.org/wiki/Especial:Mirar",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://an.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "495a7d41-59fd-4023-b1ee-f5b871ffc331",
+  "identifier": "wikipedia-an",
+  "last_modified": 1728478318008,
+  "recordType": "engine",
+  "schema": 1728291827972,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "an"
+        ]
+      }
+    }
+  ]
+}
