@@ -42,14 +42,14 @@
       ],
       "firefoxLabsTitle": null,
       "ratio": 1,
-      "slug": "treatment"
+      "slug": "treatment-a"
     }
   ],
   "bucketConfig": {
     "count": 100,
     "namespace": "firefox-desktop-newtabTrainhop-nightly-group_id-1",
     "randomizationUnit": "group_id",
-    "start": 300,
+    "start": 1100,
     "total": 10000
   },
   "channel": "",
@@ -63,11 +63,11 @@
   "firefoxLabsDescriptionLinks": null,
   "firefoxLabsGroup": "",
   "firefoxLabsTitle": "",
-  "id": "dmueller-2026-12-03-experiment",
+  "id": "wyatts-other-taco-recipe",
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1796327308211,
+  "last_modified": 1796327355975,
   "locales": null,
   "localizations": null,
   "outcomes": [
@@ -82,9 +82,9 @@
   "referenceBranch": "control",
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
-  "slug": "dmueller-2026-12-03-experiment",
+  "slug": "wyatts-other-taco-recipe",
   "startDate": null,
-  "targeting": "(browserSettings.update.channel in [\"nightly\"]) && (version|versionCompare('160.!') >= 0) && (region in ['US'])",
-  "userFacingDescription": "(re)familiarizing with experiment setup",
-  "userFacingName": "dmueller 2026-12-03 experiment"
+  "targeting": "(browserSettings.update.channel in [\"nightly\"]) && (version|versionCompare('157.!') >= 0) && (region in ['CA'])",
+  "userFacingDescription": "this is the public experiment",
+  "userFacingName": "Wyatt's other taco recipe"
 }
