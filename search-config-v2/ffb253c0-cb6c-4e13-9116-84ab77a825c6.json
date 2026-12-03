@@ -1,1 +1,46 @@
-{"base":{"classification":"unknown","name":"1&1 Suche","urls":{"search":{"base":"https://go.1und1.de/br/moz_search_web/","params":[{"name":"enc","value":"UTF-8"}],"searchTermParamName":"q"},"suggestions":{"base":"https://suggestplugin.ui-portal.de/s","params":[{"name":"brand","value":"1und1"},{"name":"origin","value":"br_splugin_ff_sg"}],"searchTermParamName":"q"}}},"id":"ffb253c0-cb6c-4e13-9116-84ab77a825c6","identifier":"1und1","last_modified":1702906221402,"recordType":"engine","schema":1702901528716,"variants":[{"environment":{"distributions":["1und1"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "1&1 Suche",
+    "urls": {
+      "search": {
+        "base": "https://go.1und1.de/br/moz_search_web/",
+        "params": [
+          {
+            "name": "enc",
+            "value": "UTF-8"
+          }
+        ],
+        "searchTermParamName": "q"
+      },
+      "suggestions": {
+        "base": "https://suggestplugin.ui-portal.de/s",
+        "params": [
+          {
+            "name": "brand",
+            "value": "1und1"
+          },
+          {
+            "name": "origin",
+            "value": "br_splugin_ff_sg"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "ffb253c0-cb6c-4e13-9116-84ab77a825c6",
+  "identifier": "1und1",
+  "last_modified": 1702906221402,
+  "recordType": "engine",
+  "schema": 1702901528716,
+  "variants": [
+    {
+      "environment": {
+        "distributions": [
+          "1und1"
+        ]
+      }
+    }
+  ]
+}

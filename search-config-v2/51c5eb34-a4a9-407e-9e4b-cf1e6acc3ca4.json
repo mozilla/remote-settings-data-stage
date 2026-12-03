@@ -1,1 +1,38 @@
-{"base":{"classification":"general","name":"Yahoo! JAPAN","partnerCode":"mozff","urls":{"search":{"base":"https://search.yahoo.co.jp/search","params":[{"name":"ei","value":"UTF-8"},{"name":"fr","value":"{partnerCode}"}],"searchTermParamName":"p"}}},"id":"51c5eb34-a4a9-407e-9e4b-cf1e6acc3ca4","identifier":"yahoo-jp","last_modified":1749778912974,"recordType":"engine","schema":1749770268362,"variants":[{"environment":{"locales":["ja","ja-JP-macos"]}}]}
+{
+  "base": {
+    "classification": "general",
+    "name": "Yahoo! JAPAN",
+    "partnerCode": "mozff",
+    "urls": {
+      "search": {
+        "base": "https://search.yahoo.co.jp/search",
+        "params": [
+          {
+            "name": "ei",
+            "value": "UTF-8"
+          },
+          {
+            "name": "fr",
+            "value": "{partnerCode}"
+          }
+        ],
+        "searchTermParamName": "p"
+      }
+    }
+  },
+  "id": "51c5eb34-a4a9-407e-9e4b-cf1e6acc3ca4",
+  "identifier": "yahoo-jp",
+  "last_modified": 1749778912974,
+  "recordType": "engine",
+  "schema": 1749770268362,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "ja",
+          "ja-JP-macos"
+        ]
+      }
+    }
+  ]
+}

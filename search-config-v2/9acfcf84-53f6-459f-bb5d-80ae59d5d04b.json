@@ -1,1 +1,33 @@
-{"base":{"classification":"unknown","name":"Ordbok","urls":{"search":{"base":"https://ordbok.uib.no/perl/ordbok.cgi","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"OPP"}}},"id":"9acfcf84-53f6-459f-bb5d-80ae59d5d04b","identifier":"bok-NO","last_modified":1702906221388,"recordType":"engine","schema":1702901531753,"variants":[{"environment":{"locales":["nb-NO","nn-NO"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "Ordbok",
+    "urls": {
+      "search": {
+        "base": "https://ordbok.uib.no/perl/ordbok.cgi",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "OPP"
+      }
+    }
+  },
+  "id": "9acfcf84-53f6-459f-bb5d-80ae59d5d04b",
+  "identifier": "bok-NO",
+  "last_modified": 1702906221388,
+  "recordType": "engine",
+  "schema": 1702901531753,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "nb-NO",
+          "nn-NO"
+        ]
+      }
+    }
+  ]
+}

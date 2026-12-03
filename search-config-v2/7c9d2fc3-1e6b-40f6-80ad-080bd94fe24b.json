@@ -1,1 +1,40 @@
-{"base":{"classification":"unknown","name":"Wikiccionari (oc)","urls":{"search":{"base":"https://oc.wiktionary.org/wiki/Especial:Rec\u00e8rca","searchTermParamName":"search"},"suggestions":{"base":"https://oc.wiktionary.org/w/api.php","params":[{"name":"action","value":"opensearch"},{"name":"namespace","value":"0"}],"searchTermParamName":"search"}}},"id":"7c9d2fc3-1e6b-40f6-80ad-080bd94fe24b","identifier":"wiktionary-oc","last_modified":1717086948241,"recordType":"engine","schema":1717086521342,"variants":[{"environment":{"locales":["oc"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "Wikiccionari (oc)",
+    "urls": {
+      "search": {
+        "base": "https://oc.wiktionary.org/wiki/Especial:Rec\u00e8rca",
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://oc.wiktionary.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          },
+          {
+            "name": "namespace",
+            "value": "0"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "7c9d2fc3-1e6b-40f6-80ad-080bd94fe24b",
+  "identifier": "wiktionary-oc",
+  "last_modified": 1717086948241,
+  "recordType": "engine",
+  "schema": 1717086521342,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "oc"
+        ]
+      }
+    }
+  ]
+}

@@ -1,1 +1,45 @@
-{"base":{"aliases":["wikipedia"],"classification":"unknown","name":"Wikipedia (sq)","urls":{"search":{"base":"https://sq.wikipedia.org/wiki/Speciale:K\u00ebrkim","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://sq.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"f783d6f2-2d88-4c84-beb2-f675f74b0b27","identifier":"wikipedia-sq","last_modified":1702906221613,"recordType":"engine","schema":1702901486296,"variants":[{"environment":{"locales":["sq"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedia (sq)",
+    "urls": {
+      "search": {
+        "base": "https://sq.wikipedia.org/wiki/Speciale:K\u00ebrkim",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://sq.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "f783d6f2-2d88-4c84-beb2-f675f74b0b27",
+  "identifier": "wikipedia-sq",
+  "last_modified": 1702906221613,
+  "recordType": "engine",
+  "schema": 1702901486296,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "sq"
+        ]
+      }
+    }
+  ]
+}

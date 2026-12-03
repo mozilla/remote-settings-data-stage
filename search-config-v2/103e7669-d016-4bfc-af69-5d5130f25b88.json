@@ -1,1 +1,46 @@
-{"base":{"aliases":["vikipedija","wikipedia"],"classification":"unknown","name":"Vikipedija (lt)","urls":{"search":{"base":"https://lt.wikipedia.org/wiki/Specialus:Paie\u0161ka","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://lt.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"103e7669-d016-4bfc-af69-5d5130f25b88","identifier":"wikipedia-lt","last_modified":1728480731517,"recordType":"engine","schema":1728477779046,"variants":[{"environment":{"locales":["lt"]}}]}
+{
+  "base": {
+    "aliases": [
+      "vikipedija",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Vikipedija (lt)",
+    "urls": {
+      "search": {
+        "base": "https://lt.wikipedia.org/wiki/Specialus:Paie\u0161ka",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://lt.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "103e7669-d016-4bfc-af69-5d5130f25b88",
+  "identifier": "wikipedia-lt",
+  "last_modified": 1728480731517,
+  "recordType": "engine",
+  "schema": 1728477779046,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "lt"
+        ]
+      }
+    }
+  ]
+}

@@ -1,1 +1,37 @@
-{"base":{"classification":"unknown","name":"Wolne Lektury","urls":{"search":{"base":"https://wolnelektury.pl/szukaj/","searchTermParamName":"q"},"suggestions":{"base":"https://wolnelektury.pl/katalog/jtags/","params":[{"name":"mozhint","value":"1"}],"searchTermParamName":"q"}}},"id":"e615bf18-cd30-4783-a9b3-47065bac7ab5","identifier":"wolnelektury-pl","last_modified":1702906221432,"recordType":"engine","schema":1702901522597,"variants":[{"environment":{"locales":["pl","szl"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "Wolne Lektury",
+    "urls": {
+      "search": {
+        "base": "https://wolnelektury.pl/szukaj/",
+        "searchTermParamName": "q"
+      },
+      "suggestions": {
+        "base": "https://wolnelektury.pl/katalog/jtags/",
+        "params": [
+          {
+            "name": "mozhint",
+            "value": "1"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "e615bf18-cd30-4783-a9b3-47065bac7ab5",
+  "identifier": "wolnelektury-pl",
+  "last_modified": 1702906221432,
+  "recordType": "engine",
+  "schema": 1702901522597,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "pl",
+          "szl"
+        ]
+      }
+    }
+  ]
+}

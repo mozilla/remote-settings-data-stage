@@ -1,1 +1,51 @@
-{"base":{"aliases":["perplexity"],"classification":"unknown","name":"Perplexity","partnerCode":"firefox","urls":{"search":{"base":"https://www.perplexity.ai/search","params":[{"name":"pc","value":"{partnerCode}"}],"searchTermParamName":"q"},"suggestions":{"base":"https://suggest.perplexity.ai/suggest","searchTermParamName":"q"}}},"id":"1991077d-9dc7-4590-9149-38d83b0c256d","identifier":"perplexity","last_modified":1788354229533,"recordType":"engine","schema":1788346696525,"variants":[{"environment":{"allRegionsAndLocales":true,"applications":["firefox","firefox-ios"]}},{"environment":{"allRegionsAndLocales":true,"applications":["firefox-android"],"minVersion":"145.0.1"}}]}
+{
+  "base": {
+    "aliases": [
+      "perplexity"
+    ],
+    "classification": "unknown",
+    "name": "Perplexity",
+    "partnerCode": "firefox",
+    "urls": {
+      "search": {
+        "base": "https://www.perplexity.ai/search",
+        "params": [
+          {
+            "name": "pc",
+            "value": "{partnerCode}"
+          }
+        ],
+        "searchTermParamName": "q"
+      },
+      "suggestions": {
+        "base": "https://suggest.perplexity.ai/suggest",
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "1991077d-9dc7-4590-9149-38d83b0c256d",
+  "identifier": "perplexity",
+  "last_modified": 1788354229533,
+  "recordType": "engine",
+  "schema": 1788346696525,
+  "variants": [
+    {
+      "environment": {
+        "allRegionsAndLocales": true,
+        "applications": [
+          "firefox",
+          "firefox-ios"
+        ]
+      }
+    },
+    {
+      "environment": {
+        "allRegionsAndLocales": true,
+        "applications": [
+          "firefox-android"
+        ],
+        "minVersion": "145.0.1"
+      }
+    }
+  ]
+}

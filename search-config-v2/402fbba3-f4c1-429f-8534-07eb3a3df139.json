@@ -1,1 +1,50 @@
-{"base":{"aliases":["wikipedia"],"classification":"unknown","name":"Wikipedia (es)","urls":{"search":{"base":"https://es.wikipedia.org/wiki/Especial:Buscar","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://es.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"402fbba3-f4c1-429f-8534-07eb3a3df139","identifier":"wikipedia-es","last_modified":1702906221557,"recordType":"engine","schema":1702901497500,"variants":[{"environment":{"locales":["cak","es-AR","es-CL","es-ES","es-MX","trs"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedia (es)",
+    "urls": {
+      "search": {
+        "base": "https://es.wikipedia.org/wiki/Especial:Buscar",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://es.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "402fbba3-f4c1-429f-8534-07eb3a3df139",
+  "identifier": "wikipedia-es",
+  "last_modified": 1702906221557,
+  "recordType": "engine",
+  "schema": 1702901497500,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "cak",
+          "es-AR",
+          "es-CL",
+          "es-ES",
+          "es-MX",
+          "trs"
+        ]
+      }
+    }
+  ]
+}

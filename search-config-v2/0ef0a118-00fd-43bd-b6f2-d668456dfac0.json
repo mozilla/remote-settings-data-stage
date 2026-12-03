@@ -1,1 +1,46 @@
-{"base":{"classification":"unknown","name":"WEB.DE Suche","urls":{"search":{"base":"https://go.web.de/br/moz_search_web/","params":[{"name":"enc","value":"UTF-8"}],"searchTermParamName":"q"},"suggestions":{"base":"https://suggestplugin.ui-portal.de/s","params":[{"name":"brand","value":"webde"},{"name":"origin","value":"br_splugin_ff_sg"}],"searchTermParamName":"q"}}},"id":"0ef0a118-00fd-43bd-b6f2-d668456dfac0","identifier":"webde","last_modified":1702906221400,"recordType":"engine","schema":1702901529328,"variants":[{"environment":{"distributions":["webde"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "WEB.DE Suche",
+    "urls": {
+      "search": {
+        "base": "https://go.web.de/br/moz_search_web/",
+        "params": [
+          {
+            "name": "enc",
+            "value": "UTF-8"
+          }
+        ],
+        "searchTermParamName": "q"
+      },
+      "suggestions": {
+        "base": "https://suggestplugin.ui-portal.de/s",
+        "params": [
+          {
+            "name": "brand",
+            "value": "webde"
+          },
+          {
+            "name": "origin",
+            "value": "br_splugin_ff_sg"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "0ef0a118-00fd-43bd-b6f2-d668456dfac0",
+  "identifier": "webde",
+  "last_modified": 1702906221400,
+  "recordType": "engine",
+  "schema": 1702901529328,
+  "variants": [
+    {
+      "environment": {
+        "distributions": [
+          "webde"
+        ]
+      }
+    }
+  ]
+}

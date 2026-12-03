@@ -1,1 +1,46 @@
-{"base":{"aliases":["\u10d5\u10d8\u10d9\u10d8\u10de\u10d4\u10d3\u10d8\u10d0","wikipedia"],"classification":"unknown","name":"\u10d5\u10d8\u10d9\u10d8\u10de\u10d4\u10d3\u10d8\u10d0 (ka)","urls":{"search":{"base":"https://ka.wikipedia.org/wiki/\u10e1\u10de\u10d4\u10ea\u10d8\u10d0\u10da\u10e3\u10e0\u10d8:\u10eb\u10d8\u10d4\u10d1\u10d0","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://ka.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"221e20f6-2418-4d79-8ed2-18bd94f81245","identifier":"wikipedia-ka","last_modified":1728480731562,"recordType":"engine","schema":1728477773650,"variants":[{"environment":{"locales":["ka"]}}]}
+{
+  "base": {
+    "aliases": [
+      "\u10d5\u10d8\u10d9\u10d8\u10de\u10d4\u10d3\u10d8\u10d0",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "\u10d5\u10d8\u10d9\u10d8\u10de\u10d4\u10d3\u10d8\u10d0 (ka)",
+    "urls": {
+      "search": {
+        "base": "https://ka.wikipedia.org/wiki/\u10e1\u10de\u10d4\u10ea\u10d8\u10d0\u10da\u10e3\u10e0\u10d8:\u10eb\u10d8\u10d4\u10d1\u10d0",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://ka.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "221e20f6-2418-4d79-8ed2-18bd94f81245",
+  "identifier": "wikipedia-ka",
+  "last_modified": 1728480731562,
+  "recordType": "engine",
+  "schema": 1728477773650,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "ka"
+        ]
+      }
+    }
+  ]
+}

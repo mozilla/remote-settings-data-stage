@@ -1,1 +1,106 @@
-{"base":{"aliases":["ebay"],"classification":"unknown","name":"eBay","partnerCode":"5338192028","urls":{"search":{"base":"https://www.ebay.co.uk/sch/","params":[{"name":"toolid","value":"20004"},{"name":"campid","value":"{partnerCode}"},{"name":"mkevt","value":"1"},{"name":"mkcid","value":"1"},{"name":"mkrid","value":"710-53481-19255-0"}],"searchTermParamName":"kw"},"suggestions":{"base":"https://autosug.ebay.com/autosug","params":[{"name":"sId","value":"3"},{"name":"fmt","value":"osr"}],"searchTermParamName":"kwd"}}},"id":"ec0c9e7c-6ebd-4c38-90b6-007046fa52c4","identifier":"ebay-uk","last_modified":1717433095058,"recordType":"engine","schema":1717430404315,"variants":[{"environment":{"excludedRegions":["au","ie","pl"],"locales":["cy","en-GB","gd"]},"subVariants":[{"environment":{"applications":["firefox-android","focus-android"]},"partnerCode":"5338791379"}]},{"environment":{"locales":["en-US","sco"],"regions":["gb"]},"subVariants":[{"environment":{"applications":["firefox-android","focus-android"]},"partnerCode":"5338791379"}]}]}
+{
+  "base": {
+    "aliases": [
+      "ebay"
+    ],
+    "classification": "unknown",
+    "name": "eBay",
+    "partnerCode": "5338192028",
+    "urls": {
+      "search": {
+        "base": "https://www.ebay.co.uk/sch/",
+        "params": [
+          {
+            "name": "toolid",
+            "value": "20004"
+          },
+          {
+            "name": "campid",
+            "value": "{partnerCode}"
+          },
+          {
+            "name": "mkevt",
+            "value": "1"
+          },
+          {
+            "name": "mkcid",
+            "value": "1"
+          },
+          {
+            "name": "mkrid",
+            "value": "710-53481-19255-0"
+          }
+        ],
+        "searchTermParamName": "kw"
+      },
+      "suggestions": {
+        "base": "https://autosug.ebay.com/autosug",
+        "params": [
+          {
+            "name": "sId",
+            "value": "3"
+          },
+          {
+            "name": "fmt",
+            "value": "osr"
+          }
+        ],
+        "searchTermParamName": "kwd"
+      }
+    }
+  },
+  "id": "ec0c9e7c-6ebd-4c38-90b6-007046fa52c4",
+  "identifier": "ebay-uk",
+  "last_modified": 1717433095058,
+  "recordType": "engine",
+  "schema": 1717430404315,
+  "variants": [
+    {
+      "environment": {
+        "excludedRegions": [
+          "au",
+          "ie",
+          "pl"
+        ],
+        "locales": [
+          "cy",
+          "en-GB",
+          "gd"
+        ]
+      },
+      "subVariants": [
+        {
+          "environment": {
+            "applications": [
+              "firefox-android",
+              "focus-android"
+            ]
+          },
+          "partnerCode": "5338791379"
+        }
+      ]
+    },
+    {
+      "environment": {
+        "locales": [
+          "en-US",
+          "sco"
+        ],
+        "regions": [
+          "gb"
+        ]
+      },
+      "subVariants": [
+        {
+          "environment": {
+            "applications": [
+              "firefox-android",
+              "focus-android"
+            ]
+          },
+          "partnerCode": "5338791379"
+        }
+      ]
+    }
+  ]
+}

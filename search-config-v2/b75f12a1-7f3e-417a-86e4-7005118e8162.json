@@ -1,1 +1,33 @@
-{"base":{"classification":"unknown","name":"Allegro","urls":{"search":{"base":"https://allegro.pl/listing","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"string"}}},"id":"b75f12a1-7f3e-417a-86e4-7005118e8162","identifier":"allegro-pl","last_modified":1702906221429,"recordType":"engine","schema":1702901523217,"variants":[{"environment":{"locales":["pl","szl"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "Allegro",
+    "urls": {
+      "search": {
+        "base": "https://allegro.pl/listing",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "string"
+      }
+    }
+  },
+  "id": "b75f12a1-7f3e-417a-86e4-7005118e8162",
+  "identifier": "allegro-pl",
+  "last_modified": 1702906221429,
+  "recordType": "engine",
+  "schema": 1702901523217,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "pl",
+          "szl"
+        ]
+      }
+    }
+  ]
+}

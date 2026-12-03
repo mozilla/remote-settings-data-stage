@@ -1,1 +1,45 @@
-{"base":{"aliases":["wikipedia"],"classification":"unknown","name":"Wikipedia (da)","urls":{"search":{"base":"https://da.wikipedia.org/wiki/Speciel:S\u00f8gning","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://da.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"08c71b7f-be92-409c-9cf3-8580c56853b3","identifier":"wikipedia-da","last_modified":1702906221746,"recordType":"engine","schema":1702901460278,"variants":[{"environment":{"locales":["da"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedia (da)",
+    "urls": {
+      "search": {
+        "base": "https://da.wikipedia.org/wiki/Speciel:S\u00f8gning",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://da.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "08c71b7f-be92-409c-9cf3-8580c56853b3",
+  "identifier": "wikipedia-da",
+  "last_modified": 1702906221746,
+  "recordType": "engine",
+  "schema": 1702901460278,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "da"
+        ]
+      }
+    }
+  ]
+}

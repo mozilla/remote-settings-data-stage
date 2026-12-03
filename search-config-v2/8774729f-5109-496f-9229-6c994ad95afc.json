@@ -1,1 +1,36 @@
-{"base":{"classification":"unknown","name":"Readmoo \u8b80\u58a8\u96fb\u5b50\u66f8","urls":{"search":{"base":"https://readmoo.com/search/keyword","params":[{"name":"pi","value":"0"},{"name":"st","value":"true"}],"searchTermParamName":"q"}}},"id":"8774729f-5109-496f-9229-6c994ad95afc","identifier":"readmoo","last_modified":1702906221330,"recordType":"engine","schema":1702901543886,"variants":[{"environment":{"locales":["zh-TW"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "Readmoo \u8b80\u58a8\u96fb\u5b50\u66f8",
+    "urls": {
+      "search": {
+        "base": "https://readmoo.com/search/keyword",
+        "params": [
+          {
+            "name": "pi",
+            "value": "0"
+          },
+          {
+            "name": "st",
+            "value": "true"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "8774729f-5109-496f-9229-6c994ad95afc",
+  "identifier": "readmoo",
+  "last_modified": 1702906221330,
+  "recordType": "engine",
+  "schema": 1702901543886,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "zh-TW"
+        ]
+      }
+    }
+  ]
+}

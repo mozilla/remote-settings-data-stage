@@ -1,1 +1,45 @@
-{"base":{"aliases":["wikipedia"],"classification":"unknown","name":"Wikipedia (vi)","urls":{"search":{"base":"https://vi.wikipedia.org/wiki/\u0110\u1eb7c_bi\u1ec7t:T\u00ecm_ki\u1ebfm","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://vi.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"3cf4297d-321b-42ad-9bbd-683b9b9cfbac","identifier":"wikipedia-vi","last_modified":1702906221581,"recordType":"engine","schema":1702901492786,"variants":[{"environment":{"locales":["vi"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedia (vi)",
+    "urls": {
+      "search": {
+        "base": "https://vi.wikipedia.org/wiki/\u0110\u1eb7c_bi\u1ec7t:T\u00ecm_ki\u1ebfm",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://vi.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "3cf4297d-321b-42ad-9bbd-683b9b9cfbac",
+  "identifier": "wikipedia-vi",
+  "last_modified": 1702906221581,
+  "recordType": "engine",
+  "schema": 1702901492786,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "vi"
+        ]
+      }
+    }
+  ]
+}

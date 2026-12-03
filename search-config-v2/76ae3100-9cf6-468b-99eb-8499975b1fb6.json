@@ -1,1 +1,45 @@
-{"base":{"aliases":["wikipedia"],"classification":"unknown","name":"Wikipedia (rm)","urls":{"search":{"base":"https://rm.wikipedia.org/wiki/Spezial:Search","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://rm.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"76ae3100-9cf6-468b-99eb-8499975b1fb6","identifier":"wikipedia-rm","last_modified":1702906221632,"recordType":"engine","schema":1702901482677,"variants":[{"environment":{"locales":["rm"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedia (rm)",
+    "urls": {
+      "search": {
+        "base": "https://rm.wikipedia.org/wiki/Spezial:Search",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://rm.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "76ae3100-9cf6-468b-99eb-8499975b1fb6",
+  "identifier": "wikipedia-rm",
+  "last_modified": 1702906221632,
+  "recordType": "engine",
+  "schema": 1702901482677,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "rm"
+        ]
+      }
+    }
+  ]
+}

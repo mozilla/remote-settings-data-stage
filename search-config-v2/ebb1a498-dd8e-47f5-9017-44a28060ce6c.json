@@ -1,1 +1,64 @@
-{"base":{"classification":"unknown","name":"C\u1ed1c C\u1ed1c","partnerCode":"firefox","urls":{"search":{"base":"https://coccoc.com/search","params":[{"name":"s","value":"ff"},{"name":"utm_source","value":"{partnerCode}"}],"searchTermParamName":"query"},"suggestions":{"base":"https://coccoc.com/composer/autocomplete","params":[{"name":"of","value":"b"},{"name":"s","value":"ff"}],"searchTermParamName":"q"}}},"id":"ebb1a498-dd8e-47f5-9017-44a28060ce6c","identifier":"coccoc","last_modified":1717433095107,"recordType":"engine","schema":1717430385260,"variants":[{"environment":{"locales":["vi"]},"subVariants":[{"environment":{"applications":["firefox-android","focus-android","firefox-ios","focus-ios"]},"partnerCode":"ffmobile"}]}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "C\u1ed1c C\u1ed1c",
+    "partnerCode": "firefox",
+    "urls": {
+      "search": {
+        "base": "https://coccoc.com/search",
+        "params": [
+          {
+            "name": "s",
+            "value": "ff"
+          },
+          {
+            "name": "utm_source",
+            "value": "{partnerCode}"
+          }
+        ],
+        "searchTermParamName": "query"
+      },
+      "suggestions": {
+        "base": "https://coccoc.com/composer/autocomplete",
+        "params": [
+          {
+            "name": "of",
+            "value": "b"
+          },
+          {
+            "name": "s",
+            "value": "ff"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "ebb1a498-dd8e-47f5-9017-44a28060ce6c",
+  "identifier": "coccoc",
+  "last_modified": 1717433095107,
+  "recordType": "engine",
+  "schema": 1717430385260,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "vi"
+        ]
+      },
+      "subVariants": [
+        {
+          "environment": {
+            "applications": [
+              "firefox-android",
+              "focus-android",
+              "firefox-ios",
+              "focus-ios"
+            ]
+          },
+          "partnerCode": "ffmobile"
+        }
+      ]
+    }
+  ]
+}

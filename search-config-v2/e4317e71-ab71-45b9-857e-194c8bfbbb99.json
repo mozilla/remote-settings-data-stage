@@ -1,1 +1,83 @@
-{"base":{"aliases":["ebay"],"classification":"unknown","name":"eBay","partnerCode":"5338192028","urls":{"search":{"base":"https://www.ebay.it/sch/","params":[{"name":"toolid","value":"20004"},{"name":"campid","value":"{partnerCode}"},{"name":"mkevt","value":"1"},{"name":"mkcid","value":"1"},{"name":"mkrid","value":"724-53478-19255-0"}],"searchTermParamName":"kw"},"suggestions":{"base":"https://autosug.ebay.com/autosug","params":[{"name":"sId","value":"101"},{"name":"fmt","value":"osr"}],"searchTermParamName":"kwd"}}},"id":"e4317e71-ab71-45b9-857e-194c8bfbbb99","identifier":"ebay-it","last_modified":1717433095046,"recordType":"engine","schema":1717430400891,"variants":[{"environment":{"excludedRegions":["pl"],"locales":["fur","it","lij","sc"]},"subVariants":[{"environment":{"applications":["firefox-android","focus-android"]},"partnerCode":"5338791379"}]}]}
+{
+  "base": {
+    "aliases": [
+      "ebay"
+    ],
+    "classification": "unknown",
+    "name": "eBay",
+    "partnerCode": "5338192028",
+    "urls": {
+      "search": {
+        "base": "https://www.ebay.it/sch/",
+        "params": [
+          {
+            "name": "toolid",
+            "value": "20004"
+          },
+          {
+            "name": "campid",
+            "value": "{partnerCode}"
+          },
+          {
+            "name": "mkevt",
+            "value": "1"
+          },
+          {
+            "name": "mkcid",
+            "value": "1"
+          },
+          {
+            "name": "mkrid",
+            "value": "724-53478-19255-0"
+          }
+        ],
+        "searchTermParamName": "kw"
+      },
+      "suggestions": {
+        "base": "https://autosug.ebay.com/autosug",
+        "params": [
+          {
+            "name": "sId",
+            "value": "101"
+          },
+          {
+            "name": "fmt",
+            "value": "osr"
+          }
+        ],
+        "searchTermParamName": "kwd"
+      }
+    }
+  },
+  "id": "e4317e71-ab71-45b9-857e-194c8bfbbb99",
+  "identifier": "ebay-it",
+  "last_modified": 1717433095046,
+  "recordType": "engine",
+  "schema": 1717430400891,
+  "variants": [
+    {
+      "environment": {
+        "excludedRegions": [
+          "pl"
+        ],
+        "locales": [
+          "fur",
+          "it",
+          "lij",
+          "sc"
+        ]
+      },
+      "subVariants": [
+        {
+          "environment": {
+            "applications": [
+              "firefox-android",
+              "focus-android"
+            ]
+          },
+          "partnerCode": "5338791379"
+        }
+      ]
+    }
+  ]
+}

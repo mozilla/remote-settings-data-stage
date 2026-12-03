@@ -1,1 +1,33 @@
-{"id":"e3760cb5-12e1-4154-806d-b888cc70beb7","last_modified":1749778912960,"orders":[{"environment":{"distributions":["MozillaOnline"]},"order":["baidu","bing","google","wikipedia*"]},{"environment":{"distributions":["qwant-001","qwant-002"]},"order":["qwant","qwantjr"]}],"recordType":"engineOrders","schema":1749770270965}
+{
+  "id": "e3760cb5-12e1-4154-806d-b888cc70beb7",
+  "last_modified": 1749778912960,
+  "orders": [
+    {
+      "environment": {
+        "distributions": [
+          "MozillaOnline"
+        ]
+      },
+      "order": [
+        "baidu",
+        "bing",
+        "google",
+        "wikipedia*"
+      ]
+    },
+    {
+      "environment": {
+        "distributions": [
+          "qwant-001",
+          "qwant-002"
+        ]
+      },
+      "order": [
+        "qwant",
+        "qwantjr"
+      ]
+    }
+  ],
+  "recordType": "engineOrders",
+  "schema": 1749770270965
+}

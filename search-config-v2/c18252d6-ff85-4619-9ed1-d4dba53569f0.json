@@ -1,1 +1,46 @@
-{"base":{"classification":"unknown","name":"GMX Suche","urls":{"search":{"base":"https://go.gmx.net/br/moz_search_web/","params":[{"name":"enc","value":"UTF-8"}],"searchTermParamName":"q"},"suggestions":{"base":"https://suggestplugin.ui-portal.de/s","params":[{"name":"brand","value":"gmx"},{"name":"origin","value":"br_splugin_ff_sg"}],"searchTermParamName":"q"}}},"id":"c18252d6-ff85-4619-9ed1-d4dba53569f0","identifier":"gmx-de","last_modified":1702906221426,"recordType":"engine","schema":1702901523828,"variants":[{"environment":{"distributions":["gmx"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "GMX Suche",
+    "urls": {
+      "search": {
+        "base": "https://go.gmx.net/br/moz_search_web/",
+        "params": [
+          {
+            "name": "enc",
+            "value": "UTF-8"
+          }
+        ],
+        "searchTermParamName": "q"
+      },
+      "suggestions": {
+        "base": "https://suggestplugin.ui-portal.de/s",
+        "params": [
+          {
+            "name": "brand",
+            "value": "gmx"
+          },
+          {
+            "name": "origin",
+            "value": "br_splugin_ff_sg"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "c18252d6-ff85-4619-9ed1-d4dba53569f0",
+  "identifier": "gmx-de",
+  "last_modified": 1702906221426,
+  "recordType": "engine",
+  "schema": 1702901523828,
+  "variants": [
+    {
+      "environment": {
+        "distributions": [
+          "gmx"
+        ]
+      }
+    }
+  ]
+}

@@ -1,1 +1,46 @@
-{"base":{"aliases":["vikipedeja","wikipedia"],"classification":"unknown","name":"Vikipedeja (ltg)","urls":{"search":{"base":"https://ltg.wikipedia.org/wiki/Sevi\u0161kuo:Search","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://ltg.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"b6e6773a-6381-4611-92f5-8ca1d7c666c4","identifier":"wikipedia-ltg","last_modified":1728480731571,"recordType":"engine","schema":1728477779885,"variants":[{"environment":{"locales":["ltg"]}}]}
+{
+  "base": {
+    "aliases": [
+      "vikipedeja",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Vikipedeja (ltg)",
+    "urls": {
+      "search": {
+        "base": "https://ltg.wikipedia.org/wiki/Sevi\u0161kuo:Search",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://ltg.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "b6e6773a-6381-4611-92f5-8ca1d7c666c4",
+  "identifier": "wikipedia-ltg",
+  "last_modified": 1728480731571,
+  "recordType": "engine",
+  "schema": 1728477779885,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "ltg"
+        ]
+      }
+    }
+  ]
+}

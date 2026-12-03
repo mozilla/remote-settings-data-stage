@@ -1,1 +1,50 @@
-{"base":{"aliases":["\u7dad\u57fa\u767e\u79d1","wikipedia"],"classification":"unknown","name":"Wikipedia (zh)","urls":{"search":{"base":"https://zh.wikipedia.org/wiki/Special:\u641c\u7d22","params":[{"name":"sourceid","value":"Mozilla-search"},{"name":"variant","value":"zh-tw"}],"searchTermParamName":"search"},"suggestions":{"base":"https://zh.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"8eb853cf-63d2-4c0f-9a99-e7cb9202661b","identifier":"wikipedia-zh-TW","last_modified":1728480731606,"recordType":"engine","schema":1728477834375,"variants":[{"environment":{"locales":["zh-TW"]}}]}
+{
+  "base": {
+    "aliases": [
+      "\u7dad\u57fa\u767e\u79d1",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedia (zh)",
+    "urls": {
+      "search": {
+        "base": "https://zh.wikipedia.org/wiki/Special:\u641c\u7d22",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          },
+          {
+            "name": "variant",
+            "value": "zh-tw"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://zh.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "8eb853cf-63d2-4c0f-9a99-e7cb9202661b",
+  "identifier": "wikipedia-zh-TW",
+  "last_modified": 1728480731606,
+  "recordType": "engine",
+  "schema": 1728477834375,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "zh-TW"
+        ]
+      }
+    }
+  ]
+}

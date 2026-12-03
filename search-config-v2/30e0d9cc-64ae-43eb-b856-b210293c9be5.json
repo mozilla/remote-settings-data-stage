@@ -1,1 +1,26 @@
-{"base":{"classification":"unknown","name":"Tyda.se","urls":{"search":{"base":"https://tyda.se/","searchTermParamName":"w"}}},"id":"30e0d9cc-64ae-43eb-b856-b210293c9be5","identifier":"tyda-sv-SE","last_modified":1702906221325,"recordType":"engine","schema":1702901545099,"variants":[{"environment":{"locales":["sv-SE"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "Tyda.se",
+    "urls": {
+      "search": {
+        "base": "https://tyda.se/",
+        "searchTermParamName": "w"
+      }
+    }
+  },
+  "id": "30e0d9cc-64ae-43eb-b856-b210293c9be5",
+  "identifier": "tyda-sv-SE",
+  "last_modified": 1702906221325,
+  "recordType": "engine",
+  "schema": 1702901545099,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "sv-SE"
+        ]
+      }
+    }
+  ]
+}

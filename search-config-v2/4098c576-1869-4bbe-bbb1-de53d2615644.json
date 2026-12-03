@@ -1,1 +1,45 @@
-{"base":{"aliases":["wikipedia"],"classification":"unknown","name":"Wikipedia (ms)","urls":{"search":{"base":"https://ms.wikipedia.org/wiki/Khas:Gelintar","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://ms.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"4098c576-1869-4bbe-bbb1-de53d2615644","identifier":"wikipedia-ms","last_modified":1702906221644,"recordType":"engine","schema":1702901480315,"variants":[{"environment":{"locales":["ms"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedia (ms)",
+    "urls": {
+      "search": {
+        "base": "https://ms.wikipedia.org/wiki/Khas:Gelintar",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://ms.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "4098c576-1869-4bbe-bbb1-de53d2615644",
+  "identifier": "wikipedia-ms",
+  "last_modified": 1702906221644,
+  "recordType": "engine",
+  "schema": 1702901480315,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "ms"
+        ]
+      }
+    }
+  ]
+}

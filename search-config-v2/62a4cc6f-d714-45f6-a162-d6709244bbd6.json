@@ -1,1 +1,440 @@
-{"base":{"aliases":["google"],"classification":"general","name":"Google","urls":{"search":{"base":"https://www.google.com/search","searchTermParamName":"q"},"suggestions":{"base":"https://www.google.com/complete/search","params":[{"name":"client","value":"firefox"},{"name":"channel","value":"fen"}],"searchTermParamName":"q"},"trending":{"base":"https://www.google.com/complete/search","method":"GET","params":[{"name":"client","value":"firefox"},{"name":"channel","value":"ftr"}],"searchTermParamName":"q"},"visualSearch":{"acceptedContentTypes":["image/jpeg","image/gif","image/png","image/avif","image/webp"],"base":"https://lens.google.com/upload","displayNameMap":{"default":"Google Lens"},"excludePartnerCodeFromTelemetry":true,"params":[{"name":"ep","value":"fcm"}],"searchTermParamName":"url"}}},"id":"62a4cc6f-d714-45f6-a162-d6709244bbd6","identifier":"google","last_modified":1773784423132,"recordType":"engine","schema":1773764552345,"variants":[{"environment":{"allRegionsAndLocales":true},"partnerCode":"firefox-b-d","subVariants":[{"environment":{"channels":["esr"]},"partnerCode":"firefox-b-e","telemetrySuffix":"b-e"},{"environment":{"applications":["firefox-android","focus-android","firefox-ios","focus-ios"]},"partnerCode":"firefox-b-m","telemetrySuffix":"b-m"}],"telemetrySuffix":"b-d","urls":{"search":{"params":[{"name":"client","value":"{partnerCode}"},{"experimentConfig":"google_channel_row","name":"channel"},{"enterpriseValue":"entpr","name":"channel"}]}}},{"environment":{"regions":["ru","by"]},"telemetrySuffix":"com-nocodes"},{"environment":{"regions":["us"]},"partnerCode":"firefox-b-1-d","subVariants":[{"environment":{"channels":["esr"],"regions":["us"]},"partnerCode":"firefox-b-1-e","telemetrySuffix":"b-1-e"},{"environment":{"applications":["firefox-android","focus-android","firefox-ios","focus-ios"]},"partnerCode":"firefox-b-1-m","telemetrySuffix":"b-1-m"},{"environment":{"applications":["firefox-android"],"distributions":["aura-001"]},"partnerCode":"firefox-b-1-ar","telemetrySuffix":"b-1-ar"},{"environment":{"applications":["firefox-android"],"distributions":["dt-002","dt-003","xiaomi-001"]},"partnerCode":"firefox-b-1-dt","telemetrySuffix":"b-1-dt"}],"telemetrySuffix":"b-1-d","urls":{"search":{"params":[{"name":"client","value":"{partnerCode}"},{"experimentConfig":"google_channel_us","name":"channel"},{"enterpriseValue":"entpr","name":"channel"}]}}},{"environment":{"distributions":["canonical","canonical-001"]},"partnerCode":"ubuntu","telemetrySuffix":"canonical","urls":{"search":{"params":[{"name":"client","value":"{partnerCode}"},{"name":"channel","value":"fs"}]}}},{"environment":{"distributions":["canonical-002"]},"partnerCode":"ubuntu-sn","telemetrySuffix":"ubuntu-sn","urls":{"search":{"params":[{"name":"client","value":"{partnerCode}"},{"name":"channel","value":"fs"}]}}},{"environment":{"distributions":["mint-001"],"excludedRegions":["ru","by"]},"partnerCode":"firefox-b-lm","telemetrySuffix":"b-lm","urls":{"search":{"params":[{"name":"client","value":"{partnerCode}"},{"experimentConfig":"google_channel_row","name":"channel"},{"enterpriseValue":"entpr","name":"channel"}]}}},{"environment":{"distributions":["mint-001"],"regions":["us"]},"partnerCode":"firefox-b-1-lm","telemetrySuffix":"b-1-lm","urls":{"search":{"params":[{"name":"client","value":"{partnerCode}"},{"experimentConfig":"google_channel_row","name":"channel"},{"enterpriseValue":"entpr","name":"channel"}]}}},{"environment":{"applications":["firefox-android"],"distributions":["vivo-001"],"excludedRegions":["ru","by"]},"partnerCode":"firefox-b-vv","telemetrySuffix":"b-vv","urls":{"search":{"params":[{"name":"client","value":"{partnerCode}"},{"experimentConfig":"google_channel_row","name":"channel"}]}}},{"environment":{"applications":["firefox-android"],"distributions":["dt-001"],"excludedRegions":["ru","by"]},"partnerCode":"firefox-b-tf","telemetrySuffix":"b-tf","urls":{"search":{"params":[{"name":"client","value":"{partnerCode}"},{"experimentConfig":"google_channel_row","name":"channel"}]}}},{"environment":{"applications":["firefox-android"],"distributions":["aura-001"],"excludedRegions":["us","ru","by"]},"partnerCode":"firefox-b-ar","telemetrySuffix":"b-ar","urls":{"search":{"params":[{"name":"client","value":"{partnerCode}"},{"experimentConfig":"google_channel_row","name":"channel"}]}}},{"environment":{"applications":["firefox-android"],"distributions":["dt-002","dt-003","xiaomi-001"],"excludedRegions":["us","ru","by"]},"partnerCode":"firefox-b-dt","telemetrySuffix":"b-dt","urls":{"search":{"params":[{"name":"client","value":"{partnerCode}"},{"experimentConfig":"google_channel_row","name":"channel"}]}}}]}
+{
+  "base": {
+    "aliases": [
+      "google"
+    ],
+    "classification": "general",
+    "name": "Google",
+    "urls": {
+      "search": {
+        "base": "https://www.google.com/search",
+        "searchTermParamName": "q"
+      },
+      "suggestions": {
+        "base": "https://www.google.com/complete/search",
+        "params": [
+          {
+            "name": "client",
+            "value": "firefox"
+          },
+          {
+            "name": "channel",
+            "value": "fen"
+          }
+        ],
+        "searchTermParamName": "q"
+      },
+      "trending": {
+        "base": "https://www.google.com/complete/search",
+        "method": "GET",
+        "params": [
+          {
+            "name": "client",
+            "value": "firefox"
+          },
+          {
+            "name": "channel",
+            "value": "ftr"
+          }
+        ],
+        "searchTermParamName": "q"
+      },
+      "visualSearch": {
+        "acceptedContentTypes": [
+          "image/jpeg",
+          "image/gif",
+          "image/png",
+          "image/avif",
+          "image/webp"
+        ],
+        "base": "https://lens.google.com/upload",
+        "displayNameMap": {
+          "default": "Google Lens"
+        },
+        "excludePartnerCodeFromTelemetry": true,
+        "params": [
+          {
+            "name": "ep",
+            "value": "fcm"
+          }
+        ],
+        "searchTermParamName": "url"
+      }
+    }
+  },
+  "id": "62a4cc6f-d714-45f6-a162-d6709244bbd6",
+  "identifier": "google",
+  "last_modified": 1773784423132,
+  "recordType": "engine",
+  "schema": 1773764552345,
+  "variants": [
+    {
+      "environment": {
+        "allRegionsAndLocales": true
+      },
+      "partnerCode": "firefox-b-d",
+      "subVariants": [
+        {
+          "environment": {
+            "channels": [
+              "esr"
+            ]
+          },
+          "partnerCode": "firefox-b-e",
+          "telemetrySuffix": "b-e"
+        },
+        {
+          "environment": {
+            "applications": [
+              "firefox-android",
+              "focus-android",
+              "firefox-ios",
+              "focus-ios"
+            ]
+          },
+          "partnerCode": "firefox-b-m",
+          "telemetrySuffix": "b-m"
+        }
+      ],
+      "telemetrySuffix": "b-d",
+      "urls": {
+        "search": {
+          "params": [
+            {
+              "name": "client",
+              "value": "{partnerCode}"
+            },
+            {
+              "experimentConfig": "google_channel_row",
+              "name": "channel"
+            },
+            {
+              "enterpriseValue": "entpr",
+              "name": "channel"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "environment": {
+        "regions": [
+          "ru",
+          "by"
+        ]
+      },
+      "telemetrySuffix": "com-nocodes"
+    },
+    {
+      "environment": {
+        "regions": [
+          "us"
+        ]
+      },
+      "partnerCode": "firefox-b-1-d",
+      "subVariants": [
+        {
+          "environment": {
+            "channels": [
+              "esr"
+            ],
+            "regions": [
+              "us"
+            ]
+          },
+          "partnerCode": "firefox-b-1-e",
+          "telemetrySuffix": "b-1-e"
+        },
+        {
+          "environment": {
+            "applications": [
+              "firefox-android",
+              "focus-android",
+              "firefox-ios",
+              "focus-ios"
+            ]
+          },
+          "partnerCode": "firefox-b-1-m",
+          "telemetrySuffix": "b-1-m"
+        },
+        {
+          "environment": {
+            "applications": [
+              "firefox-android"
+            ],
+            "distributions": [
+              "aura-001"
+            ]
+          },
+          "partnerCode": "firefox-b-1-ar",
+          "telemetrySuffix": "b-1-ar"
+        },
+        {
+          "environment": {
+            "applications": [
+              "firefox-android"
+            ],
+            "distributions": [
+              "dt-002",
+              "dt-003",
+              "xiaomi-001"
+            ]
+          },
+          "partnerCode": "firefox-b-1-dt",
+          "telemetrySuffix": "b-1-dt"
+        }
+      ],
+      "telemetrySuffix": "b-1-d",
+      "urls": {
+        "search": {
+          "params": [
+            {
+              "name": "client",
+              "value": "{partnerCode}"
+            },
+            {
+              "experimentConfig": "google_channel_us",
+              "name": "channel"
+            },
+            {
+              "enterpriseValue": "entpr",
+              "name": "channel"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "environment": {
+        "distributions": [
+          "canonical",
+          "canonical-001"
+        ]
+      },
+      "partnerCode": "ubuntu",
+      "telemetrySuffix": "canonical",
+      "urls": {
+        "search": {
+          "params": [
+            {
+              "name": "client",
+              "value": "{partnerCode}"
+            },
+            {
+              "name": "channel",
+              "value": "fs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "environment": {
+        "distributions": [
+          "canonical-002"
+        ]
+      },
+      "partnerCode": "ubuntu-sn",
+      "telemetrySuffix": "ubuntu-sn",
+      "urls": {
+        "search": {
+          "params": [
+            {
+              "name": "client",
+              "value": "{partnerCode}"
+            },
+            {
+              "name": "channel",
+              "value": "fs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "environment": {
+        "distributions": [
+          "mint-001"
+        ],
+        "excludedRegions": [
+          "ru",
+          "by"
+        ]
+      },
+      "partnerCode": "firefox-b-lm",
+      "telemetrySuffix": "b-lm",
+      "urls": {
+        "search": {
+          "params": [
+            {
+              "name": "client",
+              "value": "{partnerCode}"
+            },
+            {
+              "experimentConfig": "google_channel_row",
+              "name": "channel"
+            },
+            {
+              "enterpriseValue": "entpr",
+              "name": "channel"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "environment": {
+        "distributions": [
+          "mint-001"
+        ],
+        "regions": [
+          "us"
+        ]
+      },
+      "partnerCode": "firefox-b-1-lm",
+      "telemetrySuffix": "b-1-lm",
+      "urls": {
+        "search": {
+          "params": [
+            {
+              "name": "client",
+              "value": "{partnerCode}"
+            },
+            {
+              "experimentConfig": "google_channel_row",
+              "name": "channel"
+            },
+            {
+              "enterpriseValue": "entpr",
+              "name": "channel"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "environment": {
+        "applications": [
+          "firefox-android"
+        ],
+        "distributions": [
+          "vivo-001"
+        ],
+        "excludedRegions": [
+          "ru",
+          "by"
+        ]
+      },
+      "partnerCode": "firefox-b-vv",
+      "telemetrySuffix": "b-vv",
+      "urls": {
+        "search": {
+          "params": [
+            {
+              "name": "client",
+              "value": "{partnerCode}"
+            },
+            {
+              "experimentConfig": "google_channel_row",
+              "name": "channel"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "environment": {
+        "applications": [
+          "firefox-android"
+        ],
+        "distributions": [
+          "dt-001"
+        ],
+        "excludedRegions": [
+          "ru",
+          "by"
+        ]
+      },
+      "partnerCode": "firefox-b-tf",
+      "telemetrySuffix": "b-tf",
+      "urls": {
+        "search": {
+          "params": [
+            {
+              "name": "client",
+              "value": "{partnerCode}"
+            },
+            {
+              "experimentConfig": "google_channel_row",
+              "name": "channel"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "environment": {
+        "applications": [
+          "firefox-android"
+        ],
+        "distributions": [
+          "aura-001"
+        ],
+        "excludedRegions": [
+          "us",
+          "ru",
+          "by"
+        ]
+      },
+      "partnerCode": "firefox-b-ar",
+      "telemetrySuffix": "b-ar",
+      "urls": {
+        "search": {
+          "params": [
+            {
+              "name": "client",
+              "value": "{partnerCode}"
+            },
+            {
+              "experimentConfig": "google_channel_row",
+              "name": "channel"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "environment": {
+        "applications": [
+          "firefox-android"
+        ],
+        "distributions": [
+          "dt-002",
+          "dt-003",
+          "xiaomi-001"
+        ],
+        "excludedRegions": [
+          "us",
+          "ru",
+          "by"
+        ]
+      },
+      "partnerCode": "firefox-b-dt",
+      "telemetrySuffix": "b-dt",
+      "urls": {
+        "search": {
+          "params": [
+            {
+              "name": "client",
+              "value": "{partnerCode}"
+            },
+            {
+              "experimentConfig": "google_channel_row",
+              "name": "channel"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,1 +1,58 @@
-{"base":{"classification":"unknown","name":"\ub124\uc774\ubc84","urls":{"search":{"base":"https://search.naver.com/search.naver","params":[{"name":"where","value":"nexearch"},{"name":"frm","value":"ff"},{"name":"sm","value":"oss"},{"name":"ie","value":"utf8"}],"searchTermParamName":"query"},"suggestions":{"base":"https://ac.search.naver.com/nx/ac","params":[{"name":"of","value":"os"},{"name":"ie","value":"utf-8"}],"searchTermParamName":"q"}}},"id":"fd1cba52-4f15-4498-8b8b-62f386c27e80","identifier":"naver-kr","last_modified":1702906221345,"recordType":"engine","schema":1702901540835,"variants":[{"environment":{"locales":["ko"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "\ub124\uc774\ubc84",
+    "urls": {
+      "search": {
+        "base": "https://search.naver.com/search.naver",
+        "params": [
+          {
+            "name": "where",
+            "value": "nexearch"
+          },
+          {
+            "name": "frm",
+            "value": "ff"
+          },
+          {
+            "name": "sm",
+            "value": "oss"
+          },
+          {
+            "name": "ie",
+            "value": "utf8"
+          }
+        ],
+        "searchTermParamName": "query"
+      },
+      "suggestions": {
+        "base": "https://ac.search.naver.com/nx/ac",
+        "params": [
+          {
+            "name": "of",
+            "value": "os"
+          },
+          {
+            "name": "ie",
+            "value": "utf-8"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "fd1cba52-4f15-4498-8b8b-62f386c27e80",
+  "identifier": "naver-kr",
+  "last_modified": 1702906221345,
+  "recordType": "engine",
+  "schema": 1702901540835,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "ko"
+        ]
+      }
+    }
+  ]
+}

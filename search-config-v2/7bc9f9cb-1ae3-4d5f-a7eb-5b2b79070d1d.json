@@ -1,1 +1,48 @@
-{"base":{"aliases":["\u0989\u0987\u0995\u09bf\u09aa\u09bf\u09a1\u09bf\u09af\u09bc\u09be","wikipedia"],"classification":"unknown","name":"\u0989\u0987\u0995\u09bf\u09aa\u09bf\u09a1\u09bf\u09af\u09bc\u09be (bn)","urls":{"search":{"base":"https://bn.wikipedia.org/wiki/\u09ac\u09bf\u09b6\u09c7\u09b7:Search","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://bn.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"7bc9f9cb-1ae3-4d5f-a7eb-5b2b79070d1d","identifier":"wikipedia-bn","last_modified":1728480731613,"recordType":"engine","schema":1728477746026,"variants":[{"environment":{"locales":["bn","bn-BD","bn-IN"]}}]}
+{
+  "base": {
+    "aliases": [
+      "\u0989\u0987\u0995\u09bf\u09aa\u09bf\u09a1\u09bf\u09af\u09bc\u09be",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "\u0989\u0987\u0995\u09bf\u09aa\u09bf\u09a1\u09bf\u09af\u09bc\u09be (bn)",
+    "urls": {
+      "search": {
+        "base": "https://bn.wikipedia.org/wiki/\u09ac\u09bf\u09b6\u09c7\u09b7:Search",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://bn.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "7bc9f9cb-1ae3-4d5f-a7eb-5b2b79070d1d",
+  "identifier": "wikipedia-bn",
+  "last_modified": 1728480731613,
+  "recordType": "engine",
+  "schema": 1728477746026,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "bn",
+          "bn-BD",
+          "bn-IN"
+        ]
+      }
+    }
+  ]
+}

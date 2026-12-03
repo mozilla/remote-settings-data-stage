@@ -1,1 +1,45 @@
-{"base":{"aliases":["wikipedia"],"classification":"unknown","name":"Wikipedia (nl)","urls":{"search":{"base":"https://nl.wikipedia.org/wiki/Speciaal:Zoeken","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://nl.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"53a7f7c0-53af-46dc-8519-2e2dcde2eb23","identifier":"wikipedia-nl","last_modified":1702906221638,"recordType":"engine","schema":1702901481498,"variants":[{"environment":{"locales":["nl"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedia (nl)",
+    "urls": {
+      "search": {
+        "base": "https://nl.wikipedia.org/wiki/Speciaal:Zoeken",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://nl.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "53a7f7c0-53af-46dc-8519-2e2dcde2eb23",
+  "identifier": "wikipedia-nl",
+  "last_modified": 1702906221638,
+  "recordType": "engine",
+  "schema": 1702901481498,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "nl"
+        ]
+      }
+    }
+  ]
+}

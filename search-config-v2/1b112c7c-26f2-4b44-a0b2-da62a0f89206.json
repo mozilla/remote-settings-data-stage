@@ -1,1 +1,85 @@
-{"base":{"aliases":["duckduckgo","ddg"],"classification":"general","name":"DuckDuckGo","partnerCode":"ffab","urls":{"search":{"base":"https://duckduckgo.com/","params":[{"name":"t","value":"{partnerCode}"}],"searchTermParamName":"q"},"suggestions":{"base":"https://ac.duckduckgo.com/ac/","params":[{"name":"type","value":"list"}],"searchTermParamName":"q"}}},"id":"1b112c7c-26f2-4b44-a0b2-da62a0f89206","identifier":"ddg","last_modified":1749778912991,"recordType":"engine","schema":1749770246905,"variants":[{"environment":{"allRegionsAndLocales":true},"subVariants":[{"environment":{"channels":["esr"]},"partnerCode":"ftsa","telemetrySuffix":"esr"}]},{"environment":{"allRegionsAndLocales":true,"applications":["firefox-android","focus-android"]},"partnerCode":"fpas"},{"environment":{"allRegionsAndLocales":true,"applications":["firefox-ios","focus-ios"]},"partnerCode":"ffip"},{"environment":{"distributions":["mint-001"]},"partnerCode":"lm","telemetrySuffix":"lm"}]}
+{
+  "base": {
+    "aliases": [
+      "duckduckgo",
+      "ddg"
+    ],
+    "classification": "general",
+    "name": "DuckDuckGo",
+    "partnerCode": "ffab",
+    "urls": {
+      "search": {
+        "base": "https://duckduckgo.com/",
+        "params": [
+          {
+            "name": "t",
+            "value": "{partnerCode}"
+          }
+        ],
+        "searchTermParamName": "q"
+      },
+      "suggestions": {
+        "base": "https://ac.duckduckgo.com/ac/",
+        "params": [
+          {
+            "name": "type",
+            "value": "list"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "1b112c7c-26f2-4b44-a0b2-da62a0f89206",
+  "identifier": "ddg",
+  "last_modified": 1749778912991,
+  "recordType": "engine",
+  "schema": 1749770246905,
+  "variants": [
+    {
+      "environment": {
+        "allRegionsAndLocales": true
+      },
+      "subVariants": [
+        {
+          "environment": {
+            "channels": [
+              "esr"
+            ]
+          },
+          "partnerCode": "ftsa",
+          "telemetrySuffix": "esr"
+        }
+      ]
+    },
+    {
+      "environment": {
+        "allRegionsAndLocales": true,
+        "applications": [
+          "firefox-android",
+          "focus-android"
+        ]
+      },
+      "partnerCode": "fpas"
+    },
+    {
+      "environment": {
+        "allRegionsAndLocales": true,
+        "applications": [
+          "firefox-ios",
+          "focus-ios"
+        ]
+      },
+      "partnerCode": "ffip"
+    },
+    {
+      "environment": {
+        "distributions": [
+          "mint-001"
+        ]
+      },
+      "partnerCode": "lm",
+      "telemetrySuffix": "lm"
+    }
+  ]
+}

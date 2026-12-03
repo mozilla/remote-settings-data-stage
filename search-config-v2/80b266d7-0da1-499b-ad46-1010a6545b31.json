@@ -1,1 +1,45 @@
-{"base":{"aliases":["wikipedia"],"classification":"unknown","name":"Wikipedia (af)","urls":{"search":{"base":"https://af.wikipedia.org/wiki/Spesiaal:Soek","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://af.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"80b266d7-0da1-499b-ad46-1010a6545b31","identifier":"wikipedia-af","last_modified":1702906221774,"recordType":"engine","schema":1702901454742,"variants":[{"environment":{"locales":["af"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedia (af)",
+    "urls": {
+      "search": {
+        "base": "https://af.wikipedia.org/wiki/Spesiaal:Soek",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://af.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "80b266d7-0da1-499b-ad46-1010a6545b31",
+  "identifier": "wikipedia-af",
+  "last_modified": 1702906221774,
+  "recordType": "engine",
+  "schema": 1702901454742,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "af"
+        ]
+      }
+    }
+  ]
+}

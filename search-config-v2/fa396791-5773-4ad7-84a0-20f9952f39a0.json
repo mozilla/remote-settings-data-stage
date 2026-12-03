@@ -1,1 +1,50 @@
-{"base":{"classification":"unknown","name":"Seznam","partnerCode":"firefox","urls":{"search":{"base":"https://search.seznam.cz/","params":[{"name":"sourceid","value":"{partnerCode}"}],"searchTermParamName":"q"},"suggestions":{"base":"https://suggest.seznam.cz/fulltext_ff","searchTermParamName":"phrase"}}},"id":"fa396791-5773-4ad7-84a0-20f9952f39a0","identifier":"seznam-cz","last_modified":1717433095104,"recordType":"engine","schema":1717430414015,"variants":[{"environment":{"locales":["cs"]},"subVariants":[{"environment":{"applications":["firefox-android","focus-android","firefox-ios","focus-ios"]},"partnerCode":"SearchBox"}]}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "Seznam",
+    "partnerCode": "firefox",
+    "urls": {
+      "search": {
+        "base": "https://search.seznam.cz/",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "{partnerCode}"
+          }
+        ],
+        "searchTermParamName": "q"
+      },
+      "suggestions": {
+        "base": "https://suggest.seznam.cz/fulltext_ff",
+        "searchTermParamName": "phrase"
+      }
+    }
+  },
+  "id": "fa396791-5773-4ad7-84a0-20f9952f39a0",
+  "identifier": "seznam-cz",
+  "last_modified": 1717433095104,
+  "recordType": "engine",
+  "schema": 1717430414015,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "cs"
+        ]
+      },
+      "subVariants": [
+        {
+          "environment": {
+            "applications": [
+              "firefox-android",
+              "focus-android",
+              "firefox-ios",
+              "focus-ios"
+            ]
+          },
+          "partnerCode": "SearchBox"
+        }
+      ]
+    }
+  ]
+}

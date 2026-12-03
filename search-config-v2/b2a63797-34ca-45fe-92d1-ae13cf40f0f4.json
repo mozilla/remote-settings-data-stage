@@ -1,1 +1,40 @@
-{"base":{"classification":"unknown","name":"\u0cb5\u0cbf\u0c95\u0ccd\u0cb7\u0ca8\u0cb0\u0cbf (kn)","urls":{"search":{"base":"https://kn.wiktionary.org/wiki/\u0cb5\u0cbf\u0cb6\u0cc7\u0cb7:Search","searchTermParamName":"search"},"suggestions":{"base":"https://kn.wiktionary.org/w/api.php","params":[{"name":"action","value":"opensearch"},{"name":"namespace","value":"0"}],"searchTermParamName":"search"}}},"id":"b2a63797-34ca-45fe-92d1-ae13cf40f0f4","identifier":"wiktionary-kn","last_modified":1717506916164,"recordType":"engine","schema":1717505522163,"variants":[{"environment":{"locales":["kn"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "\u0cb5\u0cbf\u0c95\u0ccd\u0cb7\u0ca8\u0cb0\u0cbf (kn)",
+    "urls": {
+      "search": {
+        "base": "https://kn.wiktionary.org/wiki/\u0cb5\u0cbf\u0cb6\u0cc7\u0cb7:Search",
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://kn.wiktionary.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          },
+          {
+            "name": "namespace",
+            "value": "0"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "b2a63797-34ca-45fe-92d1-ae13cf40f0f4",
+  "identifier": "wiktionary-kn",
+  "last_modified": 1717506916164,
+  "recordType": "engine",
+  "schema": 1717505522163,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "kn"
+        ]
+      }
+    }
+  ]
+}

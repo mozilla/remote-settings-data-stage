@@ -1,1 +1,61 @@
-{"base":{"classification":"unknown","name":"\ub2e4\uc74c","urls":{"search":{"base":"https://search.daum.net/search","params":[{"name":"w","value":"tot"},{"name":"nil_ch","value":"ffsr"}],"searchTermParamName":"q"},"suggestions":{"base":"https://suggest.search.daum.net/sushi/opensearch/pc","params":[{"name":"DA","value":"JU2"}],"searchTermParamName":"q"}}},"id":"9b9f935f-4a33-409e-8d18-0b412adc0929","identifier":"daum-kr","last_modified":1717433095109,"recordType":"engine","schema":1717430386869,"variants":[{"environment":{"locales":["ko"]},"subVariants":[{"environment":{"applications":["firefox-android","focus-android"]},"urls":{"search":{"base":"https://m.search.daum.net/search"}}}]}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "\ub2e4\uc74c",
+    "urls": {
+      "search": {
+        "base": "https://search.daum.net/search",
+        "params": [
+          {
+            "name": "w",
+            "value": "tot"
+          },
+          {
+            "name": "nil_ch",
+            "value": "ffsr"
+          }
+        ],
+        "searchTermParamName": "q"
+      },
+      "suggestions": {
+        "base": "https://suggest.search.daum.net/sushi/opensearch/pc",
+        "params": [
+          {
+            "name": "DA",
+            "value": "JU2"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "9b9f935f-4a33-409e-8d18-0b412adc0929",
+  "identifier": "daum-kr",
+  "last_modified": 1717433095109,
+  "recordType": "engine",
+  "schema": 1717430386869,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "ko"
+        ]
+      },
+      "subVariants": [
+        {
+          "environment": {
+            "applications": [
+              "firefox-android",
+              "focus-android"
+            ]
+          },
+          "urls": {
+            "search": {
+              "base": "https://m.search.daum.net/search"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

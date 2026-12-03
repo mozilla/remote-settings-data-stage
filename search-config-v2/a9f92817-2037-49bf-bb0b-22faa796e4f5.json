@@ -1,1 +1,46 @@
-{"base":{"classification":"unknown","name":"mail.com search","urls":{"search":{"base":"https://go.mail.com/br/moz_search_web/","params":[{"name":"enc","value":"UTF-8"}],"searchTermParamName":"q"},"suggestions":{"base":"https://search.mail.com/SuggestSearch/s","params":[{"name":"brand","value":"mailcom"},{"name":"origin","value":"br_splugin_ff_sg"}],"searchTermParamName":"q"}}},"id":"a9f92817-2037-49bf-bb0b-22faa796e4f5","identifier":"mailcom","last_modified":1702906221397,"recordType":"engine","schema":1702901529935,"variants":[{"environment":{"distributions":["mail.com"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "mail.com search",
+    "urls": {
+      "search": {
+        "base": "https://go.mail.com/br/moz_search_web/",
+        "params": [
+          {
+            "name": "enc",
+            "value": "UTF-8"
+          }
+        ],
+        "searchTermParamName": "q"
+      },
+      "suggestions": {
+        "base": "https://search.mail.com/SuggestSearch/s",
+        "params": [
+          {
+            "name": "brand",
+            "value": "mailcom"
+          },
+          {
+            "name": "origin",
+            "value": "br_splugin_ff_sg"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "a9f92817-2037-49bf-bb0b-22faa796e4f5",
+  "identifier": "mailcom",
+  "last_modified": 1702906221397,
+  "recordType": "engine",
+  "schema": 1702901529935,
+  "variants": [
+    {
+      "environment": {
+        "distributions": [
+          "mail.com"
+        ]
+      }
+    }
+  ]
+}

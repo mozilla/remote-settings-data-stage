@@ -1,1 +1,32 @@
-{"base":{"classification":"unknown","name":"Ceneje.si","urls":{"search":{"base":"https://www.ceneje.si/search_new.aspx","params":[{"name":"FF-SearchBox","value":"1"}],"searchTermParamName":"q"}}},"id":"668f6977-9715-464e-9343-de081f5e978a","identifier":"ceneji","last_modified":1702906221385,"recordType":"engine","schema":1702901532360,"variants":[{"environment":{"locales":["sl"]}}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "Ceneje.si",
+    "urls": {
+      "search": {
+        "base": "https://www.ceneje.si/search_new.aspx",
+        "params": [
+          {
+            "name": "FF-SearchBox",
+            "value": "1"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "668f6977-9715-464e-9343-de081f5e978a",
+  "identifier": "ceneji",
+  "last_modified": 1702906221385,
+  "recordType": "engine",
+  "schema": 1702901532360,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "sl"
+        ]
+      }
+    }
+  ]
+}

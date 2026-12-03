@@ -1,1 +1,38 @@
-{"base":{"charset":"EUC-JP","classification":"unknown","name":"Yahoo!\u30aa\u30fc\u30af\u30b7\u30e7\u30f3","urls":{"search":{"base":"https://auctions.yahoo.co.jp/search/search","params":[{"name":"ei","value":"EUC-JP"},{"name":"fr","value":"mozff"}],"searchTermParamName":"p"}}},"id":"0e73eb36-37e5-49a9-a70b-87612bf5d433","identifier":"yahoo-jp-auctions","last_modified":1702906221311,"recordType":"engine","schema":1702901548139,"variants":[{"environment":{"locales":["ja","ja-JP-macos"]}}]}
+{
+  "base": {
+    "charset": "EUC-JP",
+    "classification": "unknown",
+    "name": "Yahoo!\u30aa\u30fc\u30af\u30b7\u30e7\u30f3",
+    "urls": {
+      "search": {
+        "base": "https://auctions.yahoo.co.jp/search/search",
+        "params": [
+          {
+            "name": "ei",
+            "value": "EUC-JP"
+          },
+          {
+            "name": "fr",
+            "value": "mozff"
+          }
+        ],
+        "searchTermParamName": "p"
+      }
+    }
+  },
+  "id": "0e73eb36-37e5-49a9-a70b-87612bf5d433",
+  "identifier": "yahoo-jp-auctions",
+  "last_modified": 1702906221311,
+  "recordType": "engine",
+  "schema": 1702901548139,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "ja",
+          "ja-JP-macos"
+        ]
+      }
+    }
+  ]
+}

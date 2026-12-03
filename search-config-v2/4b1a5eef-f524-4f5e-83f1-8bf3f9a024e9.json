@@ -1,1 +1,46 @@
-{"base":{"aliases":["vikipediya","wikipedia"],"classification":"unknown","name":"Vikipediya (az)","urls":{"search":{"base":"https://az.wikipedia.org/wiki/X\u00fcsusi:Axtar","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://az.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"4b1a5eef-f524-4f5e-83f1-8bf3f9a024e9","identifier":"wikipedia-az","last_modified":1728480731528,"recordType":"engine","schema":1728477741021,"variants":[{"environment":{"locales":["az"]}}]}
+{
+  "base": {
+    "aliases": [
+      "vikipediya",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Vikipediya (az)",
+    "urls": {
+      "search": {
+        "base": "https://az.wikipedia.org/wiki/X\u00fcsusi:Axtar",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://az.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "4b1a5eef-f524-4f5e-83f1-8bf3f9a024e9",
+  "identifier": "wikipedia-az",
+  "last_modified": 1728480731528,
+  "recordType": "engine",
+  "schema": 1728477741021,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "az"
+        ]
+      }
+    }
+  ]
+}

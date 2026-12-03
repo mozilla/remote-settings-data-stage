@@ -1,1 +1,46 @@
-{"base":{"aliases":["vikipediya","wikipedia"],"classification":"unknown","name":"Vikipediya (uz)","urls":{"search":{"base":"https://uz.wikipedia.org/wiki/Maxsus:Search","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://uz.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"5d725c0d-2ceb-46f4-9389-d0c732966b5d","identifier":"wikipedia-uz","last_modified":1728480731602,"recordType":"engine","schema":1728477797702,"variants":[{"environment":{"locales":["uz"]}}]}
+{
+  "base": {
+    "aliases": [
+      "vikipediya",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Vikipediya (uz)",
+    "urls": {
+      "search": {
+        "base": "https://uz.wikipedia.org/wiki/Maxsus:Search",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://uz.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "5d725c0d-2ceb-46f4-9389-d0c732966b5d",
+  "identifier": "wikipedia-uz",
+  "last_modified": 1728480731602,
+  "recordType": "engine",
+  "schema": 1728477797702,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "uz"
+        ]
+      }
+    }
+  ]
+}

@@ -1,1 +1,51 @@
-{"base":{"classification":"unknown","name":"Salidzini.lv","partnerCode":"firefox-plugin","urls":{"search":{"base":"https://www.salidzini.lv/search.php","params":[{"name":"utm_source","value":"{partnerCode}"}],"searchTermParamName":"q"},"suggestions":{"base":"https://www.salidzini.lv/search_suggest_opensearch.php","searchTermParamName":"q"}}},"id":"043361b7-eda6-4fb5-aa6e-201bd66819c4","identifier":"salidzinilv","last_modified":1717433095115,"recordType":"engine","schema":1717430412110,"variants":[{"environment":{"locales":["ltg","lv"]},"subVariants":[{"environment":{"applications":["firefox-android","focus-android","firefox-ios","focus-ios"]},"partnerCode":"firefox_mobile"}]}]}
+{
+  "base": {
+    "classification": "unknown",
+    "name": "Salidzini.lv",
+    "partnerCode": "firefox-plugin",
+    "urls": {
+      "search": {
+        "base": "https://www.salidzini.lv/search.php",
+        "params": [
+          {
+            "name": "utm_source",
+            "value": "{partnerCode}"
+          }
+        ],
+        "searchTermParamName": "q"
+      },
+      "suggestions": {
+        "base": "https://www.salidzini.lv/search_suggest_opensearch.php",
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "043361b7-eda6-4fb5-aa6e-201bd66819c4",
+  "identifier": "salidzinilv",
+  "last_modified": 1717433095115,
+  "recordType": "engine",
+  "schema": 1717430412110,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "ltg",
+          "lv"
+        ]
+      },
+      "subVariants": [
+        {
+          "environment": {
+            "applications": [
+              "firefox-android",
+              "focus-android",
+              "firefox-ios",
+              "focus-ios"
+            ]
+          },
+          "partnerCode": "firefox_mobile"
+        }
+      ]
+    }
+  ]
+}

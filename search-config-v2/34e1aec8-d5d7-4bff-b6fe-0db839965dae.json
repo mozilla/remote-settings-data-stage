@@ -1,1 +1,45 @@
-{"base":{"aliases":["wikipedia"],"classification":"unknown","name":"Wikipedia (ast)","urls":{"search":{"base":"https://ast.wikipedia.org/wiki/Especial:Gueta","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://ast.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"34e1aec8-d5d7-4bff-b6fe-0db839965dae","identifier":"wikipedia-ast","last_modified":1702906221765,"recordType":"engine","schema":1702901456574,"variants":[{"environment":{"locales":["ast"]}}]}
+{
+  "base": {
+    "aliases": [
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Wikipedia (ast)",
+    "urls": {
+      "search": {
+        "base": "https://ast.wikipedia.org/wiki/Especial:Gueta",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://ast.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "34e1aec8-d5d7-4bff-b6fe-0db839965dae",
+  "identifier": "wikipedia-ast",
+  "last_modified": 1702906221765,
+  "recordType": "engine",
+  "schema": 1702901456574,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "ast"
+        ]
+      }
+    }
+  ]
+}

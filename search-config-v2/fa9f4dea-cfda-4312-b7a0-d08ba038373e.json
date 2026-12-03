@@ -1,1 +1,46 @@
-{"base":{"aliases":["uicipeid","wikipedia"],"classification":"unknown","name":"Uicipeid (gd)","urls":{"search":{"base":"https://gd.wikipedia.org/wiki/S\u00f2nraichte:Search","params":[{"name":"sourceid","value":"Mozilla-search"}],"searchTermParamName":"search"},"suggestions":{"base":"https://gd.wikipedia.org/w/api.php","params":[{"name":"action","value":"opensearch"}],"searchTermParamName":"search"}}},"id":"fa9f4dea-cfda-4312-b7a0-d08ba038373e","identifier":"wikipedia-gd","last_modified":1728480731548,"recordType":"engine","schema":1728477763628,"variants":[{"environment":{"locales":["gd"]}}]}
+{
+  "base": {
+    "aliases": [
+      "uicipeid",
+      "wikipedia"
+    ],
+    "classification": "unknown",
+    "name": "Uicipeid (gd)",
+    "urls": {
+      "search": {
+        "base": "https://gd.wikipedia.org/wiki/S\u00f2nraichte:Search",
+        "params": [
+          {
+            "name": "sourceid",
+            "value": "Mozilla-search"
+          }
+        ],
+        "searchTermParamName": "search"
+      },
+      "suggestions": {
+        "base": "https://gd.wikipedia.org/w/api.php",
+        "params": [
+          {
+            "name": "action",
+            "value": "opensearch"
+          }
+        ],
+        "searchTermParamName": "search"
+      }
+    }
+  },
+  "id": "fa9f4dea-cfda-4312-b7a0-d08ba038373e",
+  "identifier": "wikipedia-gd",
+  "last_modified": 1728480731548,
+  "recordType": "engine",
+  "schema": 1728477763628,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "gd"
+        ]
+      }
+    }
+  ]
+}

@@ -1,1 +1,100 @@
-{"base":{"aliases":["ecosia"],"classification":"general","name":"Ecosia","partnerCode":"mzl","urls":{"search":{"base":"https://www.ecosia.org/search","params":[{"name":"tt","value":"{partnerCode}"}],"searchTermParamName":"q"},"suggestions":{"base":"https://ac.ecosia.org/autocomplete","params":[{"name":"type","value":"list"}],"searchTermParamName":"q"}}},"id":"7efa9ffc-dfe1-41f9-9fc3-187bb8e9d8a5","identifier":"ecosia","last_modified":1782913299469,"recordType":"engine","schema":1782864013404,"variants":[{"environment":{"locales":["de"]},"subVariants":[{"environment":{"applications":["firefox-android","focus-android"]},"partnerCode":"813cf1dd"},{"environment":{"applications":["firefox-ios","focus-ios"]},"partnerCode":"16eeffc4"}]},{"environment":{"regions":["at","be","ch","de","es","it","nl","se"]},"subVariants":[{"environment":{"applications":["firefox-android","focus-android"]},"partnerCode":"813cf1dd"},{"environment":{"applications":["firefox-ios","focus-ios"]},"partnerCode":"16eeffc4"}]}]}
+{
+  "base": {
+    "aliases": [
+      "ecosia"
+    ],
+    "classification": "general",
+    "name": "Ecosia",
+    "partnerCode": "mzl",
+    "urls": {
+      "search": {
+        "base": "https://www.ecosia.org/search",
+        "params": [
+          {
+            "name": "tt",
+            "value": "{partnerCode}"
+          }
+        ],
+        "searchTermParamName": "q"
+      },
+      "suggestions": {
+        "base": "https://ac.ecosia.org/autocomplete",
+        "params": [
+          {
+            "name": "type",
+            "value": "list"
+          }
+        ],
+        "searchTermParamName": "q"
+      }
+    }
+  },
+  "id": "7efa9ffc-dfe1-41f9-9fc3-187bb8e9d8a5",
+  "identifier": "ecosia",
+  "last_modified": 1782913299469,
+  "recordType": "engine",
+  "schema": 1782864013404,
+  "variants": [
+    {
+      "environment": {
+        "locales": [
+          "de"
+        ]
+      },
+      "subVariants": [
+        {
+          "environment": {
+            "applications": [
+              "firefox-android",
+              "focus-android"
+            ]
+          },
+          "partnerCode": "813cf1dd"
+        },
+        {
+          "environment": {
+            "applications": [
+              "firefox-ios",
+              "focus-ios"
+            ]
+          },
+          "partnerCode": "16eeffc4"
+        }
+      ]
+    },
+    {
+      "environment": {
+        "regions": [
+          "at",
+          "be",
+          "ch",
+          "de",
+          "es",
+          "it",
+          "nl",
+          "se"
+        ]
+      },
+      "subVariants": [
+        {
+          "environment": {
+            "applications": [
+              "firefox-android",
+              "focus-android"
+            ]
+          },
+          "partnerCode": "813cf1dd"
+        },
+        {
+          "environment": {
+            "applications": [
+              "firefox-ios",
+              "focus-ios"
+            ]
+          },
+          "partnerCode": "16eeffc4"
+        }
+      ]
+    }
+  ]
+}
