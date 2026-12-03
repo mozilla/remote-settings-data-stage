@@ -1,1 +1,20 @@
-{"bugIds":["2046409"],"category":"convenience","classifierFeatures":["tracking-protection","socialtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"51023a2a-da99-48c5-90c0-c63802b7a2f8","isPrivateBrowsingOnly":true,"last_modified":1781274423669,"schema":1781230215055,"topLevelUrlPattern":"*://app.strengthlog.com/*","urlPattern":"*://connect.facebook.net/*"}
+{
+  "bugIds": [
+    "2046409"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "51023a2a-da99-48c5-90c0-c63802b7a2f8",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1781274423669,
+  "schema": 1781230215055,
+  "topLevelUrlPattern": "*://app.strengthlog.com/*",
+  "urlPattern": "*://connect.facebook.net/*"
+}

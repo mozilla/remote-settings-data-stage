@@ -1,1 +1,20 @@
-{"bugIds":["1974954"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"fc602c8d-b67b-4c81-8dd6-e11c6a4cda09","isPrivateBrowsingOnly":true,"last_modified":1757923927866,"schema":1757921796604,"topLevelUrlPattern":"*://www.g4media.ro/*","urlPattern":"*://*.facebook.com/*"}
+{
+  "bugIds": [
+    "1974954"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "fc602c8d-b67b-4c81-8dd6-e11c6a4cda09",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1757923927866,
+  "schema": 1757921796604,
+  "topLevelUrlPattern": "*://www.g4media.ro/*",
+  "urlPattern": "*://*.facebook.com/*"
+}

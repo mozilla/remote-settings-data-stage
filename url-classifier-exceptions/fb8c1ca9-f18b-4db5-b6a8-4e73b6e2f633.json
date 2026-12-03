@@ -1,1 +1,19 @@
-{"bugIds":["2034728"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"fb8c1ca9-f18b-4db5-b6a8-4e73b6e2f633","isPrivateBrowsingOnly":true,"last_modified":1780307075020,"schema":1780107011967,"topLevelUrlPattern":"*://www.flinnsci.com/*","urlPattern":"*://cg.optimizely.com/*"}
+{
+  "bugIds": [
+    "2034728"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "fb8c1ca9-f18b-4db5-b6a8-4e73b6e2f633",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780307075020,
+  "schema": 1780107011967,
+  "topLevelUrlPattern": "*://www.flinnsci.com/*",
+  "urlPattern": "*://cg.optimizely.com/*"
+}

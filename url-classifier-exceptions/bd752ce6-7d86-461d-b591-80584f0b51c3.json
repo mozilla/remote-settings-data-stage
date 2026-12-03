@@ -1,1 +1,15 @@
-{"bugIds":["2023614"],"category":"baseline","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"bd752ce6-7d86-461d-b591-80584f0b51c3","last_modified":1775661602836,"schema":1774663810869,"topLevelUrlPattern":"*://b.hatena.ne.jp/*","urlPattern":"*://*.st-hatena.com/*"}
+{
+  "bugIds": [
+    "2023614"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "bd752ce6-7d86-461d-b591-80584f0b51c3",
+  "last_modified": 1775661602836,
+  "schema": 1774663810869,
+  "topLevelUrlPattern": "*://b.hatena.ne.jp/*",
+  "urlPattern": "*://*.st-hatena.com/*"
+}

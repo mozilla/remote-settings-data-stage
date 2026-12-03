@@ -1,1 +1,19 @@
-{"bugIds":["1972378"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"006123d1-4015-4e19-894a-3ebeeb9cc8f9","isPrivateBrowsingOnly":true,"last_modified":1772358567447,"schema":1772331018472,"topLevelUrlPattern":"*://myaccount.cityutilities.net/*","urlPattern":"*://api.ipify.org/*"}
+{
+  "bugIds": [
+    "1972378"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "006123d1-4015-4e19-894a-3ebeeb9cc8f9",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772358567447,
+  "schema": 1772331018472,
+  "topLevelUrlPattern": "*://myaccount.cityutilities.net/*",
+  "urlPattern": "*://api.ipify.org/*"
+}

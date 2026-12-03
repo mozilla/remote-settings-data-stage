@@ -1,1 +1,20 @@
-{"bugIds":["2055919"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"373a6808-fb67-4768-a5b6-1706f762f77a","isPrivateBrowsingOnly":true,"last_modified":1787579402455,"schema":1787019007829,"topLevelUrlPattern":"*://www.canadiantire.ca/*","urlPattern":"*://canadiantire.tt.omtrdc.net/*"}
+{
+  "bugIds": [
+    "2055919"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "373a6808-fb67-4768-a5b6-1706f762f77a",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1787579402455,
+  "schema": 1787019007829,
+  "topLevelUrlPattern": "*://www.canadiantire.ca/*",
+  "urlPattern": "*://canadiantire.tt.omtrdc.net/*"
+}

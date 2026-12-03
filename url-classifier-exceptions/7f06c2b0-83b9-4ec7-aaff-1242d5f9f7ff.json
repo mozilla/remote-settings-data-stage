@@ -1,1 +1,19 @@
-{"bugIds":["2022147"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"7f06c2b0-83b9-4ec7-aaff-1242d5f9f7ff","isPrivateBrowsingOnly":true,"last_modified":1775661602787,"schema":1774663811335,"topLevelUrlPattern":"*://tv.verizon.com/*","urlPattern":"*://content.uplynk.com/*"}
+{
+  "bugIds": [
+    "2022147"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "7f06c2b0-83b9-4ec7-aaff-1242d5f9f7ff",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1775661602787,
+  "schema": 1774663811335,
+  "topLevelUrlPattern": "*://tv.verizon.com/*",
+  "urlPattern": "*://content.uplynk.com/*"
+}

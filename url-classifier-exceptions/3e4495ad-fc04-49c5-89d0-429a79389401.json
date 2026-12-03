@@ -1,1 +1,20 @@
-{"bugIds":["1959692"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"3e4495ad-fc04-49c5-89d0-429a79389401","isPrivateBrowsingOnly":true,"last_modified":1757923927915,"schema":1757921801999,"topLevelUrlPattern":"*://ip.elya.fwh.is/*","urlPattern":"*://ipinfo.io/*"}
+{
+  "bugIds": [
+    "1959692"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "3e4495ad-fc04-49c5-89d0-429a79389401",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1757923927915,
+  "schema": 1757921801999,
+  "topLevelUrlPattern": "*://ip.elya.fwh.is/*",
+  "urlPattern": "*://ipinfo.io/*"
+}

@@ -1,1 +1,16 @@
-{"bugIds":["2044926"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"2a388bdd-9936-4bf9-8424-86893711137f","last_modified":1781274423740,"schema":1781230217112,"topLevelUrlPattern":"*://registration.employees.theworknumber.com/*","urlPattern":"*://api.ipify.org/*"}
+{
+  "bugIds": [
+    "2044926"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "2a388bdd-9936-4bf9-8424-86893711137f",
+  "last_modified": 1781274423740,
+  "schema": 1781230217112,
+  "topLevelUrlPattern": "*://registration.employees.theworknumber.com/*",
+  "urlPattern": "*://api.ipify.org/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["1950882"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"27c7817d-2b29-45f2-87b1-edc790f8f1c0","isPrivateBrowsingOnly":true,"last_modified":1762271408047,"schema":1762191171034,"topLevelUrlPattern":"*://aws.amazon.com/*","urlPattern":"*://*.omtrdc.net/*"}
+{
+  "bugIds": [
+    "1950882"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "27c7817d-2b29-45f2-87b1-edc790f8f1c0",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1762271408047,
+  "schema": 1762191171034,
+  "topLevelUrlPattern": "*://aws.amazon.com/*",
+  "urlPattern": "*://*.omtrdc.net/*"
+}

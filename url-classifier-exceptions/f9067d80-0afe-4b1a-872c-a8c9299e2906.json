@@ -1,1 +1,19 @@
-{"bugIds":["1985045"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"f9067d80-0afe-4b1a-872c-a8c9299e2906","isPrivateBrowsingOnly":true,"last_modified":1756976639220,"schema":1756964138421,"topLevelUrlPattern":"*://www.blick.ch/*","urlPattern":"*://www.npttech.com/*"}
+{
+  "bugIds": [
+    "1985045"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "f9067d80-0afe-4b1a-872c-a8c9299e2906",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1756976639220,
+  "schema": 1756964138421,
+  "topLevelUrlPattern": "*://www.blick.ch/*",
+  "urlPattern": "*://www.npttech.com/*"
+}

@@ -1,1 +1,43 @@
-{"bugIds":["1731356","1636947","1722853","1724189","1727831","1732852","1734790","1735111","1736981","1739975","1740005","1742766","1744704","1745421","1749304","1750704","1765353","1766969","1774407","1778724","1798907","1911964","1935396","1952853","1957580","1961791"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"de75a173-88f5-4664-8c15-02a268bf2da9","isPrivateBrowsingOnly":true,"last_modified":1761134093029,"schema":1761068885411,"urlPattern":"*://io.vtex.com.br/*"}
+{
+  "bugIds": [
+    "1731356",
+    "1636947",
+    "1722853",
+    "1724189",
+    "1727831",
+    "1732852",
+    "1734790",
+    "1735111",
+    "1736981",
+    "1739975",
+    "1740005",
+    "1742766",
+    "1744704",
+    "1745421",
+    "1749304",
+    "1750704",
+    "1765353",
+    "1766969",
+    "1774407",
+    "1778724",
+    "1798907",
+    "1911964",
+    "1935396",
+    "1952853",
+    "1957580",
+    "1961791"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "de75a173-88f5-4664-8c15-02a268bf2da9",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761134093029,
+  "schema": 1761068885411,
+  "urlPattern": "*://io.vtex.com.br/*"
+}

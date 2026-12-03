@@ -1,1 +1,19 @@
-{"bugIds":["2054467"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"340406c4-78f6-47f6-a886-dcdd4b95bd51","isPrivateBrowsingOnly":true,"last_modified":1786527743051,"schema":1784340615072,"topLevelUrlPattern":"*://client.minitable.net/*","urlPattern":"*://*.ingest.sentry.io/*"}
+{
+  "bugIds": [
+    "2054467"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "340406c4-78f6-47f6-a886-dcdd4b95bd51",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1786527743051,
+  "schema": 1784340615072,
+  "topLevelUrlPattern": "*://client.minitable.net/*",
+  "urlPattern": "*://*.ingest.sentry.io/*"
+}

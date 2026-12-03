@@ -1,1 +1,19 @@
-{"bugIds":["2034482"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"d83d6018-285e-46ad-82db-769c1e765242","isPrivateBrowsingOnly":true,"last_modified":1780307075032,"schema":1780107012242,"topLevelUrlPattern":"*://www.channel3000.com/*","urlPattern":"*://tpc.googlesyndication.com/*"}
+{
+  "bugIds": [
+    "2034482"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "d83d6018-285e-46ad-82db-769c1e765242",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780307075032,
+  "schema": 1780107012242,
+  "topLevelUrlPattern": "*://www.channel3000.com/*",
+  "urlPattern": "*://tpc.googlesyndication.com/*"
+}

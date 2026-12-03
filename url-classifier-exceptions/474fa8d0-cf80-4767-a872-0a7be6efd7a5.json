@@ -1,1 +1,20 @@
-{"bugIds":["1901221"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"474fa8d0-cf80-4767-a872-0a7be6efd7a5","isPrivateBrowsingOnly":true,"last_modified":1761134092944,"schema":1761071868714,"topLevelUrlPattern":"*://flights.skyexpress.gr/*","urlPattern":"*://*.ezycommerce.sabre.com/*"}
+{
+  "bugIds": [
+    "1901221"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "474fa8d0-cf80-4767-a872-0a7be6efd7a5",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761134092944,
+  "schema": 1761071868714,
+  "topLevelUrlPattern": "*://flights.skyexpress.gr/*",
+  "urlPattern": "*://*.ezycommerce.sabre.com/*"
+}

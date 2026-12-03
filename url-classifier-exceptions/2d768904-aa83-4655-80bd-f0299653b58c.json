@@ -1,1 +1,16 @@
-{"bugIds":["1919077"],"category":"convenience","classifierFeatures":["tracking-protection","socialtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"2d768904-aa83-4655-80bd-f0299653b58c","last_modified":1756976639193,"schema":1756964142488,"topLevelUrlPattern":"*://www.spacex.com/*","urlPattern":"*://cdn.syndication.twimg.com/*"}
+{
+  "bugIds": [
+    "1919077"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "2d768904-aa83-4655-80bd-f0299653b58c",
+  "last_modified": 1756976639193,
+  "schema": 1756964142488,
+  "topLevelUrlPattern": "*://www.spacex.com/*",
+  "urlPattern": "*://cdn.syndication.twimg.com/*"
+}

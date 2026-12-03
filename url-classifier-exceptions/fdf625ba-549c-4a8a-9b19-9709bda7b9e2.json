@@ -1,1 +1,19 @@
-{"bugIds":["2047504"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"fdf625ba-549c-4a8a-9b19-9709bda7b9e2","isPrivateBrowsingOnly":true,"last_modified":1782468029580,"schema":1782353412991,"topLevelUrlPattern":"*://www.sbs.com.au/*","urlPattern":"*://metatas-prod-external.adswizz.com/*"}
+{
+  "bugIds": [
+    "2047504"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "fdf625ba-549c-4a8a-9b19-9709bda7b9e2",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1782468029580,
+  "schema": 1782353412991,
+  "topLevelUrlPattern": "*://www.sbs.com.au/*",
+  "urlPattern": "*://metatas-prod-external.adswizz.com/*"
+}

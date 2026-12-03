@@ -1,1 +1,19 @@
-{"bugIds":["1991646"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"5719321b-c98f-4815-87b5-99c221515bb6","isPrivateBrowsingOnly":true,"last_modified":1759759606342,"schema":1759758990223,"topLevelUrlPattern":"*://americasvoice.news/*","urlPattern":"*://*.uplynk.com/*"}
+{
+  "bugIds": [
+    "1991646"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "5719321b-c98f-4815-87b5-99c221515bb6",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1759759606342,
+  "schema": 1759758990223,
+  "topLevelUrlPattern": "*://americasvoice.news/*",
+  "urlPattern": "*://*.uplynk.com/*"
+}

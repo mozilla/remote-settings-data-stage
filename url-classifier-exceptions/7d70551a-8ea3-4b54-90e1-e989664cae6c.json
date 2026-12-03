@@ -1,1 +1,20 @@
-{"bugIds":["1982572"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"7d70551a-8ea3-4b54-90e1-e989664cae6c","isPrivateBrowsingOnly":true,"last_modified":1755515702452,"schema":1755481737647,"topLevelUrlPattern":"*://www.empower.com/*","urlPattern":"*://*.amplitude.com/*"}
+{
+  "bugIds": [
+    "1982572"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "7d70551a-8ea3-4b54-90e1-e989664cae6c",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1755515702452,
+  "schema": 1755481737647,
+  "topLevelUrlPattern": "*://www.empower.com/*",
+  "urlPattern": "*://*.amplitude.com/*"
+}

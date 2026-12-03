@@ -1,1 +1,19 @@
-{"bugIds":["2054475"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"505767d4-30c9-4e59-b1b9-a6975d2849d6","isPrivateBrowsingOnly":true,"last_modified":1786527743036,"schema":1784340614806,"topLevelUrlPattern":"*://shop.2b2t.org/*","urlPattern":"*://headless.tebex.io/*"}
+{
+  "bugIds": [
+    "2054475"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "505767d4-30c9-4e59-b1b9-a6975d2849d6",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1786527743036,
+  "schema": 1784340614806,
+  "topLevelUrlPattern": "*://shop.2b2t.org/*",
+  "urlPattern": "*://headless.tebex.io/*"
+}

@@ -1,1 +1,17 @@
-{"bugIds":["1945841"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"277caec5-d7a8-483b-8295-01677886cbe2","last_modified":1761134093373,"schema":1761072109538,"topLevelUrlPattern":"*://sferum.ru/*","urlPattern":"*://*.vk.com/*"}
+{
+  "bugIds": [
+    "1945841"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "277caec5-d7a8-483b-8295-01677886cbe2",
+  "last_modified": 1761134093373,
+  "schema": 1761072109538,
+  "topLevelUrlPattern": "*://sferum.ru/*",
+  "urlPattern": "*://*.vk.com/*"
+}

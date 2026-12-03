@@ -1,1 +1,19 @@
-{"bugIds":["1988685"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"df34a5c6-4b08-4829-b3b6-f837f79993aa","isPrivateBrowsingOnly":true,"last_modified":1760619440640,"schema":1760598869827,"topLevelUrlPattern":"*://www.redpocket.com/*","urlPattern":"*://*.livechatinc.com/*"}
+{
+  "bugIds": [
+    "1988685"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "df34a5c6-4b08-4829-b3b6-f837f79993aa",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760619440640,
+  "schema": 1760598869827,
+  "topLevelUrlPattern": "*://www.redpocket.com/*",
+  "urlPattern": "*://*.livechatinc.com/*"
+}

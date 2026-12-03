@@ -1,1 +1,19 @@
-{"bugIds":["2033424"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"3fb06719-62e7-441a-bd15-937373f5305d","isPrivateBrowsingOnly":true,"last_modified":1778839851424,"schema":1778724610690,"topLevelUrlPattern":"*://moviedrive.hu/*","urlPattern":"*://*.vk.com/*"}
+{
+  "bugIds": [
+    "2033424"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "3fb06719-62e7-441a-bd15-937373f5305d",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1778839851424,
+  "schema": 1778724610690,
+  "topLevelUrlPattern": "*://moviedrive.hu/*",
+  "urlPattern": "*://*.vk.com/*"
+}

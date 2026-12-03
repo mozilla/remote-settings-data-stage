@@ -1,1 +1,17 @@
-{"bugIds":["1961759"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"0149119d-22aa-4833-b6a3-682040343c9d","last_modified":1761134093107,"schema":1761071260415,"topLevelUrlPattern":"*://www.fastssh.com/*","urlPattern":"*://www3.doubleclick.net/*"}
+{
+  "bugIds": [
+    "1961759"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "0149119d-22aa-4833-b6a3-682040343c9d",
+  "last_modified": 1761134093107,
+  "schema": 1761071260415,
+  "topLevelUrlPattern": "*://www.fastssh.com/*",
+  "urlPattern": "*://www3.doubleclick.net/*"
+}

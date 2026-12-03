@@ -1,1 +1,17 @@
-{"bugIds":["1933988"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"402f3a91-23e9-429e-8b41-fbf252c06de6","last_modified":1761134093260,"schema":1761072529594,"topLevelUrlPattern":"*://direct.lc.chat/*","urlPattern":"*://api.livechatinc.com/*"}
+{
+  "bugIds": [
+    "1933988"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "402f3a91-23e9-429e-8b41-fbf252c06de6",
+  "last_modified": 1761134093260,
+  "schema": 1761072529594,
+  "topLevelUrlPattern": "*://direct.lc.chat/*",
+  "urlPattern": "*://api.livechatinc.com/*"
+}

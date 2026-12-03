@@ -1,1 +1,19 @@
-{"bugIds":["2007646"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"816cb7ba-12cf-430f-a14c-75ea34149fd5","isPrivateBrowsingOnly":true,"last_modified":1768222271094,"schema":1767665410804,"topLevelUrlPattern":"*://www.hrblock.com/*","urlPattern":"*://www.datadoghq-browser-agent.com/*"}
+{
+  "bugIds": [
+    "2007646"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "816cb7ba-12cf-430f-a14c-75ea34149fd5",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1768222271094,
+  "schema": 1767665410804,
+  "topLevelUrlPattern": "*://www.hrblock.com/*",
+  "urlPattern": "*://www.datadoghq-browser-agent.com/*"
+}

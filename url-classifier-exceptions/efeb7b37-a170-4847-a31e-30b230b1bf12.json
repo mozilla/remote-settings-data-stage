@@ -1,1 +1,19 @@
-{"bugIds":["2064402"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"efeb7b37-a170-4847-a31e-30b230b1bf12","isPrivateBrowsingOnly":true,"last_modified":1787579402529,"schema":1787364611928,"topLevelUrlPattern":"*://jeetbuzz.com/*","urlPattern":"*://img.j189eb.com/*"}
+{
+  "bugIds": [
+    "2064402"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "efeb7b37-a170-4847-a31e-30b230b1bf12",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1787579402529,
+  "schema": 1787364611928,
+  "topLevelUrlPattern": "*://jeetbuzz.com/*",
+  "urlPattern": "*://img.j189eb.com/*"
+}

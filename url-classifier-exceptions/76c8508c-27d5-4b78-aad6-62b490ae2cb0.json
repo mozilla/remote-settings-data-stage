@@ -1,1 +1,19 @@
-{"bugIds":["2052832"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"76c8508c-27d5-4b78-aad6-62b490ae2cb0","isPrivateBrowsingOnly":true,"last_modified":1786527743099,"schema":1784340616422,"topLevelUrlPattern":"*://www.butcherbox.com/*","urlPattern":"*://cdn.segment.com/*"}
+{
+  "bugIds": [
+    "2052832"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "76c8508c-27d5-4b78-aad6-62b490ae2cb0",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1786527743099,
+  "schema": 1784340616422,
+  "topLevelUrlPattern": "*://www.butcherbox.com/*",
+  "urlPattern": "*://cdn.segment.com/*"
+}

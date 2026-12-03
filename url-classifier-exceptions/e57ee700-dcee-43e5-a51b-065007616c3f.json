@@ -1,1 +1,15 @@
-{"bugIds":["1940042"],"category":"convenience","classifierFeatures":["tracking-annotation"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"133.0a1\") >= 0 && env.version|versionCompare(\"135.0a1\") < 0","id":"e57ee700-dcee-43e5-a51b-065007616c3f","last_modified":1750238714377,"schema":1750238556152,"urlPattern":"*://bat.bing.com/*"}
+{
+  "bugIds": [
+    "1940042"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-annotation"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"133.0a1\") >= 0 && env.version|versionCompare(\"135.0a1\") < 0",
+  "id": "e57ee700-dcee-43e5-a51b-065007616c3f",
+  "last_modified": 1750238714377,
+  "schema": 1750238556152,
+  "urlPattern": "*://bat.bing.com/*"
+}

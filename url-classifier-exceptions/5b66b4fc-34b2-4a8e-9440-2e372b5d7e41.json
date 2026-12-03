@@ -1,1 +1,19 @@
-{"bugIds":["2035219"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"5b66b4fc-34b2-4a8e-9440-2e372b5d7e41","isPrivateBrowsingOnly":true,"last_modified":1780307074960,"schema":1780107010852,"topLevelUrlPattern":"*://ring.com/*","urlPattern":"*://apx-security.amazon.fr/*"}
+{
+  "bugIds": [
+    "2035219"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "5b66b4fc-34b2-4a8e-9440-2e372b5d7e41",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780307074960,
+  "schema": 1780107010852,
+  "topLevelUrlPattern": "*://ring.com/*",
+  "urlPattern": "*://apx-security.amazon.fr/*"
+}

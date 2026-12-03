@@ -1,1 +1,19 @@
-{"bugIds":["1997075"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"9dac0f0d-55a2-4733-b68f-439fffeabd0f","isPrivateBrowsingOnly":true,"last_modified":1762768728703,"schema":1762567814224,"topLevelUrlPattern":"*://www.theglobeandmail.com/*","urlPattern":"*://adorableattention.com/*"}
+{
+  "bugIds": [
+    "1997075"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "9dac0f0d-55a2-4733-b68f-439fffeabd0f",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1762768728703,
+  "schema": 1762567814224,
+  "topLevelUrlPattern": "*://www.theglobeandmail.com/*",
+  "urlPattern": "*://adorableattention.com/*"
+}

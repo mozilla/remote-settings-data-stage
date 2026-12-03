@@ -1,1 +1,19 @@
-{"bugIds":["2040910"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"c7cb1f54-0c31-45b5-b4fe-3328d2ab9592","isPrivateBrowsingOnly":true,"last_modified":1780396305235,"schema":1780366212014,"topLevelUrlPattern":"*://www.manoramaonline.com/*","urlPattern":"*://pagead2.googlesyndication.com/*"}
+{
+  "bugIds": [
+    "2040910"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "c7cb1f54-0c31-45b5-b4fe-3328d2ab9592",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780396305235,
+  "schema": 1780366212014,
+  "topLevelUrlPattern": "*://www.manoramaonline.com/*",
+  "urlPattern": "*://pagead2.googlesyndication.com/*"
+}

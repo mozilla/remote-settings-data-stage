@@ -1,1 +1,20 @@
-{"bugIds":["1926255"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"4f88e917-3270-4ff6-801c-3067d6398847","isPrivateBrowsingOnly":true,"last_modified":1761134092956,"schema":1761072729159,"topLevelUrlPattern":"*://abc7ny.com/*","urlPattern":"*://*.braze.com/*"}
+{
+  "bugIds": [
+    "1926255"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "4f88e917-3270-4ff6-801c-3067d6398847",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761134092956,
+  "schema": 1761072729159,
+  "topLevelUrlPattern": "*://abc7ny.com/*",
+  "urlPattern": "*://*.braze.com/*"
+}

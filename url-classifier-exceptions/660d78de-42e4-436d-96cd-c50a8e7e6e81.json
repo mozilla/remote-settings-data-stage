@@ -1,1 +1,20 @@
-{"bugIds":["1949372"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"660d78de-42e4-436d-96cd-c50a8e7e6e81","isPrivateBrowsingOnly":true,"last_modified":1761134092912,"schema":1761071898484,"topLevelUrlPattern":"*://instapundit.com/*","urlPattern":"*://trends.revcontent.com/*"}
+{
+  "bugIds": [
+    "1949372"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "660d78de-42e4-436d-96cd-c50a8e7e6e81",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761134092912,
+  "schema": 1761071898484,
+  "topLevelUrlPattern": "*://instapundit.com/*",
+  "urlPattern": "*://trends.revcontent.com/*"
+}

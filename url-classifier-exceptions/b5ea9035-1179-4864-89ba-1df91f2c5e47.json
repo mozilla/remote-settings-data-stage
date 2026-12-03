@@ -1,1 +1,19 @@
-{"bugIds":["2011475"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"b5ea9035-1179-4864-89ba-1df91f2c5e47","isPrivateBrowsingOnly":true,"last_modified":1769170239120,"schema":1769134209602,"topLevelUrlPattern":"*://learn.cantrill.io/*","urlPattern":"*://static-media.hotmart.com/*"}
+{
+  "bugIds": [
+    "2011475"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "b5ea9035-1179-4864-89ba-1df91f2c5e47",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1769170239120,
+  "schema": 1769134209602,
+  "topLevelUrlPattern": "*://learn.cantrill.io/*",
+  "urlPattern": "*://static-media.hotmart.com/*"
+}

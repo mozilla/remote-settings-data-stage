@@ -1,1 +1,35 @@
-{"bugIds":["1906062","1906635","1910356","1915376","1923558","1924990","1935932","1944342","1947404","1948891","1949365","1949386","1950395","1952236","1952256","1953121","1956274","1966582"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"fd900623-aa15-4a71-bd64-f110fa09024b","isPrivateBrowsingOnly":true,"last_modified":1761134093062,"schema":1761069360330,"urlPattern":"*://*.piano.io/*"}
+{
+  "bugIds": [
+    "1906062",
+    "1906635",
+    "1910356",
+    "1915376",
+    "1923558",
+    "1924990",
+    "1935932",
+    "1944342",
+    "1947404",
+    "1948891",
+    "1949365",
+    "1949386",
+    "1950395",
+    "1952236",
+    "1952256",
+    "1953121",
+    "1956274",
+    "1966582"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "fd900623-aa15-4a71-bd64-f110fa09024b",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761134093062,
+  "schema": 1761069360330,
+  "urlPattern": "*://*.piano.io/*"
+}

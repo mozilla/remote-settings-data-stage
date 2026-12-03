@@ -1,1 +1,19 @@
-{"bugIds":["1998651"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"eccddcdb-98d4-47ed-8c53-f9c24c637580","isPrivateBrowsingOnly":true,"last_modified":1762768728682,"schema":1762567813772,"topLevelUrlPattern":"*://timeside.com/*","urlPattern":"*://cdnwidget.judge.me/*"}
+{
+  "bugIds": [
+    "1998651"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "eccddcdb-98d4-47ed-8c53-f9c24c637580",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1762768728682,
+  "schema": 1762567813772,
+  "topLevelUrlPattern": "*://timeside.com/*",
+  "urlPattern": "*://cdnwidget.judge.me/*"
+}

@@ -1,1 +1,17 @@
-{"bugIds":["1953093"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"fb18fe8d-d608-4786-9c14-f698dee94760","last_modified":1761134093285,"schema":1761072315940,"topLevelUrlPattern":"*://inspiriert.exlibris.ch/*","urlPattern":"*://storage.content-editor.campaign.optimizely.com/*"}
+{
+  "bugIds": [
+    "1953093"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "fb18fe8d-d608-4786-9c14-f698dee94760",
+  "last_modified": 1761134093285,
+  "schema": 1761072315940,
+  "topLevelUrlPattern": "*://inspiriert.exlibris.ch/*",
+  "urlPattern": "*://storage.content-editor.campaign.optimizely.com/*"
+}

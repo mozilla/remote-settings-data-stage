@@ -1,1 +1,19 @@
-{"bugIds":["2018614"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"8fa8fe1e-9977-483e-95ce-366f92c34949","isPrivateBrowsingOnly":true,"last_modified":1772358567251,"schema":1772331014288,"topLevelUrlPattern":"*://thehounds.ca/*","urlPattern":"*://api.ola.godaddy.com/*"}
+{
+  "bugIds": [
+    "2018614"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "8fa8fe1e-9977-483e-95ce-366f92c34949",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772358567251,
+  "schema": 1772331014288,
+  "topLevelUrlPattern": "*://thehounds.ca/*",
+  "urlPattern": "*://api.ola.godaddy.com/*"
+}

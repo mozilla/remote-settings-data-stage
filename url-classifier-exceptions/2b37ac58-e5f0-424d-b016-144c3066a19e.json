@@ -1,1 +1,20 @@
-{"bugIds":["1956434"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"2b37ac58-e5f0-424d-b016-144c3066a19e","isPrivateBrowsingOnly":true,"last_modified":1761134093006,"schema":1761071261462,"topLevelUrlPattern":"*://kurasu.kyoto/*","urlPattern":"*://cdn.judge.me/*"}
+{
+  "bugIds": [
+    "1956434"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "2b37ac58-e5f0-424d-b016-144c3066a19e",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761134093006,
+  "schema": 1761071261462,
+  "topLevelUrlPattern": "*://kurasu.kyoto/*",
+  "urlPattern": "*://cdn.judge.me/*"
+}

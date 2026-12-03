@@ -1,1 +1,19 @@
-{"bugIds":["2053370"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"7a032a9d-aff9-488b-ab3f-5ab4ba1c54e5","isPrivateBrowsingOnly":true,"last_modified":1786527743070,"schema":1784340615455,"topLevelUrlPattern":"*://www.france-catholique.fr/*","urlPattern":"*://*.qiota.com/*"}
+{
+  "bugIds": [
+    "2053370"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "7a032a9d-aff9-488b-ab3f-5ab4ba1c54e5",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1786527743070,
+  "schema": 1784340615455,
+  "topLevelUrlPattern": "*://www.france-catholique.fr/*",
+  "urlPattern": "*://*.qiota.com/*"
+}

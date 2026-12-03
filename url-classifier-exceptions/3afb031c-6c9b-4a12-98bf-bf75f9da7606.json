@@ -1,1 +1,15 @@
-{"bugIds":["1911274"],"category":"convenience","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"3afb031c-6c9b-4a12-98bf-bf75f9da7606","last_modified":1764849033152,"schema":1764769398718,"topLevelUrlPattern":"*://www.dell.com/*","urlPattern":"*://*.salesforceliveagent.com/*"}
+{
+  "bugIds": [
+    "1911274"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "3afb031c-6c9b-4a12-98bf-bf75f9da7606",
+  "last_modified": 1764849033152,
+  "schema": 1764769398718,
+  "topLevelUrlPattern": "*://www.dell.com/*",
+  "urlPattern": "*://*.salesforceliveagent.com/*"
+}

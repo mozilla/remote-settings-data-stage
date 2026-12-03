@@ -1,1 +1,19 @@
-{"bugIds":["2051961"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"320ca4f5-06a8-46b7-a366-84ecffbabf90","isPrivateBrowsingOnly":true,"last_modified":1784107338412,"schema":1783131009455,"topLevelUrlPattern":"*://www.airbnb.com.sg/*","urlPattern":"*://a0.muscache.com/*"}
+{
+  "bugIds": [
+    "2051961"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "320ca4f5-06a8-46b7-a366-84ecffbabf90",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1784107338412,
+  "schema": 1783131009455,
+  "topLevelUrlPattern": "*://www.airbnb.com.sg/*",
+  "urlPattern": "*://a0.muscache.com/*"
+}

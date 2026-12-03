@@ -1,1 +1,21 @@
-{"bugIds":["1880285","1948597","1962066"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"79a0bcdd-88da-4bcc-8e27-5301b18cc746","isPrivateBrowsingOnly":true,"last_modified":1761134092717,"schema":1761071744730,"urlPattern":"*://cdn.medallia.com/*"}
+{
+  "bugIds": [
+    "1880285",
+    "1948597",
+    "1962066"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "79a0bcdd-88da-4bcc-8e27-5301b18cc746",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761134092717,
+  "schema": 1761071744730,
+  "urlPattern": "*://cdn.medallia.com/*"
+}

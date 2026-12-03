@@ -1,1 +1,16 @@
-{"bugIds":["2006873"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"c6394d10-2687-4786-b467-e9e372fc1d68","last_modified":1766402472218,"schema":1766134563037,"topLevelUrlPattern":"*://pages.charlimarie.com/*","urlPattern":"*://pages.convertkit.com/*"}
+{
+  "bugIds": [
+    "2006873"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "c6394d10-2687-4786-b467-e9e372fc1d68",
+  "last_modified": 1766402472218,
+  "schema": 1766134563037,
+  "topLevelUrlPattern": "*://pages.charlimarie.com/*",
+  "urlPattern": "*://pages.convertkit.com/*"
+}

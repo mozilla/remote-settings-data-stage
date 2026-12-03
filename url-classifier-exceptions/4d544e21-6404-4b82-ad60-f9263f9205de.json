@@ -1,1 +1,32 @@
-{"bugIds":["1897399","1911297","1912034","1915163","1916633","1920013","1923034","1923365","1924707","1926863","1938112","1942026","1947133","1947175","1950305","1952159","1954451","1967233"],"category":"baseline","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"4d544e21-6404-4b82-ad60-f9263f9205de","last_modified":1763030515115,"schema":1762954609472,"urlPattern":"*://static.hsappstatic.net/*"}
+{
+  "bugIds": [
+    "1897399",
+    "1911297",
+    "1912034",
+    "1915163",
+    "1916633",
+    "1920013",
+    "1923034",
+    "1923365",
+    "1924707",
+    "1926863",
+    "1938112",
+    "1942026",
+    "1947133",
+    "1947175",
+    "1950305",
+    "1952159",
+    "1954451",
+    "1967233"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "4d544e21-6404-4b82-ad60-f9263f9205de",
+  "last_modified": 1763030515115,
+  "schema": 1762954609472,
+  "urlPattern": "*://static.hsappstatic.net/*"
+}

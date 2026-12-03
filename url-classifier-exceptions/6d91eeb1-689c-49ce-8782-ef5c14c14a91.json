@@ -1,1 +1,19 @@
-{"bugIds":["2019249"],"category":"convenience","classifierFeatures":["emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"6d91eeb1-689c-49ce-8782-ef5c14c14a91","isPrivateBrowsingOnly":true,"last_modified":1772358567259,"schema":1772331013595,"topLevelUrlPattern":"*://help.mts-link.ru/*","urlPattern":"*://api.carrotquest.io/*"}
+{
+  "bugIds": [
+    "2019249"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "6d91eeb1-689c-49ce-8782-ef5c14c14a91",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772358567259,
+  "schema": 1772331013595,
+  "topLevelUrlPattern": "*://help.mts-link.ru/*",
+  "urlPattern": "*://api.carrotquest.io/*"
+}

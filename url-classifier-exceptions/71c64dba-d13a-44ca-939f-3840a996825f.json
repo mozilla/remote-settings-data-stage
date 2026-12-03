@@ -1,1 +1,20 @@
-{"bugIds":["1979653"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"71c64dba-d13a-44ca-939f-3840a996825f","isPrivateBrowsingOnly":true,"last_modified":1757595909535,"schema":1757580609470,"topLevelUrlPattern":"*://www.nkd.com/*","urlPattern":"*://*.scarabresearch.com/*"}
+{
+  "bugIds": [
+    "1979653"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "71c64dba-d13a-44ca-939f-3840a996825f",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1757595909535,
+  "schema": 1757580609470,
+  "topLevelUrlPattern": "*://www.nkd.com/*",
+  "urlPattern": "*://*.scarabresearch.com/*"
+}

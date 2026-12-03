@@ -1,1 +1,15 @@
-{"bugIds":["1998711"],"category":"baseline","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"023068cd-cd46-42be-9250-e5fbd2859c8f","last_modified":1762768728632,"schema":1762481751605,"topLevelUrlPattern":"*://buycycle.com/*","urlPattern":"*://cdn.optimizely.com/*"}
+{
+  "bugIds": [
+    "1998711"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "023068cd-cd46-42be-9250-e5fbd2859c8f",
+  "last_modified": 1762768728632,
+  "schema": 1762481751605,
+  "topLevelUrlPattern": "*://buycycle.com/*",
+  "urlPattern": "*://cdn.optimizely.com/*"
+}

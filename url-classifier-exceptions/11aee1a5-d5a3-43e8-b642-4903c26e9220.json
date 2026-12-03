@@ -1,1 +1,19 @@
-{"bugIds":["2022479"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"11aee1a5-d5a3-43e8-b642-4903c26e9220","isPrivateBrowsingOnly":true,"last_modified":1775661602856,"schema":1774663811201,"topLevelUrlPattern":"*://www.scheels.com/*","urlPattern":"*://cdn.optimizely.com/*"}
+{
+  "bugIds": [
+    "2022479"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "11aee1a5-d5a3-43e8-b642-4903c26e9220",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1775661602856,
+  "schema": 1774663811201,
+  "topLevelUrlPattern": "*://www.scheels.com/*",
+  "urlPattern": "*://cdn.optimizely.com/*"
+}

@@ -1,1 +1,15 @@
-{"bugIds":["2017241"],"category":"baseline","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"881adf2a-cc0c-4192-b934-ec3f78124be0","last_modified":1772358567210,"schema":1772331015297,"topLevelUrlPattern":"*://book.flybermudair.com/*","urlPattern":"*://bermudair-api.ezycommerce.sabre.com/*"}
+{
+  "bugIds": [
+    "2017241"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "881adf2a-cc0c-4192-b934-ec3f78124be0",
+  "last_modified": 1772358567210,
+  "schema": 1772331015297,
+  "topLevelUrlPattern": "*://book.flybermudair.com/*",
+  "urlPattern": "*://bermudair-api.ezycommerce.sabre.com/*"
+}

@@ -1,1 +1,15 @@
-{"bugIds":["1998372"],"category":"baseline","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"855a5418-4ff7-45fe-90a7-00e69072a7b1","last_modified":1762768728678,"schema":1762567813949,"topLevelUrlPattern":"*://b2c.voegol.com.br/*","urlPattern":"*://*.amplitude.com/*"}
+{
+  "bugIds": [
+    "1998372"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "855a5418-4ff7-45fe-90a7-00e69072a7b1",
+  "last_modified": 1762768728678,
+  "schema": 1762567813949,
+  "topLevelUrlPattern": "*://b2c.voegol.com.br/*",
+  "urlPattern": "*://*.amplitude.com/*"
+}

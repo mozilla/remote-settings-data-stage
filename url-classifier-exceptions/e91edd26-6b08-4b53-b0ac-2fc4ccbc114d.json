@@ -1,1 +1,20 @@
-{"bugIds":["1961131"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e91edd26-6b08-4b53-b0ac-2fc4ccbc114d","isPrivateBrowsingOnly":true,"last_modified":1757923927901,"schema":1757921799776,"topLevelUrlPattern":"*://www.atgtickets.com/*","urlPattern":"*://cdn.optimizely.com/*"}
+{
+  "bugIds": [
+    "1961131"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e91edd26-6b08-4b53-b0ac-2fc4ccbc114d",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1757923927901,
+  "schema": 1757921799776,
+  "topLevelUrlPattern": "*://www.atgtickets.com/*",
+  "urlPattern": "*://cdn.optimizely.com/*"
+}

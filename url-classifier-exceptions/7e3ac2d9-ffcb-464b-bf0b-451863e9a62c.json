@@ -1,1 +1,20 @@
-{"bugIds":["1794549","1968450"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"7e3ac2d9-ffcb-464b-bf0b-451863e9a62c","isPrivateBrowsingOnly":true,"last_modified":1761134092830,"schema":1761073066225,"urlPattern":"*://*.liveperson.net/*"}
+{
+  "bugIds": [
+    "1794549",
+    "1968450"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "7e3ac2d9-ffcb-464b-bf0b-451863e9a62c",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761134092830,
+  "schema": 1761073066225,
+  "urlPattern": "*://*.liveperson.net/*"
+}

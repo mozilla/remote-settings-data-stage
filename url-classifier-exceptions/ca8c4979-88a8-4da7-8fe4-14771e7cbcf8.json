@@ -1,1 +1,19 @@
-{"bugIds":["1996110"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"ca8c4979-88a8-4da7-8fe4-14771e7cbcf8","isPrivateBrowsingOnly":true,"last_modified":1762271408050,"schema":1762191169492,"topLevelUrlPattern":"*://isp.netscape.com/*","urlPattern":"*://pslca.web.aol.com/*"}
+{
+  "bugIds": [
+    "1996110"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "ca8c4979-88a8-4da7-8fe4-14771e7cbcf8",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1762271408050,
+  "schema": 1762191169492,
+  "topLevelUrlPattern": "*://isp.netscape.com/*",
+  "urlPattern": "*://pslca.web.aol.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["2016038"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"14b2b779-6478-459e-8670-d402d0a1434b","isPrivateBrowsingOnly":true,"last_modified":1772358567333,"schema":1772331016286,"topLevelUrlPattern":"*://undelete.pullpush.io/*","urlPattern":"*://api.reddit.com/*"}
+{
+  "bugIds": [
+    "2016038"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "14b2b779-6478-459e-8670-d402d0a1434b",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772358567333,
+  "schema": 1772331016286,
+  "topLevelUrlPattern": "*://undelete.pullpush.io/*",
+  "urlPattern": "*://api.reddit.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["1985016"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"971b1709-1231-4641-a42c-13cf035520a9","isPrivateBrowsingOnly":true,"last_modified":1756976639259,"schema":1756964139156,"topLevelUrlPattern":"*://app-eu1.hubspotdocuments.com/*","urlPattern":"*://app-eu1.hubspot.com/*"}
+{
+  "bugIds": [
+    "1985016"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "971b1709-1231-4641-a42c-13cf035520a9",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1756976639259,
+  "schema": 1756964139156,
+  "topLevelUrlPattern": "*://app-eu1.hubspotdocuments.com/*",
+  "urlPattern": "*://app-eu1.hubspot.com/*"
+}

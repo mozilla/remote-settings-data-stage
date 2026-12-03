@@ -1,1 +1,19 @@
-{"bugIds":["2051801"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"7a507928-311c-4b68-9e05-faa4e9cb1992","isPrivateBrowsingOnly":true,"last_modified":1783080309647,"schema":1783044611338,"topLevelUrlPattern":"*://wormax.io/*","urlPattern":"*://pagead2.googlesyndication.com/*"}
+{
+  "bugIds": [
+    "2051801"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "7a507928-311c-4b68-9e05-faa4e9cb1992",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1783080309647,
+  "schema": 1783044611338,
+  "topLevelUrlPattern": "*://wormax.io/*",
+  "urlPattern": "*://pagead2.googlesyndication.com/*"
+}

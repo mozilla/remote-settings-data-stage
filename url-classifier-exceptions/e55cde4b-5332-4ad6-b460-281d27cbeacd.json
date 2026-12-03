@@ -1,1 +1,19 @@
-{"bugIds":["2011233"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e55cde4b-5332-4ad6-b460-281d27cbeacd","isPrivateBrowsingOnly":true,"last_modified":1769170239137,"schema":1769134209921,"topLevelUrlPattern":"*://builder.aws.com/*","urlPattern":"*://ext-prod-api.cloudbuilder.region-services.aws.a2z.com/*"}
+{
+  "bugIds": [
+    "2011233"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e55cde4b-5332-4ad6-b460-281d27cbeacd",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1769170239137,
+  "schema": 1769134209921,
+  "topLevelUrlPattern": "*://builder.aws.com/*",
+  "urlPattern": "*://ext-prod-api.cloudbuilder.region-services.aws.a2z.com/*"
+}

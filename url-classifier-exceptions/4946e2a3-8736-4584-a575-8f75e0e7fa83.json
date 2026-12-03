@@ -1,1 +1,19 @@
-{"bugIds":["2036052"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"4946e2a3-8736-4584-a575-8f75e0e7fa83","isPrivateBrowsingOnly":true,"last_modified":1780307074944,"schema":1780107010574,"topLevelUrlPattern":"*://app.codegpt.co/*","urlPattern":"*://api.ipify.org/*"}
+{
+  "bugIds": [
+    "2036052"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "4946e2a3-8736-4584-a575-8f75e0e7fa83",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780307074944,
+  "schema": 1780107010574,
+  "topLevelUrlPattern": "*://app.codegpt.co/*",
+  "urlPattern": "*://api.ipify.org/*"
+}

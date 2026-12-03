@@ -1,1 +1,19 @@
-{"bugIds":["2053787"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"071dd05b-0cf9-42fb-a1e8-22f29d78363e","isPrivateBrowsingOnly":true,"last_modified":1786527743095,"schema":1784340615199,"topLevelUrlPattern":"*://www.journaldemontreal.com/*","urlPattern":"*://cdn.onesignal.com/*"}
+{
+  "bugIds": [
+    "2053787"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "071dd05b-0cf9-42fb-a1e8-22f29d78363e",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1786527743095,
+  "schema": 1784340615199,
+  "topLevelUrlPattern": "*://www.journaldemontreal.com/*",
+  "urlPattern": "*://cdn.onesignal.com/*"
+}

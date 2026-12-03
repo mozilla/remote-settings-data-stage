@@ -1,1 +1,19 @@
-{"bugIds":["1930157"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"363f7128-9eed-4e8e-9ccd-d23ccd5f835f","isPrivateBrowsingOnly":true,"last_modified":1760619440636,"schema":1760598874231,"topLevelUrlPattern":"*://edd.ca.gov/*","urlPattern":"*://*.qualtrics.com/*"}
+{
+  "bugIds": [
+    "1930157"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "363f7128-9eed-4e8e-9ccd-d23ccd5f835f",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760619440636,
+  "schema": 1760598874231,
+  "topLevelUrlPattern": "*://edd.ca.gov/*",
+  "urlPattern": "*://*.qualtrics.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["2016397"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"5264b655-3daa-47b6-9de1-e0e1d1e2e344","isPrivateBrowsingOnly":true,"last_modified":1772358567377,"schema":1772331016143,"topLevelUrlPattern":"*://www.reveddit.com/*","urlPattern":"*://oauth.reddit.com/*"}
+{
+  "bugIds": [
+    "2016397"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "5264b655-3daa-47b6-9de1-e0e1d1e2e344",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772358567377,
+  "schema": 1772331016143,
+  "topLevelUrlPattern": "*://www.reveddit.com/*",
+  "urlPattern": "*://oauth.reddit.com/*"
+}

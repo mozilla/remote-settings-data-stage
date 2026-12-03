@@ -1,1 +1,19 @@
-{"bugIds":["1973967"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"41d6f83b-14a9-4c77-b003-43e651706bea","isPrivateBrowsingOnly":true,"last_modified":1753706723209,"schema":1753458342188,"topLevelUrlPattern":"*://tarjetas.bankinterconsumerfinance.com/*","urlPattern":"*://builder-assets.unbounce.com/*"}
+{
+  "bugIds": [
+    "1973967"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "41d6f83b-14a9-4c77-b003-43e651706bea",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753706723209,
+  "schema": 1753458342188,
+  "topLevelUrlPattern": "*://tarjetas.bankinterconsumerfinance.com/*",
+  "urlPattern": "*://builder-assets.unbounce.com/*"
+}

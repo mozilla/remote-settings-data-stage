@@ -1,1 +1,20 @@
-{"bugIds":["1918616"],"category":"convenience","classifierFeatures":["tracking-protection","socialtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"78dfee6d-2d8c-46ef-8dc9-01bc0c64c8bc","isPrivateBrowsingOnly":true,"last_modified":1768222271089,"schema":1767665411339,"topLevelUrlPattern":"*://astronautique.actifforum.com/*","urlPattern":"*://pbs.twimg.com/*"}
+{
+  "bugIds": [
+    "1918616"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "78dfee6d-2d8c-46ef-8dc9-01bc0c64c8bc",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1768222271089,
+  "schema": 1767665411339,
+  "topLevelUrlPattern": "*://astronautique.actifforum.com/*",
+  "urlPattern": "*://pbs.twimg.com/*"
+}

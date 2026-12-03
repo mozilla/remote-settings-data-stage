@@ -1,1 +1,28 @@
-{"bugIds":["1912706","1913954","1916212","1916634","1916686","1916689","1916690","1924089","1925979","1930936","1937567","1950088","1974690"],"category":"convenience","classifierFeatures":["tracking-protection","socialtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"8b1f39b8-d6da-478f-9328-519b52e88e61","last_modified":1772621134614,"schema":1772621007222,"topLevelUrlPattern":"*://www.facebook.com/*","urlPattern":"*://*.apps.fbsbx.com/*"}
+{
+  "bugIds": [
+    "1912706",
+    "1913954",
+    "1916212",
+    "1916634",
+    "1916686",
+    "1916689",
+    "1916690",
+    "1924089",
+    "1925979",
+    "1930936",
+    "1937567",
+    "1950088",
+    "1974690"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "8b1f39b8-d6da-478f-9328-519b52e88e61",
+  "last_modified": 1772621134614,
+  "schema": 1772621007222,
+  "topLevelUrlPattern": "*://www.facebook.com/*",
+  "urlPattern": "*://*.apps.fbsbx.com/*"
+}

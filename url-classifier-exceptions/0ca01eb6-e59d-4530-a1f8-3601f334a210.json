@@ -1,1 +1,19 @@
-{"bugIds":["1924727"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"0ca01eb6-e59d-4530-a1f8-3601f334a210","isPrivateBrowsingOnly":true,"last_modified":1764083112517,"schema":1764036610101,"topLevelUrlPattern":"*://try.mailgun.com/*","urlPattern":"*://builder-assets.unbounce.com/*"}
+{
+  "bugIds": [
+    "1924727"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "0ca01eb6-e59d-4530-a1f8-3601f334a210",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764083112517,
+  "schema": 1764036610101,
+  "topLevelUrlPattern": "*://try.mailgun.com/*",
+  "urlPattern": "*://builder-assets.unbounce.com/*"
+}

@@ -1,1 +1,16 @@
-{"bugIds":["1979867"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"1eaa9649-e7c3-444f-8be2-099d829b115f","last_modified":1755515702504,"schema":1755481760968,"topLevelUrlPattern":"*://www.lapresse.ca/*","urlPattern":"*://*.uplynk.com/*"}
+{
+  "bugIds": [
+    "1979867"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "1eaa9649-e7c3-444f-8be2-099d829b115f",
+  "last_modified": 1755515702504,
+  "schema": 1755481760968,
+  "topLevelUrlPattern": "*://www.lapresse.ca/*",
+  "urlPattern": "*://*.uplynk.com/*"
+}

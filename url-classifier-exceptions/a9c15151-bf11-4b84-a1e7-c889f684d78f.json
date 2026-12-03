@@ -1,1 +1,20 @@
-{"bugIds":["1980907"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"a9c15151-bf11-4b84-a1e7-c889f684d78f","isPrivateBrowsingOnly":true,"last_modified":1755515702507,"schema":1755481753153,"topLevelUrlPattern":"*://www.kjrh.com/*","urlPattern":"*://*.uplynk.com/*"}
+{
+  "bugIds": [
+    "1980907"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "a9c15151-bf11-4b84-a1e7-c889f684d78f",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1755515702507,
+  "schema": 1755481753153,
+  "topLevelUrlPattern": "*://www.kjrh.com/*",
+  "urlPattern": "*://*.uplynk.com/*"
+}

@@ -1,1 +1,17 @@
-{"bugIds":["1929890"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"8cdccb02-39d7-4921-acb0-d4ca0d4a9dfe","last_modified":1761134093278,"schema":1761072635649,"topLevelUrlPattern":"*://knowyourmeme.com/*","urlPattern":"*://www.tiktok.com/*"}
+{
+  "bugIds": [
+    "1929890"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "8cdccb02-39d7-4921-acb0-d4ca0d4a9dfe",
+  "last_modified": 1761134093278,
+  "schema": 1761072635649,
+  "topLevelUrlPattern": "*://knowyourmeme.com/*",
+  "urlPattern": "*://www.tiktok.com/*"
+}

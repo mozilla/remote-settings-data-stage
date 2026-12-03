@@ -1,1 +1,19 @@
-{"bugIds":["2022822"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"cc2e85be-5171-4965-9098-544674c55fc4","isPrivateBrowsingOnly":true,"last_modified":1775661602847,"schema":1774663811066,"topLevelUrlPattern":"*://nitter.space/*","urlPattern":"*://*.twimg.com/*"}
+{
+  "bugIds": [
+    "2022822"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "cc2e85be-5171-4965-9098-544674c55fc4",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1775661602847,
+  "schema": 1774663811066,
+  "topLevelUrlPattern": "*://nitter.space/*",
+  "urlPattern": "*://*.twimg.com/*"
+}

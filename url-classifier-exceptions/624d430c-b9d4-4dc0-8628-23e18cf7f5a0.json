@@ -1,1 +1,17 @@
-{"bugIds":["1958475"],"category":"baseline","classifierFeatures":["emailtracking-protection","tracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"624d430c-b9d4-4dc0-8628-23e18cf7f5a0","last_modified":1761134093385,"schema":1761070952392,"topLevelUrlPattern":"*://www.petsmart.com/*","urlPattern":"*://js.afterpay.com/*"}
+{
+  "bugIds": [
+    "1958475"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "emailtracking-protection",
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "624d430c-b9d4-4dc0-8628-23e18cf7f5a0",
+  "last_modified": 1761134093385,
+  "schema": 1761070952392,
+  "topLevelUrlPattern": "*://www.petsmart.com/*",
+  "urlPattern": "*://js.afterpay.com/*"
+}

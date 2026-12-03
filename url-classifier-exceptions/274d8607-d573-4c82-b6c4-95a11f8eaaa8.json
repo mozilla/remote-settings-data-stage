@@ -1,1 +1,19 @@
-{"bugIds":["2009676"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"274d8607-d573-4c82-b6c4-95a11f8eaaa8","isPrivateBrowsingOnly":true,"last_modified":1768388543945,"schema":1768356612667,"topLevelUrlPattern":"*://www.fisherpaykel.com/*","urlPattern":"*://*.channeladvisor.com/*"}
+{
+  "bugIds": [
+    "2009676"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "274d8607-d573-4c82-b6c4-95a11f8eaaa8",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1768388543945,
+  "schema": 1768356612667,
+  "topLevelUrlPattern": "*://www.fisherpaykel.com/*",
+  "urlPattern": "*://*.channeladvisor.com/*"
+}

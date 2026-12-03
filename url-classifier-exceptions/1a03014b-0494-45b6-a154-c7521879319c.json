@@ -1,1 +1,19 @@
-{"bugIds":["2000151"],"category":"convenience","classifierFeatures":["emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"1a03014b-0494-45b6-a154-c7521879319c","isPrivateBrowsingOnly":true,"last_modified":1763576321227,"schema":1763431811695,"topLevelUrlPattern":"*://thethinkingshop.org/*","urlPattern":"*://app.bentonow.com/*"}
+{
+  "bugIds": [
+    "2000151"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "1a03014b-0494-45b6-a154-c7521879319c",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1763576321227,
+  "schema": 1763431811695,
+  "topLevelUrlPattern": "*://thethinkingshop.org/*",
+  "urlPattern": "*://app.bentonow.com/*"
+}

@@ -1,1 +1,17 @@
-{"bugIds":["1908647"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"206405ed-b812-442c-a4e4-52a2c2862107","last_modified":1761134093424,"schema":1761072703823,"topLevelUrlPattern":"*://www.whittard.co.uk/*","urlPattern":"*://*.bc0a.com/*"}
+{
+  "bugIds": [
+    "1908647"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "206405ed-b812-442c-a4e4-52a2c2862107",
+  "last_modified": 1761134093424,
+  "schema": 1761072703823,
+  "topLevelUrlPattern": "*://www.whittard.co.uk/*",
+  "urlPattern": "*://*.bc0a.com/*"
+}

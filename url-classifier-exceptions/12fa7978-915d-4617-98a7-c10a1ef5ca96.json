@@ -1,1 +1,19 @@
-{"bugIds":["2015392"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"12fa7978-915d-4617-98a7-c10a1ef5ca96","isPrivateBrowsingOnly":true,"last_modified":1772358567214,"schema":1772331016975,"topLevelUrlPattern":"*://www.skechers.com/*","urlPattern":"*://edge.curalate.com/*"}
+{
+  "bugIds": [
+    "2015392"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "12fa7978-915d-4617-98a7-c10a1ef5ca96",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772358567214,
+  "schema": 1772331016975,
+  "topLevelUrlPattern": "*://www.skechers.com/*",
+  "urlPattern": "*://edge.curalate.com/*"
+}

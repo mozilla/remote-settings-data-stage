@@ -1,1 +1,20 @@
-{"bugIds":["1983620"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"ee7ef25d-7fb5-4871-81fd-a7ebbf9e78b5","isPrivateBrowsingOnly":true,"last_modified":1757595909528,"schema":1757580608688,"topLevelUrlPattern":"*://nenepark.org.uk/*","urlPattern":"*://api.aws.parking.godaddy.com/*"}
+{
+  "bugIds": [
+    "1983620"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "ee7ef25d-7fb5-4871-81fd-a7ebbf9e78b5",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1757595909528,
+  "schema": 1757580608688,
+  "topLevelUrlPattern": "*://nenepark.org.uk/*",
+  "urlPattern": "*://api.aws.parking.godaddy.com/*"
+}

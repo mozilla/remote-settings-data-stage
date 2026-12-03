@@ -1,1 +1,20 @@
-{"bugIds":["1980125"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"14cf4e05-b822-4e56-876e-c030d0f0d787","isPrivateBrowsingOnly":true,"last_modified":1755515702473,"schema":1755481757644,"topLevelUrlPattern":"*://twstalker.com/*","urlPattern":"*://*.twimg.com/*"}
+{
+  "bugIds": [
+    "1980125"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "14cf4e05-b822-4e56-876e-c030d0f0d787",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1755515702473,
+  "schema": 1755481757644,
+  "topLevelUrlPattern": "*://twstalker.com/*",
+  "urlPattern": "*://*.twimg.com/*"
+}

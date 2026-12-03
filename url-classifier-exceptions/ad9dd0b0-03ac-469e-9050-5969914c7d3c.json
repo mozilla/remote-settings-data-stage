@@ -1,1 +1,20 @@
-{"bugIds":["2024750"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"ad9dd0b0-03ac-469e-9050-5969914c7d3c","isPrivateBrowsingOnly":true,"last_modified":1775661602807,"schema":1774663810400,"topLevelUrlPattern":"*://www.thestar.com/*","urlPattern":"*://cdn.viafoura.net/*"}
+{
+  "bugIds": [
+    "2024750"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "ad9dd0b0-03ac-469e-9050-5969914c7d3c",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1775661602807,
+  "schema": 1774663810400,
+  "topLevelUrlPattern": "*://www.thestar.com/*",
+  "urlPattern": "*://cdn.viafoura.net/*"
+}

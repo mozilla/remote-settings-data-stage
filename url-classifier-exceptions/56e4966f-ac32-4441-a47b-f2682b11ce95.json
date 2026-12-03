@@ -1,1 +1,19 @@
-{"bugIds":["1964942"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"56e4966f-ac32-4441-a47b-f2682b11ce95","isPrivateBrowsingOnly":true,"last_modified":1753717724776,"schema":1753706723507,"topLevelUrlPattern":"*://nctueconsumerportal.com/*","urlPattern":"*://api.ipify.org/*"}
+{
+  "bugIds": [
+    "1964942"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "56e4966f-ac32-4441-a47b-f2682b11ce95",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753717724776,
+  "schema": 1753706723507,
+  "topLevelUrlPattern": "*://nctueconsumerportal.com/*",
+  "urlPattern": "*://api.ipify.org/*"
+}

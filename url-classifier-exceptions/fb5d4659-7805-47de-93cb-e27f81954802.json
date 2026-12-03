@@ -1,1 +1,15 @@
-{"bugIds":["2032026"],"category":"baseline","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"fb5d4659-7805-47de-93cb-e27f81954802","last_modified":1776671799595,"schema":1776478208570,"topLevelUrlPattern":"*://www.watchuseek.com/*","urlPattern":"*://static.criteo.net/*"}
+{
+  "bugIds": [
+    "2032026"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "fb5d4659-7805-47de-93cb-e27f81954802",
+  "last_modified": 1776671799595,
+  "schema": 1776478208570,
+  "topLevelUrlPattern": "*://www.watchuseek.com/*",
+  "urlPattern": "*://static.criteo.net/*"
+}

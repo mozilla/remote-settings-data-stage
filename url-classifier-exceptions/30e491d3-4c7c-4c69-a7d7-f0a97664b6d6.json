@@ -1,1 +1,19 @@
-{"bugIds":["2064669"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"30e491d3-4c7c-4c69-a7d7-f0a97664b6d6","isPrivateBrowsingOnly":true,"last_modified":1787579402519,"schema":1787364611816,"topLevelUrlPattern":"*://www.fram.com/*","urlPattern":"*://*.livechatinc.com/*"}
+{
+  "bugIds": [
+    "2064669"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "30e491d3-4c7c-4c69-a7d7-f0a97664b6d6",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1787579402519,
+  "schema": 1787364611816,
+  "topLevelUrlPattern": "*://www.fram.com/*",
+  "urlPattern": "*://*.livechatinc.com/*"
+}

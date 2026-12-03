@@ -1,1 +1,19 @@
-{"bugIds":["2040884"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e9c0d169-5012-4070-bec7-45799990e2c4","isPrivateBrowsingOnly":true,"last_modified":1779380519520,"schema":1779329410850,"topLevelUrlPattern":"*://www.alltrails.com/*","urlPattern":"*://www.datadoghq-browser-agent.com/*"}
+{
+  "bugIds": [
+    "2040884"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e9c0d169-5012-4070-bec7-45799990e2c4",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1779380519520,
+  "schema": 1779329410850,
+  "topLevelUrlPattern": "*://www.alltrails.com/*",
+  "urlPattern": "*://www.datadoghq-browser-agent.com/*"
+}

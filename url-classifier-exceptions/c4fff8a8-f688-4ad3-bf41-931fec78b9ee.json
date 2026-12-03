@@ -1,1 +1,17 @@
-{"bugIds":["1877455"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"c4fff8a8-f688-4ad3-bf41-931fec78b9ee","last_modified":1761134093302,"schema":1761071867959,"topLevelUrlPattern":"*://www.lebonbon.fr/*","urlPattern":"*://*.googlesyndication.com/*"}
+{
+  "bugIds": [
+    "1877455"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "c4fff8a8-f688-4ad3-bf41-931fec78b9ee",
+  "last_modified": 1761134093302,
+  "schema": 1761071867959,
+  "topLevelUrlPattern": "*://www.lebonbon.fr/*",
+  "urlPattern": "*://*.googlesyndication.com/*"
+}

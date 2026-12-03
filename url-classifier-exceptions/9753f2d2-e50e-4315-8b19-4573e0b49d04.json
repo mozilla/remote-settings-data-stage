@@ -1,1 +1,20 @@
-{"bugIds":["2044934"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"9753f2d2-e50e-4315-8b19-4573e0b49d04","isPrivateBrowsingOnly":true,"last_modified":1781274423723,"schema":1781230217040,"topLevelUrlPattern":"*://theprovince.com/*","urlPattern":"*://www.npttech.com/*"}
+{
+  "bugIds": [
+    "2044934"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "9753f2d2-e50e-4315-8b19-4573e0b49d04",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1781274423723,
+  "schema": 1781230217040,
+  "topLevelUrlPattern": "*://theprovince.com/*",
+  "urlPattern": "*://www.npttech.com/*"
+}

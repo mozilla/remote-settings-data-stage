@@ -1,1 +1,20 @@
-{"bugIds":["1921456"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"a30d1f3d-ac7c-4d36-881f-946bb52756ae","isPrivateBrowsingOnly":true,"last_modified":1761134092856,"schema":1761071479428,"topLevelUrlPattern":"*://fuliba2023.net/*","urlPattern":"*://image.baidu.com/*"}
+{
+  "bugIds": [
+    "1921456"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "a30d1f3d-ac7c-4d36-881f-946bb52756ae",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761134092856,
+  "schema": 1761071479428,
+  "topLevelUrlPattern": "*://fuliba2023.net/*",
+  "urlPattern": "*://image.baidu.com/*"
+}

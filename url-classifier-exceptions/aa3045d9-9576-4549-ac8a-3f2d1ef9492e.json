@@ -1,1 +1,19 @@
-{"bugIds":["2009322"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"aa3045d9-9576-4549-ac8a-3f2d1ef9492e","isPrivateBrowsingOnly":true,"last_modified":1768388543950,"schema":1768356612817,"topLevelUrlPattern":"*://preferences.myrocket.com/*","urlPattern":"*://cdn.segment.com/*"}
+{
+  "bugIds": [
+    "2009322"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "aa3045d9-9576-4549-ac8a-3f2d1ef9492e",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1768388543950,
+  "schema": 1768356612817,
+  "topLevelUrlPattern": "*://preferences.myrocket.com/*",
+  "urlPattern": "*://cdn.segment.com/*"
+}

@@ -1,1 +1,15 @@
-{"bugIds":["1979292"],"category":"convenience","classifierFeatures":["emailtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"7ae60dce-eb83-4aca-9f72-ecad8980989c","last_modified":1773654000082,"schema":1773454207755,"topLevelUrlPattern":"*://www.sparkasse.at/*","urlPattern":"*://erste-digital-gmbh-rec-at-production-t1cud7tl-at-job-bo4264c7d2.cfapps.eu11.hana.ondemand.com/*"}
+{
+  "bugIds": [
+    "1979292"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "emailtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "7ae60dce-eb83-4aca-9f72-ecad8980989c",
+  "last_modified": 1773654000082,
+  "schema": 1773454207755,
+  "topLevelUrlPattern": "*://www.sparkasse.at/*",
+  "urlPattern": "*://erste-digital-gmbh-rec-at-production-t1cud7tl-at-job-bo4264c7d2.cfapps.eu11.hana.ondemand.com/*"
+}

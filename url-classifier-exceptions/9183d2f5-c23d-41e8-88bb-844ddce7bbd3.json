@@ -1,1 +1,19 @@
-{"bugIds":["1975740"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"9183d2f5-c23d-41e8-88bb-844ddce7bbd3","isPrivateBrowsingOnly":true,"last_modified":1753706723202,"schema":1753458332594,"topLevelUrlPattern":"*://monumentmetals.com/*","urlPattern":"*://monumentmetals.attn.tv/*"}
+{
+  "bugIds": [
+    "1975740"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "9183d2f5-c23d-41e8-88bb-844ddce7bbd3",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753706723202,
+  "schema": 1753458332594,
+  "topLevelUrlPattern": "*://monumentmetals.com/*",
+  "urlPattern": "*://monumentmetals.attn.tv/*"
+}

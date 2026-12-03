@@ -1,1 +1,19 @@
-{"bugIds":["2003447"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"eb90d7cd-0ddb-4685-834d-750f72d0ab58","isPrivateBrowsingOnly":true,"last_modified":1765787982068,"schema":1765764611089,"topLevelUrlPattern":"*://www.marklevinshow.com/*","urlPattern":"*://*.pdst.fm/*"}
+{
+  "bugIds": [
+    "2003447"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "eb90d7cd-0ddb-4685-834d-750f72d0ab58",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1765787982068,
+  "schema": 1765764611089,
+  "topLevelUrlPattern": "*://www.marklevinshow.com/*",
+  "urlPattern": "*://*.pdst.fm/*"
+}

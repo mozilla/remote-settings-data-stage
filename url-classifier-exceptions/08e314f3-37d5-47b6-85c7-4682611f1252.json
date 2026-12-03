@@ -1,1 +1,19 @@
-{"bugIds":["1977345"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"08e314f3-37d5-47b6-85c7-4682611f1252","isPrivateBrowsingOnly":true,"last_modified":1753706723109,"schema":1753458321313,"topLevelUrlPattern":"*://www.shape.com/*","urlPattern":"*://*.lightboxcdn.com/*"}
+{
+  "bugIds": [
+    "1977345"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "08e314f3-37d5-47b6-85c7-4682611f1252",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753706723109,
+  "schema": 1753458321313,
+  "topLevelUrlPattern": "*://www.shape.com/*",
+  "urlPattern": "*://*.lightboxcdn.com/*"
+}

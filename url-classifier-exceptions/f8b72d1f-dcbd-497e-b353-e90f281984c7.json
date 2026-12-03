@@ -1,1 +1,19 @@
-{"bugIds":["2001597"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"f8b72d1f-dcbd-497e-b353-e90f281984c7","isPrivateBrowsingOnly":true,"last_modified":1764083112457,"schema":1763777409823,"topLevelUrlPattern":"*://page.tecplot.com/*","urlPattern":"*://cdn-us.clickdimensions.com/*"}
+{
+  "bugIds": [
+    "2001597"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "f8b72d1f-dcbd-497e-b353-e90f281984c7",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764083112457,
+  "schema": 1763777409823,
+  "topLevelUrlPattern": "*://page.tecplot.com/*",
+  "urlPattern": "*://cdn-us.clickdimensions.com/*"
+}

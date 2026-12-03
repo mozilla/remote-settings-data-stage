@@ -1,1 +1,19 @@
-{"bugIds":["2004725"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"22011871-8161-4627-9e02-f51dc8fa8ffc","isPrivateBrowsingOnly":true,"last_modified":1765787982012,"schema":1765764610180,"topLevelUrlPattern":"*://tvtropes.org/*","urlPattern":"*://*.bigcrunch.com/*"}
+{
+  "bugIds": [
+    "2004725"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "22011871-8161-4627-9e02-f51dc8fa8ffc",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1765787982012,
+  "schema": 1765764610180,
+  "topLevelUrlPattern": "*://tvtropes.org/*",
+  "urlPattern": "*://*.bigcrunch.com/*"
+}

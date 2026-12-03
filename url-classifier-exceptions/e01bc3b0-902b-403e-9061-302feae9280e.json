@@ -1,1 +1,17 @@
-{"bugIds":["1953071"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"e01bc3b0-902b-403e-9061-302feae9280e","last_modified":1761134093397,"schema":1761072200651,"topLevelUrlPattern":"*://xstalk.com/*","urlPattern":"*://pbs.twimg.com/*"}
+{
+  "bugIds": [
+    "1953071"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "e01bc3b0-902b-403e-9061-302feae9280e",
+  "last_modified": 1761134093397,
+  "schema": 1761072200651,
+  "topLevelUrlPattern": "*://xstalk.com/*",
+  "urlPattern": "*://pbs.twimg.com/*"
+}

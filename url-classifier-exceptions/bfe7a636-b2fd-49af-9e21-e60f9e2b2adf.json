@@ -1,1 +1,17 @@
-{"bugIds":["1910549"],"category":"convenience","classifierFeatures":["socialtracking-protection","tracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"bfe7a636-b2fd-49af-9e21-e60f9e2b2adf","last_modified":1762271408069,"schema":1762269072517,"topLevelUrlPattern":"*://togetter.com/*","urlPattern":"*://pbs.twimg.com/*"}
+{
+  "bugIds": [
+    "1910549"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "socialtracking-protection",
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "bfe7a636-b2fd-49af-9e21-e60f9e2b2adf",
+  "last_modified": 1762271408069,
+  "schema": 1762269072517,
+  "topLevelUrlPattern": "*://togetter.com/*",
+  "urlPattern": "*://pbs.twimg.com/*"
+}

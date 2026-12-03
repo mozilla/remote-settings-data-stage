@@ -1,1 +1,19 @@
-{"bugIds":["1971940"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"9a086918-94c6-4623-8245-c81acfd16f98","isPrivateBrowsingOnly":true,"last_modified":1753706723308,"schema":1753458348361,"topLevelUrlPattern":"*://www.eastbaytimes.com/*","urlPattern":"*://portal.cityspark.com/*"}
+{
+  "bugIds": [
+    "1971940"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "9a086918-94c6-4623-8245-c81acfd16f98",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753706723308,
+  "schema": 1753458348361,
+  "topLevelUrlPattern": "*://www.eastbaytimes.com/*",
+  "urlPattern": "*://portal.cityspark.com/*"
+}

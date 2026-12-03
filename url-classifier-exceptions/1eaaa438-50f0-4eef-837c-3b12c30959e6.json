@@ -1,1 +1,19 @@
-{"bugIds":["1992400"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"1eaaa438-50f0-4eef-837c-3b12c30959e6","isPrivateBrowsingOnly":true,"last_modified":1759759606356,"schema":1759758988625,"topLevelUrlPattern":"*://www.deejay.it/*","urlPattern":"*://static.chartbeat.com/*"}
+{
+  "bugIds": [
+    "1992400"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "1eaaa438-50f0-4eef-837c-3b12c30959e6",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1759759606356,
+  "schema": 1759758988625,
+  "topLevelUrlPattern": "*://www.deejay.it/*",
+  "urlPattern": "*://static.chartbeat.com/*"
+}

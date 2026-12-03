@@ -1,1 +1,19 @@
-{"bugIds":["2028903"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"262c8d16-ce69-49be-8c96-82d121cf3918","isPrivateBrowsingOnly":true,"last_modified":1776073376707,"schema":1775873415385,"topLevelUrlPattern":"*://info.landstar.com/*","urlPattern":"*://cdn-aorpci12.actonsoftware.com/*"}
+{
+  "bugIds": [
+    "2028903"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "262c8d16-ce69-49be-8c96-82d121cf3918",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1776073376707,
+  "schema": 1775873415385,
+  "topLevelUrlPattern": "*://info.landstar.com/*",
+  "urlPattern": "*://cdn-aorpci12.actonsoftware.com/*"
+}

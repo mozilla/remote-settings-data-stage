@@ -1,1 +1,32 @@
-{"bugIds":["1906062","1906635","1910356","1915376","1923558","1924990","1935932","1944342","1947404","1948891","1949365","1949386","1950395","1952236","1952256","1953121","1956274","1966582"],"category":"baseline","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"e0447088-b2cb-4693-8535-1a7ca1afa6df","last_modified":1761134093103,"schema":1761069367119,"urlPattern":"*://*.piano.io/*"}
+{
+  "bugIds": [
+    "1906062",
+    "1906635",
+    "1910356",
+    "1915376",
+    "1923558",
+    "1924990",
+    "1935932",
+    "1944342",
+    "1947404",
+    "1948891",
+    "1949365",
+    "1949386",
+    "1950395",
+    "1952236",
+    "1952256",
+    "1953121",
+    "1956274",
+    "1966582"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "e0447088-b2cb-4693-8535-1a7ca1afa6df",
+  "last_modified": 1761134093103,
+  "schema": 1761069367119,
+  "urlPattern": "*://*.piano.io/*"
+}

@@ -1,1 +1,16 @@
-{"bugIds":["2046424"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"d68c628a-f1ee-43da-a583-35e5e1084775","last_modified":1781274423713,"schema":1781230214324,"topLevelUrlPattern":"*://noithatmego.com/*","urlPattern":"*://bizweb.dktcdn.net/*"}
+{
+  "bugIds": [
+    "2046424"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "d68c628a-f1ee-43da-a583-35e5e1084775",
+  "last_modified": 1781274423713,
+  "schema": 1781230214324,
+  "topLevelUrlPattern": "*://noithatmego.com/*",
+  "urlPattern": "*://bizweb.dktcdn.net/*"
+}

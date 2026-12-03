@@ -1,1 +1,19 @@
-{"bugIds":["1985490"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"371a1075-9869-4a6f-831c-70afb5704b4d","isPrivateBrowsingOnly":true,"last_modified":1756976639252,"schema":1756964136914,"topLevelUrlPattern":"*://www.muji.us/*","urlPattern":"*://swymstore-v3premium-01.swymrelay.com/*"}
+{
+  "bugIds": [
+    "1985490"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "371a1075-9869-4a6f-831c-70afb5704b4d",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1756976639252,
+  "schema": 1756964136914,
+  "topLevelUrlPattern": "*://www.muji.us/*",
+  "urlPattern": "*://swymstore-v3premium-01.swymrelay.com/*"
+}

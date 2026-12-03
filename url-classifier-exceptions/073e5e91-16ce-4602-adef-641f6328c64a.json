@@ -1,1 +1,19 @@
-{"bugIds":["2050020"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"073e5e91-16ce-4602-adef-641f6328c64a","isPrivateBrowsingOnly":true,"last_modified":1782468029551,"schema":1782353412215,"topLevelUrlPattern":"*://www.portalinmobiliario.com/*","urlPattern":"*://http2.mlstatic.com/*"}
+{
+  "bugIds": [
+    "2050020"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "073e5e91-16ce-4602-adef-641f6328c64a",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1782468029551,
+  "schema": 1782353412215,
+  "topLevelUrlPattern": "*://www.portalinmobiliario.com/*",
+  "urlPattern": "*://http2.mlstatic.com/*"
+}

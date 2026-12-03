@@ -1,1 +1,17 @@
-{"bugIds":["1828602"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"6b27ea4b-f2ab-478c-a388-257d1a62378f","last_modified":1761134093282,"schema":1761072045744,"topLevelUrlPattern":"*://www.ourtime.com/*","urlPattern":"*://cdn.services.match.com/*"}
+{
+  "bugIds": [
+    "1828602"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "6b27ea4b-f2ab-478c-a388-257d1a62378f",
+  "last_modified": 1761134093282,
+  "schema": 1761072045744,
+  "topLevelUrlPattern": "*://www.ourtime.com/*",
+  "urlPattern": "*://cdn.services.match.com/*"
+}

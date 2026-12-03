@@ -1,1 +1,17 @@
-{"bugIds":["1910634"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"fd37c441-469a-4f82-a0ad-7ecbd8edbc78","last_modified":1761134093428,"schema":1761072728543,"topLevelUrlPattern":"*://www.outdoorsy.com/*","urlPattern":"*://cdn.segment.com/*"}
+{
+  "bugIds": [
+    "1910634"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "fd37c441-469a-4f82-a0ad-7ecbd8edbc78",
+  "last_modified": 1761134093428,
+  "schema": 1761072728543,
+  "topLevelUrlPattern": "*://www.outdoorsy.com/*",
+  "urlPattern": "*://cdn.segment.com/*"
+}

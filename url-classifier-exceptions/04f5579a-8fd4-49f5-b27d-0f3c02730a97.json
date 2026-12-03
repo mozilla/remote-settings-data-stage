@@ -1,1 +1,20 @@
-{"bugIds":["1926255"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"04f5579a-8fd4-49f5-b27d-0f3c02730a97","isPrivateBrowsingOnly":true,"last_modified":1761134092967,"schema":1761072772928,"topLevelUrlPattern":"*://abc7ny.com/*","urlPattern":"*://js.appboycdn.com/*"}
+{
+  "bugIds": [
+    "1926255"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "04f5579a-8fd4-49f5-b27d-0f3c02730a97",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761134092967,
+  "schema": 1761072772928,
+  "topLevelUrlPattern": "*://abc7ny.com/*",
+  "urlPattern": "*://js.appboycdn.com/*"
+}

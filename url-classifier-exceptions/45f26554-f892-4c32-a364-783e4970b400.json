@@ -1,1 +1,24 @@
-{"bugIds":["1907312","1946246","1950365","1980625","1951952","1952145","1952148"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"45f26554-f892-4c32-a364-783e4970b400","isPrivateBrowsingOnly":true,"last_modified":1764083112406,"schema":1763744274359,"urlPattern":"*://static-forms.klaviyo.com/*"}
+{
+  "bugIds": [
+    "1907312",
+    "1946246",
+    "1950365",
+    "1980625",
+    "1951952",
+    "1952145",
+    "1952148"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "45f26554-f892-4c32-a364-783e4970b400",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764083112406,
+  "schema": 1763744274359,
+  "urlPattern": "*://static-forms.klaviyo.com/*"
+}

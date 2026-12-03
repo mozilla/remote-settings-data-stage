@@ -1,1 +1,19 @@
-{"bugIds":["2038997"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"3446a194-c6b4-4567-bdd9-aa23d56caacd","isPrivateBrowsingOnly":true,"last_modified":1780049728415,"schema":1779934209501,"topLevelUrlPattern":"*://expatexplorer.hsbc.com/*","urlPattern":"*://tags.tiqcdn.com/*"}
+{
+  "bugIds": [
+    "2038997"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "3446a194-c6b4-4567-bdd9-aa23d56caacd",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780049728415,
+  "schema": 1779934209501,
+  "topLevelUrlPattern": "*://expatexplorer.hsbc.com/*",
+  "urlPattern": "*://tags.tiqcdn.com/*"
+}

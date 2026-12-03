@@ -1,1 +1,19 @@
-{"bugIds":["2002722"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"a7ec8ef8-d017-4ac5-ae72-c32447b00b3b","isPrivateBrowsingOnly":true,"last_modified":1764670664960,"schema":1764641413293,"topLevelUrlPattern":"*://www.fravega.com/*","urlPattern":"*://vtexid.vtex.com.br/*"}
+{
+  "bugIds": [
+    "2002722"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "a7ec8ef8-d017-4ac5-ae72-c32447b00b3b",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764670664960,
+  "schema": 1764641413293,
+  "topLevelUrlPattern": "*://www.fravega.com/*",
+  "urlPattern": "*://vtexid.vtex.com.br/*"
+}

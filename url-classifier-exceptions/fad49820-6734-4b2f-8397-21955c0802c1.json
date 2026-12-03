@@ -1,1 +1,19 @@
-{"bugIds":["1988698"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"fad49820-6734-4b2f-8397-21955c0802c1","isPrivateBrowsingOnly":true,"last_modified":1760619440727,"schema":1760598869124,"topLevelUrlPattern":"*://www.meczyki.pl/*","urlPattern":"*://cdn.onnetwork.tv/*"}
+{
+  "bugIds": [
+    "1988698"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "fad49820-6734-4b2f-8397-21955c0802c1",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760619440727,
+  "schema": 1760598869124,
+  "topLevelUrlPattern": "*://www.meczyki.pl/*",
+  "urlPattern": "*://cdn.onnetwork.tv/*"
+}

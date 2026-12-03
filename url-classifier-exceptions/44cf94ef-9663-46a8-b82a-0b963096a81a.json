@@ -1,1 +1,19 @@
-{"bugIds":["1985981"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"44cf94ef-9663-46a8-b82a-0b963096a81a","isPrivateBrowsingOnly":true,"last_modified":1756976639197,"schema":1756964133902,"topLevelUrlPattern":"*://www.totalenergies.es/*","urlPattern":"*://api.ipify.org/*"}
+{
+  "bugIds": [
+    "1985981"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "44cf94ef-9663-46a8-b82a-0b963096a81a",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1756976639197,
+  "schema": 1756964133902,
+  "topLevelUrlPattern": "*://www.totalenergies.es/*",
+  "urlPattern": "*://api.ipify.org/*"
+}

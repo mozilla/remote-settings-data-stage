@@ -1,1 +1,20 @@
-{"bugIds":["2045270"],"category":"convenience","classifierFeatures":["tracking-protection","fingerprinting-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"d27e25d9-1fba-4d4e-b13a-acb6a720b2a1","isPrivateBrowsingOnly":true,"last_modified":1781274423701,"schema":1781230216126,"topLevelUrlPattern":"*://tw.istayreal.com/*","urlPattern":"*://*.cdn.91app.com/*"}
+{
+  "bugIds": [
+    "2045270"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "fingerprinting-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "d27e25d9-1fba-4d4e-b13a-acb6a720b2a1",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1781274423701,
+  "schema": 1781230216126,
+  "topLevelUrlPattern": "*://tw.istayreal.com/*",
+  "urlPattern": "*://*.cdn.91app.com/*"
+}

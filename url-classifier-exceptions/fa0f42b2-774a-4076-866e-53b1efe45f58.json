@@ -1,1 +1,19 @@
-{"bugIds":["2019226"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"fa0f42b2-774a-4076-866e-53b1efe45f58","isPrivateBrowsingOnly":true,"last_modified":1772358567271,"schema":1772331013732,"topLevelUrlPattern":"*://strick-anleitung.com/*","urlPattern":"*://pagead2.googlesyndication.com/*"}
+{
+  "bugIds": [
+    "2019226"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "fa0f42b2-774a-4076-866e-53b1efe45f58",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772358567271,
+  "schema": 1772331013732,
+  "topLevelUrlPattern": "*://strick-anleitung.com/*",
+  "urlPattern": "*://pagead2.googlesyndication.com/*"
+}

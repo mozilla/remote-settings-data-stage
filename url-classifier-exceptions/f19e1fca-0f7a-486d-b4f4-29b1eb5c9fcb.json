@@ -1,1 +1,20 @@
-{"bugIds":["2023881"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"f19e1fca-0f7a-486d-b4f4-29b1eb5c9fcb","isPrivateBrowsingOnly":true,"last_modified":1775661602817,"schema":1774663810537,"topLevelUrlPattern":"*://www.vandaaginside.nl/*","urlPattern":"*://*.fwmrm.net/*"}
+{
+  "bugIds": [
+    "2023881"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "f19e1fca-0f7a-486d-b4f4-29b1eb5c9fcb",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1775661602817,
+  "schema": 1774663810537,
+  "topLevelUrlPattern": "*://www.vandaaginside.nl/*",
+  "urlPattern": "*://*.fwmrm.net/*"
+}

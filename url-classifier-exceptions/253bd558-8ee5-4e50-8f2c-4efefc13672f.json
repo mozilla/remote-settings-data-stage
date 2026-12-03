@@ -1,1 +1,15 @@
-{"bugIds":["1988711"],"category":"baseline","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"253bd558-8ee5-4e50-8f2c-4efefc13672f","last_modified":1760619440706,"schema":1760598866522,"topLevelUrlPattern":"*://newsletter.amarillo-arts.net/*","urlPattern":"*://pages.convertkit.com/*"}
+{
+  "bugIds": [
+    "1988711"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "253bd558-8ee5-4e50-8f2c-4efefc13672f",
+  "last_modified": 1760619440706,
+  "schema": 1760598866522,
+  "topLevelUrlPattern": "*://newsletter.amarillo-arts.net/*",
+  "urlPattern": "*://pages.convertkit.com/*"
+}

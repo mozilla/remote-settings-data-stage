@@ -1,1 +1,20 @@
-{"bugIds":["2002223"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"392e7742-f81d-4b14-b27d-eb8cf56df62e","isPrivateBrowsingOnly":true,"last_modified":1764235083284,"schema":1764209409814,"topLevelUrlPattern":"*://10.com.au/*","urlPattern":"*://pubads.g.doubleclick.net/*"}
+{
+  "bugIds": [
+    "2002223"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "392e7742-f81d-4b14-b27d-eb8cf56df62e",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764235083284,
+  "schema": 1764209409814,
+  "topLevelUrlPattern": "*://10.com.au/*",
+  "urlPattern": "*://pubads.g.doubleclick.net/*"
+}

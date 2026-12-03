@@ -1,1 +1,19 @@
-{"bugIds":["1706645"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e78e4f98-dc7b-476c-9416-5f7ddce0b764","isPrivateBrowsingOnly":true,"last_modified":1772358567517,"schema":1772331018881,"topLevelUrlPattern":"*://vk.link/*","urlPattern":"*://*.userapi.com/*"}
+{
+  "bugIds": [
+    "1706645"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e78e4f98-dc7b-476c-9416-5f7ddce0b764",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772358567517,
+  "schema": 1772331018881,
+  "topLevelUrlPattern": "*://vk.link/*",
+  "urlPattern": "*://*.userapi.com/*"
+}

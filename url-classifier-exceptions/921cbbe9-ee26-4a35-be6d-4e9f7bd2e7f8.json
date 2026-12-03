@@ -1,1 +1,19 @@
-{"bugIds":["2003009"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"921cbbe9-ee26-4a35-be6d-4e9f7bd2e7f8","isPrivateBrowsingOnly":true,"last_modified":1764670664977,"schema":1764641412805,"topLevelUrlPattern":"*://www.verkkokauppa.com/*","urlPattern":"*://mpsnare.iesnare.com/*"}
+{
+  "bugIds": [
+    "2003009"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "921cbbe9-ee26-4a35-be6d-4e9f7bd2e7f8",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764670664977,
+  "schema": 1764641412805,
+  "topLevelUrlPattern": "*://www.verkkokauppa.com/*",
+  "urlPattern": "*://mpsnare.iesnare.com/*"
+}

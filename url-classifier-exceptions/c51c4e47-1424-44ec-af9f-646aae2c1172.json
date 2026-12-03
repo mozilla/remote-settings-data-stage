@@ -1,1 +1,19 @@
-{"bugIds":["2002740"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"c51c4e47-1424-44ec-af9f-646aae2c1172","isPrivateBrowsingOnly":true,"last_modified":1764670664956,"schema":1764641412960,"topLevelUrlPattern":"*://t.lt02.net/*","urlPattern":"*://cdn.listrakbi.com/*"}
+{
+  "bugIds": [
+    "2002740"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "c51c4e47-1424-44ec-af9f-646aae2c1172",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764670664956,
+  "schema": 1764641412960,
+  "topLevelUrlPattern": "*://t.lt02.net/*",
+  "urlPattern": "*://cdn.listrakbi.com/*"
+}

@@ -1,1 +1,21 @@
-{"bugIds":["1717588","1964696","1966362"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"41ed6860-b8fc-4562-b7db-7d8a0a1c409a","isPrivateBrowsingOnly":true,"last_modified":1761134092790,"schema":1761072973023,"urlPattern":"*://*.turnto.com/*"}
+{
+  "bugIds": [
+    "1717588",
+    "1964696",
+    "1966362"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "41ed6860-b8fc-4562-b7db-7d8a0a1c409a",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761134092790,
+  "schema": 1761072973023,
+  "urlPattern": "*://*.turnto.com/*"
+}

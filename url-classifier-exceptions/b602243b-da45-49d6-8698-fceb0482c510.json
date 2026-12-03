@@ -1,1 +1,19 @@
-{"bugIds":["1969415"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"b602243b-da45-49d6-8698-fceb0482c510","isPrivateBrowsingOnly":true,"last_modified":1753706723171,"schema":1753458354370,"topLevelUrlPattern":"*://stefansundin.github.io/*","urlPattern":"*://ipinfo.io/*"}
+{
+  "bugIds": [
+    "1969415"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "b602243b-da45-49d6-8698-fceb0482c510",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753706723171,
+  "schema": 1753458354370,
+  "topLevelUrlPattern": "*://stefansundin.github.io/*",
+  "urlPattern": "*://ipinfo.io/*"
+}

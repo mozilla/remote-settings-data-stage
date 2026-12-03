@@ -1,1 +1,19 @@
-{"bugIds":["2032461"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"c4472654-89f1-4a9b-86b9-df24bfbfcad9","isPrivateBrowsingOnly":true,"last_modified":1776934347687,"schema":1776737410256,"topLevelUrlPattern":"*://devast.io/*","urlPattern":"*://api.adinplay.com/*"}
+{
+  "bugIds": [
+    "2032461"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "c4472654-89f1-4a9b-86b9-df24bfbfcad9",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1776934347687,
+  "schema": 1776737410256,
+  "topLevelUrlPattern": "*://devast.io/*",
+  "urlPattern": "*://api.adinplay.com/*"
+}

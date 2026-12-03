@@ -1,1 +1,19 @@
-{"bugIds":["1921233"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"9485d1a4-58e7-423a-92fc-49ab6e26d485","isPrivateBrowsingOnly":true,"last_modified":1756976639178,"schema":1756964140671,"topLevelUrlPattern":"*://www.mtvuutiset.fi/*","urlPattern":"*://*.v.fwmrm.net/*"}
+{
+  "bugIds": [
+    "1921233"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "9485d1a4-58e7-423a-92fc-49ab6e26d485",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1756976639178,
+  "schema": 1756964140671,
+  "topLevelUrlPattern": "*://www.mtvuutiset.fi/*",
+  "urlPattern": "*://*.v.fwmrm.net/*"
+}

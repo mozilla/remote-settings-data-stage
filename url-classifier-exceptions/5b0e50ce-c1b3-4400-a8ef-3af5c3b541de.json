@@ -1,1 +1,19 @@
-{"bugIds":["1961764"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"5b0e50ce-c1b3-4400-a8ef-3af5c3b541de","isPrivateBrowsingOnly":true,"last_modified":1754395178109,"schema":1754395079066,"topLevelUrlPattern":"*://earlymusicshop.com/*","urlPattern":"*://chat.chatra.io/*"}
+{
+  "bugIds": [
+    "1961764"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "5b0e50ce-c1b3-4400-a8ef-3af5c3b541de",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1754395178109,
+  "schema": 1754395079066,
+  "topLevelUrlPattern": "*://earlymusicshop.com/*",
+  "urlPattern": "*://chat.chatra.io/*"
+}

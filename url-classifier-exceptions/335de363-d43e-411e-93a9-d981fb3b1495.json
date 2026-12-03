@@ -1,1 +1,19 @@
-{"bugIds":["1905338"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"335de363-d43e-411e-93a9-d981fb3b1495","isPrivateBrowsingOnly":true,"last_modified":1753893501941,"schema":1753890085002,"topLevelUrlPattern":"*://www.m2o.it/*","urlPattern":"*://static.chartbeat.com/*"}
+{
+  "bugIds": [
+    "1905338"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "335de363-d43e-411e-93a9-d981fb3b1495",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753893501941,
+  "schema": 1753890085002,
+  "topLevelUrlPattern": "*://www.m2o.it/*",
+  "urlPattern": "*://static.chartbeat.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["2041683"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"4ccc230b-ced0-4a1f-97e4-9a438ef2e18e","isPrivateBrowsingOnly":true,"last_modified":1780396305267,"schema":1780366211000,"topLevelUrlPattern":"*://www.duden.de/*","urlPattern":"*://pagead2.googlesyndication.com/*"}
+{
+  "bugIds": [
+    "2041683"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "4ccc230b-ced0-4a1f-97e4-9a438ef2e18e",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780396305267,
+  "schema": 1780366211000,
+  "topLevelUrlPattern": "*://www.duden.de/*",
+  "urlPattern": "*://pagead2.googlesyndication.com/*"
+}

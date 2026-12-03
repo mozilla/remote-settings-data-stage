@@ -1,1 +1,20 @@
-{"bugIds":["2039209"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"abba249c-d612-4a8e-9a9d-b7277515e0aa","isPrivateBrowsingOnly":true,"last_modified":1779116193564,"schema":1778897412449,"topLevelUrlPattern":"*://blog.serverworks.co.jp/*","urlPattern":"*://*.st-hatena.com/*"}
+{
+  "bugIds": [
+    "2039209"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "abba249c-d612-4a8e-9a9d-b7277515e0aa",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1779116193564,
+  "schema": 1778897412449,
+  "topLevelUrlPattern": "*://blog.serverworks.co.jp/*",
+  "urlPattern": "*://*.st-hatena.com/*"
+}

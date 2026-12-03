@@ -1,1 +1,19 @@
-{"bugIds":["2018922"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"c8178e24-b3ea-4b09-b40d-25d94aa5417b","isPrivateBrowsingOnly":true,"last_modified":1772358567231,"schema":1772331014019,"topLevelUrlPattern":"*://mnwellindex.web.health.state.mn.us/*","urlPattern":"*://api.ipify.org/*"}
+{
+  "bugIds": [
+    "2018922"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "c8178e24-b3ea-4b09-b40d-25d94aa5417b",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772358567231,
+  "schema": 1772331014019,
+  "topLevelUrlPattern": "*://mnwellindex.web.health.state.mn.us/*",
+  "urlPattern": "*://api.ipify.org/*"
+}

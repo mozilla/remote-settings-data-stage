@@ -1,1 +1,17 @@
-{"bugIds":["1947391"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"2a84e985-15bc-4669-8f2e-deb5a1d672dc","last_modified":1761134093377,"schema":1761072383269,"topLevelUrlPattern":"*://try.makevisible.com/*","urlPattern":"*://cdn.eu.amplitude.com/*"}
+{
+  "bugIds": [
+    "1947391"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "2a84e985-15bc-4669-8f2e-deb5a1d672dc",
+  "last_modified": 1761134093377,
+  "schema": 1761072383269,
+  "topLevelUrlPattern": "*://try.makevisible.com/*",
+  "urlPattern": "*://cdn.eu.amplitude.com/*"
+}

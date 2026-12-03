@@ -1,1 +1,19 @@
-{"bugIds":["2011594"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"5e405192-850a-4300-8d9d-8d1bfcedba02","isPrivateBrowsingOnly":true,"last_modified":1769170239108,"schema":1769134209291,"topLevelUrlPattern":"*://www.amcplus.com/*","urlPattern":"*://jssdkcdns.mparticle.com/*"}
+{
+  "bugIds": [
+    "2011594"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "5e405192-850a-4300-8d9d-8d1bfcedba02",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1769170239108,
+  "schema": 1769134209291,
+  "topLevelUrlPattern": "*://www.amcplus.com/*",
+  "urlPattern": "*://jssdkcdns.mparticle.com/*"
+}

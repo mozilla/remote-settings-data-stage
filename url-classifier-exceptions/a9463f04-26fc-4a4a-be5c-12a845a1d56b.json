@@ -1,1 +1,19 @@
-{"bugIds":["2019326"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"a9463f04-26fc-4a4a-be5c-12a845a1d56b","isPrivateBrowsingOnly":true,"last_modified":1772358567243,"schema":1772331013462,"topLevelUrlPattern":"*://www.gianteagle.com/*","urlPattern":"*://f.wishabi.net/*"}
+{
+  "bugIds": [
+    "2019326"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "a9463f04-26fc-4a4a-be5c-12a845a1d56b",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772358567243,
+  "schema": 1772331013462,
+  "topLevelUrlPattern": "*://www.gianteagle.com/*",
+  "urlPattern": "*://f.wishabi.net/*"
+}

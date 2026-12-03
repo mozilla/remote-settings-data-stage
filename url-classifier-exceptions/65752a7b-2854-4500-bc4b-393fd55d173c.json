@@ -1,1 +1,19 @@
-{"bugIds":["2056861"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"65752a7b-2854-4500-bc4b-393fd55d173c","isPrivateBrowsingOnly":true,"last_modified":1786527742949,"schema":1786155010375,"topLevelUrlPattern":"*://www.scottishwidows.co.uk/*","urlPattern":"*://tags.tiqcdn.com/*"}
+{
+  "bugIds": [
+    "2056861"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "65752a7b-2854-4500-bc4b-393fd55d173c",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1786527742949,
+  "schema": 1786155010375,
+  "topLevelUrlPattern": "*://www.scottishwidows.co.uk/*",
+  "urlPattern": "*://tags.tiqcdn.com/*"
+}

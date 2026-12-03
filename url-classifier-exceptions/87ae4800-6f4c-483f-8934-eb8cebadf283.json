@@ -1,1 +1,19 @@
-{"bugIds":["1990239"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"87ae4800-6f4c-483f-8934-eb8cebadf283","isPrivateBrowsingOnly":true,"last_modified":1760619440678,"schema":1760598863288,"topLevelUrlPattern":"*://treblehealth.com/*","urlPattern":"*://ipinfo.io/*"}
+{
+  "bugIds": [
+    "1990239"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "87ae4800-6f4c-483f-8934-eb8cebadf283",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760619440678,
+  "schema": 1760598863288,
+  "topLevelUrlPattern": "*://treblehealth.com/*",
+  "urlPattern": "*://ipinfo.io/*"
+}

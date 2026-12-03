@@ -1,1 +1,19 @@
-{"bugIds":["1985545"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"7c65d5ec-205a-4423-a197-aca35c516528","isPrivateBrowsingOnly":true,"last_modified":1756976639282,"schema":1756964136219,"topLevelUrlPattern":"*://space.us11.list-manage.com/*","urlPattern":"*://cdn-images.mailchimp.com/*"}
+{
+  "bugIds": [
+    "1985545"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "7c65d5ec-205a-4423-a197-aca35c516528",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1756976639282,
+  "schema": 1756964136219,
+  "topLevelUrlPattern": "*://space.us11.list-manage.com/*",
+  "urlPattern": "*://cdn-images.mailchimp.com/*"
+}

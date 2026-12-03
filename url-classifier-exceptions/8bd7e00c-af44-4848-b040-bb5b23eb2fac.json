@@ -1,1 +1,19 @@
-{"bugIds":["1890281"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"8bd7e00c-af44-4848-b040-bb5b23eb2fac","isPrivateBrowsingOnly":true,"last_modified":1763634345955,"schema":1763604613921,"topLevelUrlPattern":"*://feedback.sainsburys.co.uk/*","urlPattern":"*://jsainsbury.fra1.qualtrics.com/*"}
+{
+  "bugIds": [
+    "1890281"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "8bd7e00c-af44-4848-b040-bb5b23eb2fac",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1763634345955,
+  "schema": 1763604613921,
+  "topLevelUrlPattern": "*://feedback.sainsburys.co.uk/*",
+  "urlPattern": "*://jsainsbury.fra1.qualtrics.com/*"
+}

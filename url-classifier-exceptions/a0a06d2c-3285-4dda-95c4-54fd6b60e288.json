@@ -1,1 +1,19 @@
-{"bugIds":["2028064"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"a0a06d2c-3285-4dda-95c4-54fd6b60e288","isPrivateBrowsingOnly":true,"last_modified":1776073376726,"schema":1775873415824,"topLevelUrlPattern":"*://voip.ms/*","urlPattern":"*://*.livechatinc.com/*"}
+{
+  "bugIds": [
+    "2028064"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "a0a06d2c-3285-4dda-95c4-54fd6b60e288",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1776073376726,
+  "schema": 1775873415824,
+  "topLevelUrlPattern": "*://voip.ms/*",
+  "urlPattern": "*://*.livechatinc.com/*"
+}

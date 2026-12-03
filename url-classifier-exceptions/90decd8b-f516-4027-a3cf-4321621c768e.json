@@ -1,1 +1,19 @@
-{"bugIds":["2011225"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"90decd8b-f516-4027-a3cf-4321621c768e","isPrivateBrowsingOnly":true,"last_modified":1769170239146,"schema":1769134210083,"topLevelUrlPattern":"*://auth.proofing.statefarm.com/*","urlPattern":"*://js-cdn.dynatrace.com/*"}
+{
+  "bugIds": [
+    "2011225"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "90decd8b-f516-4027-a3cf-4321621c768e",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1769170239146,
+  "schema": 1769134210083,
+  "topLevelUrlPattern": "*://auth.proofing.statefarm.com/*",
+  "urlPattern": "*://js-cdn.dynatrace.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["1967939"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"82311d54-022d-48ae-b085-249045830d35","isPrivateBrowsingOnly":true,"last_modified":1753706723292,"schema":1753458360220,"topLevelUrlPattern":"*://www.justmylook.com/*","urlPattern":"*://swymstore-v3premium-01.swymrelay.com/*"}
+{
+  "bugIds": [
+    "1967939"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "82311d54-022d-48ae-b085-249045830d35",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753706723292,
+  "schema": 1753458360220,
+  "topLevelUrlPattern": "*://www.justmylook.com/*",
+  "urlPattern": "*://swymstore-v3premium-01.swymrelay.com/*"
+}

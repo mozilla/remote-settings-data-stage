@@ -1,1 +1,19 @@
-{"bugIds":["1687468"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"2b2fe5cc-285d-49d7-bb7c-44a17b9471e7","isPrivateBrowsingOnly":true,"last_modified":1763576321258,"schema":1763431812338,"topLevelUrlPattern":"*://wasmweekly.news/*","urlPattern":"*://beautify.us7.list-manage.com/*"}
+{
+  "bugIds": [
+    "1687468"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "2b2fe5cc-285d-49d7-bb7c-44a17b9471e7",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1763576321258,
+  "schema": 1763431812338,
+  "topLevelUrlPattern": "*://wasmweekly.news/*",
+  "urlPattern": "*://beautify.us7.list-manage.com/*"
+}

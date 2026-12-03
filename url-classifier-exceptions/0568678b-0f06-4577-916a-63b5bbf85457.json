@@ -1,1 +1,20 @@
-{"bugIds":["1950357"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"0568678b-0f06-4577-916a-63b5bbf85457","isPrivateBrowsingOnly":true,"last_modified":1758111764350,"schema":1758109203105,"topLevelUrlPattern":"*://www.universe.co.jp/*","urlPattern":"*://chirashi.line.me/*"}
+{
+  "bugIds": [
+    "1950357"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "0568678b-0f06-4577-916a-63b5bbf85457",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1758111764350,
+  "schema": 1758109203105,
+  "topLevelUrlPattern": "*://www.universe.co.jp/*",
+  "urlPattern": "*://chirashi.line.me/*"
+}

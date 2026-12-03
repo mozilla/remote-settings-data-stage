@@ -1,1 +1,22 @@
-{"bugIds":["1921732","1930700","1960830","1969420"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"22b09fd9-fcc0-417c-839e-1c582d163301","isPrivateBrowsingOnly":true,"last_modified":1761134093465,"schema":1761073517241,"urlPattern":"*://rebuyengine.com/*"}
+{
+  "bugIds": [
+    "1921732",
+    "1930700",
+    "1960830",
+    "1969420"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "22b09fd9-fcc0-417c-839e-1c582d163301",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761134093465,
+  "schema": 1761073517241,
+  "urlPattern": "*://rebuyengine.com/*"
+}

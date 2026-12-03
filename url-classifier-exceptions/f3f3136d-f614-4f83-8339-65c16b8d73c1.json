@@ -1,1 +1,15 @@
-{"bugIds":["2004892"],"category":"convenience","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"f3f3136d-f614-4f83-8339-65c16b8d73c1","last_modified":1766134562878,"schema":1765813825070,"topLevelUrlPattern":"*://katelyn-peterson.kit.com/*","urlPattern":"*://*.convertkit.com/*"}
+{
+  "bugIds": [
+    "2004892"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "f3f3136d-f614-4f83-8339-65c16b8d73c1",
+  "last_modified": 1766134562878,
+  "schema": 1765813825070,
+  "topLevelUrlPattern": "*://katelyn-peterson.kit.com/*",
+  "urlPattern": "*://*.convertkit.com/*"
+}

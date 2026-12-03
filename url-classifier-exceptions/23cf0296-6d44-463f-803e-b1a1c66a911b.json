@@ -1,1 +1,20 @@
-{"bugIds":["2006360"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"23cf0296-6d44-463f-803e-b1a1c66a911b","isPrivateBrowsingOnly":true,"last_modified":1766402472278,"schema":1766369411035,"topLevelUrlPattern":"*://challenge.harpcolumn.com/*","urlPattern":"*://chimpstatic.com/*"}
+{
+  "bugIds": [
+    "2006360"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "23cf0296-6d44-463f-803e-b1a1c66a911b",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1766402472278,
+  "schema": 1766369411035,
+  "topLevelUrlPattern": "*://challenge.harpcolumn.com/*",
+  "urlPattern": "*://chimpstatic.com/*"
+}

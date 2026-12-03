@@ -1,1 +1,20 @@
-{"bugIds":["2033451"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"2a2eafe3-da05-4a25-8612-903947c77240","isPrivateBrowsingOnly":true,"last_modified":1778839851417,"schema":1778724610522,"topLevelUrlPattern":"*://www.sportchek.ca/*","urlPattern":"*://canadiantire.tt.omtrdc.net/*"}
+{
+  "bugIds": [
+    "2033451"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "2a2eafe3-da05-4a25-8612-903947c77240",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1778839851417,
+  "schema": 1778724610522,
+  "topLevelUrlPattern": "*://www.sportchek.ca/*",
+  "urlPattern": "*://canadiantire.tt.omtrdc.net/*"
+}

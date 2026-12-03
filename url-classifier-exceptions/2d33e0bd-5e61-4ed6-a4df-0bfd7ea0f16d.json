@@ -1,1 +1,19 @@
-{"bugIds":["2065039"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"2d33e0bd-5e61-4ed6-a4df-0bfd7ea0f16d","isPrivateBrowsingOnly":true,"last_modified":1787579402477,"schema":1787364611465,"topLevelUrlPattern":"*://www.kamitokatachi.com/*","urlPattern":"*://usercss.blog.st-hatena.com/*"}
+{
+  "bugIds": [
+    "2065039"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "2d33e0bd-5e61-4ed6-a4df-0bfd7ea0f16d",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1787579402477,
+  "schema": 1787364611465,
+  "topLevelUrlPattern": "*://www.kamitokatachi.com/*",
+  "urlPattern": "*://usercss.blog.st-hatena.com/*"
+}

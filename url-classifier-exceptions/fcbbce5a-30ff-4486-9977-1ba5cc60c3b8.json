@@ -1,1 +1,19 @@
-{"bugIds":["1973962"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"fcbbce5a-30ff-4486-9977-1ba5cc60c3b8","isPrivateBrowsingOnly":true,"last_modified":1753706723099,"schema":1753458344099,"topLevelUrlPattern":"*://herbals.co.nz/*","urlPattern":"*://*.judge.me/*"}
+{
+  "bugIds": [
+    "1973962"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "fcbbce5a-30ff-4486-9977-1ba5cc60c3b8",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753706723099,
+  "schema": 1753458344099,
+  "topLevelUrlPattern": "*://herbals.co.nz/*",
+  "urlPattern": "*://*.judge.me/*"
+}

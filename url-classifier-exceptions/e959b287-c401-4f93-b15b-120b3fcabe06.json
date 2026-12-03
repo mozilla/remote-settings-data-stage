@@ -1,1 +1,20 @@
-{"bugIds":["2048928"],"category":"convenience","classifierFeatures":["tracking-protection","socialtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e959b287-c401-4f93-b15b-120b3fcabe06","isPrivateBrowsingOnly":true,"last_modified":1783080309715,"schema":1783044613414,"topLevelUrlPattern":"*://account.deezer.com/*","urlPattern":"*://connect.facebook.net/*"}
+{
+  "bugIds": [
+    "2048928"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e959b287-c401-4f93-b15b-120b3fcabe06",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1783080309715,
+  "schema": 1783044613414,
+  "topLevelUrlPattern": "*://account.deezer.com/*",
+  "urlPattern": "*://connect.facebook.net/*"
+}

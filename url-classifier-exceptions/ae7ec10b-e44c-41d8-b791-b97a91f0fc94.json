@@ -1,1 +1,20 @@
-{"bugIds":["2044979"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"ae7ec10b-e44c-41d8-b791-b97a91f0fc94","isPrivateBrowsingOnly":true,"last_modified":1781274423788,"schema":1781230216585,"topLevelUrlPattern":"*://www.librarything.com/*","urlPattern":"*://images-na.ssl-images-amazon.com/*"}
+{
+  "bugIds": [
+    "2044979"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "ae7ec10b-e44c-41d8-b791-b97a91f0fc94",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1781274423788,
+  "schema": 1781230216585,
+  "topLevelUrlPattern": "*://www.librarything.com/*",
+  "urlPattern": "*://images-na.ssl-images-amazon.com/*"
+}

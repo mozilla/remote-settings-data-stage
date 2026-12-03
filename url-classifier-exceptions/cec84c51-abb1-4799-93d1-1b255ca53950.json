@@ -1,1 +1,20 @@
-{"bugIds":["2043162"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"cec84c51-abb1-4799-93d1-1b255ca53950","isPrivateBrowsingOnly":true,"last_modified":1780396305219,"schema":1780366210150,"topLevelUrlPattern":"*://mais.sbt.com.br/*","urlPattern":"*://pubads.g.doubleclick.net/*"}
+{
+  "bugIds": [
+    "2043162"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "cec84c51-abb1-4799-93d1-1b255ca53950",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780396305219,
+  "schema": 1780366210150,
+  "topLevelUrlPattern": "*://mais.sbt.com.br/*",
+  "urlPattern": "*://pubads.g.doubleclick.net/*"
+}

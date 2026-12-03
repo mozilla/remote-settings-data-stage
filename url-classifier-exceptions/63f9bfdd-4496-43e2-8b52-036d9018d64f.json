@@ -1,1 +1,19 @@
-{"bugIds":["2020937"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"63f9bfdd-4496-43e2-8b52-036d9018d64f","isPrivateBrowsingOnly":true,"last_modified":1773227468717,"schema":1773108611593,"topLevelUrlPattern":"*://www.keurigonline.nl/*","urlPattern":"*://*.helpscout.net/*"}
+{
+  "bugIds": [
+    "2020937"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "63f9bfdd-4496-43e2-8b52-036d9018d64f",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1773227468717,
+  "schema": 1773108611593,
+  "topLevelUrlPattern": "*://www.keurigonline.nl/*",
+  "urlPattern": "*://*.helpscout.net/*"
+}

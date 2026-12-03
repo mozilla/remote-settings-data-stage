@@ -1,1 +1,23 @@
-{"bugIds":["1967403","1915580","1922248","1924074","1926861","1943292","1961174","1981611"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"4145ba65-f90e-4f60-92c3-66c75b9d0f35","last_modified":1761134093264,"schema":1761073072171,"urlPattern":"*://*.wistia.com/*"}
+{
+  "bugIds": [
+    "1967403",
+    "1915580",
+    "1922248",
+    "1924074",
+    "1926861",
+    "1943292",
+    "1961174",
+    "1981611"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "4145ba65-f90e-4f60-92c3-66c75b9d0f35",
+  "last_modified": 1761134093264,
+  "schema": 1761073072171,
+  "urlPattern": "*://*.wistia.com/*"
+}

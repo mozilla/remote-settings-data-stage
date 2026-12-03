@@ -1,1 +1,17 @@
-{"bugIds":["1957590"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"528fcf06-d439-403f-ac05-58f09474485b","last_modified":1761134093111,"schema":1761070730308,"topLevelUrlPattern":"*://www.briogeohair.com/*","urlPattern":"*://js.afterpay.com/*"}
+{
+  "bugIds": [
+    "1957590"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "528fcf06-d439-403f-ac05-58f09474485b",
+  "last_modified": 1761134093111,
+  "schema": 1761070730308,
+  "topLevelUrlPattern": "*://www.briogeohair.com/*",
+  "urlPattern": "*://js.afterpay.com/*"
+}

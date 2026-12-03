@@ -1,1 +1,20 @@
-{"bugIds":["1950803"],"category":"convenience","classifierFeatures":["tracking-protection","socialtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"f34cb826-5a32-4296-a38a-c8f673017a8a","isPrivateBrowsingOnly":true,"last_modified":1757595909487,"schema":1757580611391,"topLevelUrlPattern":"*://instalker.org/*","urlPattern":"*://pbs.twimg.com/*"}
+{
+  "bugIds": [
+    "1950803"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "f34cb826-5a32-4296-a38a-c8f673017a8a",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1757595909487,
+  "schema": 1757580611391,
+  "topLevelUrlPattern": "*://instalker.org/*",
+  "urlPattern": "*://pbs.twimg.com/*"
+}

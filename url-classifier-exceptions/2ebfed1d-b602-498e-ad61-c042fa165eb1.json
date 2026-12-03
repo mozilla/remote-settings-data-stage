@@ -1,1 +1,19 @@
-{"bugIds":["2036729"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"2ebfed1d-b602-498e-ad61-c042fa165eb1","isPrivateBrowsingOnly":true,"last_modified":1780307074932,"schema":1780107010419,"topLevelUrlPattern":"*://play.usatoday.com/*","urlPattern":"*://*.ex.co/*"}
+{
+  "bugIds": [
+    "2036729"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "2ebfed1d-b602-498e-ad61-c042fa165eb1",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780307074932,
+  "schema": 1780107010419,
+  "topLevelUrlPattern": "*://play.usatoday.com/*",
+  "urlPattern": "*://*.ex.co/*"
+}

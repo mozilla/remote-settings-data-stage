@@ -1,1 +1,17 @@
-{"bugIds":["1913055"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"25949eef-f142-49ec-986d-c1d5f225338c","last_modified":1761134093154,"schema":1761070678578,"topLevelUrlPattern":"*://m.sporx.com/*","urlPattern":"*://str.hit.gemius.pl/*"}
+{
+  "bugIds": [
+    "1913055"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "25949eef-f142-49ec-986d-c1d5f225338c",
+  "last_modified": 1761134093154,
+  "schema": 1761070678578,
+  "topLevelUrlPattern": "*://m.sporx.com/*",
+  "urlPattern": "*://str.hit.gemius.pl/*"
+}

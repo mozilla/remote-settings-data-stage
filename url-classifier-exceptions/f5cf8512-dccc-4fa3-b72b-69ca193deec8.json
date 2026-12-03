@@ -1,1 +1,19 @@
-{"bugIds":["2051220"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"f5cf8512-dccc-4fa3-b72b-69ca193deec8","isPrivateBrowsingOnly":true,"last_modified":1783080309683,"schema":1783044612321,"topLevelUrlPattern":"*://www.mutuionline.it/*","urlPattern":"*://dev.visualwebsiteoptimizer.com/*"}
+{
+  "bugIds": [
+    "2051220"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "f5cf8512-dccc-4fa3-b72b-69ca193deec8",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1783080309683,
+  "schema": 1783044612321,
+  "topLevelUrlPattern": "*://www.mutuionline.it/*",
+  "urlPattern": "*://dev.visualwebsiteoptimizer.com/*"
+}

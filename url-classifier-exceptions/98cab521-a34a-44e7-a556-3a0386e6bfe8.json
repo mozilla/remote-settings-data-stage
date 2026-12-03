@@ -1,1 +1,20 @@
-{"bugIds":["1817922"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"98cab521-a34a-44e7-a556-3a0386e6bfe8","isPrivateBrowsingOnly":true,"last_modified":1757595909490,"schema":1757580614516,"topLevelUrlPattern":"*://www.aviva.co.uk/*","urlPattern":"*://aviva.inq.com/*"}
+{
+  "bugIds": [
+    "1817922"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "98cab521-a34a-44e7-a556-3a0386e6bfe8",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1757595909490,
+  "schema": 1757580614516,
+  "topLevelUrlPattern": "*://www.aviva.co.uk/*",
+  "urlPattern": "*://aviva.inq.com/*"
+}

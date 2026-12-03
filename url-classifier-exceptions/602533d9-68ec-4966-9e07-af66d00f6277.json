@@ -1,1 +1,19 @@
-{"bugIds":["1988491"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"602533d9-68ec-4966-9e07-af66d00f6277","isPrivateBrowsingOnly":true,"last_modified":1760619440712,"schema":1760598870550,"topLevelUrlPattern":"*://juliet-hammer-llc.kit.com/*","urlPattern":"*://pages.convertkit.com/*"}
+{
+  "bugIds": [
+    "1988491"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "602533d9-68ec-4966-9e07-af66d00f6277",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760619440712,
+  "schema": 1760598870550,
+  "topLevelUrlPattern": "*://juliet-hammer-llc.kit.com/*",
+  "urlPattern": "*://pages.convertkit.com/*"
+}

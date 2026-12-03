@@ -1,1 +1,20 @@
-{"bugIds":["1960637"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"5ad7f2a1-b71e-4ae0-bcfd-d9e4ce4477cb","isPrivateBrowsingOnly":true,"last_modified":1757923927912,"schema":1757921801268,"topLevelUrlPattern":"*://spectrumcustomersurvey.com/*","urlPattern":"*://*.medallia.com/*"}
+{
+  "bugIds": [
+    "1960637"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "5ad7f2a1-b71e-4ae0-bcfd-d9e4ce4477cb",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1757923927912,
+  "schema": 1757921801268,
+  "topLevelUrlPattern": "*://spectrumcustomersurvey.com/*",
+  "urlPattern": "*://*.medallia.com/*"
+}

@@ -1,1 +1,20 @@
-{"bugIds":["1913097","1914194","1923283"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"dca33208-9707-49ac-b62a-f8fcfcb5cebb","isPrivateBrowsingOnly":true,"last_modified":1761134093014,"schema":1761068223406,"urlPattern":"*://cdn.getshogun.com/*"}
+{
+  "bugIds": [
+    "1913097",
+    "1914194",
+    "1923283"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "dca33208-9707-49ac-b62a-f8fcfcb5cebb",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761134093014,
+  "schema": 1761068223406,
+  "urlPattern": "*://cdn.getshogun.com/*"
+}

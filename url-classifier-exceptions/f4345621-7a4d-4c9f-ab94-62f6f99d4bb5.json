@@ -1,1 +1,15 @@
-{"bugIds":["1994143"],"category":"convenience","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"f4345621-7a4d-4c9f-ab94-62f6f99d4bb5","last_modified":1760619440650,"schema":1760580958433,"topLevelUrlPattern":"*://eduardhodos.livejournal.com/*","urlPattern":"*://*.rambler.ru/*"}
+{
+  "bugIds": [
+    "1994143"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "f4345621-7a4d-4c9f-ab94-62f6f99d4bb5",
+  "last_modified": 1760619440650,
+  "schema": 1760580958433,
+  "topLevelUrlPattern": "*://eduardhodos.livejournal.com/*",
+  "urlPattern": "*://*.rambler.ru/*"
+}

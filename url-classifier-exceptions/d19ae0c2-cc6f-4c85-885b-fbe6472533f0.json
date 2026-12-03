@@ -1,1 +1,19 @@
-{"bugIds":["1991045"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"d19ae0c2-cc6f-4c85-885b-fbe6472533f0","isPrivateBrowsingOnly":true,"last_modified":1759759606359,"schema":1759758992428,"topLevelUrlPattern":"*://salcobrand.cl/*","urlPattern":"*://534002982.collect.igodigital.com/*"}
+{
+  "bugIds": [
+    "1991045"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "d19ae0c2-cc6f-4c85-885b-fbe6472533f0",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1759759606359,
+  "schema": 1759758992428,
+  "topLevelUrlPattern": "*://salcobrand.cl/*",
+  "urlPattern": "*://534002982.collect.igodigital.com/*"
+}

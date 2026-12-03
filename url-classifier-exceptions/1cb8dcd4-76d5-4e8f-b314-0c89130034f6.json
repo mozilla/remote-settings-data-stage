@@ -1,1 +1,19 @@
-{"bugIds":["2013869"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"1cb8dcd4-76d5-4e8f-b314-0c89130034f6","isPrivateBrowsingOnly":true,"last_modified":1770972539589,"schema":1770862207469,"topLevelUrlPattern":"*://www.memoryexpress.com/*","urlPattern":"*://*.ctctcdn.com/*"}
+{
+  "bugIds": [
+    "2013869"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "1cb8dcd4-76d5-4e8f-b314-0c89130034f6",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1770972539589,
+  "schema": 1770862207469,
+  "topLevelUrlPattern": "*://www.memoryexpress.com/*",
+  "urlPattern": "*://*.ctctcdn.com/*"
+}

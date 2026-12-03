@@ -1,1 +1,19 @@
-{"bugIds":["1976865"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"7c810471-c25f-47ed-9717-59a691ca1958","isPrivateBrowsingOnly":true,"last_modified":1753706723167,"schema":1753458325176,"topLevelUrlPattern":"*://vscode.dev/*","urlPattern":"*://marketplace.visualstudio.com/*"}
+{
+  "bugIds": [
+    "1976865"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "7c810471-c25f-47ed-9717-59a691ca1958",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753706723167,
+  "schema": 1753458325176,
+  "topLevelUrlPattern": "*://vscode.dev/*",
+  "urlPattern": "*://marketplace.visualstudio.com/*"
+}

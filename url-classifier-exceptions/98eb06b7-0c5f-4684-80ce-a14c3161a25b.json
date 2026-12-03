@@ -1,1 +1,20 @@
-{"bugIds":["1977343"],"category":"convenience","classifierFeatures":["socialtracking-protection","tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"98eb06b7-0c5f-4684-80ce-a14c3161a25b","isPrivateBrowsingOnly":true,"last_modified":1754311531538,"schema":1754273743022,"topLevelUrlPattern":"*://www.sotwe.com/*","urlPattern":"*://pbs.twimg.com/*"}
+{
+  "bugIds": [
+    "1977343"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "socialtracking-protection",
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "98eb06b7-0c5f-4684-80ce-a14c3161a25b",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1754311531538,
+  "schema": 1754273743022,
+  "topLevelUrlPattern": "*://www.sotwe.com/*",
+  "urlPattern": "*://pbs.twimg.com/*"
+}

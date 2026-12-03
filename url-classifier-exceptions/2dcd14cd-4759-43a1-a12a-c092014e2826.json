@@ -1,1 +1,19 @@
-{"bugIds":["2019921"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"2dcd14cd-4759-43a1-a12a-c092014e2826","isPrivateBrowsingOnly":true,"last_modified":1772621134597,"schema":1772503812551,"topLevelUrlPattern":"*://schwabnetwork.com/*","urlPattern":"*://*.uplynk.com/*"}
+{
+  "bugIds": [
+    "2019921"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "2dcd14cd-4759-43a1-a12a-c092014e2826",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772621134597,
+  "schema": 1772503812551,
+  "topLevelUrlPattern": "*://schwabnetwork.com/*",
+  "urlPattern": "*://*.uplynk.com/*"
+}

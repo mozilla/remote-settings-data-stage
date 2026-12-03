@@ -1,1 +1,19 @@
-{"bugIds":["1809620"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"b11d9cc7-fd27-4d2d-a3f2-a9e741539cf2","isPrivateBrowsingOnly":true,"last_modified":1763576321274,"schema":1763518210262,"topLevelUrlPattern":"*://info.cotoacademy.com/*","urlPattern":"*://meetings.hubspot.com/*"}
+{
+  "bugIds": [
+    "1809620"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "b11d9cc7-fd27-4d2d-a3f2-a9e741539cf2",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1763576321274,
+  "schema": 1763518210262,
+  "topLevelUrlPattern": "*://info.cotoacademy.com/*",
+  "urlPattern": "*://meetings.hubspot.com/*"
+}

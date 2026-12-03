@@ -1,1 +1,19 @@
-{"bugIds":["2053120"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"b47fe80f-361b-44db-adcd-6411ad26a1ec","isPrivateBrowsingOnly":true,"last_modified":1786527743033,"schema":1784340615932,"topLevelUrlPattern":"*://store.mineberry.org/*","urlPattern":"*://headless.tebex.io/*"}
+{
+  "bugIds": [
+    "2053120"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "b47fe80f-361b-44db-adcd-6411ad26a1ec",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1786527743033,
+  "schema": 1784340615932,
+  "topLevelUrlPattern": "*://store.mineberry.org/*",
+  "urlPattern": "*://headless.tebex.io/*"
+}

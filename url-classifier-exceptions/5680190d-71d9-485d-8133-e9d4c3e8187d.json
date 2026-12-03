@@ -1,1 +1,20 @@
-{"bugIds":["1976413"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"5680190d-71d9-485d-8133-e9d4c3e8187d","isPrivateBrowsingOnly":true,"last_modified":1753969749410,"schema":1753969453581,"topLevelUrlPattern":"*://www.lisbondatascience.org/*","urlPattern":"*://builder-assets.unbounce.com/*"}
+{
+  "bugIds": [
+    "1976413"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "5680190d-71d9-485d-8133-e9d4c3e8187d",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753969749410,
+  "schema": 1753969453581,
+  "topLevelUrlPattern": "*://www.lisbondatascience.org/*",
+  "urlPattern": "*://builder-assets.unbounce.com/*"
+}

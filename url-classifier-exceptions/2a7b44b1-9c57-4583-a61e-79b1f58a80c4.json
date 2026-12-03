@@ -1,1 +1,19 @@
-{"bugIds":["2052834"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"2a7b44b1-9c57-4583-a61e-79b1f58a80c4","isPrivateBrowsingOnly":true,"last_modified":1786527743000,"schema":1784340616310,"topLevelUrlPattern":"*://www.lumen.com/*","urlPattern":"*://static.addtoany.com/*"}
+{
+  "bugIds": [
+    "2052834"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "2a7b44b1-9c57-4583-a61e-79b1f58a80c4",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1786527743000,
+  "schema": 1784340616310,
+  "topLevelUrlPattern": "*://www.lumen.com/*",
+  "urlPattern": "*://static.addtoany.com/*"
+}

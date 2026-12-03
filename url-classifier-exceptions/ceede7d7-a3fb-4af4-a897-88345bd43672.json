@@ -1,1 +1,20 @@
-{"bugIds":["2043169"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"ceede7d7-a3fb-4af4-a897-88345bd43672","isPrivateBrowsingOnly":true,"last_modified":1781274423863,"schema":1781230217948,"topLevelUrlPattern":"*://www.roamans.com/*","urlPattern":"*://rapid-cdn.yottaa.com/*"}
+{
+  "bugIds": [
+    "2043169"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "ceede7d7-a3fb-4af4-a897-88345bd43672",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1781274423863,
+  "schema": 1781230217948,
+  "topLevelUrlPattern": "*://www.roamans.com/*",
+  "urlPattern": "*://rapid-cdn.yottaa.com/*"
+}

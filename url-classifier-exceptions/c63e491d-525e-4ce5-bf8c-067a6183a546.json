@@ -1,1 +1,19 @@
-{"bugIds":["1929894"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"c63e491d-525e-4ce5-bf8c-067a6183a546","isPrivateBrowsingOnly":true,"last_modified":1760619440743,"schema":1760598874947,"topLevelUrlPattern":"*://www.msn.com/*","urlPattern":"*://*.glomex.com/*"}
+{
+  "bugIds": [
+    "1929894"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "c63e491d-525e-4ce5-bf8c-067a6183a546",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760619440743,
+  "schema": 1760598874947,
+  "topLevelUrlPattern": "*://www.msn.com/*",
+  "urlPattern": "*://*.glomex.com/*"
+}

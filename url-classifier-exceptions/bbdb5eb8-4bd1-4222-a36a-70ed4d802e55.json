@@ -1,1 +1,17 @@
-{"bugIds":["1957906"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"bbdb5eb8-4bd1-4222-a36a-70ed4d802e55","last_modified":1761134093268,"schema":1761070288247,"topLevelUrlPattern":"*://www.ursamajorvt.com/*","urlPattern":"*://cdn.rebuyengine.com/*"}
+{
+  "bugIds": [
+    "1957906"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "bbdb5eb8-4bd1-4222-a36a-70ed4d802e55",
+  "last_modified": 1761134093268,
+  "schema": 1761070288247,
+  "topLevelUrlPattern": "*://www.ursamajorvt.com/*",
+  "urlPattern": "*://cdn.rebuyengine.com/*"
+}

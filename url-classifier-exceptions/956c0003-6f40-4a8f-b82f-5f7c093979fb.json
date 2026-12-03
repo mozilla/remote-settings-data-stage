@@ -1,1 +1,19 @@
-{"bugIds":["1865665"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"956c0003-6f40-4a8f-b82f-5f7c093979fb","isPrivateBrowsingOnly":true,"last_modified":1763634345963,"schema":1763604614057,"topLevelUrlPattern":"*://www.telltims.ca/*","urlPattern":"*://rbixm.qualtrics.com/*"}
+{
+  "bugIds": [
+    "1865665"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "956c0003-6f40-4a8f-b82f-5f7c093979fb",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1763634345963,
+  "schema": 1763604614057,
+  "topLevelUrlPattern": "*://www.telltims.ca/*",
+  "urlPattern": "*://rbixm.qualtrics.com/*"
+}

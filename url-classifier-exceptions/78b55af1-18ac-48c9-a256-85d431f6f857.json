@@ -1,1 +1,19 @@
-{"bugIds":["1964559"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"78b55af1-18ac-48c9-a256-85d431f6f857","isPrivateBrowsingOnly":true,"last_modified":1760619440737,"schema":1760598871981,"topLevelUrlPattern":"*://forums.ghostbsd.org/*","urlPattern":"*://embed.reddit.com/*"}
+{
+  "bugIds": [
+    "1964559"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "78b55af1-18ac-48c9-a256-85d431f6f857",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760619440737,
+  "schema": 1760598871981,
+  "topLevelUrlPattern": "*://forums.ghostbsd.org/*",
+  "urlPattern": "*://embed.reddit.com/*"
+}

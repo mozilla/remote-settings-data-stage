@@ -1,1 +1,19 @@
-{"bugIds":["1979626"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"fadaaac3-ad71-4c95-a469-1ad3b691ca04","isPrivateBrowsingOnly":true,"last_modified":1786951511899,"schema":1786673407971,"topLevelUrlPattern":"*://www.bbc.com/*","urlPattern":"*://pub.doubleverify.com/*"}
+{
+  "bugIds": [
+    "1979626"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "fadaaac3-ad71-4c95-a469-1ad3b691ca04",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1786951511899,
+  "schema": 1786673407971,
+  "topLevelUrlPattern": "*://www.bbc.com/*",
+  "urlPattern": "*://pub.doubleverify.com/*"
+}

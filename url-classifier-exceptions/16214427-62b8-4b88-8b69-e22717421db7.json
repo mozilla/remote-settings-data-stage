@@ -1,1 +1,20 @@
-{"bugIds":["2017291"],"category":"convenience","classifierFeatures":["tracking-protection","socialtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"16214427-62b8-4b88-8b69-e22717421db7","isPrivateBrowsingOnly":true,"last_modified":1772358567154,"schema":1772331015229,"topLevelUrlPattern":"*://fantasanremo.com/*","urlPattern":"*://connect.facebook.net/*"}
+{
+  "bugIds": [
+    "2017291"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "16214427-62b8-4b88-8b69-e22717421db7",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772358567154,
+  "schema": 1772331015229,
+  "topLevelUrlPattern": "*://fantasanremo.com/*",
+  "urlPattern": "*://connect.facebook.net/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["2017035"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"a218d46a-dfc3-4ddc-89ed-01196d8d0ed4","isPrivateBrowsingOnly":true,"last_modified":1772358567398,"schema":1772331015616,"topLevelUrlPattern":"*://www.zoro.com/*","urlPattern":"*://mpsnare.iesnare.com/*"}
+{
+  "bugIds": [
+    "2017035"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "a218d46a-dfc3-4ddc-89ed-01196d8d0ed4",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772358567398,
+  "schema": 1772331015616,
+  "topLevelUrlPattern": "*://www.zoro.com/*",
+  "urlPattern": "*://mpsnare.iesnare.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["1998642"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"4ab169aa-68ef-4404-bd71-162d8f3aaac6","isPrivateBrowsingOnly":true,"last_modified":1762768728645,"schema":1762567813891,"topLevelUrlPattern":"*://www.dominos.jp/*","urlPattern":"*://dev.visualwebsiteoptimizer.com/*"}
+{
+  "bugIds": [
+    "1998642"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "4ab169aa-68ef-4404-bd71-162d8f3aaac6",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1762768728645,
+  "schema": 1762567813891,
+  "topLevelUrlPattern": "*://www.dominos.jp/*",
+  "urlPattern": "*://dev.visualwebsiteoptimizer.com/*"
+}

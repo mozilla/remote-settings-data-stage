@@ -1,1 +1,31 @@
-{"bugIds":["1903859","1909199","1909608","1915611","1923823","1928419","1930596","1930692","1937070","1938390","1939265","1948725","1954938","1956196","1970380","1984025","1926022"],"category":"baseline","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"1819723e-a7f1-43cc-b069-f5d4a141a177","last_modified":1761236541076,"schema":1761212443530,"urlPattern":"*://sdk.privacy-center.org/*"}
+{
+  "bugIds": [
+    "1903859",
+    "1909199",
+    "1909608",
+    "1915611",
+    "1923823",
+    "1928419",
+    "1930596",
+    "1930692",
+    "1937070",
+    "1938390",
+    "1939265",
+    "1948725",
+    "1954938",
+    "1956196",
+    "1970380",
+    "1984025",
+    "1926022"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "1819723e-a7f1-43cc-b069-f5d4a141a177",
+  "last_modified": 1761236541076,
+  "schema": 1761212443530,
+  "urlPattern": "*://sdk.privacy-center.org/*"
+}

@@ -1,1 +1,15 @@
-{"bugIds":["2037047"],"category":"convenience","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"683733be-206b-465e-b70a-f3ecbb878662","last_modified":1780396305251,"schema":1780366212084,"topLevelUrlPattern":"*://vegas.williamhill.com/*","urlPattern":"*://tags.tiqcdn.com/*"}
+{
+  "bugIds": [
+    "2037047"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "683733be-206b-465e-b70a-f3ecbb878662",
+  "last_modified": 1780396305251,
+  "schema": 1780366212084,
+  "topLevelUrlPattern": "*://vegas.williamhill.com/*",
+  "urlPattern": "*://tags.tiqcdn.com/*"
+}

@@ -1,1 +1,17 @@
-{"bugIds":["1974954"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"03370ab8-5dea-4d07-8046-fcb345857f93","last_modified":1757923927863,"schema":1757921804262,"topLevelUrlPattern":"*://www.g4media.ro/*","urlPattern":"*://*.xx.fbcdn.net/*"}
+{
+  "bugIds": [
+    "1974954"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "03370ab8-5dea-4d07-8046-fcb345857f93",
+  "last_modified": 1757923927863,
+  "schema": 1757921804262,
+  "topLevelUrlPattern": "*://www.g4media.ro/*",
+  "urlPattern": "*://*.xx.fbcdn.net/*"
+}

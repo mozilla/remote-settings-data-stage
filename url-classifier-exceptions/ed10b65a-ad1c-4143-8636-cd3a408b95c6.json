@@ -1,1 +1,19 @@
-{"bugIds":["2001568"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"ed10b65a-ad1c-4143-8636-cd3a408b95c6","isPrivateBrowsingOnly":true,"last_modified":1764083112452,"schema":1763777410009,"topLevelUrlPattern":"*://speedtest.globalaccelerator.aws/*","urlPattern":"*://*.prod.endpoints.ubiquity.aws.a2z.com/*"}
+{
+  "bugIds": [
+    "2001568"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "ed10b65a-ad1c-4143-8636-cd3a408b95c6",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764083112452,
+  "schema": 1763777410009,
+  "topLevelUrlPattern": "*://speedtest.globalaccelerator.aws/*",
+  "urlPattern": "*://*.prod.endpoints.ubiquity.aws.a2z.com/*"
+}

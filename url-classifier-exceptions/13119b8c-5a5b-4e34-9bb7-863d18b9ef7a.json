@@ -1,1 +1,20 @@
-{"bugIds":["1960312"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"13119b8c-5a5b-4e34-9bb7-863d18b9ef7a","isPrivateBrowsingOnly":true,"last_modified":1761134092994,"schema":1761071193671,"topLevelUrlPattern":"*://www.dickblick.com/*","urlPattern":"*://mediacdn.espssl.com/*"}
+{
+  "bugIds": [
+    "1960312"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "13119b8c-5a5b-4e34-9bb7-863d18b9ef7a",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761134092994,
+  "schema": 1761071193671,
+  "topLevelUrlPattern": "*://www.dickblick.com/*",
+  "urlPattern": "*://mediacdn.espssl.com/*"
+}

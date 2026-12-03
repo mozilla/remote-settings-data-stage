@@ -1,1 +1,19 @@
-{"bugIds":["2051668"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"9de6b65e-657b-4da1-ac5f-4ee0c0fce7e2","isPrivateBrowsingOnly":true,"last_modified":1783080309656,"schema":1783044611514,"topLevelUrlPattern":"*://www.unimart.com/*","urlPattern":"*://swymstore-v3premium-01.swymrelay.com/*"}
+{
+  "bugIds": [
+    "2051668"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "9de6b65e-657b-4da1-ac5f-4ee0c0fce7e2",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1783080309656,
+  "schema": 1783044611514,
+  "topLevelUrlPattern": "*://www.unimart.com/*",
+  "urlPattern": "*://swymstore-v3premium-01.swymrelay.com/*"
+}

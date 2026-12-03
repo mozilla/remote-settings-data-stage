@@ -1,1 +1,19 @@
-{"bugIds":["2011822"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"9b0d6966-4cb0-43d5-b090-3b8fef14ca0f","isPrivateBrowsingOnly":true,"last_modified":1769170239094,"schema":1769134209129,"topLevelUrlPattern":"*://www.united.com/*","urlPattern":"*://api.ipify.org/*"}
+{
+  "bugIds": [
+    "2011822"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "9b0d6966-4cb0-43d5-b090-3b8fef14ca0f",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1769170239094,
+  "schema": 1769134209129,
+  "topLevelUrlPattern": "*://www.united.com/*",
+  "urlPattern": "*://api.ipify.org/*"
+}

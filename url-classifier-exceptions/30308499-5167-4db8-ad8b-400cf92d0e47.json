@@ -1,1 +1,17 @@
-{"bugIds":["1928996"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"30308499-5167-4db8-ad8b-400cf92d0e47","last_modified":1761134093306,"schema":1761072134965,"topLevelUrlPattern":"*://chat.zalo.me/*","urlPattern":"*://zalo-chat-static.zadn.vn/*"}
+{
+  "bugIds": [
+    "1928996"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "30308499-5167-4db8-ad8b-400cf92d0e47",
+  "last_modified": 1761134093306,
+  "schema": 1761072134965,
+  "topLevelUrlPattern": "*://chat.zalo.me/*",
+  "urlPattern": "*://zalo-chat-static.zadn.vn/*"
+}

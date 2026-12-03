@@ -1,1 +1,19 @@
-{"bugIds":["2056902"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"d1a4a4f7-52ed-4ee4-9867-bdc008590aee","isPrivateBrowsingOnly":true,"last_modified":1786527742941,"schema":1786155010254,"topLevelUrlPattern":"*://web.aw.ca/*","urlPattern":"*://geoip-js.com/*"}
+{
+  "bugIds": [
+    "2056902"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "d1a4a4f7-52ed-4ee4-9867-bdc008590aee",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1786527742941,
+  "schema": 1786155010254,
+  "topLevelUrlPattern": "*://web.aw.ca/*",
+  "urlPattern": "*://geoip-js.com/*"
+}

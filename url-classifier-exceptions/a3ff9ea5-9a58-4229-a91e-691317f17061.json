@@ -1,1 +1,22 @@
-{"bugIds":["1770003","1800899","1931326","1955354","1967227"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"a3ff9ea5-9a58-4229-a91e-691317f17061","isPrivateBrowsingOnly":true,"last_modified":1761134092975,"schema":1761069881026,"urlPattern":"*://img-akm.play.hotmart.com/*"}
+{
+  "bugIds": [
+    "1770003",
+    "1800899",
+    "1931326",
+    "1955354",
+    "1967227"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "a3ff9ea5-9a58-4229-a91e-691317f17061",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761134092975,
+  "schema": 1761069881026,
+  "urlPattern": "*://img-akm.play.hotmart.com/*"
+}

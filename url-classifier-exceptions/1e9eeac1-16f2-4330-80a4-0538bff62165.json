@@ -1,1 +1,20 @@
-{"bugIds":["1982010"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"1e9eeac1-16f2-4330-80a4-0538bff62165","isPrivateBrowsingOnly":true,"last_modified":1755515702466,"schema":1755481739806,"topLevelUrlPattern":"*://academy.zerotomastery.io/*","urlPattern":"*://static-media.hotmart.com/*"}
+{
+  "bugIds": [
+    "1982010"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "1e9eeac1-16f2-4330-80a4-0538bff62165",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1755515702466,
+  "schema": 1755481739806,
+  "topLevelUrlPattern": "*://academy.zerotomastery.io/*",
+  "urlPattern": "*://static-media.hotmart.com/*"
+}

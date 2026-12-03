@@ -1,1 +1,20 @@
-{"bugIds":["1979670"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"4e93e7f8-8818-4460-8434-38699afdb351","isPrivateBrowsingOnly":true,"last_modified":1755515702477,"schema":1755481764298,"topLevelUrlPattern":"*://www.spectator.co.uk/*","urlPattern":"*://*.tinypass.com/*"}
+{
+  "bugIds": [
+    "1979670"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "4e93e7f8-8818-4460-8434-38699afdb351",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1755515702477,
+  "schema": 1755481764298,
+  "topLevelUrlPattern": "*://www.spectator.co.uk/*",
+  "urlPattern": "*://*.tinypass.com/*"
+}

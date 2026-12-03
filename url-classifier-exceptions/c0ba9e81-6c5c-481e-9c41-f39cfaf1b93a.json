@@ -1,1 +1,19 @@
-{"bugIds":["2041229"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"c0ba9e81-6c5c-481e-9c41-f39cfaf1b93a","isPrivateBrowsingOnly":true,"last_modified":1780396305304,"schema":1780366211853,"topLevelUrlPattern":"*://www.edeka.de/*","urlPattern":"*://cdn.tagcommander.com/*"}
+{
+  "bugIds": [
+    "2041229"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "c0ba9e81-6c5c-481e-9c41-f39cfaf1b93a",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780396305304,
+  "schema": 1780366211853,
+  "topLevelUrlPattern": "*://www.edeka.de/*",
+  "urlPattern": "*://cdn.tagcommander.com/*"
+}

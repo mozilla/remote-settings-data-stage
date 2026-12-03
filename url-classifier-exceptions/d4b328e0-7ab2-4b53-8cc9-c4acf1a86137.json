@@ -1,1 +1,20 @@
-{"bugIds":["1947391"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"d4b328e0-7ab2-4b53-8cc9-c4acf1a86137","isPrivateBrowsingOnly":true,"last_modified":1761134092747,"schema":1761072351614,"topLevelUrlPattern":"*://try.makevisible.com/*","urlPattern":"*://cdn.eu.amplitude.com/*"}
+{
+  "bugIds": [
+    "1947391"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "d4b328e0-7ab2-4b53-8cc9-c4acf1a86137",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761134092747,
+  "schema": 1761072351614,
+  "topLevelUrlPattern": "*://try.makevisible.com/*",
+  "urlPattern": "*://cdn.eu.amplitude.com/*"
+}

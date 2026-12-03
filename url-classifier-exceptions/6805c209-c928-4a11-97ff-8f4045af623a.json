@@ -1,1 +1,19 @@
-{"bugIds":["2034482"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"6805c209-c928-4a11-97ff-8f4045af623a","isPrivateBrowsingOnly":true,"last_modified":1780307075028,"schema":1780107012106,"topLevelUrlPattern":"*://www.channel3000.com/*","urlPattern":"*://combcompetition.com/*"}
+{
+  "bugIds": [
+    "2034482"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "6805c209-c928-4a11-97ff-8f4045af623a",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780307075028,
+  "schema": 1780107012106,
+  "topLevelUrlPattern": "*://www.channel3000.com/*",
+  "urlPattern": "*://combcompetition.com/*"
+}

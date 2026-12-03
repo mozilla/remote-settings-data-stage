@@ -1,1 +1,19 @@
-{"bugIds":["2023584"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"00905d64-d744-48d2-a45c-e559980f6251","isPrivateBrowsingOnly":true,"last_modified":1776671799592,"schema":1776478209596,"topLevelUrlPattern":"*://www.tvaplus.ca/*","urlPattern":"*://micro.rubiconproject.com/*"}
+{
+  "bugIds": [
+    "2023584"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "00905d64-d744-48d2-a45c-e559980f6251",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1776671799592,
+  "schema": 1776478209596,
+  "topLevelUrlPattern": "*://www.tvaplus.ca/*",
+  "urlPattern": "*://micro.rubiconproject.com/*"
+}

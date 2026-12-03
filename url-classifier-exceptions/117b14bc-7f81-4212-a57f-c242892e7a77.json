@@ -1,1 +1,16 @@
-{"bugIds":["1985215"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"117b14bc-7f81-4212-a57f-c242892e7a77","last_modified":1758111764343,"schema":1758109199431,"topLevelUrlPattern":"*://www.outkick.com/*","urlPattern":"*://www.tiktok.com/*"}
+{
+  "bugIds": [
+    "1985215"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "117b14bc-7f81-4212-a57f-c242892e7a77",
+  "last_modified": 1758111764343,
+  "schema": 1758109199431,
+  "topLevelUrlPattern": "*://www.outkick.com/*",
+  "urlPattern": "*://www.tiktok.com/*"
+}

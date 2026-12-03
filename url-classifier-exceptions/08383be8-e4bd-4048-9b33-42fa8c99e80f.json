@@ -1,1 +1,15 @@
-{"bugIds":["2050004"],"category":"baseline","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"08383be8-e4bd-4048-9b33-42fa8c99e80f","last_modified":1782468029588,"schema":1782383630542,"topLevelUrlPattern":"*://order.online/*","urlPattern":"*://*.cdn4dd.com/*"}
+{
+  "bugIds": [
+    "2050004"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "08383be8-e4bd-4048-9b33-42fa8c99e80f",
+  "last_modified": 1782468029588,
+  "schema": 1782383630542,
+  "topLevelUrlPattern": "*://order.online/*",
+  "urlPattern": "*://*.cdn4dd.com/*"
+}

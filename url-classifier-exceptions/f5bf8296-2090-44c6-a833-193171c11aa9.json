@@ -1,1 +1,19 @@
-{"bugIds":["2042685"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"f5bf8296-2090-44c6-a833-193171c11aa9","isPrivateBrowsingOnly":true,"last_modified":1780396305259,"schema":1780366210810,"topLevelUrlPattern":"*://www.kingarthurbaking.com/*","urlPattern":"*://rapid-cdn.yottaa.com/*"}
+{
+  "bugIds": [
+    "2042685"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "f5bf8296-2090-44c6-a833-193171c11aa9",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780396305259,
+  "schema": 1780366210810,
+  "topLevelUrlPattern": "*://www.kingarthurbaking.com/*",
+  "urlPattern": "*://rapid-cdn.yottaa.com/*"
+}

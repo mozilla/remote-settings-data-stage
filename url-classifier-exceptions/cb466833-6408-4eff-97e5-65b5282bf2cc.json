@@ -1,1 +1,35 @@
-{"bugIds":["1897399","1911297","1912034","1915163","1916633","1920013","1923034","1923365","1924707","1926863","1938112","1942026","1947133","1947175","1950305","1952159","1954451","1967233"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"cb466833-6408-4eff-97e5-65b5282bf2cc","isPrivateBrowsingOnly":true,"last_modified":1761827355258,"schema":1761820978218,"urlPattern":"*://js-eu1.hsforms.net/*"}
+{
+  "bugIds": [
+    "1897399",
+    "1911297",
+    "1912034",
+    "1915163",
+    "1916633",
+    "1920013",
+    "1923034",
+    "1923365",
+    "1924707",
+    "1926863",
+    "1938112",
+    "1942026",
+    "1947133",
+    "1947175",
+    "1950305",
+    "1952159",
+    "1954451",
+    "1967233"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "cb466833-6408-4eff-97e5-65b5282bf2cc",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761827355258,
+  "schema": 1761820978218,
+  "urlPattern": "*://js-eu1.hsforms.net/*"
+}

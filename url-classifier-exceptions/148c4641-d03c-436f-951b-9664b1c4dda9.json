@@ -1,1 +1,19 @@
-{"bugIds":["2034473"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"148c4641-d03c-436f-951b-9664b1c4dda9","isPrivateBrowsingOnly":true,"last_modified":1779116193592,"schema":1778897413049,"topLevelUrlPattern":"*://magentacloud.de/*","urlPattern":"*://*.tiqcdn.com/*"}
+{
+  "bugIds": [
+    "2034473"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "148c4641-d03c-436f-951b-9664b1c4dda9",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1779116193592,
+  "schema": 1778897413049,
+  "topLevelUrlPattern": "*://magentacloud.de/*",
+  "urlPattern": "*://*.tiqcdn.com/*"
+}

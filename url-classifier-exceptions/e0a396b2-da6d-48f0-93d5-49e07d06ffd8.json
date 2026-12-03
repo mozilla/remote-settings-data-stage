@@ -1,1 +1,19 @@
-{"bugIds":["1657355"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e0a396b2-da6d-48f0-93d5-49e07d06ffd8","isPrivateBrowsingOnly":true,"last_modified":1758111764324,"schema":1758109206279,"topLevelUrlPattern":"*://reddit.premii.com/*","urlPattern":"*://www.reddit.com/*"}
+{
+  "bugIds": [
+    "1657355"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e0a396b2-da6d-48f0-93d5-49e07d06ffd8",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1758111764324,
+  "schema": 1758109206279,
+  "topLevelUrlPattern": "*://reddit.premii.com/*",
+  "urlPattern": "*://www.reddit.com/*"
+}

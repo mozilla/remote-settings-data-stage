@@ -1,1 +1,19 @@
-{"bugIds":["2012050"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"dfa71808-4159-431b-81d3-4b7b7d574b2e","isPrivateBrowsingOnly":true,"last_modified":1770713694662,"schema":1769739010204,"topLevelUrlPattern":"*://app.kit.com/*","urlPattern":"*://pages.convertkit.com/*"}
+{
+  "bugIds": [
+    "2012050"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "dfa71808-4159-431b-81d3-4b7b7d574b2e",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1770713694662,
+  "schema": 1769739010204,
+  "topLevelUrlPattern": "*://app.kit.com/*",
+  "urlPattern": "*://pages.convertkit.com/*"
+}

@@ -1,1 +1,20 @@
-{"bugIds":["1952854"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"f2f45620-b286-42de-b8a4-a39623d21b90","isPrivateBrowsingOnly":true,"last_modified":1758207506130,"schema":1758198965376,"topLevelUrlPattern":"*://www.aussiebroadband.com.au/*","urlPattern":"*://*.livechatinc.com/*"}
+{
+  "bugIds": [
+    "1952854"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "f2f45620-b286-42de-b8a4-a39623d21b90",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1758207506130,
+  "schema": 1758198965376,
+  "topLevelUrlPattern": "*://www.aussiebroadband.com.au/*",
+  "urlPattern": "*://*.livechatinc.com/*"
+}

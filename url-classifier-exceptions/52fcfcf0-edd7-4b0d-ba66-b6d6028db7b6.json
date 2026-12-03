@@ -1,1 +1,19 @@
-{"bugIds":["1944239"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"52fcfcf0-edd7-4b0d-ba66-b6d6028db7b6","isPrivateBrowsingOnly":true,"last_modified":1760619440721,"schema":1760598873499,"topLevelUrlPattern":"*://www.newsweek.com/*","urlPattern":"*://*.viafoura.co/*"}
+{
+  "bugIds": [
+    "1944239"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "52fcfcf0-edd7-4b0d-ba66-b6d6028db7b6",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760619440721,
+  "schema": 1760598873499,
+  "topLevelUrlPattern": "*://www.newsweek.com/*",
+  "urlPattern": "*://*.viafoura.co/*"
+}

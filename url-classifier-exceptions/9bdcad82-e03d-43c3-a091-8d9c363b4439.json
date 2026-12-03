@@ -1,1 +1,20 @@
-{"bugIds":["1980390"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"9bdcad82-e03d-43c3-a091-8d9c363b4439","isPrivateBrowsingOnly":true,"last_modified":1755515702494,"schema":1755481755386,"topLevelUrlPattern":"*://waltscomicshop.com/*","urlPattern":"*://*.swymrelay.com/*"}
+{
+  "bugIds": [
+    "1980390"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "9bdcad82-e03d-43c3-a091-8d9c363b4439",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1755515702494,
+  "schema": 1755481755386,
+  "topLevelUrlPattern": "*://waltscomicshop.com/*",
+  "urlPattern": "*://*.swymrelay.com/*"
+}

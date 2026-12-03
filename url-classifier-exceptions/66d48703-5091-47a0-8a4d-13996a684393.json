@@ -1,1 +1,19 @@
-{"bugIds":["2048155"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"66d48703-5091-47a0-8a4d-13996a684393","isPrivateBrowsingOnly":true,"last_modified":1782468029533,"schema":1781748611608,"topLevelUrlPattern":"*://www.bbc.com/*","urlPattern":"*://cdn.optimizely.com/*"}
+{
+  "bugIds": [
+    "2048155"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "66d48703-5091-47a0-8a4d-13996a684393",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1782468029533,
+  "schema": 1781748611608,
+  "topLevelUrlPattern": "*://www.bbc.com/*",
+  "urlPattern": "*://cdn.optimizely.com/*"
+}

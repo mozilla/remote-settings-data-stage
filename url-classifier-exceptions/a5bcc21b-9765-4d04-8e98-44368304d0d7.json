@@ -1,1 +1,16 @@
-{"bugIds":["2029128"],"category":"convenience","classifierFeatures":["tracking-protection","socialtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"a5bcc21b-9765-4d04-8e98-44368304d0d7","last_modified":1776073376685,"schema":1775873414859,"topLevelUrlPattern":"*://bubblecoco.cookappsgames.com/*","urlPattern":"*://connect.facebook.net/*"}
+{
+  "bugIds": [
+    "2029128"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "a5bcc21b-9765-4d04-8e98-44368304d0d7",
+  "last_modified": 1776073376685,
+  "schema": 1775873414859,
+  "topLevelUrlPattern": "*://bubblecoco.cookappsgames.com/*",
+  "urlPattern": "*://connect.facebook.net/*"
+}

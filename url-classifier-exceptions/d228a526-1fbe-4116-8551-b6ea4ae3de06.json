@@ -1,1 +1,17 @@
-{"bugIds":["1957061"],"category":"baseline","classifierFeatures":["emailtracking-protection","tracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"d228a526-1fbe-4116-8551-b6ea4ae3de06","last_modified":1759335739084,"schema":1759335340016,"topLevelUrlPattern":"*://www.tv8.it/*","urlPattern":"*://pubads.g.doubleclick.net/*"}
+{
+  "bugIds": [
+    "1957061"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "emailtracking-protection",
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "d228a526-1fbe-4116-8551-b6ea4ae3de06",
+  "last_modified": 1759335739084,
+  "schema": 1759335340016,
+  "topLevelUrlPattern": "*://www.tv8.it/*",
+  "urlPattern": "*://pubads.g.doubleclick.net/*"
+}

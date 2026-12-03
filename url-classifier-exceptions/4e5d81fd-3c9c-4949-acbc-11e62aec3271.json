@@ -1,1 +1,19 @@
-{"bugIds":["1924930"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"4e5d81fd-3c9c-4949-acbc-11e62aec3271","isPrivateBrowsingOnly":true,"last_modified":1762271408067,"schema":1762191173265,"topLevelUrlPattern":"*://www.idahostatesman.com/*","urlPattern":"*://widget.beop.io/*"}
+{
+  "bugIds": [
+    "1924930"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "4e5d81fd-3c9c-4949-acbc-11e62aec3271",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1762271408067,
+  "schema": 1762191173265,
+  "topLevelUrlPattern": "*://www.idahostatesman.com/*",
+  "urlPattern": "*://widget.beop.io/*"
+}

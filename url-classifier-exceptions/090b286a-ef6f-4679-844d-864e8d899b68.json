@@ -1,1 +1,19 @@
-{"bugIds":["2038743"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"090b286a-ef6f-4679-844d-864e8d899b68","isPrivateBrowsingOnly":true,"last_modified":1780476490108,"schema":1780452607934,"topLevelUrlPattern":"*://account.bellmedia.ca/*","urlPattern":"*://identity.mparticle.com/*"}
+{
+  "bugIds": [
+    "2038743"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "090b286a-ef6f-4679-844d-864e8d899b68",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780476490108,
+  "schema": 1780452607934,
+  "topLevelUrlPattern": "*://account.bellmedia.ca/*",
+  "urlPattern": "*://identity.mparticle.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["2021224"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"fd75f3e0-1beb-4615-9564-2474aef4425f","isPrivateBrowsingOnly":true,"last_modified":1773227468709,"schema":1773108611453,"topLevelUrlPattern":"*://www.polskieradio.pl/*","urlPattern":"*://video.onnetwork.tv/*"}
+{
+  "bugIds": [
+    "2021224"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "fd75f3e0-1beb-4615-9564-2474aef4425f",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1773227468709,
+  "schema": 1773108611453,
+  "topLevelUrlPattern": "*://www.polskieradio.pl/*",
+  "urlPattern": "*://video.onnetwork.tv/*"
+}

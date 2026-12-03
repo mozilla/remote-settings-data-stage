@@ -1,1 +1,19 @@
-{"bugIds":["2019567"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"246b60a5-c405-4ae8-bd52-ef63e06f434e","isPrivateBrowsingOnly":true,"last_modified":1772358567239,"schema":1772331013036,"topLevelUrlPattern":"*://dx.checkin.malindoair.com/*","urlPattern":"*://airline.api.platform.sabre.com/*"}
+{
+  "bugIds": [
+    "2019567"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "246b60a5-c405-4ae8-bd52-ef63e06f434e",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772358567239,
+  "schema": 1772331013036,
+  "topLevelUrlPattern": "*://dx.checkin.malindoair.com/*",
+  "urlPattern": "*://airline.api.platform.sabre.com/*"
+}

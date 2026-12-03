@@ -1,1 +1,16 @@
-{"bugIds":["2031639"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"ec6e06b4-69b7-4d2b-9a88-0be4bb01d59d","last_modified":1776934347697,"schema":1776737410486,"topLevelUrlPattern":"*://www.bankofengland.co.uk/*","urlPattern":"*://bankofengland.us12.list-manage.com/*"}
+{
+  "bugIds": [
+    "2031639"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "ec6e06b4-69b7-4d2b-9a88-0be4bb01d59d",
+  "last_modified": 1776934347697,
+  "schema": 1776737410486,
+  "topLevelUrlPattern": "*://www.bankofengland.co.uk/*",
+  "urlPattern": "*://bankofengland.us12.list-manage.com/*"
+}

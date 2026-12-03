@@ -1,1 +1,19 @@
-{"bugIds":["1907548"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"9ead5d28-c987-4160-94f1-e3833941ec69","isPrivateBrowsingOnly":true,"last_modified":1753706723366,"schema":1753458380490,"topLevelUrlPattern":"*://account.jetbrains.com/*","urlPattern":"*://app-lon02.marketo.com/*"}
+{
+  "bugIds": [
+    "1907548"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "9ead5d28-c987-4160-94f1-e3833941ec69",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753706723366,
+  "schema": 1753458380490,
+  "topLevelUrlPattern": "*://account.jetbrains.com/*",
+  "urlPattern": "*://app-lon02.marketo.com/*"
+}

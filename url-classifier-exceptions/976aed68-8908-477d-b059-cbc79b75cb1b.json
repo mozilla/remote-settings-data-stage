@@ -1,1 +1,19 @@
-{"bugIds":["1976424"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"976aed68-8908-477d-b059-cbc79b75cb1b","isPrivateBrowsingOnly":true,"last_modified":1762271408063,"schema":1762191170231,"topLevelUrlPattern":"*://www.metalsupermarkets.com/*","urlPattern":"*://api.ipregistry.co/*"}
+{
+  "bugIds": [
+    "1976424"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "976aed68-8908-477d-b059-cbc79b75cb1b",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1762271408063,
+  "schema": 1762191170231,
+  "topLevelUrlPattern": "*://www.metalsupermarkets.com/*",
+  "urlPattern": "*://api.ipregistry.co/*"
+}

@@ -1,1 +1,20 @@
-{"bugIds":["1982788"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"0800f567-a82a-4a9e-be3a-4880b37cd486","isPrivateBrowsingOnly":true,"last_modified":1755515702487,"schema":1755481733258,"topLevelUrlPattern":"*://www.rogers.com/*","urlPattern":"*://js-cdn.dynatrace.com/*"}
+{
+  "bugIds": [
+    "1982788"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "0800f567-a82a-4a9e-be3a-4880b37cd486",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1755515702487,
+  "schema": 1755481733258,
+  "topLevelUrlPattern": "*://www.rogers.com/*",
+  "urlPattern": "*://js-cdn.dynatrace.com/*"
+}

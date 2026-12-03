@@ -1,1 +1,20 @@
-{"bugIds":["1977810"],"category":"convenience","classifierFeatures":["tracking-protection","socialtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"732eac13-586b-49b3-97bd-0d89b4bafa5b","isPrivateBrowsingOnly":true,"last_modified":1753706723091,"schema":1753458319434,"topLevelUrlPattern":"*://www.24vids.com/*","urlPattern":"*://video-s.twimg.com/*"}
+{
+  "bugIds": [
+    "1977810"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "732eac13-586b-49b3-97bd-0d89b4bafa5b",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753706723091,
+  "schema": 1753458319434,
+  "topLevelUrlPattern": "*://www.24vids.com/*",
+  "urlPattern": "*://video-s.twimg.com/*"
+}

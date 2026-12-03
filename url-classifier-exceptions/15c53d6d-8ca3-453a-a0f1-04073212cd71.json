@@ -1,1 +1,20 @@
-{"bugIds":["2003022"],"category":"convenience","classifierFeatures":["tracking-protection","socialtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"15c53d6d-8ca3-453a-a0f1-04073212cd71","isPrivateBrowsingOnly":true,"last_modified":1764670664952,"schema":1764641412648,"topLevelUrlPattern":"*://www.radio.de/*","urlPattern":"*://static.ads-twitter.com/*"}
+{
+  "bugIds": [
+    "2003022"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "15c53d6d-8ca3-453a-a0f1-04073212cd71",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764670664952,
+  "schema": 1764641412648,
+  "topLevelUrlPattern": "*://www.radio.de/*",
+  "urlPattern": "*://static.ads-twitter.com/*"
+}

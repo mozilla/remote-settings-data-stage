@@ -1,1 +1,20 @@
-{"bugIds":["1970078"],"category":"convenience","classifierFeatures":["emailtracking-protection","tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e2060f61-98a0-43e7-8a92-ee57a3bae395","isPrivateBrowsingOnly":true,"last_modified":1761134093484,"schema":1761073583654,"topLevelUrlPattern":"*://play.virginmediatelevision.ie/*","urlPattern":"*://securepubads.g.doubleclick.net/*"}
+{
+  "bugIds": [
+    "1970078"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "emailtracking-protection",
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e2060f61-98a0-43e7-8a92-ee57a3bae395",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761134093484,
+  "schema": 1761073583654,
+  "topLevelUrlPattern": "*://play.virginmediatelevision.ie/*",
+  "urlPattern": "*://securepubads.g.doubleclick.net/*"
+}

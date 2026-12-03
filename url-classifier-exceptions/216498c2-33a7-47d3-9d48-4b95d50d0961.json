@@ -1,1 +1,19 @@
-{"bugIds":["2019328"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"216498c2-33a7-47d3-9d48-4b95d50d0961","isPrivateBrowsingOnly":true,"last_modified":1772358567255,"schema":1772331013323,"topLevelUrlPattern":"*://www.fido.ca/*","urlPattern":"*://js-cdn.dynatrace.com/*"}
+{
+  "bugIds": [
+    "2019328"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "216498c2-33a7-47d3-9d48-4b95d50d0961",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772358567255,
+  "schema": 1772331013323,
+  "topLevelUrlPattern": "*://www.fido.ca/*",
+  "urlPattern": "*://js-cdn.dynatrace.com/*"
+}

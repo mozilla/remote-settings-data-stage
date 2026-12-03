@@ -1,1 +1,19 @@
-{"bugIds":["2023175"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"66c3d20f-0aeb-434a-bac4-3a3293fc449e","isPrivateBrowsingOnly":true,"last_modified":1777016884898,"schema":1776996610829,"topLevelUrlPattern":"*://www.procook.co.uk/*","urlPattern":"*://*.trustpilot.com/*"}
+{
+  "bugIds": [
+    "2023175"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "66c3d20f-0aeb-434a-bac4-3a3293fc449e",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1777016884898,
+  "schema": 1776996610829,
+  "topLevelUrlPattern": "*://www.procook.co.uk/*",
+  "urlPattern": "*://*.trustpilot.com/*"
+}

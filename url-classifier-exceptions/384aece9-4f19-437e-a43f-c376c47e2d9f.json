@@ -1,1 +1,17 @@
-{"bugIds":["1913891"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"384aece9-4f19-437e-a43f-c376c47e2d9f","last_modified":1761134093242,"schema":1761070154838,"topLevelUrlPattern":"*://www.bizjournals.com/*","urlPattern":"*://cdn.cxense.com/*"}
+{
+  "bugIds": [
+    "1913891"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "384aece9-4f19-437e-a43f-c376c47e2d9f",
+  "last_modified": 1761134093242,
+  "schema": 1761070154838,
+  "topLevelUrlPattern": "*://www.bizjournals.com/*",
+  "urlPattern": "*://cdn.cxense.com/*"
+}
