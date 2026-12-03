@@ -1,1 +1,14 @@
-{"enabled":true,"frequency":{"custom":[{"cap":1,"period":86400000}]},"id":"cfr-experiments","last_modified":1595615086906,"type":"remote-settings"}
+{
+  "enabled": true,
+  "frequency": {
+    "custom": [
+      {
+        "cap": 1,
+        "period": 86400000
+      }
+    ]
+  },
+  "id": "cfr-experiments",
+  "last_modified": 1595615086906,
+  "type": "remote-settings"
+}
