@@ -1,1 +1,20 @@
-{"bugIds":["1977999"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"d1f5a687-200f-4379-ba84-740af368def3","isPrivateBrowsingOnly":true,"last_modified":1753458383401,"schema":1753458317574,"topLevelUrlPattern":"*://www.american-giant.com/*","urlPattern":"*://static-us.afterpay.com/*"}
+{
+  "bugIds": [
+    "1977999"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "d1f5a687-200f-4379-ba84-740af368def3",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383401,
+  "schema": 1753458317574,
+  "topLevelUrlPattern": "*://www.american-giant.com/*",
+  "urlPattern": "*://static-us.afterpay.com/*"
+}

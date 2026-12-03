@@ -1,1 +1,19 @@
-{"bugIds":["2052111"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"5d43a245-9dbd-47d1-866d-e3943129683b","isPrivateBrowsingOnly":true,"last_modified":1783131009738,"schema":1783131009304,"topLevelUrlPattern":"*://ultimateclassicrock.com/*","urlPattern":"*://townsquare.media/*"}
+{
+  "bugIds": [
+    "2052111"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "5d43a245-9dbd-47d1-866d-e3943129683b",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1783131009738,
+  "schema": 1783131009304,
+  "topLevelUrlPattern": "*://ultimateclassicrock.com/*",
+  "urlPattern": "*://townsquare.media/*"
+}

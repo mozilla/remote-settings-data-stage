@@ -1,1 +1,20 @@
-{"bugIds":["1971578"],"category":"convenience","classifierFeatures":["tracking-protection","fingerprinting-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"16df6f16-e319-492c-bd61-29cf8738ea91","isPrivateBrowsingOnly":true,"last_modified":1753458383614,"schema":1753458350420,"topLevelUrlPattern":"*://coinstats.app/*","urlPattern":"*://static.geetest.com/*"}
+{
+  "bugIds": [
+    "1971578"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "fingerprinting-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "16df6f16-e319-492c-bd61-29cf8738ea91",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383614,
+  "schema": 1753458350420,
+  "topLevelUrlPattern": "*://coinstats.app/*",
+  "urlPattern": "*://static.geetest.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["2039506"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"24cf184e-7869-4ee3-9237-085f1459b0ee","isPrivateBrowsingOnly":true,"last_modified":1778897413469,"schema":1778897412312,"topLevelUrlPattern":"*://www.the-independent.com/*","urlPattern":"*://live.primis.tech/*"}
+{
+  "bugIds": [
+    "2039506"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "24cf184e-7869-4ee3-9237-085f1459b0ee",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1778897413469,
+  "schema": 1778897412312,
+  "topLevelUrlPattern": "*://www.the-independent.com/*",
+  "urlPattern": "*://live.primis.tech/*"
+}

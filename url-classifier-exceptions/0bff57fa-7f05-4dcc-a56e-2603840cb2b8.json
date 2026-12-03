@@ -1,1 +1,19 @@
-{"bugIds":["2035187"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"0bff57fa-7f05-4dcc-a56e-2603840cb2b8","isPrivateBrowsingOnly":true,"last_modified":1778897413498,"schema":1778897412906,"topLevelUrlPattern":"*://app.smartpushedm.com/*","urlPattern":"*://cdn.kmalgo.com/*"}
+{
+  "bugIds": [
+    "2035187"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "0bff57fa-7f05-4dcc-a56e-2603840cb2b8",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1778897413498,
+  "schema": 1778897412906,
+  "topLevelUrlPattern": "*://app.smartpushedm.com/*",
+  "urlPattern": "*://cdn.kmalgo.com/*"
+}

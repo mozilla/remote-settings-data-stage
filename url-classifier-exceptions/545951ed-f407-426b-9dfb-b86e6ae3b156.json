@@ -1,1 +1,20 @@
-{"bugIds":["1930853","1967239"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"545951ed-f407-426b-9dfb-b86e6ae3b156","isPrivateBrowsingOnly":true,"last_modified":1761073753642,"schema":1761072892014,"urlPattern":"*://services.brid.tv/*"}
+{
+  "bugIds": [
+    "1930853",
+    "1967239"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "545951ed-f407-426b-9dfb-b86e6ae3b156",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073753642,
+  "schema": 1761072892014,
+  "urlPattern": "*://services.brid.tv/*"
+}

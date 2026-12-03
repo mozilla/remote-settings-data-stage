@@ -1,1 +1,20 @@
-{"bugIds":["2046736"],"category":"convenience","classifierFeatures":["tracking-protection","fingerprinting-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"d2772c7d-eb0c-4781-a724-e0c8d9018efe","isPrivateBrowsingOnly":true,"last_modified":1781230218372,"schema":1781230213881,"topLevelUrlPattern":"*://tw.puma.com/*","urlPattern":"*://*.91app.com/*"}
+{
+  "bugIds": [
+    "2046736"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "fingerprinting-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "d2772c7d-eb0c-4781-a724-e0c8d9018efe",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1781230218372,
+  "schema": 1781230213881,
+  "topLevelUrlPattern": "*://tw.puma.com/*",
+  "urlPattern": "*://*.91app.com/*"
+}

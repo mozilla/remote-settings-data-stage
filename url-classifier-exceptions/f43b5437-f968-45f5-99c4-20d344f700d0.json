@@ -1,1 +1,19 @@
-{"bugIds":["2053168"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"f43b5437-f968-45f5-99c4-20d344f700d0","isPrivateBrowsingOnly":true,"last_modified":1784340616748,"schema":1784340615703,"topLevelUrlPattern":"*://www.rte.ie/*","urlPattern":"*://tag.aticdn.net/*"}
+{
+  "bugIds": [
+    "2053168"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "f43b5437-f968-45f5-99c4-20d344f700d0",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1784340616748,
+  "schema": 1784340615703,
+  "topLevelUrlPattern": "*://www.rte.ie/*",
+  "urlPattern": "*://tag.aticdn.net/*"
+}

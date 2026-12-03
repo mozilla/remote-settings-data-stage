@@ -1,1 +1,19 @@
-{"bugIds":["1971962"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"edc9d3e1-23b1-47c6-bfa4-9df3300122fe","isPrivateBrowsingOnly":true,"last_modified":1753458383630,"schema":1753458346400,"topLevelUrlPattern":"*://www.canarias7.es/*","urlPattern":"*://static.vocstatic.com/*"}
+{
+  "bugIds": [
+    "1971962"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "edc9d3e1-23b1-47c6-bfa4-9df3300122fe",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383630,
+  "schema": 1753458346400,
+  "topLevelUrlPattern": "*://www.canarias7.es/*",
+  "urlPattern": "*://static.vocstatic.com/*"
+}

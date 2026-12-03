@@ -1,1 +1,19 @@
-{"bugIds":["2013875"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"a2099e3a-6259-4fc5-8a69-9068b92f7cc2","isPrivateBrowsingOnly":true,"last_modified":1772331019434,"schema":1772331018335,"topLevelUrlPattern":"*://www.hungryroot.com/*","urlPattern":"*://cdn.segment.com/*"}
+{
+  "bugIds": [
+    "2013875"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "a2099e3a-6259-4fc5-8a69-9068b92f7cc2",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772331019434,
+  "schema": 1772331018335,
+  "topLevelUrlPattern": "*://www.hungryroot.com/*",
+  "urlPattern": "*://cdn.segment.com/*"
+}

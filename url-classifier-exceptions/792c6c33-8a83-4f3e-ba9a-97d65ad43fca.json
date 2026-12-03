@@ -1,1 +1,19 @@
-{"bugIds":["2064016"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"792c6c33-8a83-4f3e-ba9a-97d65ad43fca","isPrivateBrowsingOnly":true,"last_modified":1787364612750,"schema":1787364612484,"topLevelUrlPattern":"*://www.mitre10.co.nz/*","urlPattern":"*://cdn-eu.dynamicyield.com/*"}
+{
+  "bugIds": [
+    "2064016"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "792c6c33-8a83-4f3e-ba9a-97d65ad43fca",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1787364612750,
+  "schema": 1787364612484,
+  "topLevelUrlPattern": "*://www.mitre10.co.nz/*",
+  "urlPattern": "*://cdn-eu.dynamicyield.com/*"
+}

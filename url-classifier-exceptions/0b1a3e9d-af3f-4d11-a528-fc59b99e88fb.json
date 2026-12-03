@@ -1,1 +1,19 @@
-{"bugIds":["2015826"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"0b1a3e9d-af3f-4d11-a528-fc59b99e88fb","isPrivateBrowsingOnly":true,"last_modified":1772331019319,"schema":1772331016564,"topLevelUrlPattern":"*://developer.android.com/*","urlPattern":"*://developers.google.com/*"}
+{
+  "bugIds": [
+    "2015826"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "0b1a3e9d-af3f-4d11-a528-fc59b99e88fb",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772331019319,
+  "schema": 1772331016564,
+  "topLevelUrlPattern": "*://developer.android.com/*",
+  "urlPattern": "*://developers.google.com/*"
+}

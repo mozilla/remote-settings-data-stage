@@ -1,1 +1,19 @@
-{"bugIds":["1966044"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"2160a5a5-a23b-48f4-a08c-04337d46321f","isPrivateBrowsingOnly":true,"last_modified":1753458383610,"schema":1753458362372,"topLevelUrlPattern":"*://www.distro.tv/*","urlPattern":"*://*.jsrdn.com/*"}
+{
+  "bugIds": [
+    "1966044"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "2160a5a5-a23b-48f4-a08c-04337d46321f",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383610,
+  "schema": 1753458362372,
+  "topLevelUrlPattern": "*://www.distro.tv/*",
+  "urlPattern": "*://*.jsrdn.com/*"
+}

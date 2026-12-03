@@ -1,1 +1,19 @@
-{"bugIds":["2012974"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"c3c39574-f579-48c3-ba11-2098d793224a","isPrivateBrowsingOnly":true,"last_modified":1770862208507,"schema":1770862208099,"topLevelUrlPattern":"*://www.flash.gr/*","urlPattern":"*://*.glomex.com/*"}
+{
+  "bugIds": [
+    "2012974"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "c3c39574-f579-48c3-ba11-2098d793224a",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1770862208507,
+  "schema": 1770862208099,
+  "topLevelUrlPattern": "*://www.flash.gr/*",
+  "urlPattern": "*://*.glomex.com/*"
+}

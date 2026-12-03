@@ -1,1 +1,19 @@
-{"bugIds":["1921983"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"0f2de214-cdb2-408a-a897-da032e5f3968","isPrivateBrowsingOnly":true,"last_modified":1760962315227,"schema":1760962308862,"topLevelUrlPattern":"*://www.hao123.com/*","urlPattern":"*://*.bdstatic.com/*"}
+{
+  "bugIds": [
+    "1921983"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "0f2de214-cdb2-408a-a897-da032e5f3968",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760962315227,
+  "schema": 1760962308862,
+  "topLevelUrlPattern": "*://www.hao123.com/*",
+  "urlPattern": "*://*.bdstatic.com/*"
+}

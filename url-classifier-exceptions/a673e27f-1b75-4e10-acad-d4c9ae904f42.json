@@ -1,1 +1,19 @@
-{"bugIds":["1912926"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"a673e27f-1b75-4e10-acad-d4c9ae904f42","isPrivateBrowsingOnly":true,"last_modified":1753890090920,"schema":1753890081043,"topLevelUrlPattern":"*://music.amazon.com/*","urlPattern":"*://pdst.fm/*"}
+{
+  "bugIds": [
+    "1912926"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "a673e27f-1b75-4e10-acad-d4c9ae904f42",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753890090920,
+  "schema": 1753890081043,
+  "topLevelUrlPattern": "*://music.amazon.com/*",
+  "urlPattern": "*://pdst.fm/*"
+}

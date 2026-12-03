@@ -1,1 +1,19 @@
-{"bugIds":["2004908"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"9f0cd203-941e-45fe-9b3b-8aa0970b78f0","isPrivateBrowsingOnly":true,"last_modified":1767665411638,"schema":1767665411172,"topLevelUrlPattern":"*://www.reddit.com/*","urlPattern":"*://www.tiktok.com/*"}
+{
+  "bugIds": [
+    "2004908"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "9f0cd203-941e-45fe-9b3b-8aa0970b78f0",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1767665411638,
+  "schema": 1767665411172,
+  "topLevelUrlPattern": "*://www.reddit.com/*",
+  "urlPattern": "*://www.tiktok.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["2014462"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"43753b50-b2d9-48f4-8fe6-123d30688b9e","isPrivateBrowsingOnly":true,"last_modified":1772331019406,"schema":1772331017648,"topLevelUrlPattern":"*://www.wcvb.com/*","urlPattern":"*://pagead2.googlesyndication.com/*"}
+{
+  "bugIds": [
+    "2014462"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "43753b50-b2d9-48f4-8fe6-123d30688b9e",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772331019406,
+  "schema": 1772331017648,
+  "topLevelUrlPattern": "*://www.wcvb.com/*",
+  "urlPattern": "*://pagead2.googlesyndication.com/*"
+}

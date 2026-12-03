@@ -1,1 +1,19 @@
-{"bugIds":["2017546"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"fba5592d-4c21-457d-bdfa-3e5ccc197978","isPrivateBrowsingOnly":true,"last_modified":1772331019162,"schema":1772331014545,"topLevelUrlPattern":"*://www.redfin.com/*","urlPattern":"*://connect.facebook.net/*"}
+{
+  "bugIds": [
+    "2017546"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "fba5592d-4c21-457d-bdfa-3e5ccc197978",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772331019162,
+  "schema": 1772331014545,
+  "topLevelUrlPattern": "*://www.redfin.com/*",
+  "urlPattern": "*://connect.facebook.net/*"
+}

@@ -1,1 +1,16 @@
-{"bugIds":["2002223"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"fde070b9-9ee1-4b25-a639-6e6783dc357b","last_modified":1764209410143,"schema":1764209409732,"topLevelUrlPattern":"*://10.com.au/*","urlPattern":"*://pubads.g.doubleclick.net/*"}
+{
+  "bugIds": [
+    "2002223"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "fde070b9-9ee1-4b25-a639-6e6783dc357b",
+  "last_modified": 1764209410143,
+  "schema": 1764209409732,
+  "topLevelUrlPattern": "*://10.com.au/*",
+  "urlPattern": "*://pubads.g.doubleclick.net/*"
+}

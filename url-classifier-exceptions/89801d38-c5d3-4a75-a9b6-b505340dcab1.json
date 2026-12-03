@@ -1,1 +1,20 @@
-{"bugIds":["2063243"],"category":"convenience","classifierFeatures":["tracking-protection","tracking-annotation"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"89801d38-c5d3-4a75-a9b6-b505340dcab1","isPrivateBrowsingOnly":true,"last_modified":1786759817896,"schema":1786759817688,"topLevelUrlPattern":"*://www.southpark.de/*","urlPattern":"*://tags.tiqcdn.com/*"}
+{
+  "bugIds": [
+    "2063243"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "tracking-annotation"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "89801d38-c5d3-4a75-a9b6-b505340dcab1",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1786759817896,
+  "schema": 1786759817688,
+  "topLevelUrlPattern": "*://www.southpark.de/*",
+  "urlPattern": "*://tags.tiqcdn.com/*"
+}

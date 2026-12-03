@@ -1,1 +1,19 @@
-{"bugIds":["2051217"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"d73a2751-4d88-49cc-9b6e-5f440bbad67d","isPrivateBrowsingOnly":true,"last_modified":1783044613760,"schema":1783044612482,"topLevelUrlPattern":"*://a810-dobnow.nyc.gov/*","urlPattern":"*://s.go-mpulse.net/*"}
+{
+  "bugIds": [
+    "2051217"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "d73a2751-4d88-49cc-9b6e-5f440bbad67d",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1783044613760,
+  "schema": 1783044612482,
+  "topLevelUrlPattern": "*://a810-dobnow.nyc.gov/*",
+  "urlPattern": "*://s.go-mpulse.net/*"
+}

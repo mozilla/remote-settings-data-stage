@@ -1,1 +1,20 @@
-{"bugIds":["2046429"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"159b72f3-72e0-4794-b3b5-261073a73ae4","isPrivateBrowsingOnly":true,"last_modified":1781230218400,"schema":1781230214242,"topLevelUrlPattern":"*://13tv.co.il/*","urlPattern":"*://www3.doubleclick.net/*"}
+{
+  "bugIds": [
+    "2046429"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "159b72f3-72e0-4794-b3b5-261073a73ae4",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1781230218400,
+  "schema": 1781230214242,
+  "topLevelUrlPattern": "*://13tv.co.il/*",
+  "urlPattern": "*://www3.doubleclick.net/*"
+}

@@ -1,1 +1,20 @@
-{"bugIds":["1983035"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"198aa916-2822-4eef-be76-91f900f592c0","isPrivateBrowsingOnly":true,"last_modified":1755481767585,"schema":1755481731039,"topLevelUrlPattern":"*://www.liverpoolecho.co.uk/*","urlPattern":"*://*.viafoura.co/*"}
+{
+  "bugIds": [
+    "1983035"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "198aa916-2822-4eef-be76-91f900f592c0",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1755481767585,
+  "schema": 1755481731039,
+  "topLevelUrlPattern": "*://www.liverpoolecho.co.uk/*",
+  "urlPattern": "*://*.viafoura.co/*"
+}

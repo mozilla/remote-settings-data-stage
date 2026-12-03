@@ -1,1 +1,19 @@
-{"bugIds":["1912254"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e195a235-8784-4618-b1f0-3a14562b6e4a","isPrivateBrowsingOnly":true,"last_modified":1762191176544,"schema":1762191174009,"topLevelUrlPattern":"*://zeenews.india.com/*","urlPattern":"*://ads.pubmatic.com/*"}
+{
+  "bugIds": [
+    "1912254"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e195a235-8784-4618-b1f0-3a14562b6e4a",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1762191176544,
+  "schema": 1762191174009,
+  "topLevelUrlPattern": "*://zeenews.india.com/*",
+  "urlPattern": "*://ads.pubmatic.com/*"
+}

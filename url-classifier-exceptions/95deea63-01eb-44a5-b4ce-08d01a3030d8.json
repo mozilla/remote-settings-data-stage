@@ -1,1 +1,19 @@
-{"bugIds":["1975144"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"95deea63-01eb-44a5-b4ce-08d01a3030d8","isPrivateBrowsingOnly":true,"last_modified":1753458383429,"schema":1753458338164,"topLevelUrlPattern":"*://shop.lensology.co.uk/*","urlPattern":"*://bat.bing.com/*"}
+{
+  "bugIds": [
+    "1975144"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "95deea63-01eb-44a5-b4ce-08d01a3030d8",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383429,
+  "schema": 1753458338164,
+  "topLevelUrlPattern": "*://shop.lensology.co.uk/*",
+  "urlPattern": "*://bat.bing.com/*"
+}

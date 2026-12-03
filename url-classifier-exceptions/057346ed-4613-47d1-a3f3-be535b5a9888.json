@@ -1,1 +1,19 @@
-{"bugIds":["2051192"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"057346ed-4613-47d1-a3f3-be535b5a9888","isPrivateBrowsingOnly":true,"last_modified":1783044613769,"schema":1783044612634,"topLevelUrlPattern":"*://bluedollar.net/*","urlPattern":"*://pagead2.googlesyndication.com/*"}
+{
+  "bugIds": [
+    "2051192"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "057346ed-4613-47d1-a3f3-be535b5a9888",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1783044613769,
+  "schema": 1783044612634,
+  "topLevelUrlPattern": "*://bluedollar.net/*",
+  "urlPattern": "*://pagead2.googlesyndication.com/*"
+}

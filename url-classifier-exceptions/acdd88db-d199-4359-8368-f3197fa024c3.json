@@ -1,1 +1,20 @@
-{"bugIds":["1968525"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"acdd88db-d199-4359-8368-f3197fa024c3","isPrivateBrowsingOnly":true,"last_modified":1753969463635,"schema":1753969460291,"topLevelUrlPattern":"*://www.saleturbo.com/*","urlPattern":"*://i.ebayimg.com/*"}
+{
+  "bugIds": [
+    "1968525"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "acdd88db-d199-4359-8368-f3197fa024c3",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753969463635,
+  "schema": 1753969460291,
+  "topLevelUrlPattern": "*://www.saleturbo.com/*",
+  "urlPattern": "*://i.ebayimg.com/*"
+}

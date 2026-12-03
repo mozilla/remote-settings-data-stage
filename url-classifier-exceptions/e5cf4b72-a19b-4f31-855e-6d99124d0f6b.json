@@ -1,1 +1,20 @@
-{"bugIds":["1986902"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e5cf4b72-a19b-4f31-855e-6d99124d0f6b","isPrivateBrowsingOnly":true,"last_modified":1757580615637,"schema":1757580607229,"topLevelUrlPattern":"*://www.grancursosonline.com.br/*","urlPattern":"*://*.amplitude.com/*"}
+{
+  "bugIds": [
+    "1986902"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e5cf4b72-a19b-4f31-855e-6d99124d0f6b",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1757580615637,
+  "schema": 1757580607229,
+  "topLevelUrlPattern": "*://www.grancursosonline.com.br/*",
+  "urlPattern": "*://*.amplitude.com/*"
+}

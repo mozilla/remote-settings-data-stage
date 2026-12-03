@@ -1,1 +1,19 @@
-{"bugIds":["2014977"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"41fe739a-6f1e-42f6-bacc-ade6881466c8","isPrivateBrowsingOnly":true,"last_modified":1772331019172,"schema":1772331017390,"topLevelUrlPattern":"*://www.sozcu.com.tr/*","urlPattern":"*://prebid.adnxs.com/*"}
+{
+  "bugIds": [
+    "2014977"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "41fe739a-6f1e-42f6-bacc-ade6881466c8",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772331019172,
+  "schema": 1772331017390,
+  "topLevelUrlPattern": "*://www.sozcu.com.tr/*",
+  "urlPattern": "*://prebid.adnxs.com/*"
+}

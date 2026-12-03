@@ -1,1 +1,19 @@
-{"bugIds":["2019221"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"ed953ee1-300c-43a9-a226-e6f37815bea0","isPrivateBrowsingOnly":true,"last_modified":1772331019134,"schema":1772331013877,"topLevelUrlPattern":"*://indavideo.hu/*","urlPattern":"*://indexhu.adocean.pl/*"}
+{
+  "bugIds": [
+    "2019221"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "ed953ee1-300c-43a9-a226-e6f37815bea0",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772331019134,
+  "schema": 1772331013877,
+  "topLevelUrlPattern": "*://indavideo.hu/*",
+  "urlPattern": "*://indexhu.adocean.pl/*"
+}

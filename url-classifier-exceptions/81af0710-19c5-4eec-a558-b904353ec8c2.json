@@ -1,1 +1,19 @@
-{"bugIds":["2031966"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"81af0710-19c5-4eec-a558-b904353ec8c2","isPrivateBrowsingOnly":true,"last_modified":1776478209883,"schema":1776478209183,"topLevelUrlPattern":"*://www.digitalhome.ca/*","urlPattern":"*://static.criteo.net/*"}
+{
+  "bugIds": [
+    "2031966"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "81af0710-19c5-4eec-a558-b904353ec8c2",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1776478209883,
+  "schema": 1776478209183,
+  "topLevelUrlPattern": "*://www.digitalhome.ca/*",
+  "urlPattern": "*://static.criteo.net/*"
+}

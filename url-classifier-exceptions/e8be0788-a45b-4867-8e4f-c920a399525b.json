@@ -1,1 +1,19 @@
-{"bugIds":["1976199"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e8be0788-a45b-4867-8e4f-c920a399525b","isPrivateBrowsingOnly":true,"last_modified":1753458383445,"schema":1753458330740,"topLevelUrlPattern":"*://northskysocial.com/*","urlPattern":"*://pages.convertkit.com/*"}
+{
+  "bugIds": [
+    "1976199"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e8be0788-a45b-4867-8e4f-c920a399525b",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383445,
+  "schema": 1753458330740,
+  "topLevelUrlPattern": "*://northskysocial.com/*",
+  "urlPattern": "*://pages.convertkit.com/*"
+}

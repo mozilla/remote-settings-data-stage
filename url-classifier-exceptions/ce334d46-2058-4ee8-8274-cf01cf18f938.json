@@ -1,1 +1,19 @@
-{"bugIds":["2044355"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"ce334d46-2058-4ee8-8274-cf01cf18f938","isPrivateBrowsingOnly":true,"last_modified":1781230218534,"schema":1781230217797,"topLevelUrlPattern":"*://www.hunterfan.com/*","urlPattern":"*://rapid-cdn.yottaa.com/*"}
+{
+  "bugIds": [
+    "2044355"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "ce334d46-2058-4ee8-8274-cf01cf18f938",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1781230218534,
+  "schema": 1781230217797,
+  "topLevelUrlPattern": "*://www.hunterfan.com/*",
+  "urlPattern": "*://rapid-cdn.yottaa.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["2002297"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"1443ce17-2be3-42b4-b69a-3c9ec6932b44","isPrivateBrowsingOnly":true,"last_modified":1764209410130,"schema":1764209409380,"topLevelUrlPattern":"*://get.dailywire.com/*","urlPattern":"*://builder-assets.unbounce.com/*"}
+{
+  "bugIds": [
+    "2002297"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "1443ce17-2be3-42b4-b69a-3c9ec6932b44",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764209410130,
+  "schema": 1764209409380,
+  "topLevelUrlPattern": "*://get.dailywire.com/*",
+  "urlPattern": "*://builder-assets.unbounce.com/*"
+}

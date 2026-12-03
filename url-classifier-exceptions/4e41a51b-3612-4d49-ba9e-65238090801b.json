@@ -1,1 +1,22 @@
-{"bugIds":["1904667","1914175","1927779","1932596","1944311"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"4e41a51b-3612-4d49-ba9e-65238090801b","isPrivateBrowsingOnly":true,"last_modified":1761073753780,"schema":1761068633672,"urlPattern":"*://*.line-scdn.net/*"}
+{
+  "bugIds": [
+    "1904667",
+    "1914175",
+    "1927779",
+    "1932596",
+    "1944311"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "4e41a51b-3612-4d49-ba9e-65238090801b",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073753780,
+  "schema": 1761068633672,
+  "urlPattern": "*://*.line-scdn.net/*"
+}

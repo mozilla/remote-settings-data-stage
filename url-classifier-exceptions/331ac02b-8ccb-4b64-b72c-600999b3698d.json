@@ -1,1 +1,19 @@
-{"bugIds":["2057268"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"331ac02b-8ccb-4b64-b72c-600999b3698d","isPrivateBrowsingOnly":true,"last_modified":1786155010683,"schema":1786155010118,"topLevelUrlPattern":"*://wset.com/*","urlPattern":"*://tpc.googlesyndication.com/*"}
+{
+  "bugIds": [
+    "2057268"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "331ac02b-8ccb-4b64-b72c-600999b3698d",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1786155010683,
+  "schema": 1786155010118,
+  "topLevelUrlPattern": "*://wset.com/*",
+  "urlPattern": "*://tpc.googlesyndication.com/*"
+}

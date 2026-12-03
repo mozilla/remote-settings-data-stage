@@ -1,1 +1,19 @@
-{"bugIds":["1926605"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"f7280cfa-7029-4557-8d87-942e6db81b20","isPrivateBrowsingOnly":true,"last_modified":1760598877844,"schema":1760598875781,"topLevelUrlPattern":"*://flipp.com/*","urlPattern":"*://f.wishabi.net/*"}
+{
+  "bugIds": [
+    "1926605"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "f7280cfa-7029-4557-8d87-942e6db81b20",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760598877844,
+  "schema": 1760598875781,
+  "topLevelUrlPattern": "*://flipp.com/*",
+  "urlPattern": "*://f.wishabi.net/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["2064095"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"bc5c26e9-b081-4353-91e5-30e974ccbd8c","isPrivateBrowsingOnly":true,"last_modified":1787364612703,"schema":1787364612162,"topLevelUrlPattern":"*://giantfood.com/*","urlPattern":"*://f.wishabi.net/*"}
+{
+  "bugIds": [
+    "2064095"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "bc5c26e9-b081-4353-91e5-30e974ccbd8c",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1787364612703,
+  "schema": 1787364612162,
+  "topLevelUrlPattern": "*://giantfood.com/*",
+  "urlPattern": "*://f.wishabi.net/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["2035449"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"9c226957-bfcf-4a2d-8526-54a7fc424e60","isPrivateBrowsingOnly":true,"last_modified":1780107012486,"schema":1780107010707,"topLevelUrlPattern":"*://wells.pt/*","urlPattern":"*://cquotient.com/*"}
+{
+  "bugIds": [
+    "2035449"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "9c226957-bfcf-4a2d-8526-54a7fc424e60",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780107012486,
+  "schema": 1780107010707,
+  "topLevelUrlPattern": "*://wells.pt/*",
+  "urlPattern": "*://cquotient.com/*"
+}

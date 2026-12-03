@@ -1,1 +1,19 @@
-{"bugIds":["2013866"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"f24e336a-8b0a-45f7-b0c1-7dd3c6007755","isPrivateBrowsingOnly":true,"last_modified":1770862208492,"schema":1770862207648,"topLevelUrlPattern":"*://www.inquirer.com/*","urlPattern":"*://*.npttech.com/*"}
+{
+  "bugIds": [
+    "2013866"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "f24e336a-8b0a-45f7-b0c1-7dd3c6007755",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1770862208492,
+  "schema": 1770862207648,
+  "topLevelUrlPattern": "*://www.inquirer.com/*",
+  "urlPattern": "*://*.npttech.com/*"
+}

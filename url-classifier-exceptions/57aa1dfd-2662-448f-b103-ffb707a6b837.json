@@ -1,1 +1,19 @@
-{"bugIds":["1998372"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"57aa1dfd-2662-448f-b103-ffb707a6b837","isPrivateBrowsingOnly":true,"last_modified":1762567814789,"schema":1762567814002,"topLevelUrlPattern":"*://b2c.voegol.com.br/*","urlPattern":"*://*.amplitude.com/*"}
+{
+  "bugIds": [
+    "1998372"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "57aa1dfd-2662-448f-b103-ffb707a6b837",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1762567814789,
+  "schema": 1762567814002,
+  "topLevelUrlPattern": "*://b2c.voegol.com.br/*",
+  "urlPattern": "*://*.amplitude.com/*"
+}

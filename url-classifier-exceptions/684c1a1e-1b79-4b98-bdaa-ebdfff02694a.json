@@ -1,1 +1,15 @@
-{"bugIds":["2014135"],"category":"baseline","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"684c1a1e-1b79-4b98-bdaa-ebdfff02694a","last_modified":1772331019431,"schema":1772331017985,"topLevelUrlPattern":"*://www.redditp.com/*","urlPattern":"*://old.reddit.com/*"}
+{
+  "bugIds": [
+    "2014135"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "684c1a1e-1b79-4b98-bdaa-ebdfff02694a",
+  "last_modified": 1772331019431,
+  "schema": 1772331017985,
+  "topLevelUrlPattern": "*://www.redditp.com/*",
+  "urlPattern": "*://old.reddit.com/*"
+}

@@ -1,1 +1,16 @@
-{"bugIds":["2006331"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"8e3fb3cf-bd0f-46bd-9951-25c11ca7f6f0","last_modified":1766369411604,"schema":1766369411271,"topLevelUrlPattern":"*://spittingimageofficial.com/*","urlPattern":"*://spittingimageofficial.us9.list-manage.com/*"}
+{
+  "bugIds": [
+    "2006331"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "8e3fb3cf-bd0f-46bd-9951-25c11ca7f6f0",
+  "last_modified": 1766369411604,
+  "schema": 1766369411271,
+  "topLevelUrlPattern": "*://spittingimageofficial.com/*",
+  "urlPattern": "*://spittingimageofficial.us9.list-manage.com/*"
+}

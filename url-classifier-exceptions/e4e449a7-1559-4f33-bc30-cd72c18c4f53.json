@@ -1,1 +1,20 @@
-{"bugIds":["1912057"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e4e449a7-1559-4f33-bc30-cd72c18c4f53","isPrivateBrowsingOnly":true,"last_modified":1761073753626,"schema":1761072576296,"topLevelUrlPattern":"*://hao.360.com/*","urlPattern":"*://cdn.weather.hao.360.cn/*"}
+{
+  "bugIds": [
+    "1912057"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e4e449a7-1559-4f33-bc30-cd72c18c4f53",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073753626,
+  "schema": 1761072576296,
+  "topLevelUrlPattern": "*://hao.360.com/*",
+  "urlPattern": "*://cdn.weather.hao.360.cn/*"
+}

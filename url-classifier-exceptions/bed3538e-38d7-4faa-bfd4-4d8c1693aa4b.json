@@ -1,1 +1,19 @@
-{"bugIds":["2012086"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"bed3538e-38d7-4faa-bfd4-4d8c1693aa4b","isPrivateBrowsingOnly":true,"last_modified":1769739010484,"schema":1769739010041,"topLevelUrlPattern":"*://dtaconnect.eohhs.mass.gov/*","urlPattern":"*://api.ipify.org/*"}
+{
+  "bugIds": [
+    "2012086"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "bed3538e-38d7-4faa-bfd4-4d8c1693aa4b",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1769739010484,
+  "schema": 1769739010041,
+  "topLevelUrlPattern": "*://dtaconnect.eohhs.mass.gov/*",
+  "urlPattern": "*://api.ipify.org/*"
+}

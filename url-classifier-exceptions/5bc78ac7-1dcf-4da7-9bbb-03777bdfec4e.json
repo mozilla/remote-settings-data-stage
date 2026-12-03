@@ -1,1 +1,19 @@
-{"bugIds":["2009844"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"5bc78ac7-1dcf-4da7-9bbb-03777bdfec4e","isPrivateBrowsingOnly":true,"last_modified":1768356613065,"schema":1768356612281,"topLevelUrlPattern":"*://p-d-m.livejournal.com/*","urlPattern":"*://*.foto.my.mail.ru/*"}
+{
+  "bugIds": [
+    "2009844"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "5bc78ac7-1dcf-4da7-9bbb-03777bdfec4e",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1768356613065,
+  "schema": 1768356612281,
+  "topLevelUrlPattern": "*://p-d-m.livejournal.com/*",
+  "urlPattern": "*://*.foto.my.mail.ru/*"
+}

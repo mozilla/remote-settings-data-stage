@@ -1,1 +1,19 @@
-{"bugIds":["2012473"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"f0ff20e6-0fe6-46b8-ac0a-1fee17262153","isPrivateBrowsingOnly":true,"last_modified":1770862208537,"schema":1770862208260,"topLevelUrlPattern":"*://www.avaccess.com/*","urlPattern":"*://*.hsforms.com/*"}
+{
+  "bugIds": [
+    "2012473"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "f0ff20e6-0fe6-46b8-ac0a-1fee17262153",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1770862208537,
+  "schema": 1770862208260,
+  "topLevelUrlPattern": "*://www.avaccess.com/*",
+  "urlPattern": "*://*.hsforms.com/*"
+}

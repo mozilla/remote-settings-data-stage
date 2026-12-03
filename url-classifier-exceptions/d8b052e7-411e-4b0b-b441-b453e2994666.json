@@ -1,1 +1,20 @@
-{"bugIds":["1916443"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"d8b052e7-411e-4b0b-b441-b453e2994666","isPrivateBrowsingOnly":true,"last_modified":1761073754329,"schema":1761071573109,"topLevelUrlPattern":"*://anitaku.pe/*","urlPattern":"*://gdpr-api.sharethis.com/*"}
+{
+  "bugIds": [
+    "1916443"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "d8b052e7-411e-4b0b-b441-b453e2994666",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073754329,
+  "schema": 1761071573109,
+  "topLevelUrlPattern": "*://anitaku.pe/*",
+  "urlPattern": "*://gdpr-api.sharethis.com/*"
+}

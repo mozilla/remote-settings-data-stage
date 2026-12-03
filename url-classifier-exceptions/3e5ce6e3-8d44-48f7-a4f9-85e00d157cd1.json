@@ -1,1 +1,17 @@
-{"bugIds":["1933714"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"3e5ce6e3-8d44-48f7-a4f9-85e00d157cd1","last_modified":1761073754059,"schema":1761072082239,"topLevelUrlPattern":"*://uwp-wifi-access-portal.cox.com/*","urlPattern":"*://js-agent.newrelic.com/*"}
+{
+  "bugIds": [
+    "1933714"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "3e5ce6e3-8d44-48f7-a4f9-85e00d157cd1",
+  "last_modified": 1761073754059,
+  "schema": 1761072082239,
+  "topLevelUrlPattern": "*://uwp-wifi-access-portal.cox.com/*",
+  "urlPattern": "*://js-agent.newrelic.com/*"
+}

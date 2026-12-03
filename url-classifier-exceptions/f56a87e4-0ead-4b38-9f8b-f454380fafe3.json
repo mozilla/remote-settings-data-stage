@@ -1,1 +1,19 @@
-{"bugIds":["1698022"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"f56a87e4-0ead-4b38-9f8b-f454380fafe3","isPrivateBrowsingOnly":true,"last_modified":1764123008793,"schema":1764123008424,"topLevelUrlPattern":"*://redditmetis.com/*","urlPattern":"*://www.reddit.com/*"}
+{
+  "bugIds": [
+    "1698022"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "f56a87e4-0ead-4b38-9f8b-f454380fafe3",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764123008793,
+  "schema": 1764123008424,
+  "topLevelUrlPattern": "*://redditmetis.com/*",
+  "urlPattern": "*://www.reddit.com/*"
+}

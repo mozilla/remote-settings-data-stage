@@ -1,1 +1,19 @@
-{"bugIds":["2015390"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"6d584d32-0632-40aa-bb50-2713b2f2d1bf","isPrivateBrowsingOnly":true,"last_modified":1772331019356,"schema":1772331017112,"topLevelUrlPattern":"*://www.joyn.de/*","urlPattern":"*://player.glomex.com/*"}
+{
+  "bugIds": [
+    "2015390"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "6d584d32-0632-40aa-bb50-2713b2f2d1bf",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772331019356,
+  "schema": 1772331017112,
+  "topLevelUrlPattern": "*://www.joyn.de/*",
+  "urlPattern": "*://player.glomex.com/*"
+}

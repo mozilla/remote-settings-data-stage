@@ -1,1 +1,20 @@
-{"bugIds":["1942302"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"592afca5-5806-4517-b389-cc35da75aed2","isPrivateBrowsingOnly":true,"last_modified":1761073753701,"schema":1761071932778,"topLevelUrlPattern":"*://rafflehouse.com/*","urlPattern":"*://widget.trustpilot.com/*"}
+{
+  "bugIds": [
+    "1942302"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "592afca5-5806-4517-b389-cc35da75aed2",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073753701,
+  "schema": 1761071932778,
+  "topLevelUrlPattern": "*://rafflehouse.com/*",
+  "urlPattern": "*://widget.trustpilot.com/*"
+}

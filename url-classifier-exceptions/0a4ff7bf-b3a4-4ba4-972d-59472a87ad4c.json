@@ -1,1 +1,19 @@
-{"bugIds":["1990239"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"0a4ff7bf-b3a4-4ba4-972d-59472a87ad4c","isPrivateBrowsingOnly":true,"last_modified":1762345968184,"schema":1762343546498,"topLevelUrlPattern":"*://*.treblehealth.com/*","urlPattern":"*://builder-assets.unbounce.com/*"}
+{
+  "bugIds": [
+    "1990239"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "0a4ff7bf-b3a4-4ba4-972d-59472a87ad4c",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1762345968184,
+  "schema": 1762343546498,
+  "topLevelUrlPattern": "*://*.treblehealth.com/*",
+  "urlPattern": "*://builder-assets.unbounce.com/*"
+}

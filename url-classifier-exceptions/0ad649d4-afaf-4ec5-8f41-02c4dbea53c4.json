@@ -1,1 +1,19 @@
-{"bugIds":["2053728"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"0ad649d4-afaf-4ec5-8f41-02c4dbea53c4","isPrivateBrowsingOnly":true,"last_modified":1784340616707,"schema":1784340615324,"topLevelUrlPattern":"*://www.vanillaprepaid.com/*","urlPattern":"*://geoip-js.com/*"}
+{
+  "bugIds": [
+    "2053728"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "0ad649d4-afaf-4ec5-8f41-02c4dbea53c4",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1784340616707,
+  "schema": 1784340615324,
+  "topLevelUrlPattern": "*://www.vanillaprepaid.com/*",
+  "urlPattern": "*://geoip-js.com/*"
+}

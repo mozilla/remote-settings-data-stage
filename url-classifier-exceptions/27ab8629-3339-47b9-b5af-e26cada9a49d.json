@@ -1,1 +1,23 @@
-{"bugIds":["1844015","1854433","1877437","1893987","1933400","1936585"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"27ab8629-3339-47b9-b5af-e26cada9a49d","isPrivateBrowsingOnly":true,"last_modified":1761073753630,"schema":1761069573901,"urlPattern":"*://*.cmp.inmobi.com/*"}
+{
+  "bugIds": [
+    "1844015",
+    "1854433",
+    "1877437",
+    "1893987",
+    "1933400",
+    "1936585"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "27ab8629-3339-47b9-b5af-e26cada9a49d",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073753630,
+  "schema": 1761069573901,
+  "urlPattern": "*://*.cmp.inmobi.com/*"
+}

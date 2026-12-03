@@ -1,1 +1,19 @@
-{"bugIds":["1989204"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"7b7e6060-fe60-44b3-9e81-4b29e46f15a6","isPrivateBrowsingOnly":true,"last_modified":1762428389062,"schema":1762428322861,"topLevelUrlPattern":"*://www.thebanner.com/*","urlPattern":"*://cdn.viafoura.net/*"}
+{
+  "bugIds": [
+    "1989204"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "7b7e6060-fe60-44b3-9e81-4b29e46f15a6",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1762428389062,
+  "schema": 1762428322861,
+  "topLevelUrlPattern": "*://www.thebanner.com/*",
+  "urlPattern": "*://cdn.viafoura.net/*"
+}

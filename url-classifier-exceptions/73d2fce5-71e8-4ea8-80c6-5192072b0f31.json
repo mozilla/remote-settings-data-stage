@@ -1,1 +1,20 @@
-{"bugIds":["2016650"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"73d2fce5-71e8-4ea8-80c6-5192072b0f31","isPrivateBrowsingOnly":true,"last_modified":1772503814946,"schema":1772503812695,"topLevelUrlPattern":"*://www.wowt.com/*","urlPattern":"*://pubads.g.doubleclick.net/*"}
+{
+  "bugIds": [
+    "2016650"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "73d2fce5-71e8-4ea8-80c6-5192072b0f31",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772503814946,
+  "schema": 1772503812695,
+  "topLevelUrlPattern": "*://www.wowt.com/*",
+  "urlPattern": "*://pubads.g.doubleclick.net/*"
+}

@@ -1,1 +1,20 @@
-{"bugIds":["2023815"],"category":"convenience","classifierFeatures":["tracking-protection","socialtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"a2de7255-4c5c-4e78-be89-6fc735662048","isPrivateBrowsingOnly":true,"last_modified":1774663811592,"schema":1774663810809,"topLevelUrlPattern":"*://www.redecor.com/*","urlPattern":"*://www.facebook.com/*"}
+{
+  "bugIds": [
+    "2023815"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "a2de7255-4c5c-4e78-be89-6fc735662048",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1774663811592,
+  "schema": 1774663810809,
+  "topLevelUrlPattern": "*://www.redecor.com/*",
+  "urlPattern": "*://www.facebook.com/*"
+}

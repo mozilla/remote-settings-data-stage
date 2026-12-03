@@ -1,1 +1,19 @@
-{"bugIds":["2009843"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"9f9cec1c-8385-4197-9c34-afb7eb0b60c4","isPrivateBrowsingOnly":true,"last_modified":1768356613075,"schema":1768356612502,"topLevelUrlPattern":"*://stardreamcruises.com/*","urlPattern":"*://ipinfo.io/*"}
+{
+  "bugIds": [
+    "2009843"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "9f9cec1c-8385-4197-9c34-afb7eb0b60c4",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1768356613075,
+  "schema": 1768356612502,
+  "topLevelUrlPattern": "*://stardreamcruises.com/*",
+  "urlPattern": "*://ipinfo.io/*"
+}

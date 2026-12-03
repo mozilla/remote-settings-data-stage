@@ -1,1 +1,20 @@
-{"bugIds":["1928081"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"d982a95a-e869-43ea-8bac-c24369df2fc7","isPrivateBrowsingOnly":true,"last_modified":1761073753606,"schema":1761072161603,"topLevelUrlPattern":"*://wenku.so.com/*","urlPattern":"*://app.api.sj.360.cn/*"}
+{
+  "bugIds": [
+    "1928081"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "d982a95a-e869-43ea-8bac-c24369df2fc7",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073753606,
+  "schema": 1761072161603,
+  "topLevelUrlPattern": "*://wenku.so.com/*",
+  "urlPattern": "*://app.api.sj.360.cn/*"
+}

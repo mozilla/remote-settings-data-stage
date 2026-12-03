@@ -1,1 +1,15 @@
-{"bugIds":["2022778"],"category":"convenience","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"ba4f65d9-0d4a-4517-b81a-17cc04753fa7","last_modified":1773826994653,"schema":1773713409385,"topLevelUrlPattern":"*://www.langflow.org/*","urlPattern":"*://*.ibm.com/*"}
+{
+  "bugIds": [
+    "2022778"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "ba4f65d9-0d4a-4517-b81a-17cc04753fa7",
+  "last_modified": 1773826994653,
+  "schema": 1773713409385,
+  "topLevelUrlPattern": "*://www.langflow.org/*",
+  "urlPattern": "*://*.ibm.com/*"
+}

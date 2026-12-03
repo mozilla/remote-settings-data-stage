@@ -1,1 +1,19 @@
-{"bugIds":["1991636"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"11ab047a-dbef-40ba-90c7-027ee224ab92","isPrivateBrowsingOnly":true,"last_modified":1759758993550,"schema":1759758990959,"topLevelUrlPattern":"*://pages.greggs.com/*","urlPattern":"*://cdn.braze.com/*"}
+{
+  "bugIds": [
+    "1991636"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "11ab047a-dbef-40ba-90c7-027ee224ab92",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1759758993550,
+  "schema": 1759758990959,
+  "topLevelUrlPattern": "*://pages.greggs.com/*",
+  "urlPattern": "*://cdn.braze.com/*"
+}

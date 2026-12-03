@@ -1,1 +1,19 @@
-{"bugIds":["1937777"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"c37976ef-9484-4a21-80f2-7c0f5e179494","isPrivateBrowsingOnly":true,"last_modified":1772331019438,"schema":1772331018609,"topLevelUrlPattern":"*://www.news247.gr/*","urlPattern":"*://player.glomex.com/*"}
+{
+  "bugIds": [
+    "1937777"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "c37976ef-9484-4a21-80f2-7c0f5e179494",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772331019438,
+  "schema": 1772331018609,
+  "topLevelUrlPattern": "*://www.news247.gr/*",
+  "urlPattern": "*://player.glomex.com/*"
+}

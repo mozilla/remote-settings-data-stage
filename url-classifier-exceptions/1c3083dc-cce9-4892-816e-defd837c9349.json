@@ -1,1 +1,15 @@
-{"bugIds":["2015836"],"category":"baseline","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"1c3083dc-cce9-4892-816e-defd837c9349","last_modified":1772331019330,"schema":1772331016359,"topLevelUrlPattern":"*://03.emailinboundprocessing.com/*","urlPattern":"*://rest.iad-03.braze.com/*"}
+{
+  "bugIds": [
+    "2015836"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "1c3083dc-cce9-4892-816e-defd837c9349",
+  "last_modified": 1772331019330,
+  "schema": 1772331016359,
+  "topLevelUrlPattern": "*://03.emailinboundprocessing.com/*",
+  "urlPattern": "*://rest.iad-03.braze.com/*"
+}

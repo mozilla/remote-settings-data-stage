@@ -1,1 +1,20 @@
-{"bugIds":["1981701"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"46044129-9bd8-4bdf-a54b-4cf5d44b673c","isPrivateBrowsingOnly":true,"last_modified":1755481767568,"schema":1755481742055,"topLevelUrlPattern":"*://www.whittard.com/*","urlPattern":"*://*.bc0a.com/*"}
+{
+  "bugIds": [
+    "1981701"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "46044129-9bd8-4bdf-a54b-4cf5d44b673c",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1755481767568,
+  "schema": 1755481742055,
+  "topLevelUrlPattern": "*://www.whittard.com/*",
+  "urlPattern": "*://*.bc0a.com/*"
+}

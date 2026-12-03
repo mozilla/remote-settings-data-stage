@@ -1,1 +1,19 @@
-{"bugIds":["2017292"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"5f7dc18b-39d0-4e79-893e-de5c5fa336a9","isPrivateBrowsingOnly":true,"last_modified":1773454208040,"schema":1773454207689,"topLevelUrlPattern":"*://play.telenuovo.it/*","urlPattern":"*://*.sascdn.com/*"}
+{
+  "bugIds": [
+    "2017292"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "5f7dc18b-39d0-4e79-893e-de5c5fa336a9",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1773454208040,
+  "schema": 1773454207689,
+  "topLevelUrlPattern": "*://play.telenuovo.it/*",
+  "urlPattern": "*://*.sascdn.com/*"
+}

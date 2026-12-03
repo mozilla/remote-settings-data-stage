@@ -1,1 +1,16 @@
-{"bugIds":["2045001"],"category":"baseline","classifierFeatures":["tracking-protection","fingerprinting-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"22616ca9-ec80-482d-b5f9-6c6cf4f453c1","last_modified":1781230218409,"schema":1781230216202,"topLevelUrlPattern":"*://www.poyabuy.com.tw/*","urlPattern":"*://*.cdn.91app.com/*"}
+{
+  "bugIds": [
+    "2045001"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "fingerprinting-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "22616ca9-ec80-482d-b5f9-6c6cf4f453c1",
+  "last_modified": 1781230218409,
+  "schema": 1781230216202,
+  "topLevelUrlPattern": "*://www.poyabuy.com.tw/*",
+  "urlPattern": "*://*.cdn.91app.com/*"
+}

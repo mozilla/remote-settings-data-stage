@@ -1,1 +1,19 @@
-{"bugIds":["1991655"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"7513b878-bd01-4613-8557-54f1e5576447","isPrivateBrowsingOnly":true,"last_modified":1759758993577,"schema":1759758989399,"topLevelUrlPattern":"*://www.diamondartclub.com/*","urlPattern":"*://*.swymrelay.com/*"}
+{
+  "bugIds": [
+    "1991655"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "7513b878-bd01-4613-8557-54f1e5576447",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1759758993577,
+  "schema": 1759758989399,
+  "topLevelUrlPattern": "*://www.diamondartclub.com/*",
+  "urlPattern": "*://*.swymrelay.com/*"
+}

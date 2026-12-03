@@ -1,1 +1,19 @@
-{"bugIds":["1986667"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"a581b328-1433-48f9-b154-6d7e0218e460","isPrivateBrowsingOnly":true,"last_modified":1759147228589,"schema":1759147227415,"topLevelUrlPattern":"*://crazybulk.com/*","urlPattern":"*://www.lightboxcdn.com/*"}
+{
+  "bugIds": [
+    "1986667"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "a581b328-1433-48f9-b154-6d7e0218e460",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1759147228589,
+  "schema": 1759147227415,
+  "topLevelUrlPattern": "*://crazybulk.com/*",
+  "urlPattern": "*://www.lightboxcdn.com/*"
+}

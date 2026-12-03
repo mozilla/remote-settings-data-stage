@@ -1,1 +1,19 @@
-{"bugIds":["2054893"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"d3bec14b-8bc7-47ca-a37f-f5bf3d09acba","isPrivateBrowsingOnly":true,"last_modified":1784340616661,"schema":1784340614523,"topLevelUrlPattern":"*://www.nfl.com/*","urlPattern":"*://p.nfltags.com/*"}
+{
+  "bugIds": [
+    "2054893"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "d3bec14b-8bc7-47ca-a37f-f5bf3d09acba",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1784340616661,
+  "schema": 1784340614523,
+  "topLevelUrlPattern": "*://www.nfl.com/*",
+  "urlPattern": "*://p.nfltags.com/*"
+}

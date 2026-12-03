@@ -1,1 +1,19 @@
-{"bugIds":["2011383"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"9c58bf01-1bf3-43dc-9168-47246a80a096","isPrivateBrowsingOnly":true,"last_modified":1769134210367,"schema":1769134209765,"topLevelUrlPattern":"*://guides.libraries.psu.edu/*","urlPattern":"*://pennstate.qualtrics.com/*"}
+{
+  "bugIds": [
+    "2011383"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "9c58bf01-1bf3-43dc-9168-47246a80a096",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1769134210367,
+  "schema": 1769134209765,
+  "topLevelUrlPattern": "*://guides.libraries.psu.edu/*",
+  "urlPattern": "*://pennstate.qualtrics.com/*"
+}

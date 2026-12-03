@@ -1,1 +1,19 @@
-{"bugIds":["1999223"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"554a793c-db3f-40e1-b836-29c27a73a7de","isPrivateBrowsingOnly":true,"last_modified":1763431812587,"schema":1763431811868,"topLevelUrlPattern":"*://www.homedepot.ca/*","urlPattern":"*://cdn.evgnet.com/*"}
+{
+  "bugIds": [
+    "1999223"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "554a793c-db3f-40e1-b836-29c27a73a7de",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1763431812587,
+  "schema": 1763431811868,
+  "topLevelUrlPattern": "*://www.homedepot.ca/*",
+  "urlPattern": "*://cdn.evgnet.com/*"
+}

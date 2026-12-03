@@ -1,1 +1,20 @@
-{"bugIds":["1918435"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"669dc3c2-a374-497e-bd6c-1752677857a4","isPrivateBrowsingOnly":true,"last_modified":1761073753744,"schema":1761072672537,"topLevelUrlPattern":"*://photon-reddit.com/*","urlPattern":"*://www.reddit.com/*"}
+{
+  "bugIds": [
+    "1918435"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "669dc3c2-a374-497e-bd6c-1752677857a4",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073753744,
+  "schema": 1761072672537,
+  "topLevelUrlPattern": "*://photon-reddit.com/*",
+  "urlPattern": "*://www.reddit.com/*"
+}

@@ -1,1 +1,17 @@
-{"bugIds":["1907799"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"add418ce-3e35-4a84-888c-e123f2785e75","last_modified":1761073754186,"schema":1761071649605,"topLevelUrlPattern":"*://www.pch.com/*","urlPattern":"*://aax.amazon-adsystem.com/*"}
+{
+  "bugIds": [
+    "1907799"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "add418ce-3e35-4a84-888c-e123f2785e75",
+  "last_modified": 1761073754186,
+  "schema": 1761071649605,
+  "topLevelUrlPattern": "*://www.pch.com/*",
+  "urlPattern": "*://aax.amazon-adsystem.com/*"
+}

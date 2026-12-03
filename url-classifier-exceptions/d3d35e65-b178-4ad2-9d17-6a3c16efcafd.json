@@ -1,1 +1,15 @@
-{"bugIds":["2015541"],"category":"baseline","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"d3d35e65-b178-4ad2-9d17-6a3c16efcafd","last_modified":1772331019371,"schema":1772331016636,"topLevelUrlPattern":"*://www.getbellhops.com/*","urlPattern":"*://cdn.segment.com/*"}
+{
+  "bugIds": [
+    "2015541"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "d3d35e65-b178-4ad2-9d17-6a3c16efcafd",
+  "last_modified": 1772331019371,
+  "schema": 1772331016636,
+  "topLevelUrlPattern": "*://www.getbellhops.com/*",
+  "urlPattern": "*://cdn.segment.com/*"
+}

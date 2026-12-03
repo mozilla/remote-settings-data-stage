@@ -1,1 +1,15 @@
-{"bugIds":["2039536"],"category":"convenience","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"f1787805-3365-4393-ade5-9c6f8fa21349","last_modified":1778897413451,"schema":1778839851618,"topLevelUrlPattern":"*://www.boscovs.com/*","urlPattern":"*://libraries.unbxdapi.com/*"}
+{
+  "bugIds": [
+    "2039536"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "f1787805-3365-4393-ade5-9c6f8fa21349",
+  "last_modified": 1778897413451,
+  "schema": 1778839851618,
+  "topLevelUrlPattern": "*://www.boscovs.com/*",
+  "urlPattern": "*://libraries.unbxdapi.com/*"
+}

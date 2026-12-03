@@ -1,1 +1,15 @@
-{"bugIds":["1933662"],"category":"convenience","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"4aa3fa48-21d2-411f-9e10-52f0fc947869","last_modified":1762191176561,"schema":1762191172115,"topLevelUrlPattern":"*://www.okcupid.com/*","urlPattern":"*://pictures.match.com/*"}
+{
+  "bugIds": [
+    "1933662"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "4aa3fa48-21d2-411f-9e10-52f0fc947869",
+  "last_modified": 1762191176561,
+  "schema": 1762191172115,
+  "topLevelUrlPattern": "*://www.okcupid.com/*",
+  "urlPattern": "*://pictures.match.com/*"
+}

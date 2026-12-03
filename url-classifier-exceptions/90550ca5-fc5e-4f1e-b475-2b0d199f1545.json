@@ -1,1 +1,20 @@
-{"bugIds":["1934911"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"90550ca5-fc5e-4f1e-b475-2b0d199f1545","isPrivateBrowsingOnly":true,"last_modified":1761073753674,"schema":1761071474933,"topLevelUrlPattern":"*://www.cbsnews.com/*","urlPattern":"*://tpc.googlesyndication.com/*"}
+{
+  "bugIds": [
+    "1934911"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "90550ca5-fc5e-4f1e-b475-2b0d199f1545",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073753674,
+  "schema": 1761071474933,
+  "topLevelUrlPattern": "*://www.cbsnews.com/*",
+  "urlPattern": "*://tpc.googlesyndication.com/*"
+}

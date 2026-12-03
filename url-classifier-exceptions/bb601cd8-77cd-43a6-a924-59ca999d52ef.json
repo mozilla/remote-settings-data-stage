@@ -1,1 +1,19 @@
-{"bugIds":["2035795"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"bb601cd8-77cd-43a6-a924-59ca999d52ef","isPrivateBrowsingOnly":true,"last_modified":1778724610971,"schema":1778724610330,"topLevelUrlPattern":"*://www.n-tv.de/*","urlPattern":"*://sso.guj.de/*"}
+{
+  "bugIds": [
+    "2035795"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "bb601cd8-77cd-43a6-a924-59ca999d52ef",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1778724610971,
+  "schema": 1778724610330,
+  "topLevelUrlPattern": "*://www.n-tv.de/*",
+  "urlPattern": "*://sso.guj.de/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["1984326"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"655e2ade-0c6e-4c5d-afad-ca5ab476ee42","isPrivateBrowsingOnly":true,"last_modified":1756964145575,"schema":1756964139961,"topLevelUrlPattern":"*://www.wegmans.com/*","urlPattern":"*://edge.adobedc.net/*"}
+{
+  "bugIds": [
+    "1984326"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "655e2ade-0c6e-4c5d-afad-ca5ab476ee42",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1756964145575,
+  "schema": 1756964139961,
+  "topLevelUrlPattern": "*://www.wegmans.com/*",
+  "urlPattern": "*://edge.adobedc.net/*"
+}

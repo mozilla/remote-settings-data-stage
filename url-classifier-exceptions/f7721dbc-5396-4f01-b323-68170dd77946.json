@@ -1,1 +1,20 @@
-{"bugIds":["1847496"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"f7721dbc-5396-4f01-b323-68170dd77946","isPrivateBrowsingOnly":true,"last_modified":1761073753705,"schema":1761072230470,"topLevelUrlPattern":"*://mybkexperience.com/*","urlPattern":"*://rbixm.qualtrics.com/*"}
+{
+  "bugIds": [
+    "1847496"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "f7721dbc-5396-4f01-b323-68170dd77946",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073753705,
+  "schema": 1761072230470,
+  "topLevelUrlPattern": "*://mybkexperience.com/*",
+  "urlPattern": "*://rbixm.qualtrics.com/*"
+}

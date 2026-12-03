@@ -1,1 +1,20 @@
-{"bugIds":["1974985"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"2cf1f749-8405-43cb-9e8d-36ad23894be4","isPrivateBrowsingOnly":true,"last_modified":1757921803932,"schema":1757921795094,"topLevelUrlPattern":"*://www.imeteo.sk/*","urlPattern":"*://*.facebook.com/*"}
+{
+  "bugIds": [
+    "1974985"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "2cf1f749-8405-43cb-9e8d-36ad23894be4",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1757921803932,
+  "schema": 1757921795094,
+  "topLevelUrlPattern": "*://www.imeteo.sk/*",
+  "urlPattern": "*://*.facebook.com/*"
+}

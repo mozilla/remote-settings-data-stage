@@ -1,1 +1,19 @@
-{"bugIds":["2023830"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"71db1f69-9f31-4413-8d3b-3721a206f5d8","isPrivateBrowsingOnly":true,"last_modified":1776996611235,"schema":1776996610676,"topLevelUrlPattern":"*://mitanyan98.hatenablog.com/*","urlPattern":"*://*.st-hatena.com/*"}
+{
+  "bugIds": [
+    "2023830"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "71db1f69-9f31-4413-8d3b-3721a206f5d8",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1776996611235,
+  "schema": 1776996610676,
+  "topLevelUrlPattern": "*://mitanyan98.hatenablog.com/*",
+  "urlPattern": "*://*.st-hatena.com/*"
+}

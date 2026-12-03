@@ -1,1 +1,19 @@
-{"bugIds":["1915588"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"83ca9a1d-69cd-4b62-b2cb-40ed0506a069","isPrivateBrowsingOnly":true,"last_modified":1760962315283,"schema":1760962311126,"topLevelUrlPattern":"*://www.simplefunforkids.com/*","urlPattern":"*://ads.adthrive.com/*"}
+{
+  "bugIds": [
+    "1915588"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "83ca9a1d-69cd-4b62-b2cb-40ed0506a069",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760962315283,
+  "schema": 1760962311126,
+  "topLevelUrlPattern": "*://www.simplefunforkids.com/*",
+  "urlPattern": "*://ads.adthrive.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["1977193"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"afc0448d-c6ce-49e9-a67d-a78b68e6f047","isPrivateBrowsingOnly":true,"last_modified":1753458383486,"schema":1753458323344,"topLevelUrlPattern":"*://en.protothema.gr/*","urlPattern":"*://player.glomex.com/*"}
+{
+  "bugIds": [
+    "1977193"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "afc0448d-c6ce-49e9-a67d-a78b68e6f047",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383486,
+  "schema": 1753458323344,
+  "topLevelUrlPattern": "*://en.protothema.gr/*",
+  "urlPattern": "*://player.glomex.com/*"
+}

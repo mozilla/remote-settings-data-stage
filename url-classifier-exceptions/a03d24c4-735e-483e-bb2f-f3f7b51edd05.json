@@ -1,1 +1,20 @@
-{"bugIds":["1969909"],"category":"convenience","classifierFeatures":["tracking-protection","socialtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"a03d24c4-735e-483e-bb2f-f3f7b51edd05","isPrivateBrowsingOnly":true,"last_modified":1753458383598,"schema":1753458352412,"topLevelUrlPattern":"*://nabd.com/*","urlPattern":"*://video.twimg.com/*"}
+{
+  "bugIds": [
+    "1969909"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "a03d24c4-735e-483e-bb2f-f3f7b51edd05",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383598,
+  "schema": 1753458352412,
+  "topLevelUrlPattern": "*://nabd.com/*",
+  "urlPattern": "*://video.twimg.com/*"
+}

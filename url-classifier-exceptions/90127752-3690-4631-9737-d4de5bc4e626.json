@@ -1,1 +1,16 @@
-{"bugIds":["2063524"],"category":"baseline","classifierFeatures":["tracking-protection","tracking-annotation"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"90127752-3690-4631-9737-d4de5bc4e626","last_modified":1786759817884,"schema":1786673408460,"topLevelUrlPattern":"*://web.knrm.nl/*","urlPattern":"*://cdn-eu.clickdimensions.com/*"}
+{
+  "bugIds": [
+    "2063524"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "tracking-annotation"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "90127752-3690-4631-9737-d4de5bc4e626",
+  "last_modified": 1786759817884,
+  "schema": 1786673408460,
+  "topLevelUrlPattern": "*://web.knrm.nl/*",
+  "urlPattern": "*://cdn-eu.clickdimensions.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["1976418"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"cb8684ec-eecb-4e0e-aea3-0f9a9f4421c2","isPrivateBrowsingOnly":true,"last_modified":1753458383546,"schema":1753458328886,"topLevelUrlPattern":"*://borgesandscott.com/*","urlPattern":"*://cdnwidget.judge.me/*"}
+{
+  "bugIds": [
+    "1976418"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "cb8684ec-eecb-4e0e-aea3-0f9a9f4421c2",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383546,
+  "schema": 1753458328886,
+  "topLevelUrlPattern": "*://borgesandscott.com/*",
+  "urlPattern": "*://cdnwidget.judge.me/*"
+}

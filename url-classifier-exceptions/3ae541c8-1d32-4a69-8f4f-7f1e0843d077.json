@@ -1,1 +1,19 @@
-{"bugIds":["1975154"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"3ae541c8-1d32-4a69-8f4f-7f1e0843d077","isPrivateBrowsingOnly":true,"last_modified":1753458383585,"schema":1753458336319,"topLevelUrlPattern":"*://customer.kfc-listens.com/*","urlPattern":"*://fra1.qualtrics.com/*"}
+{
+  "bugIds": [
+    "1975154"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "3ae541c8-1d32-4a69-8f4f-7f1e0843d077",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383585,
+  "schema": 1753458336319,
+  "topLevelUrlPattern": "*://customer.kfc-listens.com/*",
+  "urlPattern": "*://fra1.qualtrics.com/*"
+}

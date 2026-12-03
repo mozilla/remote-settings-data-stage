@@ -1,1 +1,20 @@
-{"bugIds":["1989296"],"category":"convenience","classifierFeatures":["tracking-protection","socialtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"8c42c356-8794-4cf0-a7dc-ff8384e2fe25","isPrivateBrowsingOnly":true,"last_modified":1760598877775,"schema":1760598865450,"topLevelUrlPattern":"*://www.radio.fr/*","urlPattern":"*://static.ads-twitter.com/*"}
+{
+  "bugIds": [
+    "1989296"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "8c42c356-8794-4cf0-a7dc-ff8384e2fe25",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760598877775,
+  "schema": 1760598865450,
+  "topLevelUrlPattern": "*://www.radio.fr/*",
+  "urlPattern": "*://static.ads-twitter.com/*"
+}

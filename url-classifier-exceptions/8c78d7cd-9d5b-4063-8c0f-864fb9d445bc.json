@@ -1,1 +1,19 @@
-{"bugIds":["1985716"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"8c78d7cd-9d5b-4063-8c0f-864fb9d445bc","isPrivateBrowsingOnly":true,"last_modified":1756964145604,"schema":1756964135534,"topLevelUrlPattern":"*://www.meteomedia.com/*","urlPattern":"*://j.theweathernetwork.com/*"}
+{
+  "bugIds": [
+    "1985716"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "8c78d7cd-9d5b-4063-8c0f-864fb9d445bc",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1756964145604,
+  "schema": 1756964135534,
+  "topLevelUrlPattern": "*://www.meteomedia.com/*",
+  "urlPattern": "*://j.theweathernetwork.com/*"
+}

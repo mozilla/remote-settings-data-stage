@@ -1,1 +1,19 @@
-{"bugIds":["1964614"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"81e5ca42-9b70-4d14-8362-a6bc9103d3bd","isPrivateBrowsingOnly":true,"last_modified":1753458383634,"schema":1753458374650,"topLevelUrlPattern":"*://radioplay.fi/*","urlPattern":"*://popmedia-cdn.relevant-digital.com/*"}
+{
+  "bugIds": [
+    "1964614"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "81e5ca42-9b70-4d14-8362-a6bc9103d3bd",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383634,
+  "schema": 1753458374650,
+  "topLevelUrlPattern": "*://radioplay.fi/*",
+  "urlPattern": "*://popmedia-cdn.relevant-digital.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["1978296"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"85e282f8-4576-40fe-8472-664a1d5644a0","isPrivateBrowsingOnly":true,"last_modified":1753458383437,"schema":1753458315731,"topLevelUrlPattern":"*://openrouter.ai/*","urlPattern":"*://static.datadoghq.com/*"}
+{
+  "bugIds": [
+    "1978296"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "85e282f8-4576-40fe-8472-664a1d5644a0",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383437,
+  "schema": 1753458315731,
+  "topLevelUrlPattern": "*://openrouter.ai/*",
+  "urlPattern": "*://static.datadoghq.com/*"
+}

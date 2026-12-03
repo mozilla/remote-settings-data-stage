@@ -1,1 +1,19 @@
-{"bugIds":["1967987"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"d5b59bb5-4ef0-4ad7-ac1a-d6fddde0b52a","isPrivateBrowsingOnly":true,"last_modified":1753458383602,"schema":1753458356320,"topLevelUrlPattern":"*://www.tv5unis.ca/*","urlPattern":"*://*.uplynk.com/*"}
+{
+  "bugIds": [
+    "1967987"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "d5b59bb5-4ef0-4ad7-ac1a-d6fddde0b52a",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383602,
+  "schema": 1753458356320,
+  "topLevelUrlPattern": "*://www.tv5unis.ca/*",
+  "urlPattern": "*://*.uplynk.com/*"
+}

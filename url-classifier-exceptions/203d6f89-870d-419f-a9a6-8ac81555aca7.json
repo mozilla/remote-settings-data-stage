@@ -1,1 +1,19 @@
-{"bugIds":["2002528"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"203d6f89-870d-419f-a9a6-8ac81555aca7","isPrivateBrowsingOnly":true,"last_modified":1764209410105,"schema":1764209409053,"topLevelUrlPattern":"*://www.metabo.com/*","urlPattern":"*://analytics-eu.clickdimensions.com/*"}
+{
+  "bugIds": [
+    "2002528"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "203d6f89-870d-419f-a9a6-8ac81555aca7",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764209410105,
+  "schema": 1764209409053,
+  "topLevelUrlPattern": "*://www.metabo.com/*",
+  "urlPattern": "*://analytics-eu.clickdimensions.com/*"
+}

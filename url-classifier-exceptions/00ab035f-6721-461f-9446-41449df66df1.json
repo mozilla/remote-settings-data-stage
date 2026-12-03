@@ -1,1 +1,19 @@
-{"bugIds":["2004026"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"00ab035f-6721-461f-9446-41449df66df1","isPrivateBrowsingOnly":true,"last_modified":1765764611446,"schema":1765764610593,"topLevelUrlPattern":"*://www.notebookcheck.net/*","urlPattern":"*://*.twitter.com/*"}
+{
+  "bugIds": [
+    "2004026"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "00ab035f-6721-461f-9446-41449df66df1",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1765764611446,
+  "schema": 1765764610593,
+  "topLevelUrlPattern": "*://www.notebookcheck.net/*",
+  "urlPattern": "*://*.twitter.com/*"
+}

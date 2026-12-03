@@ -1,1 +1,20 @@
-{"bugIds":["1947405"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"85c76216-03b5-4608-8945-ca5ed3e7499f","isPrivateBrowsingOnly":true,"last_modified":1758109207432,"schema":1758109203917,"topLevelUrlPattern":"*://www.theperfectloaf.com/*","urlPattern":"*://*.slickstream.com/*"}
+{
+  "bugIds": [
+    "1947405"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "85c76216-03b5-4608-8945-ca5ed3e7499f",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1758109207432,
+  "schema": 1758109203917,
+  "topLevelUrlPattern": "*://www.theperfectloaf.com/*",
+  "urlPattern": "*://*.slickstream.com/*"
+}

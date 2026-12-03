@@ -1,1 +1,19 @@
-{"bugIds":["2034428"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"235ccf9e-1e53-49d1-b65c-950f8bd7ecc2","isPrivateBrowsingOnly":true,"last_modified":1778897413455,"schema":1778897413190,"topLevelUrlPattern":"*://www.spielaffe.de/*","urlPattern":"*://*.adscale.de/*"}
+{
+  "bugIds": [
+    "2034428"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "235ccf9e-1e53-49d1-b65c-950f8bd7ecc2",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1778897413455,
+  "schema": 1778897413190,
+  "topLevelUrlPattern": "*://www.spielaffe.de/*",
+  "urlPattern": "*://*.adscale.de/*"
+}

@@ -1,1 +1,20 @@
-{"bugIds":["1828602"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"97b93a4f-5d73-428f-ba74-b49fff2efe21","isPrivateBrowsingOnly":true,"last_modified":1761073753468,"schema":1761071968048,"topLevelUrlPattern":"*://www.ourtime.com/*","urlPattern":"*://cdn.services.match.com/*"}
+{
+  "bugIds": [
+    "1828602"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "97b93a4f-5d73-428f-ba74-b49fff2efe21",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073753468,
+  "schema": 1761071968048,
+  "topLevelUrlPattern": "*://www.ourtime.com/*",
+  "urlPattern": "*://cdn.services.match.com/*"
+}

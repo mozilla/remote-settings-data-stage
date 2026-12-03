@@ -1,1 +1,17 @@
-{"bugIds":["1920069"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"28ab162b-bd1b-4ce5-9bd5-7e7c30986892","last_modified":1761073754042,"schema":1761070627883,"topLevelUrlPattern":"*://massolit.io/*","urlPattern":"*://embed-ssl.wistia.com/*"}
+{
+  "bugIds": [
+    "1920069"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "28ab162b-bd1b-4ce5-9bd5-7e7c30986892",
+  "last_modified": 1761073754042,
+  "schema": 1761070627883,
+  "topLevelUrlPattern": "*://massolit.io/*",
+  "urlPattern": "*://embed-ssl.wistia.com/*"
+}

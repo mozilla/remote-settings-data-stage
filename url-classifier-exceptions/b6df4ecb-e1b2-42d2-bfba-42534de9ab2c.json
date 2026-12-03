@@ -1,1 +1,19 @@
-{"bugIds":["2043135"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"b6df4ecb-e1b2-42d2-bfba-42534de9ab2c","isPrivateBrowsingOnly":true,"last_modified":1780366212487,"schema":1780366210476,"topLevelUrlPattern":"*://checkout.mood.com/*","urlPattern":"*://platform.smile.io/*"}
+{
+  "bugIds": [
+    "2043135"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "b6df4ecb-e1b2-42d2-bfba-42534de9ab2c",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780366212487,
+  "schema": 1780366210476,
+  "topLevelUrlPattern": "*://checkout.mood.com/*",
+  "urlPattern": "*://platform.smile.io/*"
+}

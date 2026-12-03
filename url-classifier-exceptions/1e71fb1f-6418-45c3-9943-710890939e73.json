@@ -1,1 +1,19 @@
-{"bugIds":["2019560"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"1e71fb1f-6418-45c3-9943-710890939e73","isPrivateBrowsingOnly":true,"last_modified":1772331019130,"schema":1772331013171,"topLevelUrlPattern":"*://www.progamemarketing.com/*","urlPattern":"*://static-media.hotmart.com/*"}
+{
+  "bugIds": [
+    "2019560"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "1e71fb1f-6418-45c3-9943-710890939e73",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772331019130,
+  "schema": 1772331013171,
+  "topLevelUrlPattern": "*://www.progamemarketing.com/*",
+  "urlPattern": "*://static-media.hotmart.com/*"
+}

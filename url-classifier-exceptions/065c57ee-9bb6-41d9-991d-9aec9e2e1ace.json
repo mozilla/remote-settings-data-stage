@@ -1,1 +1,17 @@
-{"bugIds":["1912057"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"065c57ee-9bb6-41d9-991d-9aec9e2e1ace","last_modified":1761073754258,"schema":1761072576968,"topLevelUrlPattern":"*://hao.360.com/*","urlPattern":"*://dh.api.look.360.cn/*"}
+{
+  "bugIds": [
+    "1912057"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "065c57ee-9bb6-41d9-991d-9aec9e2e1ace",
+  "last_modified": 1761073754258,
+  "schema": 1761072576968,
+  "topLevelUrlPattern": "*://hao.360.com/*",
+  "urlPattern": "*://dh.api.look.360.cn/*"
+}

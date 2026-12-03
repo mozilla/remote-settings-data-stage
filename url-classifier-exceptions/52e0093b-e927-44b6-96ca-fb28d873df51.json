@@ -1,1 +1,20 @@
-{"bugIds":["1920069"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"52e0093b-e927-44b6-96ca-fb28d873df51","isPrivateBrowsingOnly":true,"last_modified":1761073753450,"schema":1761070470767,"topLevelUrlPattern":"*://massolit.io/*","urlPattern":"*://fast.wistia.com/*"}
+{
+  "bugIds": [
+    "1920069"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "52e0093b-e927-44b6-96ca-fb28d873df51",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073753450,
+  "schema": 1761070470767,
+  "topLevelUrlPattern": "*://massolit.io/*",
+  "urlPattern": "*://fast.wistia.com/*"
+}

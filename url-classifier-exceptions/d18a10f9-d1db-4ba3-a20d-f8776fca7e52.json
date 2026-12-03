@@ -1,1 +1,19 @@
-{"bugIds":["1914878"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"d18a10f9-d1db-4ba3-a20d-f8776fca7e52","isPrivateBrowsingOnly":true,"last_modified":1760962315278,"schema":1760962314071,"topLevelUrlPattern":"*://www.ecstuning.com/*","urlPattern":"*://www.snapengage.com/*"}
+{
+  "bugIds": [
+    "1914878"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "d18a10f9-d1db-4ba3-a20d-f8776fca7e52",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760962315278,
+  "schema": 1760962314071,
+  "topLevelUrlPattern": "*://www.ecstuning.com/*",
+  "urlPattern": "*://www.snapengage.com/*"
+}

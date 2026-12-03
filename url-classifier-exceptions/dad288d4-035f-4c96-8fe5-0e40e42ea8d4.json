@@ -1,1 +1,20 @@
-{"bugIds":["2028122"],"category":"convenience","classifierFeatures":["tracking-protection","socialtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"dad288d4-035f-4c96-8fe5-0e40e42ea8d4","isPrivateBrowsingOnly":true,"last_modified":1775873416253,"schema":1775873415676,"topLevelUrlPattern":"*://www.makeonlinebooking.com/*","urlPattern":"*://connect.facebook.net/*"}
+{
+  "bugIds": [
+    "2028122"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "dad288d4-035f-4c96-8fe5-0e40e42ea8d4",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1775873416253,
+  "schema": 1775873415676,
+  "topLevelUrlPattern": "*://www.makeonlinebooking.com/*",
+  "urlPattern": "*://connect.facebook.net/*"
+}

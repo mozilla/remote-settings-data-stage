@@ -1,1 +1,19 @@
-{"bugIds":["1926821"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"a2100b9b-6dfd-463d-8e0c-961b2885ddad","isPrivateBrowsingOnly":true,"last_modified":1764036610362,"schema":1764036609813,"topLevelUrlPattern":"*://www.lttstore.com/*","urlPattern":"*://cdnwidget.judge.me/*"}
+{
+  "bugIds": [
+    "1926821"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "a2100b9b-6dfd-463d-8e0c-961b2885ddad",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764036610362,
+  "schema": 1764036609813,
+  "topLevelUrlPattern": "*://www.lttstore.com/*",
+  "urlPattern": "*://cdnwidget.judge.me/*"
+}

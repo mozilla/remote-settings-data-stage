@@ -1,1 +1,19 @@
-{"bugIds":["1978318"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"50b91859-8999-4046-b3cd-1b1ca10440d5","isPrivateBrowsingOnly":true,"last_modified":1753458383421,"schema":1753458312032,"topLevelUrlPattern":"*://www.hoopladigital.com/*","urlPattern":"*://marvel-b1-cdn.bc0a.com/*"}
+{
+  "bugIds": [
+    "1978318"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "50b91859-8999-4046-b3cd-1b1ca10440d5",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383421,
+  "schema": 1753458312032,
+  "topLevelUrlPattern": "*://www.hoopladigital.com/*",
+  "urlPattern": "*://marvel-b1-cdn.bc0a.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["2029981"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"fa5eacc2-4066-4b8b-ad8e-3fd1cc2eb7a0","isPrivateBrowsingOnly":true,"last_modified":1775873416206,"schema":1775873414641,"topLevelUrlPattern":"*://onestream.co.uk/*","urlPattern":"*://*.livechatinc.com/*"}
+{
+  "bugIds": [
+    "2029981"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "fa5eacc2-4066-4b8b-ad8e-3fd1cc2eb7a0",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1775873416206,
+  "schema": 1775873414641,
+  "topLevelUrlPattern": "*://onestream.co.uk/*",
+  "urlPattern": "*://*.livechatinc.com/*"
+}

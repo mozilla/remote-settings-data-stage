@@ -1,1 +1,19 @@
-{"bugIds":["1965446"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"405b15e3-4cff-4778-8b86-a6c2aa1993d1","isPrivateBrowsingOnly":true,"last_modified":1753458383665,"schema":1753458366586,"topLevelUrlPattern":"*://www.bv2008.cn/*","urlPattern":"*://code.bdstatic.com/*"}
+{
+  "bugIds": [
+    "1965446"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "405b15e3-4cff-4778-8b86-a6c2aa1993d1",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383665,
+  "schema": 1753458366586,
+  "topLevelUrlPattern": "*://www.bv2008.cn/*",
+  "urlPattern": "*://code.bdstatic.com/*"
+}

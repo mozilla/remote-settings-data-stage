@@ -1,1 +1,19 @@
-{"bugIds":["1928976"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e93650a5-e538-4fff-8e75-21c2951de6cf","isPrivateBrowsingOnly":true,"last_modified":1758109207472,"schema":1758109205508,"topLevelUrlPattern":"*://www.mediaite.com/*","urlPattern":"*://pagead2.googlesyndication.com/*"}
+{
+  "bugIds": [
+    "1928976"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e93650a5-e538-4fff-8e75-21c2951de6cf",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1758109207472,
+  "schema": 1758109205508,
+  "topLevelUrlPattern": "*://www.mediaite.com/*",
+  "urlPattern": "*://pagead2.googlesyndication.com/*"
+}

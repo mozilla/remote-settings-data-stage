@@ -1,1 +1,17 @@
-{"bugIds":["1872829"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"7d4f0ca7-c19a-42d4-be31-fb3c660b27c9","last_modified":1761073754166,"schema":1761072229740,"topLevelUrlPattern":"*://www.tipranks.com/*","urlPattern":"*://cdn.taboola.com/*"}
+{
+  "bugIds": [
+    "1872829"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "7d4f0ca7-c19a-42d4-be31-fb3c660b27c9",
+  "last_modified": 1761073754166,
+  "schema": 1761072229740,
+  "topLevelUrlPattern": "*://www.tipranks.com/*",
+  "urlPattern": "*://cdn.taboola.com/*"
+}

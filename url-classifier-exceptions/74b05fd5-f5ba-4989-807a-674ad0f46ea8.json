@@ -1,1 +1,20 @@
-{"bugIds":["2026207"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"74b05fd5-f5ba-4989-807a-674ad0f46ea8","isPrivateBrowsingOnly":true,"last_modified":1774663811554,"schema":1774663809974,"topLevelUrlPattern":"*://www.roadscholar.org/*","urlPattern":"*://*.optimizely.com/*"}
+{
+  "bugIds": [
+    "2026207"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "74b05fd5-f5ba-4989-807a-674ad0f46ea8",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1774663811554,
+  "schema": 1774663809974,
+  "topLevelUrlPattern": "*://www.roadscholar.org/*",
+  "urlPattern": "*://*.optimizely.com/*"
+}

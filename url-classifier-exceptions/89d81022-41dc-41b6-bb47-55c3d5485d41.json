@@ -1,1 +1,19 @@
-{"bugIds":["1988700"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"89d81022-41dc-41b6-bb47-55c3d5485d41","isPrivateBrowsingOnly":true,"last_modified":1760598877757,"schema":1760598867634,"topLevelUrlPattern":"*://www.eftsure.com/*","urlPattern":"*://app-efts01saase6g1tp001.cms.optimizely.com/*"}
+{
+  "bugIds": [
+    "1988700"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "89d81022-41dc-41b6-bb47-55c3d5485d41",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760598877757,
+  "schema": 1760598867634,
+  "topLevelUrlPattern": "*://www.eftsure.com/*",
+  "urlPattern": "*://app-efts01saase6g1tp001.cms.optimizely.com/*"
+}

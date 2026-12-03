@@ -1,1 +1,19 @@
-{"bugIds":["2054956"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"05fe55be-b8ac-4b50-be9d-a9e89cc7b699","isPrivateBrowsingOnly":true,"last_modified":1784340616648,"schema":1784340614389,"topLevelUrlPattern":"*://auth0.alaskaair.com/*","urlPattern":"*://*.quantummetric.com/*"}
+{
+  "bugIds": [
+    "2054956"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "05fe55be-b8ac-4b50-be9d-a9e89cc7b699",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1784340616648,
+  "schema": 1784340614389,
+  "topLevelUrlPattern": "*://auth0.alaskaair.com/*",
+  "urlPattern": "*://*.quantummetric.com/*"
+}

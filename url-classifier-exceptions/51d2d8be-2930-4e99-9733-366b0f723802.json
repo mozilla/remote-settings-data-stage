@@ -1,1 +1,18 @@
-{"bugIds":["1880285","1948597","1962066"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"51d2d8be-2930-4e99-9733-366b0f723802","last_modified":1761073754089,"schema":1761071744208,"urlPattern":"*://*.survey.medallia.com/*"}
+{
+  "bugIds": [
+    "1880285",
+    "1948597",
+    "1962066"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "51d2d8be-2930-4e99-9733-366b0f723802",
+  "last_modified": 1761073754089,
+  "schema": 1761071744208,
+  "urlPattern": "*://*.survey.medallia.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["1986318"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e8d04d77-abf2-4cb8-aa42-465ac0693c7a","isPrivateBrowsingOnly":true,"last_modified":1756964145561,"schema":1756964132454,"topLevelUrlPattern":"*://www.20minutes.fr/*","urlPattern":"*://cdn.viafoura.net/*"}
+{
+  "bugIds": [
+    "1986318"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e8d04d77-abf2-4cb8-aa42-465ac0693c7a",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1756964145561,
+  "schema": 1756964132454,
+  "topLevelUrlPattern": "*://www.20minutes.fr/*",
+  "urlPattern": "*://cdn.viafoura.net/*"
+}

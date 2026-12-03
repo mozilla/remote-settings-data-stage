@@ -1,1 +1,19 @@
-{"bugIds":["1971541"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"ae56479c-371a-4e71-89dc-61cd691d40b2","isPrivateBrowsingOnly":true,"last_modified":1753969463637,"schema":1753969458127,"topLevelUrlPattern":"*://outlook.live.com/*","urlPattern":"*://svcs.ebay.com/*"}
+{
+  "bugIds": [
+    "1971541"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "ae56479c-371a-4e71-89dc-61cd691d40b2",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753969463637,
+  "schema": 1753969458127,
+  "topLevelUrlPattern": "*://outlook.live.com/*",
+  "urlPattern": "*://svcs.ebay.com/*"
+}

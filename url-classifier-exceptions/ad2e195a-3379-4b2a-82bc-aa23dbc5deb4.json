@@ -1,1 +1,19 @@
-{"bugIds":["2054971"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"ad2e195a-3379-4b2a-82bc-aa23dbc5deb4","isPrivateBrowsingOnly":true,"last_modified":1784340616638,"schema":1784340614244,"topLevelUrlPattern":"*://www.vodafone.de/*","urlPattern":"*://tags.tiqcdn.com/*"}
+{
+  "bugIds": [
+    "2054971"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "ad2e195a-3379-4b2a-82bc-aa23dbc5deb4",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1784340616638,
+  "schema": 1784340614244,
+  "topLevelUrlPattern": "*://www.vodafone.de/*",
+  "urlPattern": "*://tags.tiqcdn.com/*"
+}

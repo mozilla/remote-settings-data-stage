@@ -1,1 +1,19 @@
-{"bugIds":["1934240"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"b97b7aa3-0a68-4148-aee4-594c7d634b1f","isPrivateBrowsingOnly":true,"last_modified":1762191176588,"schema":1762191171754,"topLevelUrlPattern":"*://fiddlershop.com/*","urlPattern":"*://*.stamped.io/*"}
+{
+  "bugIds": [
+    "1934240"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "b97b7aa3-0a68-4148-aee4-594c7d634b1f",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1762191176588,
+  "schema": 1762191171754,
+  "topLevelUrlPattern": "*://fiddlershop.com/*",
+  "urlPattern": "*://*.stamped.io/*"
+}

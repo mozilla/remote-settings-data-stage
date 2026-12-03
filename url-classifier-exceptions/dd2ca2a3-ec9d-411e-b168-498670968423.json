@@ -1,1 +1,20 @@
-{"bugIds":["1932370"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"dd2ca2a3-ec9d-411e-b168-498670968423","isPrivateBrowsingOnly":true,"last_modified":1761073753669,"schema":1761071069041,"topLevelUrlPattern":"*://www.buzzfeed.com/*","urlPattern":"*://vid.connatix.com/*"}
+{
+  "bugIds": [
+    "1932370"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "dd2ca2a3-ec9d-411e-b168-498670968423",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073753669,
+  "schema": 1761071069041,
+  "topLevelUrlPattern": "*://www.buzzfeed.com/*",
+  "urlPattern": "*://vid.connatix.com/*"
+}

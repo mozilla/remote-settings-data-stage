@@ -1,1 +1,19 @@
-{"bugIds":["2051643"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"4c59373b-d4fa-417e-a8e5-94e1b196d1bc","isPrivateBrowsingOnly":true,"last_modified":1783044613720,"schema":1783044611683,"topLevelUrlPattern":"*://www.hainanairlines.com/*","urlPattern":"*://static.trustdecision.com/*"}
+{
+  "bugIds": [
+    "2051643"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "4c59373b-d4fa-417e-a8e5-94e1b196d1bc",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1783044613720,
+  "schema": 1783044611683,
+  "topLevelUrlPattern": "*://www.hainanairlines.com/*",
+  "urlPattern": "*://static.trustdecision.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["2064092"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"9c3463a8-e41c-46e4-8ad0-d5cbcab34105","isPrivateBrowsingOnly":true,"last_modified":1787364612744,"schema":1787364612380,"topLevelUrlPattern":"*://newsletter.echolox.com/*","urlPattern":"*://app.convertkit.com/*"}
+{
+  "bugIds": [
+    "2064092"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "9c3463a8-e41c-46e4-8ad0-d5cbcab34105",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1787364612744,
+  "schema": 1787364612380,
+  "topLevelUrlPattern": "*://newsletter.echolox.com/*",
+  "urlPattern": "*://app.convertkit.com/*"
+}

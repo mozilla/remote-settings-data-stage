@@ -1,1 +1,20 @@
-{"bugIds":["1954433"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e45516a7-49b2-4f2a-b2ed-73f553d2f667","isPrivateBrowsingOnly":true,"last_modified":1758198966518,"schema":1758198964593,"topLevelUrlPattern":"*://www.simplehuman.com/*","urlPattern":"*://*.gorgias.chat/*"}
+{
+  "bugIds": [
+    "1954433"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e45516a7-49b2-4f2a-b2ed-73f553d2f667",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1758198966518,
+  "schema": 1758198964593,
+  "topLevelUrlPattern": "*://www.simplehuman.com/*",
+  "urlPattern": "*://*.gorgias.chat/*"
+}

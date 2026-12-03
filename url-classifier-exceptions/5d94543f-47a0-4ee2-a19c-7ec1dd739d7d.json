@@ -1,1 +1,20 @@
-{"bugIds":["1933182"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"5d94543f-47a0-4ee2-a19c-7ec1dd739d7d","isPrivateBrowsingOnly":true,"last_modified":1761073754363,"schema":1761071339875,"topLevelUrlPattern":"*://abfindungshero.de/*","urlPattern":"*://www.googleoptimize.com/*"}
+{
+  "bugIds": [
+    "1933182"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "5d94543f-47a0-4ee2-a19c-7ec1dd739d7d",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073754363,
+  "schema": 1761071339875,
+  "topLevelUrlPattern": "*://abfindungshero.de/*",
+  "urlPattern": "*://www.googleoptimize.com/*"
+}

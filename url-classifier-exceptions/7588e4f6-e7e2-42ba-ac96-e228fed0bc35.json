@@ -1,1 +1,19 @@
-{"bugIds":["2002555"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"7588e4f6-e7e2-42ba-ac96-e228fed0bc35","isPrivateBrowsingOnly":true,"last_modified":1764641413710,"schema":1764641413440,"topLevelUrlPattern":"*://open.fm/*","urlPattern":"*://static.criteo.net/*"}
+{
+  "bugIds": [
+    "2002555"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "7588e4f6-e7e2-42ba-ac96-e228fed0bc35",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764641413710,
+  "schema": 1764641413440,
+  "topLevelUrlPattern": "*://open.fm/*",
+  "urlPattern": "*://static.criteo.net/*"
+}

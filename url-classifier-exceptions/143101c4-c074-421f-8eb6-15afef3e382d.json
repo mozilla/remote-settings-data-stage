@@ -1,1 +1,19 @@
-{"bugIds":["1995763"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"143101c4-c074-421f-8eb6-15afef3e382d","isPrivateBrowsingOnly":true,"last_modified":1762567814803,"schema":1762567814568,"topLevelUrlPattern":"*://www.investing.com/*","urlPattern":"*://live.primis.tech/*"}
+{
+  "bugIds": [
+    "1995763"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "143101c4-c074-421f-8eb6-15afef3e382d",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1762567814803,
+  "schema": 1762567814568,
+  "topLevelUrlPattern": "*://www.investing.com/*",
+  "urlPattern": "*://live.primis.tech/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["1770003","1800899","1931326","1955354","1967227"],"category":"baseline","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"5575f089-d244-4887-9ff0-76faa84ead31","last_modified":1761073754200,"schema":1761069889888,"urlPattern":"*://vod-akm.play.hotmart.com/*"}
+{
+  "bugIds": [
+    "1770003",
+    "1800899",
+    "1931326",
+    "1955354",
+    "1967227"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "5575f089-d244-4887-9ff0-76faa84ead31",
+  "last_modified": 1761073754200,
+  "schema": 1761069889888,
+  "urlPattern": "*://vod-akm.play.hotmart.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["1989923"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"37f9b39b-de41-4886-b9c7-52275e205110","isPrivateBrowsingOnly":true,"last_modified":1760598877760,"schema":1760598864019,"topLevelUrlPattern":"*://portal.pixelfederation.com/*","urlPattern":"*://pagead2.googlesyndication.com/*"}
+{
+  "bugIds": [
+    "1989923"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "37f9b39b-de41-4886-b9c7-52275e205110",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760598877760,
+  "schema": 1760598864019,
+  "topLevelUrlPattern": "*://portal.pixelfederation.com/*",
+  "urlPattern": "*://pagead2.googlesyndication.com/*"
+}

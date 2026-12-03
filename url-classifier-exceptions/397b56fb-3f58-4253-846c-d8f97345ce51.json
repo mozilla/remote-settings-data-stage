@@ -1,1 +1,19 @@
-{"bugIds":["1985276"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"397b56fb-3f58-4253-846c-d8f97345ce51","isPrivateBrowsingOnly":true,"last_modified":1756964145590,"schema":1756964137714,"topLevelUrlPattern":"*://compton.group/*","urlPattern":"*://api.aws.parking.godaddy.com/*"}
+{
+  "bugIds": [
+    "1985276"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "397b56fb-3f58-4253-846c-d8f97345ce51",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1756964145590,
+  "schema": 1756964137714,
+  "topLevelUrlPattern": "*://compton.group/*",
+  "urlPattern": "*://api.aws.parking.godaddy.com/*"
+}

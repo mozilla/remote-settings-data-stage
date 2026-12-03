@@ -1,1 +1,15 @@
-{"bugIds":["2032432"],"category":"convenience","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"5a798c8a-d55f-4aef-9642-2e4f0e2125a3","last_modified":1776737410833,"schema":1776737410337,"topLevelUrlPattern":"*://www.dailykos.com/*","urlPattern":"*://cdn.viafoura.net/*"}
+{
+  "bugIds": [
+    "2032432"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "5a798c8a-d55f-4aef-9642-2e4f0e2125a3",
+  "last_modified": 1776737410833,
+  "schema": 1776737410337,
+  "topLevelUrlPattern": "*://www.dailykos.com/*",
+  "urlPattern": "*://cdn.viafoura.net/*"
+}

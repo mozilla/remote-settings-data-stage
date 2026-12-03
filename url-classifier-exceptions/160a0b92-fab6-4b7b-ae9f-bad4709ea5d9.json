@@ -1,1 +1,19 @@
-{"bugIds":["2053121"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"160a0b92-fab6-4b7b-ae9f-bad4709ea5d9","isPrivateBrowsingOnly":true,"last_modified":1784340616632,"schema":1784340615814,"topLevelUrlPattern":"*://store.minepeak.org/*","urlPattern":"*://headless.tebex.io/*"}
+{
+  "bugIds": [
+    "2053121"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "160a0b92-fab6-4b7b-ae9f-bad4709ea5d9",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1784340616632,
+  "schema": 1784340615814,
+  "topLevelUrlPattern": "*://store.minepeak.org/*",
+  "urlPattern": "*://headless.tebex.io/*"
+}

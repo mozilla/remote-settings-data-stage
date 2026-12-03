@@ -1,1 +1,17 @@
-{"bugIds":["1941810"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"763e0fac-66f1-4f84-9f9b-43396761919a","last_modified":1758802494209,"schema":1758802444288,"topLevelUrlPattern":"*://www.recipetineats.com/*","urlPattern":"*://*.slickstream.com/*"}
+{
+  "bugIds": [
+    "1941810"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "763e0fac-66f1-4f84-9f9b-43396761919a",
+  "last_modified": 1758802494209,
+  "schema": 1758802444288,
+  "topLevelUrlPattern": "*://www.recipetineats.com/*",
+  "urlPattern": "*://*.slickstream.com/*"
+}

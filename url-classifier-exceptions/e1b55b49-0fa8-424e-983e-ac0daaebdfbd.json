@@ -1,1 +1,16 @@
-{"bugIds":["1985215"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"e1b55b49-0fa8-424e-983e-ac0daaebdfbd","last_modified":1758109207440,"schema":1758075337202,"topLevelUrlPattern":"*://www.outkick.com/*","urlPattern":"*://graph.facebook.com/*"}
+{
+  "bugIds": [
+    "1985215"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "e1b55b49-0fa8-424e-983e-ac0daaebdfbd",
+  "last_modified": 1758109207440,
+  "schema": 1758075337202,
+  "topLevelUrlPattern": "*://www.outkick.com/*",
+  "urlPattern": "*://graph.facebook.com/*"
+}

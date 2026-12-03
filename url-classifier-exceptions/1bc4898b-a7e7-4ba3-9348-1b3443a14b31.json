@@ -1,1 +1,20 @@
-{"bugIds":["2017294"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"1bc4898b-a7e7-4ba3-9348-1b3443a14b31","isPrivateBrowsingOnly":true,"last_modified":1772331019145,"schema":1772331014951,"topLevelUrlPattern":"*://www.1011now.com/*","urlPattern":"*://pubads.g.doubleclick.net/*"}
+{
+  "bugIds": [
+    "2017294"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "1bc4898b-a7e7-4ba3-9348-1b3443a14b31",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772331019145,
+  "schema": 1772331014951,
+  "topLevelUrlPattern": "*://www.1011now.com/*",
+  "urlPattern": "*://pubads.g.doubleclick.net/*"
+}

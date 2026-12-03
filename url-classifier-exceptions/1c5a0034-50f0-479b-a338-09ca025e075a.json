@@ -1,1 +1,19 @@
-{"bugIds":["2005210"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"1c5a0034-50f0-479b-a338-09ca025e075a","isPrivateBrowsingOnly":true,"last_modified":1765764611379,"schema":1765764609500,"topLevelUrlPattern":"*://ad-astra.digital/*","urlPattern":"*://*.hotmart.com/*"}
+{
+  "bugIds": [
+    "2005210"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "1c5a0034-50f0-479b-a338-09ca025e075a",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1765764611379,
+  "schema": 1765764609500,
+  "topLevelUrlPattern": "*://ad-astra.digital/*",
+  "urlPattern": "*://*.hotmart.com/*"
+}

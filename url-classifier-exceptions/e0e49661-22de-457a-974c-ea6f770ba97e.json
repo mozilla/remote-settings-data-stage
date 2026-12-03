@@ -1,1 +1,15 @@
-{"bugIds":["1926837"],"category":"baseline","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"e0e49661-22de-457a-974c-ea6f770ba97e","last_modified":1764036610367,"schema":1764036609552,"topLevelUrlPattern":"*://support.theintelligence.com/*","urlPattern":"*://pages.convertkit.com/*"}
+{
+  "bugIds": [
+    "1926837"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "e0e49661-22de-457a-974c-ea6f770ba97e",
+  "last_modified": 1764036610367,
+  "schema": 1764036609552,
+  "topLevelUrlPattern": "*://support.theintelligence.com/*",
+  "urlPattern": "*://pages.convertkit.com/*"
+}

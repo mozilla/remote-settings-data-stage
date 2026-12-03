@@ -1,1 +1,15 @@
-{"bugIds":["1921943"],"category":"baseline","classifierFeatures":["emailtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"6ff1df26-2317-40f6-92f1-43a8e67ac80e","last_modified":1760598877839,"schema":1760598876146,"topLevelUrlPattern":"*://my.farys.be/*","urlPattern":"*://sap-tmvw.accounts.ondemand.com/*"}
+{
+  "bugIds": [
+    "1921943"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "emailtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "6ff1df26-2317-40f6-92f1-43a8e67ac80e",
+  "last_modified": 1760598877839,
+  "schema": 1760598876146,
+  "topLevelUrlPattern": "*://my.farys.be/*",
+  "urlPattern": "*://sap-tmvw.accounts.ondemand.com/*"
+}

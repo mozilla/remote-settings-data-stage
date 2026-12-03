@@ -1,1 +1,32 @@
-{"bugIds":["1906062","1906635","1910356","1915376","1923558","1924990","1935932","1944342","1947404","1948891","1949365","1949386","1950395","1952236","1952256","1953121","1956274","1966582"],"category":"baseline","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"e62d934a-ac42-434d-9479-1a2770e887fc","last_modified":1761073753953,"schema":1761069365054,"urlPattern":"*://buy.tinypass.com/*"}
+{
+  "bugIds": [
+    "1906062",
+    "1906635",
+    "1910356",
+    "1915376",
+    "1923558",
+    "1924990",
+    "1935932",
+    "1944342",
+    "1947404",
+    "1948891",
+    "1949365",
+    "1949386",
+    "1950395",
+    "1952236",
+    "1952256",
+    "1953121",
+    "1956274",
+    "1966582"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "e62d934a-ac42-434d-9479-1a2770e887fc",
+  "last_modified": 1761073753953,
+  "schema": 1761069365054,
+  "urlPattern": "*://buy.tinypass.com/*"
+}

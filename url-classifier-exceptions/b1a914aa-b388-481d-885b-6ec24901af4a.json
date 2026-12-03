@@ -1,1 +1,19 @@
-{"bugIds":["2043146"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"b1a914aa-b388-481d-885b-6ec24901af4a","isPrivateBrowsingOnly":true,"last_modified":1780366212474,"schema":1780366210318,"topLevelUrlPattern":"*://www.woolworths.co.za/*","urlPattern":"*://cdn-eu.dynamicyield.com/*"}
+{
+  "bugIds": [
+    "2043146"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "b1a914aa-b388-481d-885b-6ec24901af4a",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780366212474,
+  "schema": 1780366210318,
+  "topLevelUrlPattern": "*://www.woolworths.co.za/*",
+  "urlPattern": "*://cdn-eu.dynamicyield.com/*"
+}

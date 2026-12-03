@@ -1,1 +1,17 @@
-{"bugIds":["1980940"],"category":"convenience","classifierFeatures":["emailtracking-protection","tracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"d6e59cad-9f3c-43f2-975a-61b4e8b0f2bd","last_modified":1757143108679,"schema":1757143076588,"topLevelUrlPattern":"*://secretlab.eu/*","urlPattern":"*://*.stamped.io/*"}
+{
+  "bugIds": [
+    "1980940"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "emailtracking-protection",
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "d6e59cad-9f3c-43f2-975a-61b4e8b0f2bd",
+  "last_modified": 1757143108679,
+  "schema": 1757143076588,
+  "topLevelUrlPattern": "*://secretlab.eu/*",
+  "urlPattern": "*://*.stamped.io/*"
+}

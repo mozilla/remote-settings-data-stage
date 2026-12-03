@@ -1,1 +1,15 @@
-{"bugIds":["1706645"],"category":"convenience","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"6cf07780-549a-4c76-95b1-01d550abdab6","last_modified":1772331019443,"schema":1772331018810,"topLevelUrlPattern":"*://vk.link/*","urlPattern":"*://*.userapi.com/*"}
+{
+  "bugIds": [
+    "1706645"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "6cf07780-549a-4c76-95b1-01d550abdab6",
+  "last_modified": 1772331019443,
+  "schema": 1772331018810,
+  "topLevelUrlPattern": "*://vk.link/*",
+  "urlPattern": "*://*.userapi.com/*"
+}

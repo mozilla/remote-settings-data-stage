@@ -1,1 +1,19 @@
-{"bugIds":["2014462"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"43fe38c9-98d0-4983-988d-ca963cb9a851","isPrivateBrowsingOnly":true,"last_modified":1772331019243,"schema":1772331017784,"topLevelUrlPattern":"*://www.wcvb.com/*","urlPattern":"*://nexus.ensighten.com/*"}
+{
+  "bugIds": [
+    "2014462"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "43fe38c9-98d0-4983-988d-ca963cb9a851",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772331019243,
+  "schema": 1772331017784,
+  "topLevelUrlPattern": "*://www.wcvb.com/*",
+  "urlPattern": "*://nexus.ensighten.com/*"
+}

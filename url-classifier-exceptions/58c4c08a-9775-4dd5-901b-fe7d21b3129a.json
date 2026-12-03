@@ -1,1 +1,20 @@
-{"bugIds":["2041230"],"category":"convenience","classifierFeatures":["tracking-protection","socialtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"58c4c08a-9775-4dd5-901b-fe7d21b3129a","isPrivateBrowsingOnly":true,"last_modified":1780366212540,"schema":1780366211545,"topLevelUrlPattern":"*://totalcar.hu/*","urlPattern":"*://scontent-ber1-1.xx.fbcdn.net/*"}
+{
+  "bugIds": [
+    "2041230"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "58c4c08a-9775-4dd5-901b-fe7d21b3129a",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780366212540,
+  "schema": 1780366211545,
+  "topLevelUrlPattern": "*://totalcar.hu/*",
+  "urlPattern": "*://scontent-ber1-1.xx.fbcdn.net/*"
+}

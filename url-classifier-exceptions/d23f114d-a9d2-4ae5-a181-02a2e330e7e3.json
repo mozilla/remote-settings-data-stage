@@ -1,1 +1,19 @@
-{"bugIds":["2062287"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"d23f114d-a9d2-4ae5-a181-02a2e330e7e3","isPrivateBrowsingOnly":true,"last_modified":1786500611829,"schema":1786500611633,"topLevelUrlPattern":"*://levtech.jp/*","urlPattern":"*://st-hatena.com/*"}
+{
+  "bugIds": [
+    "2062287"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "d23f114d-a9d2-4ae5-a181-02a2e330e7e3",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1786500611829,
+  "schema": 1786500611633,
+  "topLevelUrlPattern": "*://levtech.jp/*",
+  "urlPattern": "*://st-hatena.com/*"
+}

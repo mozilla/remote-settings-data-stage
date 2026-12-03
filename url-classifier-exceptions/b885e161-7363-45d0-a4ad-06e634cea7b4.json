@@ -1,1 +1,19 @@
-{"bugIds":["1924760"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"b885e161-7363-45d0-a4ad-06e634cea7b4","isPrivateBrowsingOnly":true,"last_modified":1764036610337,"schema":1764036609969,"topLevelUrlPattern":"*://www.megynkelly.com/*","urlPattern":"*://pdst.fm/*"}
+{
+  "bugIds": [
+    "1924760"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "b885e161-7363-45d0-a4ad-06e634cea7b4",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764036610337,
+  "schema": 1764036609969,
+  "topLevelUrlPattern": "*://www.megynkelly.com/*",
+  "urlPattern": "*://pdst.fm/*"
+}

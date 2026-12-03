@@ -1,1 +1,19 @@
-{"bugIds":["2051509"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"5bca6ec9-8c51-45e7-852b-b2944c7d738f","isPrivateBrowsingOnly":true,"last_modified":1783044613732,"schema":1783044611999,"topLevelUrlPattern":"*://dennys.com/*","urlPattern":"*://img.cdn4dd.com/*"}
+{
+  "bugIds": [
+    "2051509"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "5bca6ec9-8c51-45e7-852b-b2944c7d738f",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1783044613732,
+  "schema": 1783044611999,
+  "topLevelUrlPattern": "*://dennys.com/*",
+  "urlPattern": "*://img.cdn4dd.com/*"
+}

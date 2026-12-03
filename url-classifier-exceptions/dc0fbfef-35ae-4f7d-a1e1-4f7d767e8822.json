@@ -1,1 +1,17 @@
-{"bugIds":["1939253"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"dc0fbfef-35ae-4f7d-a1e1-4f7d767e8822","last_modified":1761073754244,"schema":1761071827680,"topLevelUrlPattern":"*://www.epocrates.com/*","urlPattern":"*://cdn.optimizely.com/*"}
+{
+  "bugIds": [
+    "1939253"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "dc0fbfef-35ae-4f7d-a1e1-4f7d767e8822",
+  "last_modified": 1761073754244,
+  "schema": 1761071827680,
+  "topLevelUrlPattern": "*://www.epocrates.com/*",
+  "urlPattern": "*://cdn.optimizely.com/*"
+}

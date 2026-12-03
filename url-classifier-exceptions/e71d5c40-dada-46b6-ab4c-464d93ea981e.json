@@ -1,1 +1,19 @@
-{"bugIds":["1964351"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e71d5c40-dada-46b6-ab4c-464d93ea981e","isPrivateBrowsingOnly":true,"last_modified":1753458383680,"schema":1753458376600,"topLevelUrlPattern":"*://appointments.dmv.virginia.gov/*","urlPattern":"*://api.ipify.org/*"}
+{
+  "bugIds": [
+    "1964351"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e71d5c40-dada-46b6-ab4c-464d93ea981e",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383680,
+  "schema": 1753458376600,
+  "topLevelUrlPattern": "*://appointments.dmv.virginia.gov/*",
+  "urlPattern": "*://api.ipify.org/*"
+}

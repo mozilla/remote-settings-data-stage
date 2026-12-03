@@ -1,1 +1,19 @@
-{"bugIds":["2053119"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"9ab05073-2f25-41ba-8ed2-6ca7711451fc","isPrivateBrowsingOnly":true,"last_modified":1784340616722,"schema":1784340616056,"topLevelUrlPattern":"*://www.mybalancenow.com/*","urlPattern":"*://geoip-js.com/*"}
+{
+  "bugIds": [
+    "2053119"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "9ab05073-2f25-41ba-8ed2-6ca7711451fc",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1784340616722,
+  "schema": 1784340616056,
+  "topLevelUrlPattern": "*://www.mybalancenow.com/*",
+  "urlPattern": "*://geoip-js.com/*"
+}

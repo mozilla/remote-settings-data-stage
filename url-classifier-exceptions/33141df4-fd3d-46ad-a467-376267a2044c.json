@@ -1,1 +1,19 @@
-{"bugIds":["2048222"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"33141df4-fd3d-46ad-a467-376267a2044c","isPrivateBrowsingOnly":true,"last_modified":1782353413287,"schema":1782353412849,"topLevelUrlPattern":"*://torder.net/*","urlPattern":"*://bizweb.dktcdn.net/*"}
+{
+  "bugIds": [
+    "2048222"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "33141df4-fd3d-46ad-a467-376267a2044c",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1782353413287,
+  "schema": 1782353412849,
+  "topLevelUrlPattern": "*://torder.net/*",
+  "urlPattern": "*://bizweb.dktcdn.net/*"
+}

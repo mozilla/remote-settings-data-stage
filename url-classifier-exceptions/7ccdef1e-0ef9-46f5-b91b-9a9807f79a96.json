@@ -1,1 +1,20 @@
-{"bugIds":["1944339"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"7ccdef1e-0ef9-46f5-b91b-9a9807f79a96","isPrivateBrowsingOnly":true,"last_modified":1757580615677,"schema":1757580612257,"topLevelUrlPattern":"*://twiningsusa.com/*","urlPattern":"*://*.smile.io/*"}
+{
+  "bugIds": [
+    "1944339"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "7ccdef1e-0ef9-46f5-b91b-9a9807f79a96",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1757580615677,
+  "schema": 1757580612257,
+  "topLevelUrlPattern": "*://twiningsusa.com/*",
+  "urlPattern": "*://*.smile.io/*"
+}

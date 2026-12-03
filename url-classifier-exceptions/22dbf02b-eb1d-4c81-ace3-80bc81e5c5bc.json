@@ -1,1 +1,19 @@
-{"bugIds":["2011194"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"22dbf02b-eb1d-4c81-ace3-80bc81e5c5bc","isPrivateBrowsingOnly":true,"last_modified":1768875010224,"schema":1768875009955,"topLevelUrlPattern":"*://www.gloriousgaming.com/*","urlPattern":"*://*.gorgias.chat/*"}
+{
+  "bugIds": [
+    "2011194"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "22dbf02b-eb1d-4c81-ace3-80bc81e5c5bc",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1768875010224,
+  "schema": 1768875009955,
+  "topLevelUrlPattern": "*://www.gloriousgaming.com/*",
+  "urlPattern": "*://*.gorgias.chat/*"
+}

@@ -1,1 +1,21 @@
-{"bugIds":["1779182","1913683","1919209","1953870"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"38971510-0b43-49b2-976a-b0bbcf1db4ec","isPrivateBrowsingOnly":true,"last_modified":1761073753793,"schema":1761069503431,"urlPattern":"*://*.salesforce.com/*"}
+{
+  "bugIds": [
+    "1779182",
+    "1913683",
+    "1919209",
+    "1953870"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "38971510-0b43-49b2-976a-b0bbcf1db4ec",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073753793,
+  "schema": 1761069503431,
+  "urlPattern": "*://*.salesforce.com/*"
+}

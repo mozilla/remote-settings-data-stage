@@ -1,1 +1,19 @@
-{"bugIds":["2017301"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e3c2cd3e-674e-4418-a200-33774625872d","isPrivateBrowsingOnly":true,"last_modified":1772331019256,"schema":1772331014817,"topLevelUrlPattern":"*://bydash.com/*","urlPattern":"*://platform.smile.io/*"}
+{
+  "bugIds": [
+    "2017301"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e3c2cd3e-674e-4418-a200-33774625872d",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772331019256,
+  "schema": 1772331014817,
+  "topLevelUrlPattern": "*://bydash.com/*",
+  "urlPattern": "*://platform.smile.io/*"
+}

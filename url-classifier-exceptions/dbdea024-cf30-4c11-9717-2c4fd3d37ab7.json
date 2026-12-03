@@ -1,1 +1,19 @@
-{"bugIds":["2002272"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"dbdea024-cf30-4c11-9717-2c4fd3d37ab7","isPrivateBrowsingOnly":true,"last_modified":1764209410138,"schema":1764209409659,"topLevelUrlPattern":"*://www.dee-okinawa.com/*","urlPattern":"*://cm-beacon.nakanohito.jp/*"}
+{
+  "bugIds": [
+    "2002272"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "dbdea024-cf30-4c11-9717-2c4fd3d37ab7",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764209410138,
+  "schema": 1764209409659,
+  "topLevelUrlPattern": "*://www.dee-okinawa.com/*",
+  "urlPattern": "*://cm-beacon.nakanohito.jp/*"
+}

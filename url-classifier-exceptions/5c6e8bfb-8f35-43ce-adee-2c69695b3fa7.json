@@ -1,1 +1,19 @@
-{"bugIds":["1967966"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"5c6e8bfb-8f35-43ce-adee-2c69695b3fa7","isPrivateBrowsingOnly":true,"last_modified":1753458383498,"schema":1753458358367,"topLevelUrlPattern":"*://as.com/*","urlPattern":"*://*.disqus.com/*"}
+{
+  "bugIds": [
+    "1967966"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "5c6e8bfb-8f35-43ce-adee-2c69695b3fa7",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383498,
+  "schema": 1753458358367,
+  "topLevelUrlPattern": "*://as.com/*",
+  "urlPattern": "*://*.disqus.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["1978548"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"fb807cbd-2d4e-46a3-8cf7-2fb9702fc362","isPrivateBrowsingOnly":true,"last_modified":1753458383506,"schema":1753458309962,"topLevelUrlPattern":"*://www.ripe.net/*","urlPattern":"*://widget-mediator.zopim.com/*"}
+{
+  "bugIds": [
+    "1978548"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "fb807cbd-2d4e-46a3-8cf7-2fb9702fc362",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383506,
+  "schema": 1753458309962,
+  "topLevelUrlPattern": "*://www.ripe.net/*",
+  "urlPattern": "*://widget-mediator.zopim.com/*"
+}

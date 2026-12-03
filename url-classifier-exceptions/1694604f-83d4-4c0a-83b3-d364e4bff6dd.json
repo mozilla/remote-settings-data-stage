@@ -1,1 +1,20 @@
-{"bugIds":["2044998"],"category":"convenience","classifierFeatures":["tracking-protection","fingerprinting-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"1694604f-83d4-4c0a-83b3-d364e4bff6dd","isPrivateBrowsingOnly":true,"last_modified":1781230218452,"schema":1781230216426,"topLevelUrlPattern":"*://shop.cosmed.com.tw/*","urlPattern":"*://*.cdn.91app.com/*"}
+{
+  "bugIds": [
+    "2044998"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "fingerprinting-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "1694604f-83d4-4c0a-83b3-d364e4bff6dd",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1781230218452,
+  "schema": 1781230216426,
+  "topLevelUrlPattern": "*://shop.cosmed.com.tw/*",
+  "urlPattern": "*://*.cdn.91app.com/*"
+}

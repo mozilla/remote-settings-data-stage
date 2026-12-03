@@ -1,1 +1,19 @@
-{"bugIds":["2049257"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"5a01e6c0-bf33-46fb-83f6-cb589a93823e","isPrivateBrowsingOnly":true,"last_modified":1782353413311,"schema":1782353412567,"topLevelUrlPattern":"*://wynncraft.com/*","urlPattern":"*://*.tebex.io/*"}
+{
+  "bugIds": [
+    "2049257"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "5a01e6c0-bf33-46fb-83f6-cb589a93823e",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1782353413311,
+  "schema": 1782353412567,
+  "topLevelUrlPattern": "*://wynncraft.com/*",
+  "urlPattern": "*://*.tebex.io/*"
+}

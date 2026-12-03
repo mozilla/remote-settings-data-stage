@@ -1,1 +1,20 @@
-{"bugIds":["2046420"],"category":"convenience","classifierFeatures":["tracking-protection","fingerprinting-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"dc4e2027-d6e8-46a1-b91b-3fac595e5f87","isPrivateBrowsingOnly":true,"last_modified":1781230218445,"schema":1781230214569,"topLevelUrlPattern":"*://shop.muji.tw/*","urlPattern":"*://*.91app.com/*"}
+{
+  "bugIds": [
+    "2046420"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "fingerprinting-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "dc4e2027-d6e8-46a1-b91b-3fac595e5f87",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1781230218445,
+  "schema": 1781230214569,
+  "topLevelUrlPattern": "*://shop.muji.tw/*",
+  "urlPattern": "*://*.91app.com/*"
+}

@@ -1,1 +1,20 @@
-{"bugIds":["1909607"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"126e2c7f-39a6-4da6-aa2a-b2a601539ccf","isPrivateBrowsingOnly":true,"last_modified":1761073753646,"schema":1761070017220,"topLevelUrlPattern":"*://podolyaka.ru/*","urlPattern":"*://*.vk.com/*"}
+{
+  "bugIds": [
+    "1909607"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "126e2c7f-39a6-4da6-aa2a-b2a601539ccf",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073753646,
+  "schema": 1761070017220,
+  "topLevelUrlPattern": "*://podolyaka.ru/*",
+  "urlPattern": "*://*.vk.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["1701170"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"695870d5-9ce4-46d2-9eb3-d8fe74b87f29","isPrivateBrowsingOnly":true,"last_modified":1763431812564,"schema":1763431812033,"topLevelUrlPattern":"*://rsdn.org/*","urlPattern":"*://sun1-15.userapi.com/*"}
+{
+  "bugIds": [
+    "1701170"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "695870d5-9ce4-46d2-9eb3-d8fe74b87f29",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1763431812564,
+  "schema": 1763431812033,
+  "topLevelUrlPattern": "*://rsdn.org/*",
+  "urlPattern": "*://sun1-15.userapi.com/*"
+}

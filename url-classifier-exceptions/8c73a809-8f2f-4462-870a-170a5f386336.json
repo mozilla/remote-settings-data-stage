@@ -1,1 +1,16 @@
-{"bugIds":["2027712"],"category":"convenience","classifierFeatures":["tracking-protection","socialtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"8c73a809-8f2f-4462-870a-170a5f386336","last_modified":1775873416264,"schema":1775873415897,"topLevelUrlPattern":"*://familyfarmjourney.centurygames.com/*","urlPattern":"*://connect.facebook.net/*"}
+{
+  "bugIds": [
+    "2027712"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "8c73a809-8f2f-4462-870a-170a5f386336",
+  "last_modified": 1775873416264,
+  "schema": 1775873415897,
+  "topLevelUrlPattern": "*://familyfarmjourney.centurygames.com/*",
+  "urlPattern": "*://connect.facebook.net/*"
+}

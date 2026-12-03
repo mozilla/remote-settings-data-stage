@@ -1,1 +1,16 @@
-{"bugIds":["1916415"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"f9f75e90-ffae-4a9e-9d8a-c6a1829f359a","last_modified":1762360279754,"schema":1762360079737,"topLevelUrlPattern":"*://www.spencers.zone/*","urlPattern":"*://widget.trustpilot.com/*"}
+{
+  "bugIds": [
+    "1916415"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "f9f75e90-ffae-4a9e-9d8a-c6a1829f359a",
+  "last_modified": 1762360279754,
+  "schema": 1762360079737,
+  "topLevelUrlPattern": "*://www.spencers.zone/*",
+  "urlPattern": "*://widget.trustpilot.com/*"
+}

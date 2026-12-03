@@ -1,1 +1,19 @@
-{"bugIds":["2031972"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"1ba93c48-ff18-48de-aa82-cfacde2a0c79","isPrivateBrowsingOnly":true,"last_modified":1776478209869,"schema":1776478208919,"topLevelUrlPattern":"*://www.skyscrapercity.com/*","urlPattern":"*://static.criteo.net/*"}
+{
+  "bugIds": [
+    "2031972"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "1ba93c48-ff18-48de-aa82-cfacde2a0c79",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1776478209869,
+  "schema": 1776478208919,
+  "topLevelUrlPattern": "*://www.skyscrapercity.com/*",
+  "urlPattern": "*://static.criteo.net/*"
+}

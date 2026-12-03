@@ -1,1 +1,16 @@
-{"bugIds":["1866290"],"category":"convenience","classifierFeatures":["fingerprinting-protection","tracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"d173ad7a-68ed-40c1-953b-128de80e275d","last_modified":1760629607437,"schema":1760628329977,"urlPattern":"*://*.geetest.com/*"}
+{
+  "bugIds": [
+    "1866290"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "fingerprinting-protection",
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "d173ad7a-68ed-40c1-953b-128de80e275d",
+  "last_modified": 1760629607437,
+  "schema": 1760628329977,
+  "urlPattern": "*://*.geetest.com/*"
+}

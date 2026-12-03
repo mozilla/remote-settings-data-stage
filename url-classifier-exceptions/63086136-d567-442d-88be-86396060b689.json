@@ -1,1 +1,16 @@
-{"bugIds":["2044936"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"63086136-d567-442d-88be-86396060b689","last_modified":1781230218385,"schema":1781230216809,"topLevelUrlPattern":"*://www.fedex.com/*","urlPattern":"*://cdn.optimizely.com/*"}
+{
+  "bugIds": [
+    "2044936"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "63086136-d567-442d-88be-86396060b689",
+  "last_modified": 1781230218385,
+  "schema": 1781230216809,
+  "topLevelUrlPattern": "*://www.fedex.com/*",
+  "urlPattern": "*://cdn.optimizely.com/*"
+}

@@ -1,1 +1,15 @@
-{"bugIds":["1997558"],"category":"convenience","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"64921427-86a6-4d84-b3c1-d64b1ae36239","last_modified":1762567814793,"schema":1762567814055,"topLevelUrlPattern":"*://www.worldofbooks.com/*","urlPattern":"*://*.swymrelay.com/*"}
+{
+  "bugIds": [
+    "1997558"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "64921427-86a6-4d84-b3c1-d64b1ae36239",
+  "last_modified": 1762567814793,
+  "schema": 1762567814055,
+  "topLevelUrlPattern": "*://www.worldofbooks.com/*",
+  "urlPattern": "*://*.swymrelay.com/*"
+}

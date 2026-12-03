@@ -1,1 +1,20 @@
-{"bugIds":["1979901"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"ee8179ba-924b-4968-8705-4a0065c7bfb8","isPrivateBrowsingOnly":true,"last_modified":1755481767666,"schema":1755481759896,"topLevelUrlPattern":"*://francais.news-pravda.com/*","urlPattern":"*://*.vk.com/*"}
+{
+  "bugIds": [
+    "1979901"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "ee8179ba-924b-4968-8705-4a0065c7bfb8",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1755481767666,
+  "schema": 1755481759896,
+  "topLevelUrlPattern": "*://francais.news-pravda.com/*",
+  "urlPattern": "*://*.vk.com/*"
+}

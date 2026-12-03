@@ -1,1 +1,26 @@
-{"bugIds":["1928102","1833251","1849976","1911541","1914200","1915781","1918052","1929025","1951679","1917254","1939255","1804058"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"a374e2ab-29f9-4cf8-929b-98cd61e8fd61","last_modified":1763411206706,"schema":1763345741767,"urlPattern":"*://*.zendesk.com/*"}
+{
+  "bugIds": [
+    "1928102",
+    "1833251",
+    "1849976",
+    "1911541",
+    "1914200",
+    "1915781",
+    "1918052",
+    "1929025",
+    "1951679",
+    "1917254",
+    "1939255",
+    "1804058"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "a374e2ab-29f9-4cf8-929b-98cd61e8fd61",
+  "last_modified": 1763411206706,
+  "schema": 1763345741767,
+  "urlPattern": "*://*.zendesk.com/*"
+}

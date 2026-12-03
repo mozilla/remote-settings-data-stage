@@ -1,1 +1,20 @@
-{"bugIds":["2044648"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"77dddccd-4a39-4a36-ae22-5b4f5cf4a3de","isPrivateBrowsingOnly":true,"last_modified":1781230218474,"schema":1781230217491,"topLevelUrlPattern":"*://www.princess.com/*","urlPattern":"*://*.optimizely.com/*"}
+{
+  "bugIds": [
+    "2044648"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "77dddccd-4a39-4a36-ae22-5b4f5cf4a3de",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1781230218474,
+  "schema": 1781230217491,
+  "topLevelUrlPattern": "*://www.princess.com/*",
+  "urlPattern": "*://*.optimizely.com/*"
+}

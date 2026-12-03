@@ -1,1 +1,19 @@
-{"bugIds":["1987647"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"82904b8a-a346-4b66-ad48-e97000ae4fdd","isPrivateBrowsingOnly":true,"last_modified":1765332615850,"schema":1765332615589,"topLevelUrlPattern":"*://www.play.tv/*","urlPattern":"*://pagead2.googlesyndication.com/*"}
+{
+  "bugIds": [
+    "1987647"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "82904b8a-a346-4b66-ad48-e97000ae4fdd",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1765332615850,
+  "schema": 1765332615589,
+  "topLevelUrlPattern": "*://www.play.tv/*",
+  "urlPattern": "*://pagead2.googlesyndication.com/*"
+}

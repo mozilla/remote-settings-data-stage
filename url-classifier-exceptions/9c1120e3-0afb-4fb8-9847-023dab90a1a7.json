@@ -1,1 +1,19 @@
-{"bugIds":["2004665"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"9c1120e3-0afb-4fb8-9847-023dab90a1a7","isPrivateBrowsingOnly":true,"last_modified":1765764611433,"schema":1765764610317,"topLevelUrlPattern":"*://www.newsweek.com/*","urlPattern":"*://*.fwmrm.net/*"}
+{
+  "bugIds": [
+    "2004665"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "9c1120e3-0afb-4fb8-9847-023dab90a1a7",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1765764611433,
+  "schema": 1765764610317,
+  "topLevelUrlPattern": "*://www.newsweek.com/*",
+  "urlPattern": "*://*.fwmrm.net/*"
+}

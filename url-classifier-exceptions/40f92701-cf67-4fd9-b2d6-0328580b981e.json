@@ -1,1 +1,19 @@
-{"bugIds":["2013827"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"40f92701-cf67-4fd9-b2d6-0328580b981e","isPrivateBrowsingOnly":true,"last_modified":1770862208497,"schema":1770862207789,"topLevelUrlPattern":"*://www.infowars.com/*","urlPattern":"*://*.twitter.com/*"}
+{
+  "bugIds": [
+    "2013827"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "40f92701-cf67-4fd9-b2d6-0328580b981e",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1770862208497,
+  "schema": 1770862207789,
+  "topLevelUrlPattern": "*://www.infowars.com/*",
+  "urlPattern": "*://*.twitter.com/*"
+}

@@ -1,1 +1,20 @@
-{"bugIds":["1941815"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e8be0572-ef94-4f85-ae39-6e211b1653d8","isPrivateBrowsingOnly":true,"last_modified":1757580615645,"schema":1757580613070,"topLevelUrlPattern":"*://portlandgeneral.com/*","urlPattern":"*://nebula-cdn.kampyle.com/*"}
+{
+  "bugIds": [
+    "1941815"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e8be0572-ef94-4f85-ae39-6e211b1653d8",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1757580615645,
+  "schema": 1757580613070,
+  "topLevelUrlPattern": "*://portlandgeneral.com/*",
+  "urlPattern": "*://nebula-cdn.kampyle.com/*"
+}

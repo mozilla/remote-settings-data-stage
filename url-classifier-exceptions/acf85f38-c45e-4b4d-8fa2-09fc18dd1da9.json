@@ -1,1 +1,19 @@
-{"bugIds":["1889634"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"acf85f38-c45e-4b4d-8fa2-09fc18dd1da9","isPrivateBrowsingOnly":true,"last_modified":1762191176591,"schema":1762191175441,"topLevelUrlPattern":"*://www.dol.gov/*","urlPattern":"*://*.qualtrics.com/*"}
+{
+  "bugIds": [
+    "1889634"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "acf85f38-c45e-4b4d-8fa2-09fc18dd1da9",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1762191176591,
+  "schema": 1762191175441,
+  "topLevelUrlPattern": "*://www.dol.gov/*",
+  "urlPattern": "*://*.qualtrics.com/*"
+}

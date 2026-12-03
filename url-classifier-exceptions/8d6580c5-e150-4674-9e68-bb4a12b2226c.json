@@ -1,1 +1,19 @@
-{"bugIds":["2049956"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"8d6580c5-e150-4674-9e68-bb4a12b2226c","isPrivateBrowsingOnly":true,"last_modified":1783044613783,"schema":1783044612941,"topLevelUrlPattern":"*://www.alamoareampo.org/*","urlPattern":"*://static.ctctcdn.com/*"}
+{
+  "bugIds": [
+    "2049956"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "8d6580c5-e150-4674-9e68-bb4a12b2226c",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1783044613783,
+  "schema": 1783044612941,
+  "topLevelUrlPattern": "*://www.alamoareampo.org/*",
+  "urlPattern": "*://static.ctctcdn.com/*"
+}

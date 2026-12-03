@@ -1,1 +1,19 @@
-{"bugIds":["2014678"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"9847a04a-4ee4-421d-8765-d953174d0ec2","isPrivateBrowsingOnly":true,"last_modified":1772331019417,"schema":1772331017518,"topLevelUrlPattern":"*://feverup.com/*","urlPattern":"*://cdn.optimizely.com/*"}
+{
+  "bugIds": [
+    "2014678"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "9847a04a-4ee4-421d-8765-d953174d0ec2",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772331019417,
+  "schema": 1772331017518,
+  "topLevelUrlPattern": "*://feverup.com/*",
+  "urlPattern": "*://cdn.optimizely.com/*"
+}

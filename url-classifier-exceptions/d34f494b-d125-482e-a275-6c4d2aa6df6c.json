@@ -1,1 +1,15 @@
-{"bugIds":["1989951"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"d34f494b-d125-482e-a275-6c4d2aa6df6c","last_modified":1762343546217,"schema":1762343287410,"urlPattern":"*://api.aws.parking.godaddy.com/*"}
+{
+  "bugIds": [
+    "1989951"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "d34f494b-d125-482e-a275-6c4d2aa6df6c",
+  "last_modified": 1762343546217,
+  "schema": 1762343287410,
+  "urlPattern": "*://api.aws.parking.godaddy.com/*"
+}

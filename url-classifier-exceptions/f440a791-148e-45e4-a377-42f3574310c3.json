@@ -1,1 +1,17 @@
-{"bugIds":["1661911"],"category":"baseline","classifierFeatures":["emailtracking-protection","tracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"f440a791-148e-45e4-a377-42f3574310c3","last_modified":1762955351804,"schema":1762954687217,"topLevelUrlPattern":"*://www.sbs.com.au/*","urlPattern":"*://pubads.g.doubleclick.net/*"}
+{
+  "bugIds": [
+    "1661911"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "emailtracking-protection",
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "f440a791-148e-45e4-a377-42f3574310c3",
+  "last_modified": 1762955351804,
+  "schema": 1762954687217,
+  "topLevelUrlPattern": "*://www.sbs.com.au/*",
+  "urlPattern": "*://pubads.g.doubleclick.net/*"
+}

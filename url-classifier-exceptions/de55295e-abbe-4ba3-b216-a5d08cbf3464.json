@@ -1,1 +1,20 @@
-{"bugIds":["2046417"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"de55295e-abbe-4ba3-b216-a5d08cbf3464","isPrivateBrowsingOnly":true,"last_modified":1781230218461,"schema":1781230214745,"topLevelUrlPattern":"*://techcrunch.com/*","urlPattern":"*://js-na2.hs-scripts.com/*"}
+{
+  "bugIds": [
+    "2046417"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "de55295e-abbe-4ba3-b216-a5d08cbf3464",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1781230218461,
+  "schema": 1781230214745,
+  "topLevelUrlPattern": "*://techcrunch.com/*",
+  "urlPattern": "*://js-na2.hs-scripts.com/*"
+}

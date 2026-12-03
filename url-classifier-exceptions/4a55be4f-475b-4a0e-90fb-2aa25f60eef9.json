@@ -1,1 +1,19 @@
-{"bugIds":["1994143"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"4a55be4f-475b-4a0e-90fb-2aa25f60eef9","isPrivateBrowsingOnly":true,"last_modified":1760598877719,"schema":1760598860936,"topLevelUrlPattern":"*://eduardhodos.livejournal.com/*","urlPattern":"*://*.rambler.ru/*"}
+{
+  "bugIds": [
+    "1994143"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "4a55be4f-475b-4a0e-90fb-2aa25f60eef9",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760598877719,
+  "schema": 1760598860936,
+  "topLevelUrlPattern": "*://eduardhodos.livejournal.com/*",
+  "urlPattern": "*://*.rambler.ru/*"
+}

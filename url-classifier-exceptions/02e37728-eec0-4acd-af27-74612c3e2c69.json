@@ -1,1 +1,19 @@
-{"bugIds":["2015418"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"02e37728-eec0-4acd-af27-74612c3e2c69","isPrivateBrowsingOnly":true,"last_modified":1772331019352,"schema":1772331016837,"topLevelUrlPattern":"*://www.disonsdemain.fr/*","urlPattern":"*://cdn.services.match.com/*"}
+{
+  "bugIds": [
+    "2015418"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "02e37728-eec0-4acd-af27-74612c3e2c69",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772331019352,
+  "schema": 1772331016837,
+  "topLevelUrlPattern": "*://www.disonsdemain.fr/*",
+  "urlPattern": "*://cdn.services.match.com/*"
+}

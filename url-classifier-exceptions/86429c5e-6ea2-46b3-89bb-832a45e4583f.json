@@ -1,1 +1,19 @@
-{"bugIds":["2018661"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"86429c5e-6ea2-46b3-89bb-832a45e4583f","isPrivateBrowsingOnly":true,"last_modified":1772331019117,"schema":1772331014142,"topLevelUrlPattern":"*://jsfiddle.net/*","urlPattern":"*://cdn.carbonads.com/*"}
+{
+  "bugIds": [
+    "2018661"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "86429c5e-6ea2-46b3-89bb-832a45e4583f",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772331019117,
+  "schema": 1772331014142,
+  "topLevelUrlPattern": "*://jsfiddle.net/*",
+  "urlPattern": "*://cdn.carbonads.com/*"
+}

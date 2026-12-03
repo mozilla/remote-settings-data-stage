@@ -1,1 +1,19 @@
-{"bugIds":["1914900"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"b1fe01c0-d7e3-4943-bf52-9be2a884f84e","isPrivateBrowsingOnly":true,"last_modified":1760962315260,"schema":1760962313339,"topLevelUrlPattern":"*://vix.com/*","urlPattern":"*://*.conviva.com/*"}
+{
+  "bugIds": [
+    "1914900"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "b1fe01c0-d7e3-4943-bf52-9be2a884f84e",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760962315260,
+  "schema": 1760962313339,
+  "topLevelUrlPattern": "*://vix.com/*",
+  "urlPattern": "*://*.conviva.com/*"
+}

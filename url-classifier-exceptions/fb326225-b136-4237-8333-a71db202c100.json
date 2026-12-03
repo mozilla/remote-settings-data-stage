@@ -1,1 +1,19 @@
-{"bugIds":["1992721"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"fb326225-b136-4237-8333-a71db202c100","isPrivateBrowsingOnly":true,"last_modified":1760598877739,"schema":1760598861747,"topLevelUrlPattern":"*://www.spiele-kostenlos-online.de/*","urlPattern":"*://hb.improvedigital.com/*"}
+{
+  "bugIds": [
+    "1992721"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "fb326225-b136-4237-8333-a71db202c100",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760598877739,
+  "schema": 1760598861747,
+  "topLevelUrlPattern": "*://www.spiele-kostenlos-online.de/*",
+  "urlPattern": "*://hb.improvedigital.com/*"
+}

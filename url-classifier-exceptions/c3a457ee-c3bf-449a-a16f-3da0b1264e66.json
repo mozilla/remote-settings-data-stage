@@ -1,1 +1,19 @@
-{"bugIds":["2004928"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"c3a457ee-c3bf-449a-a16f-3da0b1264e66","isPrivateBrowsingOnly":true,"last_modified":1767665411602,"schema":1767665410989,"topLevelUrlPattern":"*://www.byutv.org/*","urlPattern":"*://*.uplynk.com/*"}
+{
+  "bugIds": [
+    "2004928"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "c3a457ee-c3bf-449a-a16f-3da0b1264e66",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1767665411602,
+  "schema": 1767665410989,
+  "topLevelUrlPattern": "*://www.byutv.org/*",
+  "urlPattern": "*://*.uplynk.com/*"
+}

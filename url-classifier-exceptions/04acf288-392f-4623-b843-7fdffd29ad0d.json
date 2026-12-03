@@ -1,1 +1,20 @@
-{"bugIds":["1980034"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"04acf288-392f-4623-b843-7fdffd29ad0d","isPrivateBrowsingOnly":true,"last_modified":1758109207463,"schema":1758109200664,"topLevelUrlPattern":"*://privacy.openai.com/*","urlPattern":"*://api.transcend.io/*"}
+{
+  "bugIds": [
+    "1980034"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "04acf288-392f-4623-b843-7fdffd29ad0d",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1758109207463,
+  "schema": 1758109200664,
+  "topLevelUrlPattern": "*://privacy.openai.com/*",
+  "urlPattern": "*://api.transcend.io/*"
+}

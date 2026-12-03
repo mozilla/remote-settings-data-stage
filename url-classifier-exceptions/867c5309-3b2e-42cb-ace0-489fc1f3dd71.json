@@ -1,1 +1,19 @@
-{"bugIds":["1979027"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"867c5309-3b2e-42cb-ace0-489fc1f3dd71","isPrivateBrowsingOnly":true,"last_modified":1763604614600,"schema":1763604613769,"topLevelUrlPattern":"*://www.intherooms.com/*","urlPattern":"*://s0.2mdn.net/*"}
+{
+  "bugIds": [
+    "1979027"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "867c5309-3b2e-42cb-ace0-489fc1f3dd71",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1763604614600,
+  "schema": 1763604613769,
+  "topLevelUrlPattern": "*://www.intherooms.com/*",
+  "urlPattern": "*://s0.2mdn.net/*"
+}

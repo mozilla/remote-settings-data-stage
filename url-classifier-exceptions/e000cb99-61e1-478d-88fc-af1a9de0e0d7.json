@@ -1,1 +1,20 @@
-{"bugIds":["1914166"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e000cb99-61e1-478d-88fc-af1a9de0e0d7","isPrivateBrowsingOnly":true,"last_modified":1761073754378,"schema":1761071298858,"topLevelUrlPattern":"*://www.nu3.ch/*","urlPattern":"*://searchserverapi.com/*"}
+{
+  "bugIds": [
+    "1914166"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e000cb99-61e1-478d-88fc-af1a9de0e0d7",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073754378,
+  "schema": 1761071298858,
+  "topLevelUrlPattern": "*://www.nu3.ch/*",
+  "urlPattern": "*://searchserverapi.com/*"
+}

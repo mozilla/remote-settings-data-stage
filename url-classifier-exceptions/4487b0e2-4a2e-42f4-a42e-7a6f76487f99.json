@@ -1,1 +1,19 @@
-{"bugIds":["2004899"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"4487b0e2-4a2e-42f4-a42e-7a6f76487f99","isPrivateBrowsingOnly":true,"last_modified":1765764611355,"schema":1765764609860,"topLevelUrlPattern":"*://www.luckyscent.com/*","urlPattern":"*://*.judge.me/*"}
+{
+  "bugIds": [
+    "2004899"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "4487b0e2-4a2e-42f4-a42e-7a6f76487f99",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1765764611355,
+  "schema": 1765764609860,
+  "topLevelUrlPattern": "*://www.luckyscent.com/*",
+  "urlPattern": "*://*.judge.me/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["1976820"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"d626b5c2-e2ef-4ed1-8baa-cf582d4a4a2f","isPrivateBrowsingOnly":true,"last_modified":1753458383523,"schema":1753458327033,"topLevelUrlPattern":"*://www.dr.dk/*","urlPattern":"*://cdn.segment.com/*"}
+{
+  "bugIds": [
+    "1976820"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "d626b5c2-e2ef-4ed1-8baa-cf582d4a4a2f",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383523,
+  "schema": 1753458327033,
+  "topLevelUrlPattern": "*://www.dr.dk/*",
+  "urlPattern": "*://cdn.segment.com/*"
+}

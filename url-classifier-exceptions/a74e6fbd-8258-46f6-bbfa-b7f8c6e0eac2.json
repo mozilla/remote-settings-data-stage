@@ -1,1 +1,19 @@
-{"bugIds":["2064699"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"a74e6fbd-8258-46f6-bbfa-b7f8c6e0eac2","isPrivateBrowsingOnly":true,"last_modified":1787364612717,"schema":1787364611707,"topLevelUrlPattern":"*://www.rei.com/*","urlPattern":"*://edge.curalate.com/*"}
+{
+  "bugIds": [
+    "2064699"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "a74e6fbd-8258-46f6-bbfa-b7f8c6e0eac2",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1787364612717,
+  "schema": 1787364611707,
+  "topLevelUrlPattern": "*://www.rei.com/*",
+  "urlPattern": "*://edge.curalate.com/*"
+}

@@ -1,1 +1,19 @@
-{"bugIds":["2054496"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"ab5bc1b4-5bbc-413d-a71c-3c1ae6986124","isPrivateBrowsingOnly":true,"last_modified":1784340616671,"schema":1784340614655,"topLevelUrlPattern":"*://www.clickondetroit.com/*","urlPattern":"*://*.ex.co/*"}
+{
+  "bugIds": [
+    "2054496"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "ab5bc1b4-5bbc-413d-a71c-3c1ae6986124",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1784340616671,
+  "schema": 1784340614655,
+  "topLevelUrlPattern": "*://www.clickondetroit.com/*",
+  "urlPattern": "*://*.ex.co/*"
+}

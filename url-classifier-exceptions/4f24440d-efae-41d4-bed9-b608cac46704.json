@@ -1,1 +1,19 @@
-{"bugIds":["1964618"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"4f24440d-efae-41d4-bed9-b608cac46704","isPrivateBrowsingOnly":true,"last_modified":1753458383669,"schema":1753458372635,"topLevelUrlPattern":"*://global.gartner.com/*","urlPattern":"*://img03.en25.com/*"}
+{
+  "bugIds": [
+    "1964618"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "4f24440d-efae-41d4-bed9-b608cac46704",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383669,
+  "schema": 1753458372635,
+  "topLevelUrlPattern": "*://global.gartner.com/*",
+  "urlPattern": "*://img03.en25.com/*"
+}

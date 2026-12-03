@@ -1,1 +1,15 @@
-{"bugIds":["1978811"],"category":"baseline","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"6eb15186-bcea-42b4-a147-4a4d2ad50c20","last_modified":1753458383457,"schema":1753401609720,"topLevelUrlPattern":"*://moovitapp.com/*","urlPattern":"*://pagead2.googlesyndication.com/*"}
+{
+  "bugIds": [
+    "1978811"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "6eb15186-bcea-42b4-a147-4a4d2ad50c20",
+  "last_modified": 1753458383457,
+  "schema": 1753401609720,
+  "topLevelUrlPattern": "*://moovitapp.com/*",
+  "urlPattern": "*://pagead2.googlesyndication.com/*"
+}

@@ -1,1 +1,16 @@
-{"bugIds":["2024873"],"category":"baseline","classifierFeatures":["tracking-protection","socialtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"8d35b69e-1fc0-4578-b5bb-b7bb1a189d55","last_modified":1774663811566,"schema":1774663810191,"topLevelUrlPattern":"*://chompadelivery.com/*","urlPattern":"*://connect.facebook.net/*"}
+{
+  "bugIds": [
+    "2024873"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "8d35b69e-1fc0-4578-b5bb-b7bb1a189d55",
+  "last_modified": 1774663811566,
+  "schema": 1774663810191,
+  "topLevelUrlPattern": "*://chompadelivery.com/*",
+  "urlPattern": "*://connect.facebook.net/*"
+}

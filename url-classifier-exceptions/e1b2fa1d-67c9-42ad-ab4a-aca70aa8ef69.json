@@ -1,1 +1,19 @@
-{"bugIds":["2052835"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e1b2fa1d-67c9-42ad-ab4a-aca70aa8ef69","isPrivateBrowsingOnly":true,"last_modified":1784340616642,"schema":1784340616193,"topLevelUrlPattern":"*://www.etrade.wallst.com/*","urlPattern":"*://etrade.api.wsod.com/*"}
+{
+  "bugIds": [
+    "2052835"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e1b2fa1d-67c9-42ad-ab4a-aca70aa8ef69",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1784340616642,
+  "schema": 1784340616193,
+  "topLevelUrlPattern": "*://www.etrade.wallst.com/*",
+  "urlPattern": "*://etrade.api.wsod.com/*"
+}

@@ -1,1 +1,20 @@
-{"bugIds":["1919077"],"category":"convenience","classifierFeatures":["tracking-protection","socialtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"89a79503-d895-43a7-83f7-e3a83c797127","isPrivateBrowsingOnly":true,"last_modified":1756964145540,"schema":1756964141443,"topLevelUrlPattern":"*://www.spacex.com/*","urlPattern":"*://api.twitter.com/*"}
+{
+  "bugIds": [
+    "1919077"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "89a79503-d895-43a7-83f7-e3a83c797127",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1756964145540,
+  "schema": 1756964141443,
+  "topLevelUrlPattern": "*://www.spacex.com/*",
+  "urlPattern": "*://api.twitter.com/*"
+}

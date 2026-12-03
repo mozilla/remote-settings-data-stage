@@ -1,1 +1,19 @@
-{"bugIds":["2015011"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"652b24cb-74cc-481d-b370-3d7665e7e8ac","isPrivateBrowsingOnly":true,"last_modified":1772331019374,"schema":1772331017252,"topLevelUrlPattern":"*://member.insight.rakuten.us/*","urlPattern":"*://challenger.api.global.rakuten.com/*"}
+{
+  "bugIds": [
+    "2015011"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "652b24cb-74cc-481d-b370-3d7665e7e8ac",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772331019374,
+  "schema": 1772331017252,
+  "topLevelUrlPattern": "*://member.insight.rakuten.us/*",
+  "urlPattern": "*://challenger.api.global.rakuten.com/*"
+}

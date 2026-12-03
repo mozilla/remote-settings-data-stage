@@ -1,1 +1,20 @@
-{"bugIds":["1964687"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"d10d1347-23c1-4f9c-a57f-64c35d91b3c8","isPrivateBrowsingOnly":true,"last_modified":1758109207417,"schema":1758109201471,"topLevelUrlPattern":"*://www.repubblica.it/*","urlPattern":"*://static.chartbeat.com/*"}
+{
+  "bugIds": [
+    "1964687"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "d10d1347-23c1-4f9c-a57f-64c35d91b3c8",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1758109207417,
+  "schema": 1758109201471,
+  "topLevelUrlPattern": "*://www.repubblica.it/*",
+  "urlPattern": "*://static.chartbeat.com/*"
+}

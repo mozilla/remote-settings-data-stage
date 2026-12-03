@@ -1,1 +1,19 @@
-{"bugIds":["2042792"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"f056d6f2-4397-414e-9cb0-7bb47c68e7fd","isPrivateBrowsingOnly":true,"last_modified":1780366212501,"schema":1780366210649,"topLevelUrlPattern":"*://docs.datadoghq.com/*","urlPattern":"*://*.hotjar.com/*"}
+{
+  "bugIds": [
+    "2042792"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "f056d6f2-4397-414e-9cb0-7bb47c68e7fd",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1780366212501,
+  "schema": 1780366210649,
+  "topLevelUrlPattern": "*://docs.datadoghq.com/*",
+  "urlPattern": "*://*.hotjar.com/*"
+}

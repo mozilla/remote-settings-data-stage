@@ -1,1 +1,19 @@
-{"bugIds":["1880790","1911307","1946025","1950630"],"category":"baseline","classifierFeatures":["emailtracking-protection","tracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"3a0fb65c-5c9c-4d83-8f75-6949226b5879","last_modified":1761073754161,"schema":1761068546042,"urlPattern":"*://*.commerce.ondemand.com/*"}
+{
+  "bugIds": [
+    "1880790",
+    "1911307",
+    "1946025",
+    "1950630"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "emailtracking-protection",
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "3a0fb65c-5c9c-4d83-8f75-6949226b5879",
+  "last_modified": 1761073754161,
+  "schema": 1761068546042,
+  "urlPattern": "*://*.commerce.ondemand.com/*"
+}

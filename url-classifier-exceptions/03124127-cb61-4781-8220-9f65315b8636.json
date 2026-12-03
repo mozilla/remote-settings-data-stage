@@ -1,1 +1,19 @@
-{"bugIds":["2028513"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"03124127-cb61-4781-8220-9f65315b8636","isPrivateBrowsingOnly":true,"last_modified":1775873416247,"schema":1775873415534,"topLevelUrlPattern":"*://my-ne.com/*","urlPattern":"*://widget.trustpilot.com/*"}
+{
+  "bugIds": [
+    "2028513"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "03124127-cb61-4781-8220-9f65315b8636",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1775873416247,
+  "schema": 1775873415534,
+  "topLevelUrlPattern": "*://my-ne.com/*",
+  "urlPattern": "*://widget.trustpilot.com/*"
+}

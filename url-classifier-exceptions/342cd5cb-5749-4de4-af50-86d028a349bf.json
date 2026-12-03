@@ -1,1 +1,20 @@
-{"bugIds":["1975194"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"342cd5cb-5749-4de4-af50-86d028a349bf","isPrivateBrowsingOnly":true,"last_modified":1753458383550,"schema":1753458334450,"topLevelUrlPattern":"*://www.gamepro.de/*","urlPattern":"*://securepubads.g.doubleclick.net/*"}
+{
+  "bugIds": [
+    "1975194"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "342cd5cb-5749-4de4-af50-86d028a349bf",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383550,
+  "schema": 1753458334450,
+  "topLevelUrlPattern": "*://www.gamepro.de/*",
+  "urlPattern": "*://securepubads.g.doubleclick.net/*"
+}

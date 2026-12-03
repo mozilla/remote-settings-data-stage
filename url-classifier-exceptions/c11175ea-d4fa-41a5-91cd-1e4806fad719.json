@@ -1,1 +1,19 @@
-{"bugIds":["2014168"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"c11175ea-d4fa-41a5-91cd-1e4806fad719","isPrivateBrowsingOnly":true,"last_modified":1772331019383,"schema":1772331017919,"topLevelUrlPattern":"*://www.lexa.nl/*","urlPattern":"*://cdn.services.match.com/*"}
+{
+  "bugIds": [
+    "2014168"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "c11175ea-d4fa-41a5-91cd-1e4806fad719",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1772331019383,
+  "schema": 1772331017919,
+  "topLevelUrlPattern": "*://www.lexa.nl/*",
+  "urlPattern": "*://cdn.services.match.com/*"
+}

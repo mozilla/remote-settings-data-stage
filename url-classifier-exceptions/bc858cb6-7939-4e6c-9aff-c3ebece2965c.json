@@ -1,1 +1,20 @@
-{"bugIds":["1940925"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"bc858cb6-7939-4e6c-9aff-c3ebece2965c","isPrivateBrowsingOnly":true,"last_modified":1761073754373,"schema":1761070679951,"topLevelUrlPattern":"*://www.zdnet.com/*","urlPattern":"*://tpc.googlesyndication.com/*"}
+{
+  "bugIds": [
+    "1940925"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "bc858cb6-7939-4e6c-9aff-c3ebece2965c",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1761073754373,
+  "schema": 1761070679951,
+  "topLevelUrlPattern": "*://www.zdnet.com/*",
+  "urlPattern": "*://tpc.googlesyndication.com/*"
+}

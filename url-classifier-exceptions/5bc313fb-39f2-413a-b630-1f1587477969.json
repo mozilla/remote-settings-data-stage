@@ -1,1 +1,17 @@
-{"bugIds":["1964673"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"5bc313fb-39f2-413a-b630-1f1587477969","last_modified":1751476811784,"schema":1751476803377,"topLevelUrlPattern":"*://www.sunexpress.com/*","urlPattern":"*://validate.perfdrive.com/*"}
+{
+  "bugIds": [
+    "1964673"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "5bc313fb-39f2-413a-b630-1f1587477969",
+  "last_modified": 1751476811784,
+  "schema": 1751476803377,
+  "topLevelUrlPattern": "*://www.sunexpress.com/*",
+  "urlPattern": "*://validate.perfdrive.com/*"
+}

@@ -1,1 +1,32 @@
-{"bugIds":["1897399","1911297","1912034","1915163","1916633","1920013","1923034","1923365","1924707","1926863","1938112","1942026","1947133","1947175","1950305","1952159","1954451","1967233"],"category":"baseline","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"8d1f4bb6-ed2b-4c34-bb1e-ce9d826225c4","last_modified":1762954687047,"schema":1762954612425,"urlPattern":"*://js.hs-scripts.com/*"}
+{
+  "bugIds": [
+    "1897399",
+    "1911297",
+    "1912034",
+    "1915163",
+    "1916633",
+    "1920013",
+    "1923034",
+    "1923365",
+    "1924707",
+    "1926863",
+    "1938112",
+    "1942026",
+    "1947133",
+    "1947175",
+    "1950305",
+    "1952159",
+    "1954451",
+    "1967233"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "8d1f4bb6-ed2b-4c34-bb1e-ce9d826225c4",
+  "last_modified": 1762954687047,
+  "schema": 1762954612425,
+  "urlPattern": "*://js.hs-scripts.com/*"
+}

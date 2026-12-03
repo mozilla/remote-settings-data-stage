@@ -1,1 +1,19 @@
-{"bugIds":["1997020"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"cb0ae181-8f60-4077-9240-f5652d181eac","isPrivateBrowsingOnly":true,"last_modified":1762567814810,"schema":1762567814452,"topLevelUrlPattern":"*://www.snopes.com/*","urlPattern":"*://ship.bigcrunch.com/*"}
+{
+  "bugIds": [
+    "1997020"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "cb0ae181-8f60-4077-9240-f5652d181eac",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1762567814810,
+  "schema": 1762567814452,
+  "topLevelUrlPattern": "*://www.snopes.com/*",
+  "urlPattern": "*://ship.bigcrunch.com/*"
+}

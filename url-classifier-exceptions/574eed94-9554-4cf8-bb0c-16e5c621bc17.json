@@ -1,1 +1,20 @@
-{"bugIds":["2046060"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"574eed94-9554-4cf8-bb0c-16e5c621bc17","isPrivateBrowsingOnly":true,"last_modified":1787019008138,"schema":1787019007935,"topLevelUrlPattern":"*://checkersandrallys.com/*","urlPattern":"*://*.cdn4dd.com/*"}
+{
+  "bugIds": [
+    "2046060"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "574eed94-9554-4cf8-bb0c-16e5c621bc17",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1787019008138,
+  "schema": 1787019007935,
+  "topLevelUrlPattern": "*://checkersandrallys.com/*",
+  "urlPattern": "*://*.cdn4dd.com/*"
+}

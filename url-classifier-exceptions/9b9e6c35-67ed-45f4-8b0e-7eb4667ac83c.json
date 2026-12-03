@@ -1,1 +1,16 @@
-{"bugIds":["2026626"],"category":"baseline","classifierFeatures":["tracking-protection","socialtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"9b9e6c35-67ed-45f4-8b0e-7eb4667ac83c","last_modified":1774663811545,"schema":1774483208713,"topLevelUrlPattern":"*://myrandstad.randstad.es/*","urlPattern":"*://connect.facebook.net/*"}
+{
+  "bugIds": [
+    "2026626"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "socialtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "9b9e6c35-67ed-45f4-8b0e-7eb4667ac83c",
+  "last_modified": 1774663811545,
+  "schema": 1774483208713,
+  "topLevelUrlPattern": "*://myrandstad.randstad.es/*",
+  "urlPattern": "*://connect.facebook.net/*"
+}

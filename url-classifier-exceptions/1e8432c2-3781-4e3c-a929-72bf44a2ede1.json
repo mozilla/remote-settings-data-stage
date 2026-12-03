@@ -1,1 +1,19 @@
-{"bugIds":["1987337"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"1e8432c2-3781-4e3c-a929-72bf44a2ede1","isPrivateBrowsingOnly":true,"last_modified":1760962315244,"schema":1760962308128,"topLevelUrlPattern":"*://start.rugiet.com/*","urlPattern":"*://cdn.segment.com/*"}
+{
+  "bugIds": [
+    "1987337"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "1e8432c2-3781-4e3c-a929-72bf44a2ede1",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760962315244,
+  "schema": 1760962308128,
+  "topLevelUrlPattern": "*://start.rugiet.com/*",
+  "urlPattern": "*://cdn.segment.com/*"
+}

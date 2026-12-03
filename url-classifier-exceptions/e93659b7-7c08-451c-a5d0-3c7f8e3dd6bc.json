@@ -1,1 +1,20 @@
-{"bugIds":["2044642"],"category":"convenience","classifierFeatures":["tracking-protection","fingerprinting-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e93659b7-7c08-451c-a5d0-3c7f8e3dd6bc","isPrivateBrowsingOnly":true,"last_modified":1781230218509,"schema":1781230217642,"topLevelUrlPattern":"*://contadigital.inter.co/*","urlPattern":"*://*.dnofd.com/*"}
+{
+  "bugIds": [
+    "2044642"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "fingerprinting-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e93659b7-7c08-451c-a5d0-3c7f8e3dd6bc",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1781230218509,
+  "schema": 1781230217642,
+  "topLevelUrlPattern": "*://contadigital.inter.co/*",
+  "urlPattern": "*://*.dnofd.com/*"
+}

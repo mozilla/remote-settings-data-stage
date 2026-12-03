@@ -1,1 +1,19 @@
-{"bugIds":["2000600"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"57b55244-a213-4c88-a1b9-ca2034850361","isPrivateBrowsingOnly":true,"last_modified":1763431812568,"schema":1763431811492,"topLevelUrlPattern":"*://kanandraw.neocities.org/*","urlPattern":"*://www5.cbox.ws/*"}
+{
+  "bugIds": [
+    "2000600"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "57b55244-a213-4c88-a1b9-ca2034850361",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1763431812568,
+  "schema": 1763431811492,
+  "topLevelUrlPattern": "*://kanandraw.neocities.org/*",
+  "urlPattern": "*://www5.cbox.ws/*"
+}

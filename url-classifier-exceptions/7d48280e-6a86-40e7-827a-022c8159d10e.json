@@ -1,1 +1,19 @@
-{"bugIds":["1922473"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"7d48280e-6a86-40e7-827a-022c8159d10e","isPrivateBrowsingOnly":true,"last_modified":1762272013750,"schema":1762272013153,"topLevelUrlPattern":"*://www.wnyc.org/*","urlPattern":"*://pdst.fm/*"}
+{
+  "bugIds": [
+    "1922473"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "7d48280e-6a86-40e7-827a-022c8159d10e",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1762272013750,
+  "schema": 1762272013153,
+  "topLevelUrlPattern": "*://www.wnyc.org/*",
+  "urlPattern": "*://pdst.fm/*"
+}

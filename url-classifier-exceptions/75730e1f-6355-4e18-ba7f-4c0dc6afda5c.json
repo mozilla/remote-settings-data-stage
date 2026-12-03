@@ -1,1 +1,15 @@
-{"bugIds":["2052203"],"category":"baseline","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"75730e1f-6355-4e18-ba7f-4c0dc6afda5c","last_modified":1783131009714,"schema":1783080309942,"topLevelUrlPattern":"*://www.boredpanda.com/*","urlPattern":"*://insight.adsrvr.org/*"}
+{
+  "bugIds": [
+    "2052203"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "75730e1f-6355-4e18-ba7f-4c0dc6afda5c",
+  "last_modified": 1783131009714,
+  "schema": 1783080309942,
+  "topLevelUrlPattern": "*://www.boredpanda.com/*",
+  "urlPattern": "*://insight.adsrvr.org/*"
+}

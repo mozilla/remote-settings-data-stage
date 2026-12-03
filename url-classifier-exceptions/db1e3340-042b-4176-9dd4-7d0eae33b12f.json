@@ -1,1 +1,19 @@
-{"bugIds":["2028912"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"db1e3340-042b-4176-9dd4-7d0eae33b12f","isPrivateBrowsingOnly":true,"last_modified":1775873416234,"schema":1775873415232,"topLevelUrlPattern":"*://www.yourtownprizehomes.com.au/*","urlPattern":"*://*.cmp.optimizely.com/*"}
+{
+  "bugIds": [
+    "2028912"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "db1e3340-042b-4176-9dd4-7d0eae33b12f",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1775873416234,
+  "schema": 1775873415232,
+  "topLevelUrlPattern": "*://www.yourtownprizehomes.com.au/*",
+  "urlPattern": "*://*.cmp.optimizely.com/*"
+}

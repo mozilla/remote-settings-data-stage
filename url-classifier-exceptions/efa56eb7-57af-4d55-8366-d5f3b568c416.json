@@ -1,1 +1,20 @@
-{"bugIds":["1987140"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"efa56eb7-57af-4d55-8366-d5f3b568c416","isPrivateBrowsingOnly":true,"last_modified":1757580615609,"schema":1757580606384,"topLevelUrlPattern":"*://www.iheart.com/*","urlPattern":"*://pdst.fm/*"}
+{
+  "bugIds": [
+    "1987140"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "efa56eb7-57af-4d55-8366-d5f3b568c416",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1757580615609,
+  "schema": 1757580606384,
+  "topLevelUrlPattern": "*://www.iheart.com/*",
+  "urlPattern": "*://pdst.fm/*"
+}

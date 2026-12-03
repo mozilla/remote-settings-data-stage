@@ -1,1 +1,20 @@
-{"bugIds":["2025784"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"e253d9a8-e2f9-41d7-8075-2709e48d0187","isPrivateBrowsingOnly":true,"last_modified":1774663811563,"schema":1774663810119,"topLevelUrlPattern":"*://www.thepanelstation.com/*","urlPattern":"*://api.ipregistry.co/*"}
+{
+  "bugIds": [
+    "2025784"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "e253d9a8-e2f9-41d7-8075-2709e48d0187",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1774663811563,
+  "schema": 1774663810119,
+  "topLevelUrlPattern": "*://www.thepanelstation.com/*",
+  "urlPattern": "*://api.ipregistry.co/*"
+}

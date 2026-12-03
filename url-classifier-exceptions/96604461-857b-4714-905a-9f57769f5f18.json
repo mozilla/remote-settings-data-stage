@@ -1,1 +1,15 @@
-{"bugIds":["2001945"],"category":"convenience","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"96604461-857b-4714-905a-9f57769f5f18","last_modified":1764036610358,"schema":1764036609379,"topLevelUrlPattern":"*://www.edp24.co.uk/*","urlPattern":"*://*.viafoura.co/*"}
+{
+  "bugIds": [
+    "2001945"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "96604461-857b-4714-905a-9f57769f5f18",
+  "last_modified": 1764036610358,
+  "schema": 1764036609379,
+  "topLevelUrlPattern": "*://www.edp24.co.uk/*",
+  "urlPattern": "*://*.viafoura.co/*"
+}

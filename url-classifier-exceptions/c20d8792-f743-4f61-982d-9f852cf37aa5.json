@@ -1,1 +1,20 @@
-{"bugIds":["2046100"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"c20d8792-f743-4f61-982d-9f852cf37aa5","isPrivateBrowsingOnly":true,"last_modified":1781230218496,"schema":1781230215368,"topLevelUrlPattern":"*://onio.club/*","urlPattern":"*://*.cbox.ws/*"}
+{
+  "bugIds": [
+    "2046100"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "c20d8792-f743-4f61-982d-9f852cf37aa5",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1781230218496,
+  "schema": 1781230215368,
+  "topLevelUrlPattern": "*://onio.club/*",
+  "urlPattern": "*://*.cbox.ws/*"
+}

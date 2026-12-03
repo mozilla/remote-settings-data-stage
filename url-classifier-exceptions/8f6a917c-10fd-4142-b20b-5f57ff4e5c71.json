@@ -1,1 +1,17 @@
-{"bugIds":["1950571"],"category":"baseline","classifierFeatures":["emailtracking-protection","tracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"8f6a917c-10fd-4142-b20b-5f57ff4e5c71","last_modified":1758802931129,"schema":1758802917204,"topLevelUrlPattern":"*://player.radiozet.pl/*","urlPattern":"*://cdn.onnetwork.tv/*"}
+{
+  "bugIds": [
+    "1950571"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "emailtracking-protection",
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "8f6a917c-10fd-4142-b20b-5f57ff4e5c71",
+  "last_modified": 1758802931129,
+  "schema": 1758802917204,
+  "topLevelUrlPattern": "*://player.radiozet.pl/*",
+  "urlPattern": "*://cdn.onnetwork.tv/*"
+}

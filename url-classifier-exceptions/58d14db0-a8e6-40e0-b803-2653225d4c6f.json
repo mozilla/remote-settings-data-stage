@@ -1,1 +1,19 @@
-{"bugIds":["1998686"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"58d14db0-a8e6-40e0-b803-2653225d4c6f","isPrivateBrowsingOnly":true,"last_modified":1762567814753,"schema":1762567813659,"topLevelUrlPattern":"*://hellorayo.co.uk/*","urlPattern":"*://htlb.casalemedia.com/*"}
+{
+  "bugIds": [
+    "1998686"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "58d14db0-a8e6-40e0-b803-2653225d4c6f",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1762567814753,
+  "schema": 1762567813659,
+  "topLevelUrlPattern": "*://hellorayo.co.uk/*",
+  "urlPattern": "*://htlb.casalemedia.com/*"
+}

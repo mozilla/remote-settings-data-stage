@@ -1,1 +1,19 @@
-{"bugIds":["1915099"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"96343326-4462-47a5-93f3-df9e2bc39da3","isPrivateBrowsingOnly":true,"last_modified":1760962315297,"schema":1760962312605,"topLevelUrlPattern":"*://github.dev/*","urlPattern":"*://marketplace.visualstudio.com/*"}
+{
+  "bugIds": [
+    "1915099"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "96343326-4462-47a5-93f3-df9e2bc39da3",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1760962315297,
+  "schema": 1760962312605,
+  "topLevelUrlPattern": "*://github.dev/*",
+  "urlPattern": "*://marketplace.visualstudio.com/*"
+}

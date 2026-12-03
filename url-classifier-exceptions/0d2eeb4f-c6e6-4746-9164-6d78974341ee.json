@@ -1,1 +1,19 @@
-{"bugIds":["2051277"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"0d2eeb4f-c6e6-4746-9164-6d78974341ee","isPrivateBrowsingOnly":true,"last_modified":1783044613741,"schema":1783044612154,"topLevelUrlPattern":"*://www.lagacetadesalamanca.es/*","urlPattern":"*://static.vocstatic.com/*"}
+{
+  "bugIds": [
+    "2051277"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "0d2eeb4f-c6e6-4746-9164-6d78974341ee",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1783044613741,
+  "schema": 1783044612154,
+  "topLevelUrlPattern": "*://www.lagacetadesalamanca.es/*",
+  "urlPattern": "*://static.vocstatic.com/*"
+}

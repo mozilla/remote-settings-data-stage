@@ -1,1 +1,19 @@
-{"bugIds":["2052202"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"c2810d02-41d3-4428-b887-93689e255c93","isPrivateBrowsingOnly":true,"last_modified":1783131009724,"schema":1783131009000,"topLevelUrlPattern":"*://shop.chavezsuper.com/*","urlPattern":"*://web-assets.cdn4dd.com/*"}
+{
+  "bugIds": [
+    "2052202"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "c2810d02-41d3-4428-b887-93689e255c93",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1783131009724,
+  "schema": 1783131009000,
+  "topLevelUrlPattern": "*://shop.chavezsuper.com/*",
+  "urlPattern": "*://web-assets.cdn4dd.com/*"
+}

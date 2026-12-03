@@ -1,1 +1,20 @@
-{"bugIds":["1981099"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"8de8ab13-0600-4032-a812-78a7401a84eb","isPrivateBrowsingOnly":true,"last_modified":1755481767649,"schema":1755481748805,"topLevelUrlPattern":"*://junipurrjewelry.com/*","urlPattern":"*://ipinfo.io/*"}
+{
+  "bugIds": [
+    "1981099"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "8de8ab13-0600-4032-a812-78a7401a84eb",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1755481767649,
+  "schema": 1755481748805,
+  "topLevelUrlPattern": "*://junipurrjewelry.com/*",
+  "urlPattern": "*://ipinfo.io/*"
+}

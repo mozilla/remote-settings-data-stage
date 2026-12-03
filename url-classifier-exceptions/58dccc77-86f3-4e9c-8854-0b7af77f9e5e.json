@@ -1,1 +1,19 @@
-{"bugIds":["2027786"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"58dccc77-86f3-4e9c-8854-0b7af77f9e5e","isPrivateBrowsingOnly":true,"last_modified":1776478209895,"schema":1776478209454,"topLevelUrlPattern":"*://www.hondashadow.net/*","urlPattern":"*://static.criteo.net/*"}
+{
+  "bugIds": [
+    "2027786"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "58dccc77-86f3-4e9c-8854-0b7af77f9e5e",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1776478209895,
+  "schema": 1776478209454,
+  "topLevelUrlPattern": "*://www.hondashadow.net/*",
+  "urlPattern": "*://static.criteo.net/*"
+}

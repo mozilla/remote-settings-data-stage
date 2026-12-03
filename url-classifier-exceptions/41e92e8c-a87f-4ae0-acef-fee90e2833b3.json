@@ -1,1 +1,15 @@
-{"bugIds":["2036700"],"category":"baseline","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"41e92e8c-a87f-4ae0-acef-fee90e2833b3","last_modified":1778897413480,"schema":1778897412535,"topLevelUrlPattern":"*://www.oppo-lab.jp/*","urlPattern":"*://*.st-hatena.com/*"}
+{
+  "bugIds": [
+    "2036700"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "41e92e8c-a87f-4ae0-acef-fee90e2833b3",
+  "last_modified": 1778897413480,
+  "schema": 1778897412535,
+  "topLevelUrlPattern": "*://www.oppo-lab.jp/*",
+  "urlPattern": "*://*.st-hatena.com/*"
+}

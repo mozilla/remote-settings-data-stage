@@ -1,1 +1,17 @@
-{"bugIds":["1912398"],"category":"baseline","classifierFeatures":["tracking-protection","emailtracking-protection"],"filterContentBlockingCategories":[],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"1d991d03-879a-42b7-81e0-6d26e6df26a9","last_modified":1761073754138,"schema":1761072608361,"topLevelUrlPattern":"*://www.ornikar.com/*","urlPattern":"*://cdn.segment.com/*"}
+{
+  "bugIds": [
+    "1912398"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filterContentBlockingCategories": [],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "1d991d03-879a-42b7-81e0-6d26e6df26a9",
+  "last_modified": 1761073754138,
+  "schema": 1761072608361,
+  "topLevelUrlPattern": "*://www.ornikar.com/*",
+  "urlPattern": "*://cdn.segment.com/*"
+}

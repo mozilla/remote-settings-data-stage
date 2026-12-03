@@ -1,1 +1,16 @@
-{"bugIds":["1641344"],"category":"convenience","classifierFeatures":["tracking-protection","emailtracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"68166c72-b5e4-4525-ba66-838d6184af47","last_modified":1757921803996,"schema":1757921802375,"topLevelUrlPattern":"*://infection2020.com/*","urlPattern":"*://*.sharethis.com/*"}
+{
+  "bugIds": [
+    "1641344"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection",
+    "emailtracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "68166c72-b5e4-4525-ba66-838d6184af47",
+  "last_modified": 1757921803996,
+  "schema": 1757921802375,
+  "topLevelUrlPattern": "*://infection2020.com/*",
+  "urlPattern": "*://*.sharethis.com/*"
+}

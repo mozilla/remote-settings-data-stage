@@ -1,1 +1,19 @@
-{"bugIds":["1966041"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"869dfda5-f523-4393-961d-259def026ae1","isPrivateBrowsingOnly":true,"last_modified":1753458383657,"schema":1753458364527,"topLevelUrlPattern":"*://moviesunlimited.attn.tv/*","urlPattern":"*://api.attentivemobile.com/*"}
+{
+  "bugIds": [
+    "1966041"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "869dfda5-f523-4393-961d-259def026ae1",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1753458383657,
+  "schema": 1753458364527,
+  "topLevelUrlPattern": "*://moviesunlimited.attn.tv/*",
+  "urlPattern": "*://api.attentivemobile.com/*"
+}

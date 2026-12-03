@@ -1,1 +1,19 @@
-{"bugIds":["1926837"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"c33c2c07-c652-46f1-a9fd-d38c5cf01b10","isPrivateBrowsingOnly":true,"last_modified":1764036610372,"schema":1764036609631,"topLevelUrlPattern":"*://support.theintelligence.com/*","urlPattern":"*://pages.convertkit.com/*"}
+{
+  "bugIds": [
+    "1926837"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "c33c2c07-c652-46f1-a9fd-d38c5cf01b10",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764036610372,
+  "schema": 1764036609631,
+  "topLevelUrlPattern": "*://support.theintelligence.com/*",
+  "urlPattern": "*://pages.convertkit.com/*"
+}

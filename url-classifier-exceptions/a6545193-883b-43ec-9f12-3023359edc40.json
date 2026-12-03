@@ -1,1 +1,19 @@
-{"bugIds":["2002514"],"category":"convenience","classifierFeatures":["tracking-protection"],"filterContentBlockingCategories":["standard"],"filter_expression":"env.version|versionCompare(\"142.0a1\") < 0","id":"a6545193-883b-43ec-9f12-3023359edc40","isPrivateBrowsingOnly":true,"last_modified":1764209410122,"schema":1764209409199,"topLevelUrlPattern":"*://ring.com/*","urlPattern":"*://prod.ringtercom-compatibility-checker.ring.amazon.dev/*"}
+{
+  "bugIds": [
+    "2002514"
+  ],
+  "category": "convenience",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filterContentBlockingCategories": [
+    "standard"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") < 0",
+  "id": "a6545193-883b-43ec-9f12-3023359edc40",
+  "isPrivateBrowsingOnly": true,
+  "last_modified": 1764209410122,
+  "schema": 1764209409199,
+  "topLevelUrlPattern": "*://ring.com/*",
+  "urlPattern": "*://prod.ringtercom-compatibility-checker.ring.amazon.dev/*"
+}

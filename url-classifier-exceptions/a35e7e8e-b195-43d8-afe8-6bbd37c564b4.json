@@ -1,1 +1,15 @@
-{"bugIds":["2036684"],"category":"baseline","classifierFeatures":["tracking-protection"],"filter_expression":"env.version|versionCompare(\"142.0a1\") >= 0","id":"a35e7e8e-b195-43d8-afe8-6bbd37c564b4","last_modified":1778897413487,"schema":1778897412686,"topLevelUrlPattern":"*://www.myvipon.com/*","urlPattern":"*://ipapi.co/*"}
+{
+  "bugIds": [
+    "2036684"
+  ],
+  "category": "baseline",
+  "classifierFeatures": [
+    "tracking-protection"
+  ],
+  "filter_expression": "env.version|versionCompare(\"142.0a1\") >= 0",
+  "id": "a35e7e8e-b195-43d8-afe8-6bbd37c564b4",
+  "last_modified": 1778897413487,
+  "schema": 1778897412686,
+  "topLevelUrlPattern": "*://www.myvipon.com/*",
+  "urlPattern": "*://ipapi.co/*"
+}
