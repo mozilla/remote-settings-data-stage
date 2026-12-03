@@ -1,1 +1,21 @@
-{"Categories":["ConsentManagers"],"Checksum":"9880ec0bdbc604f9048aa1d6f46f31dca821dcb9200ea747f085926e081a466a","ExcludedCategories":[],"Name":"consent-manager-track-digest256","Type":"Tracker","Version":1765588203,"attachment":{"filename":"consent-manager-track-digest256","hash":"a77396db31abc4b71bcdf33c12e80f925e2264906ef63b653ae271c8ed1c6171","location":"main-workspace/tracking-protection-lists/c2ad8151-d10d-41e5-9a03-e5ddaf3446a7","mimetype":"text/plain","size":436},"filter_expression":"env.version|versionCompare(\"147.0a1\") >= 0 && env.version|versionCompare(\"148.0a1\") < 0","id":"consent-manager-track-digest256-147","last_modified":1765588464825,"schema":1765588463674}
+{
+  "Categories": [
+    "ConsentManagers"
+  ],
+  "Checksum": "9880ec0bdbc604f9048aa1d6f46f31dca821dcb9200ea747f085926e081a466a",
+  "ExcludedCategories": [],
+  "Name": "consent-manager-track-digest256",
+  "Type": "Tracker",
+  "Version": 1765588203,
+  "attachment": {
+    "filename": "consent-manager-track-digest256",
+    "hash": "a77396db31abc4b71bcdf33c12e80f925e2264906ef63b653ae271c8ed1c6171",
+    "location": "main-workspace/tracking-protection-lists/c2ad8151-d10d-41e5-9a03-e5ddaf3446a7",
+    "mimetype": "text/plain",
+    "size": 436
+  },
+  "filter_expression": "env.version|versionCompare(\"147.0a1\") >= 0 && env.version|versionCompare(\"148.0a1\") < 0",
+  "id": "consent-manager-track-digest256-147",
+  "last_modified": 1765588464825,
+  "schema": 1765588463674
+}

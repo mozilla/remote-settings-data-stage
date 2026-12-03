@@ -1,1 +1,23 @@
-{"Categories":["Facebook","Twitter","LinkedIn"],"Checksum":"117349173923a3162862a386696f049a581e1424da0b3ae0bf256a0699280186","ExcludedCategories":[],"Name":"social-tracking-protection-digest256","Type":"Tracker","Version":1765588203,"attachment":{"filename":"social-tracking-protection-digest256","hash":"9fb390d189e6d31c74a25c0aea662a623891b9e4d914a78401fcd11d95f2c3a1","location":"main-workspace/tracking-protection-lists/a4faf12b-63c1-4562-adeb-18fbd9fe35a3","mimetype":"text/plain","size":724},"filter_expression":"env.version|versionCompare(\"147.0a1\") >= 0 && env.version|versionCompare(\"148.0a1\") < 0","id":"social-tracking-protection-digest256-147","last_modified":1765588464761,"schema":1765588459101}
+{
+  "Categories": [
+    "Facebook",
+    "Twitter",
+    "LinkedIn"
+  ],
+  "Checksum": "117349173923a3162862a386696f049a581e1424da0b3ae0bf256a0699280186",
+  "ExcludedCategories": [],
+  "Name": "social-tracking-protection-digest256",
+  "Type": "Tracker",
+  "Version": 1765588203,
+  "attachment": {
+    "filename": "social-tracking-protection-digest256",
+    "hash": "9fb390d189e6d31c74a25c0aea662a623891b9e4d914a78401fcd11d95f2c3a1",
+    "location": "main-workspace/tracking-protection-lists/a4faf12b-63c1-4562-adeb-18fbd9fe35a3",
+    "mimetype": "text/plain",
+    "size": 724
+  },
+  "filter_expression": "env.version|versionCompare(\"147.0a1\") >= 0 && env.version|versionCompare(\"148.0a1\") < 0",
+  "id": "social-tracking-protection-digest256-147",
+  "last_modified": 1765588464761,
+  "schema": 1765588459101
+}

@@ -1,1 +1,21 @@
-{"Categories":["Email"],"Checksum":"f3106c30c0994296ab738bf03907431f14359c7a2aaa20e52ceccc0c18475f84","ExcludedCategories":[],"Name":"base-email-track-digest256","Type":"Tracker","Version":1772154602,"attachment":{"filename":"base-email-track-digest256","hash":"9082fb164f535efcd30919f5218c962434fce71ffa0f6c51de054134585ee5ef","location":"main-workspace/tracking-protection-lists/be1740b4-f025-46cb-8a92-28da0221b25e","mimetype":"text/plain","size":6933},"filter_expression":"env.version|versionCompare(\"149.0a1\") >= 0 && env.version|versionCompare(\"150.0a1\") < 0","id":"base-email-track-digest256-149","last_modified":1772154997631,"schema":1772154989025}
+{
+  "Categories": [
+    "Email"
+  ],
+  "Checksum": "f3106c30c0994296ab738bf03907431f14359c7a2aaa20e52ceccc0c18475f84",
+  "ExcludedCategories": [],
+  "Name": "base-email-track-digest256",
+  "Type": "Tracker",
+  "Version": 1772154602,
+  "attachment": {
+    "filename": "base-email-track-digest256",
+    "hash": "9082fb164f535efcd30919f5218c962434fce71ffa0f6c51de054134585ee5ef",
+    "location": "main-workspace/tracking-protection-lists/be1740b4-f025-46cb-8a92-28da0221b25e",
+    "mimetype": "text/plain",
+    "size": 6933
+  },
+  "filter_expression": "env.version|versionCompare(\"149.0a1\") >= 0 && env.version|versionCompare(\"150.0a1\") < 0",
+  "id": "base-email-track-digest256-149",
+  "last_modified": 1772154997631,
+  "schema": 1772154989025
+}

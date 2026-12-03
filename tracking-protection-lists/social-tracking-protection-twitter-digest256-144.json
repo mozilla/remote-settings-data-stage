@@ -1,1 +1,21 @@
-{"Categories":["Twitter"],"Checksum":"af23d491a6d42e988c2f1dd3ab8d09b47c0e21106b00729c1997cb584ccabf2a","ExcludedCategories":[],"Name":"social-tracking-protection-twitter-digest256","Type":"Tracker","Version":1758071404,"attachment":{"filename":"social-tracking-protection-twitter-digest256","hash":"2bf9a15698234c0c8be6cc09fec5de25f726218911376093a0c13b469b97bb0e","location":"main-workspace/tracking-protection-lists/c970b10e-c1a2-4112-b512-068a1f0a80b6","mimetype":"text/plain","size":276},"filter_expression":"env.version|versionCompare(\"144.0a1\") >= 0 && env.version|versionCompare(\"145.0a1\") < 0","id":"social-tracking-protection-twitter-digest256-144","last_modified":1758072172530,"schema":1758072108868}
+{
+  "Categories": [
+    "Twitter"
+  ],
+  "Checksum": "af23d491a6d42e988c2f1dd3ab8d09b47c0e21106b00729c1997cb584ccabf2a",
+  "ExcludedCategories": [],
+  "Name": "social-tracking-protection-twitter-digest256",
+  "Type": "Tracker",
+  "Version": 1758071404,
+  "attachment": {
+    "filename": "social-tracking-protection-twitter-digest256",
+    "hash": "2bf9a15698234c0c8be6cc09fec5de25f726218911376093a0c13b469b97bb0e",
+    "location": "main-workspace/tracking-protection-lists/c970b10e-c1a2-4112-b512-068a1f0a80b6",
+    "mimetype": "text/plain",
+    "size": 276
+  },
+  "filter_expression": "env.version|versionCompare(\"144.0a1\") >= 0 && env.version|versionCompare(\"145.0a1\") < 0",
+  "id": "social-tracking-protection-twitter-digest256-144",
+  "last_modified": 1758072172530,
+  "schema": 1758072108868
+}

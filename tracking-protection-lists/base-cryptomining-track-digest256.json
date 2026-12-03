@@ -1,1 +1,21 @@
-{"Categories":["Cryptomining"],"Checksum":"4e0c7387630373eed1a49abae8335174497d6070c402aced7df3665399ca9f83","ExcludedCategories":[],"Name":"base-cryptomining-track-digest256","Type":"Tracker","Version":1796173806,"attachment":{"filename":"base-cryptomining-track-digest256","hash":"a43ff15e4a3620b57ccc65a5f297065317e53a81cea76cd8c8766a46fde83aaa","location":"main-workspace/tracking-protection-lists/20261202011053--base-cryptomining-track-digest256--4eca1b45-8b4c-4df0-aeb5-85293b5e7c1c","mimetype":"text/plain","size":1141},"filter_expression":"env.version|versionCompare(\"161.0a1\") >= 0","id":"base-cryptomining-track-digest256","last_modified":1796174222266,"schema":1796173852389}
+{
+  "Categories": [
+    "Cryptomining"
+  ],
+  "Checksum": "4e0c7387630373eed1a49abae8335174497d6070c402aced7df3665399ca9f83",
+  "ExcludedCategories": [],
+  "Name": "base-cryptomining-track-digest256",
+  "Type": "Tracker",
+  "Version": 1796173806,
+  "attachment": {
+    "filename": "base-cryptomining-track-digest256",
+    "hash": "a43ff15e4a3620b57ccc65a5f297065317e53a81cea76cd8c8766a46fde83aaa",
+    "location": "main-workspace/tracking-protection-lists/20261202011053--base-cryptomining-track-digest256--4eca1b45-8b4c-4df0-aeb5-85293b5e7c1c",
+    "mimetype": "text/plain",
+    "size": 1141
+  },
+  "filter_expression": "env.version|versionCompare(\"161.0a1\") >= 0",
+  "id": "base-cryptomining-track-digest256",
+  "last_modified": 1796174222266,
+  "schema": 1796173852389
+}

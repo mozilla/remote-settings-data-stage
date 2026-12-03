@@ -1,1 +1,25 @@
-{"Categories":["Advertising","Analytics","Social","Content","FingerprintingInvasive"],"Checksum":"f6f67fa13fad7921f76f0523411d83aa0a292a94143622ceff9ac50c74914c8f","ExcludedCategories":[],"Name":"base-fingerprinting-track-digest256","Type":"Tracker","Version":1775697004,"attachment":{"filename":"base-fingerprinting-track-digest256","hash":"1ee7edd54f48b09694ce8475e69d52330f89efc8e8692c19b918c89b497522f0","location":"main-workspace/tracking-protection-lists/d10fca1b-ced2-4413-a8eb-e47133f29240","mimetype":"text/plain","size":3669},"filter_expression":"env.version|versionCompare(\"150.0a1\") >= 0 && env.version|versionCompare(\"151.0a1\") < 0","id":"base-fingerprinting-track-digest256-150","last_modified":1775697437369,"schema":1775697416286}
+{
+  "Categories": [
+    "Advertising",
+    "Analytics",
+    "Social",
+    "Content",
+    "FingerprintingInvasive"
+  ],
+  "Checksum": "f6f67fa13fad7921f76f0523411d83aa0a292a94143622ceff9ac50c74914c8f",
+  "ExcludedCategories": [],
+  "Name": "base-fingerprinting-track-digest256",
+  "Type": "Tracker",
+  "Version": 1775697004,
+  "attachment": {
+    "filename": "base-fingerprinting-track-digest256",
+    "hash": "1ee7edd54f48b09694ce8475e69d52330f89efc8e8692c19b918c89b497522f0",
+    "location": "main-workspace/tracking-protection-lists/d10fca1b-ced2-4413-a8eb-e47133f29240",
+    "mimetype": "text/plain",
+    "size": 3669
+  },
+  "filter_expression": "env.version|versionCompare(\"150.0a1\") >= 0 && env.version|versionCompare(\"151.0a1\") < 0",
+  "id": "base-fingerprinting-track-digest256-150",
+  "last_modified": 1775697437369,
+  "schema": 1775697416286
+}
