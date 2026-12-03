@@ -1,1 +1,65 @@
-{"appId":"firefox-desktop","appName":"firefox_desktop","application":"firefox-desktop","arguments":{},"branches":[{"feature":{"enabled":false,"featureId":"this-is-included-for-desktop-pre-95-support","value":{}},"features":[{"enabled":true,"featureId":"nimbus-qa-1","value":{"value":"lemon"}}],"firefoxLabsTitle":null,"ratio":1,"slug":"control"}],"bucketConfig":{"count":500,"namespace":"firefox-desktop-nimbus-qa-1-no_targeting-rollout-1","randomizationUnit":"normandy_id","start":0,"total":10000},"channel":"","endDate":null,"enrollmentEndDate":null,"featureIds":["nimbus-qa-1"],"featureValidationOptOut":false,"firefoxLabsDescription":null,"firefoxLabsDescriptionLinks":null,"firefoxLabsGroup":null,"firefoxLabsTitle":"this is a test","id":"ppop-labs","isEnrollmentPaused":false,"isFirefoxLabsOptIn":true,"isRollout":true,"last_modified":1740997997218,"locales":null,"localizations":null,"outcomes":[],"probeSets":[],"proposedDuration":28,"proposedEnrollment":7,"publishedDate":"2025-03-03T10:06:20.873992Z","referenceBranch":"control","requiresRestart":false,"schemaVersion":"1.12.0","slug":"ppop-labs","startDate":null,"targeting":"(version|versionCompare('136.!') >= 0)","userFacingDescription":"test","userFacingName":"[ppop] Labs?"}
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "application": "firefox-desktop",
+  "arguments": {},
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "nimbus-qa-1",
+          "value": {
+            "value": "lemon"
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 500,
+    "namespace": "firefox-desktop-nimbus-qa-1-no_targeting-rollout-1",
+    "randomizationUnit": "normandy_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "nimbus-qa-1"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": null,
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": null,
+  "firefoxLabsTitle": "this is a test",
+  "id": "ppop-labs",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": true,
+  "isRollout": true,
+  "last_modified": 1740997997218,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "probeSets": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": "2025-03-03T10:06:20.873992Z",
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "ppop-labs",
+  "startDate": null,
+  "targeting": "(version|versionCompare('136.!') >= 0)",
+  "userFacingDescription": "test",
+  "userFacingName": "[ppop] Labs?"
+}

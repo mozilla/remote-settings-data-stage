@@ -1,1 +1,63 @@
-{"appId":"firefox-desktop","appName":"firefox_desktop","application":"firefox-desktop","arguments":{},"branches":[{"feature":{"enabled":false,"featureId":"this-is-included-for-desktop-pre-95-support","value":{}},"features":[{"enabled":true,"featureId":"no-feature-firefox-desktop","value":{}}],"firefoxLabsTitle":null,"ratio":1,"slug":"control"}],"bucketConfig":{"count":500,"namespace":"firefox-desktop-no-feature-firefox-desktop-aurora-beta-default-esr-nightly-release-no_targeting-rollout-group_id-1","randomizationUnit":"group_id","start":0,"total":10000},"channel":"","endDate":null,"enrollmentEndDate":"2025-09-03","featureIds":["no-feature-firefox-desktop"],"featureValidationOptOut":false,"firefoxLabsDescription":"","firefoxLabsDescriptionLinks":null,"firefoxLabsGroup":"","firefoxLabsTitle":"","id":"test-preview-url","isEnrollmentPaused":false,"isFirefoxLabsOptIn":false,"isRollout":true,"last_modified":1760036951911,"locales":null,"localizations":null,"outcomes":[],"probeSets":[],"proposedDuration":28,"proposedEnrollment":7,"publishedDate":"2025-07-30T21:47:30.819806Z","referenceBranch":"control","requiresRestart":false,"schemaVersion":"1.12.0","slug":"test-preview-url","startDate":"2025-07-30","targeting":"(version|versionCompare('118.!') >= 0)","userFacingDescription":"test","userFacingName":"test preview url"}
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "application": "firefox-desktop",
+  "arguments": {},
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "no-feature-firefox-desktop",
+          "value": {}
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 500,
+    "namespace": "firefox-desktop-no-feature-firefox-desktop-aurora-beta-default-esr-nightly-release-no_targeting-rollout-group_id-1",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": "2025-09-03",
+  "featureIds": [
+    "no-feature-firefox-desktop"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": "",
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": "",
+  "firefoxLabsTitle": "",
+  "id": "test-preview-url",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1760036951911,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "probeSets": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": "2025-07-30T21:47:30.819806Z",
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "test-preview-url",
+  "startDate": "2025-07-30",
+  "targeting": "(version|versionCompare('118.!') >= 0)",
+  "userFacingDescription": "test",
+  "userFacingName": "test preview url"
+}

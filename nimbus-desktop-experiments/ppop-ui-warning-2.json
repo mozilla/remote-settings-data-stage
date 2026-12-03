@@ -1,1 +1,67 @@
-{"appId":"firefox-desktop","appName":"firefox_desktop","application":"firefox-desktop","arguments":{},"branches":[{"feature":{"enabled":false,"featureId":"this-is-included-for-desktop-pre-95-support","value":{}},"features":[{"enabled":true,"featureId":"nimbus-qa-1","value":{"value":"lemon"}}],"firefoxLabsTitle":null,"ratio":1,"slug":"control"}],"bucketConfig":{"count":10000,"namespace":"firefox-desktop-nimbus-qa-1-nightly-no_targeting-rollout-group_id-1","randomizationUnit":"group_id","start":0,"total":10000},"channel":"nightly","endDate":null,"enrollmentEndDate":null,"featureIds":["nimbus-qa-1"],"featureValidationOptOut":false,"firefoxLabsDescription":null,"firefoxLabsDescriptionLinks":null,"firefoxLabsGroup":null,"firefoxLabsTitle":null,"id":"ppop-ui-warning-2","isEnrollmentPaused":false,"isFirefoxLabsOptIn":false,"isRollout":true,"last_modified":1752222363403,"locales":["ach"],"localizations":null,"outcomes":[],"probeSets":[],"proposedDuration":28,"proposedEnrollment":7,"publishedDate":"2025-07-11T08:26:01.804315Z","referenceBranch":"control","requiresRestart":false,"schemaVersion":"1.12.0","slug":"ppop-ui-warning-2","startDate":null,"targeting":"(browserSettings.update.channel == \"nightly\") && (version|versionCompare('140.!') >= 0) && (locale in ['ach']) && (region in ['AD'])","userFacingDescription":"test","userFacingName":"[ppop] UI warning 2"}
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "application": "firefox-desktop",
+  "arguments": {},
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "nimbus-qa-1",
+          "value": {
+            "value": "lemon"
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "firefox-desktop-nimbus-qa-1-nightly-no_targeting-rollout-group_id-1",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "nightly",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "nimbus-qa-1"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": null,
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": null,
+  "firefoxLabsTitle": null,
+  "id": "ppop-ui-warning-2",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1752222363403,
+  "locales": [
+    "ach"
+  ],
+  "localizations": null,
+  "outcomes": [],
+  "probeSets": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": "2025-07-11T08:26:01.804315Z",
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "ppop-ui-warning-2",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel == \"nightly\") && (version|versionCompare('140.!') >= 0) && (locale in ['ach']) && (region in ['AD'])",
+  "userFacingDescription": "test",
+  "userFacingName": "[ppop] UI warning 2"
+}

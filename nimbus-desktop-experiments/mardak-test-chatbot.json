@@ -1,1 +1,175 @@
-{"appId":"firefox-desktop","appName":"firefox_desktop","application":"firefox-desktop","arguments":{},"branches":[{"feature":{"enabled":false,"featureId":"this-is-included-for-desktop-pre-95-support","value":{}},"features":[{"enabled":true,"featureId":"chatbot","value":{"prefs":{"enabled":{"value":true}}}}],"ratio":1,"slug":"a"},{"feature":{"enabled":false,"featureId":"this-is-included-for-desktop-pre-95-support","value":{}},"features":[{"enabled":true,"featureId":"chatbot","value":{"prefs":{"enabled":{"branch":"default","value":true}}}}],"ratio":1,"slug":"b"},{"feature":{"enabled":false,"featureId":"this-is-included-for-desktop-pre-95-support","value":{}},"features":[{"enabled":true,"featureId":"chatbot","value":{"prefs":{"shortcuts":{"value":true}}}}],"ratio":1,"slug":"c"},{"feature":{"enabled":false,"featureId":"this-is-included-for-desktop-pre-95-support","value":{}},"features":[{"enabled":true,"featureId":"chatbot","value":{"prefs":{"shortcuts":{"branch":"default","value":true}}}}],"ratio":1,"slug":"d"},{"feature":{"enabled":false,"featureId":"this-is-included-for-desktop-pre-95-support","value":{}},"features":[{"enabled":true,"featureId":"chatbot","value":{"prefs":{"hideFromLabs":{"value":true}}}}],"ratio":1,"slug":"e"},{"feature":{"enabled":false,"featureId":"this-is-included-for-desktop-pre-95-support","value":{}},"features":[{"enabled":true,"featureId":"chatbot","value":{"prefs":{"hideFromLabs":{"branch":"default","value":true}}}}],"ratio":1,"slug":"f"}],"bucketConfig":{"count":10000,"namespace":"firefox-desktop-chatbot-1","randomizationUnit":"normandy_id","start":0,"total":10000},"channel":"","endDate":null,"enrollmentEndDate":null,"featureIds":["chatbot"],"featureValidationOptOut":false,"id":"mardak-test-chatbot","isEnrollmentPaused":false,"isRollout":false,"last_modified":1722552601529,"locales":null,"localizations":null,"outcomes":[],"probeSets":[],"proposedDuration":28,"proposedEnrollment":7,"publishedDate":"2024-08-01T22:50:01.284801Z","referenceBranch":"a","schemaVersion":"1.12.0","slug":"mardak-test-chatbot","startDate":null,"targeting":"(version|versionCompare('130.!') >= 0)","userFacingDescription":"des","userFacingName":"[mardak] test chatbot"}
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "application": "firefox-desktop",
+  "arguments": {},
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "chatbot",
+          "value": {
+            "prefs": {
+              "enabled": {
+                "value": true
+              }
+            }
+          }
+        }
+      ],
+      "ratio": 1,
+      "slug": "a"
+    },
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "chatbot",
+          "value": {
+            "prefs": {
+              "enabled": {
+                "branch": "default",
+                "value": true
+              }
+            }
+          }
+        }
+      ],
+      "ratio": 1,
+      "slug": "b"
+    },
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "chatbot",
+          "value": {
+            "prefs": {
+              "shortcuts": {
+                "value": true
+              }
+            }
+          }
+        }
+      ],
+      "ratio": 1,
+      "slug": "c"
+    },
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "chatbot",
+          "value": {
+            "prefs": {
+              "shortcuts": {
+                "branch": "default",
+                "value": true
+              }
+            }
+          }
+        }
+      ],
+      "ratio": 1,
+      "slug": "d"
+    },
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "chatbot",
+          "value": {
+            "prefs": {
+              "hideFromLabs": {
+                "value": true
+              }
+            }
+          }
+        }
+      ],
+      "ratio": 1,
+      "slug": "e"
+    },
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "chatbot",
+          "value": {
+            "prefs": {
+              "hideFromLabs": {
+                "branch": "default",
+                "value": true
+              }
+            }
+          }
+        }
+      ],
+      "ratio": 1,
+      "slug": "f"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "firefox-desktop-chatbot-1",
+    "randomizationUnit": "normandy_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "chatbot"
+  ],
+  "featureValidationOptOut": false,
+  "id": "mardak-test-chatbot",
+  "isEnrollmentPaused": false,
+  "isRollout": false,
+  "last_modified": 1722552601529,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "probeSets": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": "2024-08-01T22:50:01.284801Z",
+  "referenceBranch": "a",
+  "schemaVersion": "1.12.0",
+  "slug": "mardak-test-chatbot",
+  "startDate": null,
+  "targeting": "(version|versionCompare('130.!') >= 0)",
+  "userFacingDescription": "des",
+  "userFacingName": "[mardak] test chatbot"
+}
