@@ -1,1 +1,135 @@
-{"attachment":{"enabled":false,"gzipped":false,"required":false},"bucket":"main","cache_expires":0,"displayFields":["name","buckets.min","buckets.max"],"id":"focus-experiments","last_modified":1796142365145,"schema":{"properties":{"buckets":{"properties":{"max":{"minLength":1,"pattern":"^0|100|[1-9][0-9]?$","type":"string"},"min":{"minLength":1,"pattern":"^0|100|[1-9][0-9]?$","type":"string"}},"required":["min","max"],"title":"Buckets","type":"object"},"description":{"title":"Description","type":"string"},"match":{"properties":{"appId":{"description":"^org.mozilla.fennec|org.mozilla.firefox_beta|org.mozilla.firefox$","title":"App ID","type":"string"},"country":{"description":"Country, pulled from the default locale (e.g. USA)","type":"string"},"device":{"description":"Device name","type":"string"},"lang":{"description":"Language, pulled from the default locale (e.g. eng)","type":"string"},"manufacturer":{"description":"Device manufacturer","type":"string"},"regions":{"default":[],"description":"Compared with GeoIP lookup.","items":{"default":"","description":"Similar to a GeoIP lookup","minLength":0,"title":"Regions","type":"string"},"title":"Regions","type":"array","uniqueItems":true},"userAgent":{"description":"Browser User-Agent regexp. i.e: Firefox/46.0","type":"string"},"version":{"description":"A regexp on the app version number (e.g. 47.0a1, 46.0)","title":"App Version","type":"string"}},"title":"Matching","type":"object"},"name":{"title":"Name","type":"string"}},"required":["name","match","buckets"],"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"38p3elqp8w227quo20eg4m2tv","signature":"CPY3EfokJs70lDRsKye59rg2oziJmWTvoY9jpFHXNRUy9UbwwCJTaEhUp27I1_EBo09Y0alWcVk-Zp0kDYQ84_xxRJVJh0rUeUOiSgfrLr3l3yptG1GijOleE3nmUE1B","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"38p3elqp8w227quo20eg4m2tv","signature":"CPY3EfokJs70lDRsKye59rg2oziJmWTvoY9jpFHXNRUy9UbwwCJTaEhUp27I1_EBo09Y0alWcVk-Zp0kDYQ84_xxRJVJh0rUeUOiSgfrLr3l3yptG1GijOleE3nmUE1B","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"wxe6tzfdqnt31bt8w8ys3fncv","signature":"SfzqFItGy2IqaGWLQoA5cVnJxmFwiy7Sn48HMYjok9JXuK-fwCsHO4PYAE6zKbCeOzxaY7Sbq6mVicuTHvn-g1OaTorEUPxFZuN34iEq6T7jxjSMqdKsIOeOoA5CrVOh","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}],"sort":"-last_modified","uiSchema":{}}
+{
+  "attachment": {
+    "enabled": false,
+    "gzipped": false,
+    "required": false
+  },
+  "bucket": "main",
+  "cache_expires": 0,
+  "displayFields": [
+    "name",
+    "buckets.min",
+    "buckets.max"
+  ],
+  "id": "focus-experiments",
+  "last_modified": 1796142365145,
+  "schema": {
+    "properties": {
+      "buckets": {
+        "properties": {
+          "max": {
+            "minLength": 1,
+            "pattern": "^0|100|[1-9][0-9]?$",
+            "type": "string"
+          },
+          "min": {
+            "minLength": 1,
+            "pattern": "^0|100|[1-9][0-9]?$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "min",
+          "max"
+        ],
+        "title": "Buckets",
+        "type": "object"
+      },
+      "description": {
+        "title": "Description",
+        "type": "string"
+      },
+      "match": {
+        "properties": {
+          "appId": {
+            "description": "^org.mozilla.fennec|org.mozilla.firefox_beta|org.mozilla.firefox$",
+            "title": "App ID",
+            "type": "string"
+          },
+          "country": {
+            "description": "Country, pulled from the default locale (e.g. USA)",
+            "type": "string"
+          },
+          "device": {
+            "description": "Device name",
+            "type": "string"
+          },
+          "lang": {
+            "description": "Language, pulled from the default locale (e.g. eng)",
+            "type": "string"
+          },
+          "manufacturer": {
+            "description": "Device manufacturer",
+            "type": "string"
+          },
+          "regions": {
+            "default": [],
+            "description": "Compared with GeoIP lookup.",
+            "items": {
+              "default": "",
+              "description": "Similar to a GeoIP lookup",
+              "minLength": 0,
+              "title": "Regions",
+              "type": "string"
+            },
+            "title": "Regions",
+            "type": "array",
+            "uniqueItems": true
+          },
+          "userAgent": {
+            "description": "Browser User-Agent regexp. i.e: Firefox/46.0",
+            "type": "string"
+          },
+          "version": {
+            "description": "A regexp on the app version number (e.g. 47.0a1, 46.0)",
+            "title": "App Version",
+            "type": "string"
+          }
+        },
+        "title": "Matching",
+        "type": "object"
+      },
+      "name": {
+        "title": "Name",
+        "type": "string"
+      }
+    },
+    "required": [
+      "name",
+      "match",
+      "buckets"
+    ],
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "38p3elqp8w227quo20eg4m2tv",
+    "signature": "CPY3EfokJs70lDRsKye59rg2oziJmWTvoY9jpFHXNRUy9UbwwCJTaEhUp27I1_EBo09Y0alWcVk-Zp0kDYQ84_xxRJVJh0rUeUOiSgfrLr3l3yptG1GijOleE3nmUE1B",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "38p3elqp8w227quo20eg4m2tv",
+      "signature": "CPY3EfokJs70lDRsKye59rg2oziJmWTvoY9jpFHXNRUy9UbwwCJTaEhUp27I1_EBo09Y0alWcVk-Zp0kDYQ84_xxRJVJh0rUeUOiSgfrLr3l3yptG1GijOleE3nmUE1B",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "wxe6tzfdqnt31bt8w8ys3fncv",
+      "signature": "SfzqFItGy2IqaGWLQoA5cVnJxmFwiy7Sn48HMYjok9JXuK-fwCsHO4PYAE6zKbCeOzxaY7Sbq6mVicuTHvn-g1OaTorEUPxFZuN34iEq6T7jxjSMqdKsIOeOoA5CrVOh",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ],
+  "sort": "-last_modified",
+  "uiSchema": {}
+}
