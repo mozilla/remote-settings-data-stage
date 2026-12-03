@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "main",
+      "collection": "search-telemetry-v2",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "f595a0a3-5d12-dc36-8813-af546b52836c",
+      "last_modified": 1796311331823
+    },
+    {
       "bucket": "main-preview",
       "collection": "search-telemetry-v2",
       "host": "firefox.settings.services.allizom.org",
@@ -377,13 +384,6 @@
       "host": "firefox.settings.services.allizom.org",
       "id": "63aad715-9beb-9810-02c0-24b72426ba4e",
       "last_modified": 1792164956625
-    },
-    {
-      "bucket": "main",
-      "collection": "search-telemetry-v2",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "f595a0a3-5d12-dc36-8813-af546b52836c",
-      "last_modified": 1792153378771
     },
     {
       "bucket": "main",
@@ -1677,5 +1677,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796309478572
+  "timestamp": 1796311331823
 }
