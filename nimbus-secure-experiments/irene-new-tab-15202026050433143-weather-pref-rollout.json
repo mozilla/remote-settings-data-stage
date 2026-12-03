@@ -1,1 +1,70 @@
-{"appId":"firefox-desktop","appName":"firefox_desktop","application":"firefox-desktop","arguments":{},"branches":[{"feature":{"enabled":false,"featureId":"this-is-included-for-desktop-pre-95-support","value":{}},"features":[{"enabled":true,"featureId":"prefFlips","value":{"prefs":{"browser.newtabpage.activity-stream.widgets.weather.size":{"branch":"user","value":""}}}}],"firefoxLabsTitle":null,"ratio":1,"slug":"control"}],"bucketConfig":{"count":10000,"namespace":"firefox-desktop-prefFlips-release-newtab-152-0504-trainhop-rollout-group_id-5","randomizationUnit":"group_id","start":0,"total":10000},"channel":"","endDate":null,"enrollmentEndDate":null,"featureIds":["prefFlips"],"featureValidationOptOut":false,"firefoxLabsDescription":"","firefoxLabsDescriptionLinks":null,"firefoxLabsGroup":"","firefoxLabsTitle":"","id":"irene-new-tab-15202026050433143-weather-pref-rollout","isEnrollmentPaused":false,"isFirefoxLabsOptIn":false,"isRollout":true,"last_modified":1778268059217,"locales":null,"localizations":null,"outcomes":[],"probeSets":[],"proposedDuration":28,"proposedEnrollment":7,"publishedDate":"2026-05-08T19:20:57.961050Z","referenceBranch":"control","requiresRestart":false,"schemaVersion":"1.12.0","slug":"irene-new-tab-15202026050433143-weather-pref-rollout","startDate":null,"targeting":"(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('151.*') <= 0) && ((experiment.slug in activeRollouts) || ((newtabAddonVersion|versionCompare('152.0.20260504.33143') >= 0) && (version|versionCompare('150.!') >= 0) && (((enrollmentsMap['07232021-preview-multi'] == 'control') || ('new-tab-train-hop-pilot-to-release-152-targeting-150' in enrollments)))))","userFacingDescription":"Enable Weather Widget size customization for New Tab","userFacingName":"[irene] New Tab 152.0.20260504.33143 Weather Pref Rollout"}
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "application": "firefox-desktop",
+  "arguments": {},
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "prefFlips",
+          "value": {
+            "prefs": {
+              "browser.newtabpage.activity-stream.widgets.weather.size": {
+                "branch": "user",
+                "value": ""
+              }
+            }
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "firefox-desktop-prefFlips-release-newtab-152-0504-trainhop-rollout-group_id-5",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "prefFlips"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": "",
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": "",
+  "firefoxLabsTitle": "",
+  "id": "irene-new-tab-15202026050433143-weather-pref-rollout",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1778268059217,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "probeSets": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": "2026-05-08T19:20:57.961050Z",
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "irene-new-tab-15202026050433143-weather-pref-rollout",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('151.*') <= 0) && ((experiment.slug in activeRollouts) || ((newtabAddonVersion|versionCompare('152.0.20260504.33143') >= 0) && (version|versionCompare('150.!') >= 0) && (((enrollmentsMap['07232021-preview-multi'] == 'control') || ('new-tab-train-hop-pilot-to-release-152-targeting-150' in enrollments)))))",
+  "userFacingDescription": "Enable Weather Widget size customization for New Tab",
+  "userFacingName": "[irene] New Tab 152.0.20260504.33143 Weather Pref Rollout"
+}
