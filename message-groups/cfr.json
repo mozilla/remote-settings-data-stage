@@ -1,1 +1,17 @@
-{"enabled":true,"frequency":{"custom":[{"cap":1,"period":86400000}]},"id":"cfr","last_modified":1665681454561,"type":"remote-settings","userPreferences":["browser.newtabpage.activity-stream.asrouter.userprefs.cfr.features"]}
+{
+  "enabled": true,
+  "frequency": {
+    "custom": [
+      {
+        "cap": 1,
+        "period": 86400000
+      }
+    ]
+  },
+  "id": "cfr",
+  "last_modified": 1665681454561,
+  "type": "remote-settings",
+  "userPreferences": [
+    "browser.newtabpage.activity-stream.asrouter.userprefs.cfr.features"
+  ]
+}

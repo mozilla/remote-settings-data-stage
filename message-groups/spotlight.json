@@ -1,1 +1,17 @@
-{"enabled":true,"frequency":{"custom":[{"cap":1,"period":604800000}]},"id":"spotlight","last_modified":1645801009351,"type":"remote-settings","userPreferences":["browser.newtabpage.activity-stream.asrouter.userprefs.cfr.features"]}
+{
+  "enabled": true,
+  "frequency": {
+    "custom": [
+      {
+        "cap": 1,
+        "period": 604800000
+      }
+    ]
+  },
+  "id": "spotlight",
+  "last_modified": 1645801009351,
+  "type": "remote-settings",
+  "userPreferences": [
+    "browser.newtabpage.activity-stream.asrouter.userprefs.cfr.features"
+  ]
+}
