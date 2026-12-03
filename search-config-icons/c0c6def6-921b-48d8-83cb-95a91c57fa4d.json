@@ -1,1 +1,17 @@
-{"attachment":{"filename":"wikipedia_mobile.png","hash":"e9849089ffced59563896974afee0fceedac7fc8455bbeaa5bae230f54c933d9","location":"main-workspace/search-config-icons/1eec0817-7bf4-4a29-a9fb-67d1f06c6fa3.png","mimetype":"image/png","size":1100},"engineIdentifiers":["wikipedia*"],"filter_expression":"env.appinfo.OS == \"iOS\" || env.appinfo.OS == \"Android\"","id":"c0c6def6-921b-48d8-83cb-95a91c57fa4d","imageSize":96,"last_modified":1744118234815,"schema":1743162038828}
+{
+  "attachment": {
+    "filename": "wikipedia_mobile.png",
+    "hash": "e9849089ffced59563896974afee0fceedac7fc8455bbeaa5bae230f54c933d9",
+    "location": "main-workspace/search-config-icons/1eec0817-7bf4-4a29-a9fb-67d1f06c6fa3.png",
+    "mimetype": "image/png",
+    "size": 1100
+  },
+  "engineIdentifiers": [
+    "wikipedia*"
+  ],
+  "filter_expression": "env.appinfo.OS == \"iOS\" || env.appinfo.OS == \"Android\"",
+  "id": "c0c6def6-921b-48d8-83cb-95a91c57fa4d",
+  "imageSize": 96,
+  "last_modified": 1744118234815,
+  "schema": 1743162038828
+}

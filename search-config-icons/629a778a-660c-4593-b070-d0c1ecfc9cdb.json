@@ -1,1 +1,17 @@
-{"attachment":{"filename":"baidu_mobile.png","hash":"601d72e7abde5ec864b3d8ca0031896f769107670b84c66053062481a56d8665","location":"main-workspace/search-config-icons/3b2e5f29-5e05-4383-b80d-2b6b9475f9e0.png","mimetype":"image/png","size":3107},"engineIdentifiers":["baidu"],"filter_expression":"env.appinfo.OS == \"iOS\" || env.appinfo.OS == \"Android\"","id":"629a778a-660c-4593-b070-d0c1ecfc9cdb","imageSize":96,"last_modified":1744118234797,"schema":1743162061057}
+{
+  "attachment": {
+    "filename": "baidu_mobile.png",
+    "hash": "601d72e7abde5ec864b3d8ca0031896f769107670b84c66053062481a56d8665",
+    "location": "main-workspace/search-config-icons/3b2e5f29-5e05-4383-b80d-2b6b9475f9e0.png",
+    "mimetype": "image/png",
+    "size": 3107
+  },
+  "engineIdentifiers": [
+    "baidu"
+  ],
+  "filter_expression": "env.appinfo.OS == \"iOS\" || env.appinfo.OS == \"Android\"",
+  "id": "629a778a-660c-4593-b070-d0c1ecfc9cdb",
+  "imageSize": 96,
+  "last_modified": 1744118234797,
+  "schema": 1743162061057
+}

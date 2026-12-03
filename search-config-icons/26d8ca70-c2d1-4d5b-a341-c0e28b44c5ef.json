@@ -1,1 +1,17 @@
-{"attachment":{"filename":"ebay_mobile.jpg","hash":"aa46b3d1ed8557e5bc7e71988cc6c46b00363b890d2a781973f9dc9073f8dd31","location":"main-workspace/search-config-icons/0a6a6c2d-b2f6-4a65-a65f-51d9f10b0eec.jpg","mimetype":"image/jpeg","size":2465},"engineIdentifiers":["ebay*"],"filter_expression":"env.appinfo.OS == \"iOS\" || env.appinfo.OS == \"Android\"","id":"26d8ca70-c2d1-4d5b-a341-c0e28b44c5ef","imageSize":68,"last_modified":1744118234785,"schema":1743162056989}
+{
+  "attachment": {
+    "filename": "ebay_mobile.jpg",
+    "hash": "aa46b3d1ed8557e5bc7e71988cc6c46b00363b890d2a781973f9dc9073f8dd31",
+    "location": "main-workspace/search-config-icons/0a6a6c2d-b2f6-4a65-a65f-51d9f10b0eec.jpg",
+    "mimetype": "image/jpeg",
+    "size": 2465
+  },
+  "engineIdentifiers": [
+    "ebay*"
+  ],
+  "filter_expression": "env.appinfo.OS == \"iOS\" || env.appinfo.OS == \"Android\"",
+  "id": "26d8ca70-c2d1-4d5b-a341-c0e28b44c5ef",
+  "imageSize": 68,
+  "last_modified": 1744118234785,
+  "schema": 1743162056989
+}
