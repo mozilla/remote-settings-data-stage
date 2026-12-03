@@ -1,1 +1,52 @@
-{"content":{"anchor_id":"tracking-protection-icon-box","bucket_id":"CFR_MILESTONE_MESSAGE","buttons":{"primary":{"action":{"type":"OPEN_PROTECTION_REPORT"},"event":"PROTECTION","label":{"string_id":"cfr-doorhanger-milestone-ok-button"}},"secondary":[{"action":{"type":"CANCEL"},"event":"DISMISS","label":{"string_id":"cfr-doorhanger-milestone-close-button"}}]},"category":"cfrFeatures","heading_text":{"string_id":"cfr-doorhanger-milestone-heading"},"layout":"short_message","notification_text":"","skip_address_bar_notifier":true,"text":""},"frequency":{"lifetime":7},"groups":["cfr"],"id":"MILESTONE_MESSAGE","last_modified":1612208366514,"targeting":"pageLoad >= 4 && firefoxVersion < 87 && userPrefs.cfrFeatures","template":"milestone_message","trigger":{"id":"contentBlocking","params":["ContentBlockingMilestone"]}}
+{
+  "content": {
+    "anchor_id": "tracking-protection-icon-box",
+    "bucket_id": "CFR_MILESTONE_MESSAGE",
+    "buttons": {
+      "primary": {
+        "action": {
+          "type": "OPEN_PROTECTION_REPORT"
+        },
+        "event": "PROTECTION",
+        "label": {
+          "string_id": "cfr-doorhanger-milestone-ok-button"
+        }
+      },
+      "secondary": [
+        {
+          "action": {
+            "type": "CANCEL"
+          },
+          "event": "DISMISS",
+          "label": {
+            "string_id": "cfr-doorhanger-milestone-close-button"
+          }
+        }
+      ]
+    },
+    "category": "cfrFeatures",
+    "heading_text": {
+      "string_id": "cfr-doorhanger-milestone-heading"
+    },
+    "layout": "short_message",
+    "notification_text": "",
+    "skip_address_bar_notifier": true,
+    "text": ""
+  },
+  "frequency": {
+    "lifetime": 7
+  },
+  "groups": [
+    "cfr"
+  ],
+  "id": "MILESTONE_MESSAGE",
+  "last_modified": 1612208366514,
+  "targeting": "pageLoad >= 4 && firefoxVersion < 87 && userPrefs.cfrFeatures",
+  "template": "milestone_message",
+  "trigger": {
+    "id": "contentBlocking",
+    "params": [
+      "ContentBlockingMilestone"
+    ]
+  }
+}

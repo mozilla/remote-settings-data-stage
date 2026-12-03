@@ -1,1 +1,22 @@
-{"content":{"action":{"data":{"expire":1639526400000,"url":"https://www.mozilla.org/firefox/welcome/11"},"id":"moments-wnp"},"bucket_id":"WNP_MOMENTS_11"},"groups":["moments-pages"],"id":"WNP_MOMENTS_11","last_modified":1638202180197,"targeting":"(localeLanguageCode in [\"en\", \"de\", \"fr\", \"nl\", \"it\", \"ms\"] || locale == \"es-ES\")  && region in [\"DE\", \"AT\", \"BE\", \"CA\", \"FR\", \"IE\", \"IT\", \"MY\", \"NL\", \"NZ\", \"SG\", \"ES\", \"CH\", \"US\", \"GB\"]  && 'browser.newtabpage.activity-stream.asrouter.userprefs.cfr.features'|preferenceValue && 'browser.newtabpage.activity-stream.asrouter.userprefs.cfr.addons'|preferenceValue","template":"update_action","trigger":{"id":"momentsUpdate"}}
+{
+  "content": {
+    "action": {
+      "data": {
+        "expire": 1639526400000,
+        "url": "https://www.mozilla.org/firefox/welcome/11"
+      },
+      "id": "moments-wnp"
+    },
+    "bucket_id": "WNP_MOMENTS_11"
+  },
+  "groups": [
+    "moments-pages"
+  ],
+  "id": "WNP_MOMENTS_11",
+  "last_modified": 1638202180197,
+  "targeting": "(localeLanguageCode in [\"en\", \"de\", \"fr\", \"nl\", \"it\", \"ms\"] || locale == \"es-ES\")  && region in [\"DE\", \"AT\", \"BE\", \"CA\", \"FR\", \"IE\", \"IT\", \"MY\", \"NL\", \"NZ\", \"SG\", \"ES\", \"CH\", \"US\", \"GB\"]  && 'browser.newtabpage.activity-stream.asrouter.userprefs.cfr.features'|preferenceValue && 'browser.newtabpage.activity-stream.asrouter.userprefs.cfr.addons'|preferenceValue",
+  "template": "update_action",
+  "trigger": {
+    "id": "momentsUpdate"
+  }
+}

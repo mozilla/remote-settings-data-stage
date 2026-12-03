@@ -1,1 +1,41 @@
-{"content":{"bucket_id":"INFOBAR_DEFAULT_AND_PIN_87","buttons":[{"accessKey":"P","action":{"type":"PIN_AND_DEFAULT"},"label":{"string_id":"default-browser-notification-button"},"primary":true}],"category":"cfrFeatures","text":{"string_id":"default-browser-notification-message"},"type":"global"},"frequency":{"custom":[{"cap":1,"period":3024000000}],"lifetime":2},"groups":["cfr"],"id":"INFOBAR_DEFAULT_AND_PIN_87","last_modified":1647285047811,"targeting":"((firefoxVersion >= 87 && firefoxVersion < 89) || (firefoxVersion >= 89 && source == 'startup')) && !isDefaultBrowser && !'browser.shell.checkDefaultBrowser'|preferenceValue && isMajorUpgrade != true && platformName != 'linux' && ((currentDate|date - profileAgeCreated) / 604800000) >= 5 && !activeNotifications && 'browser.newtabpage.activity-stream.asrouter.userprefs.cfr.features'|preferenceValue && ((currentDate|date - profileAgeCreated) / 604800000) < 15","template":"infobar","trigger":{"id":"defaultBrowserCheck"}}
+{
+  "content": {
+    "bucket_id": "INFOBAR_DEFAULT_AND_PIN_87",
+    "buttons": [
+      {
+        "accessKey": "P",
+        "action": {
+          "type": "PIN_AND_DEFAULT"
+        },
+        "label": {
+          "string_id": "default-browser-notification-button"
+        },
+        "primary": true
+      }
+    ],
+    "category": "cfrFeatures",
+    "text": {
+      "string_id": "default-browser-notification-message"
+    },
+    "type": "global"
+  },
+  "frequency": {
+    "custom": [
+      {
+        "cap": 1,
+        "period": 3024000000
+      }
+    ],
+    "lifetime": 2
+  },
+  "groups": [
+    "cfr"
+  ],
+  "id": "INFOBAR_DEFAULT_AND_PIN_87",
+  "last_modified": 1647285047811,
+  "targeting": "((firefoxVersion >= 87 && firefoxVersion < 89) || (firefoxVersion >= 89 && source == 'startup')) && !isDefaultBrowser && !'browser.shell.checkDefaultBrowser'|preferenceValue && isMajorUpgrade != true && platformName != 'linux' && ((currentDate|date - profileAgeCreated) / 604800000) >= 5 && !activeNotifications && 'browser.newtabpage.activity-stream.asrouter.userprefs.cfr.features'|preferenceValue && ((currentDate|date - profileAgeCreated) / 604800000) < 15",
+  "template": "infobar",
+  "trigger": {
+    "id": "defaultBrowserCheck"
+  }
+}
