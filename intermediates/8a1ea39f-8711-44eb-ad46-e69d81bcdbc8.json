@@ -1,1 +1,18 @@
-{"attachment":{"filename":"e3CoG9n5TuSLIlY6MxPqo4fACcPQacL73N47EKEZh80=.pem","hash":"700e0c3ba80a94dc3f004489c3bfd9f9e4069496d22fe5cdc05ad2110bfef9d6","location":"security-state-staging/intermediates/eebaccdf-e70b-4817-93a1-63c6ca5c58ac.pem","mimetype":"application/x-pem-file","size":2263},"crlite_enrolled":false,"derHash":"CJKAkjZZMWGXWfK4tE7Sq8Aw2K9sPDFJ+8sHx4qWzjY=","id":"8a1ea39f-8711-44eb-ad46-e69d81bcdbc8","last_modified":1663790228707,"pubKeyHash":"e3CoG9n5TuSLIlY6MxPqo4fACcPQacL73N47EKEZh80=","schema":1663786483430,"subject":"CN=SSLs.com RSA EV Secure Server CA,OU=Controlled by Sectigo exclusively for SSLs.com,O=SSLs.com (Namecheap\\, Inc.),L=Phoenix,ST=Arizona,C=US","subjectDN":"MIG6MQswCQYDVQQGEwJVUzEQMA4GA1UECBMHQXJpem9uYTEQMA4GA1UEBxMHUGhvZW5peDEjMCEGA1UEChMaU1NMcy5jb20gKE5hbWVjaGVhcCwgSW5jLikxNzA1BgNVBAsTLkNvbnRyb2xsZWQgYnkgU2VjdGlnbyBleGNsdXNpdmVseSBmb3IgU1NMcy5jb20xKTAnBgNVBAMTIFNTTHMuY29tIFJTQSBFViBTZWN1cmUgU2VydmVyIENB","whitelist":false}
+{
+  "attachment": {
+    "filename": "e3CoG9n5TuSLIlY6MxPqo4fACcPQacL73N47EKEZh80=.pem",
+    "hash": "700e0c3ba80a94dc3f004489c3bfd9f9e4069496d22fe5cdc05ad2110bfef9d6",
+    "location": "security-state-staging/intermediates/eebaccdf-e70b-4817-93a1-63c6ca5c58ac.pem",
+    "mimetype": "application/x-pem-file",
+    "size": 2263
+  },
+  "crlite_enrolled": false,
+  "derHash": "CJKAkjZZMWGXWfK4tE7Sq8Aw2K9sPDFJ+8sHx4qWzjY=",
+  "id": "8a1ea39f-8711-44eb-ad46-e69d81bcdbc8",
+  "last_modified": 1663790228707,
+  "pubKeyHash": "e3CoG9n5TuSLIlY6MxPqo4fACcPQacL73N47EKEZh80=",
+  "schema": 1663786483430,
+  "subject": "CN=SSLs.com RSA EV Secure Server CA,OU=Controlled by Sectigo exclusively for SSLs.com,O=SSLs.com (Namecheap\\, Inc.),L=Phoenix,ST=Arizona,C=US",
+  "subjectDN": "MIG6MQswCQYDVQQGEwJVUzEQMA4GA1UECBMHQXJpem9uYTEQMA4GA1UEBxMHUGhvZW5peDEjMCEGA1UEChMaU1NMcy5jb20gKE5hbWVjaGVhcCwgSW5jLikxNzA1BgNVBAsTLkNvbnRyb2xsZWQgYnkgU2VjdGlnbyBleGNsdXNpdmVseSBmb3IgU1NMcy5jb20xKTAnBgNVBAMTIFNTTHMuY29tIFJTQSBFViBTZWN1cmUgU2VydmVyIENB",
+  "whitelist": false
+}
