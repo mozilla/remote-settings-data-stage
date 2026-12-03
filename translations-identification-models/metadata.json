@@ -1,1 +1,122 @@
-{"attachment":{"enabled":true,"required":false},"bucket":"main","displayFields":["name","version","filter_expression"],"id":"translations-identification-models","last_modified":1796142358267,"schema":{"properties":{"attachment":{"additionalProperties":false,"description":"Information about the attached file.","properties":{"filename":{"title":"Filename","type":"string"},"hash":{"title":"Hash","type":"string"},"location":{"title":"URL","type":"string"},"mimetype":{"title":"MIME type","type":"string"},"original":{"additionalProperties":false,"properties":{"filename":{"title":"Filename","type":"string"},"hash":{"title":"Hash","type":"string"},"mimetype":{"title":"MIME type","type":"string"},"size":{"title":"Size (bytes)","type":"number"}},"title":"Pre-gzipped file","type":"object"},"size":{"title":"Size (bytes)","type":"number"}},"title":"The attachment itself","type":"object"},"filter_expression":{"description":"A JEXL to filter records. See\nhttps://remote-settings.readthedocs.io/en/latest/target-filters.html#how","pattern":"^[a-zA-Z0-9-_=!\"'{} .<>|&()+*/[\\]:,\\\\^%]*$","title":"Filter Expression","type":"string"},"id":{"type":"string"},"name":{"description":"The name of the language identification model","title":"Name","type":"string"},"version":{"description":"The version of the model","title":"Version","type":"string"}},"required":["name","version"],"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"1xkbe8xs9dzyc2c9zgknz7fa2y","signature":"--b1H-qRItbB6jG49R4AeyYuhNYmbNywyEiFzdXpAwIe3LxO4n7V6M8FaiUZ8_k7bY7F1NMPN2zhve0ferpLYJHi-Qx084Qt8OZyAeQ88fkXRg6R4K5PNgQEc-xAmxpq","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"1xkbe8xs9dzyc2c9zgknz7fa2y","signature":"--b1H-qRItbB6jG49R4AeyYuhNYmbNywyEiFzdXpAwIe3LxO4n7V6M8FaiUZ8_k7bY7F1NMPN2zhve0ferpLYJHi-Qx084Qt8OZyAeQ88fkXRg6R4K5PNgQEc-xAmxpq","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"363uzxd49bldt1bhf8w41wxgep","signature":"EGuSJuRryeeecIP5VcycAleD1LcZDfz3JyCQDKgmQtUiUrI4B7oeIcmzyzwi-JY6rCTwa8bcNYxgaT1lNkkfgUglpQug13mJPigxlVafr8HCvy6Ak9SIJUL3hLew5CvS","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}]}
+{
+  "attachment": {
+    "enabled": true,
+    "required": false
+  },
+  "bucket": "main",
+  "displayFields": [
+    "name",
+    "version",
+    "filter_expression"
+  ],
+  "id": "translations-identification-models",
+  "last_modified": 1796142358267,
+  "schema": {
+    "properties": {
+      "attachment": {
+        "additionalProperties": false,
+        "description": "Information about the attached file.",
+        "properties": {
+          "filename": {
+            "title": "Filename",
+            "type": "string"
+          },
+          "hash": {
+            "title": "Hash",
+            "type": "string"
+          },
+          "location": {
+            "title": "URL",
+            "type": "string"
+          },
+          "mimetype": {
+            "title": "MIME type",
+            "type": "string"
+          },
+          "original": {
+            "additionalProperties": false,
+            "properties": {
+              "filename": {
+                "title": "Filename",
+                "type": "string"
+              },
+              "hash": {
+                "title": "Hash",
+                "type": "string"
+              },
+              "mimetype": {
+                "title": "MIME type",
+                "type": "string"
+              },
+              "size": {
+                "title": "Size (bytes)",
+                "type": "number"
+              }
+            },
+            "title": "Pre-gzipped file",
+            "type": "object"
+          },
+          "size": {
+            "title": "Size (bytes)",
+            "type": "number"
+          }
+        },
+        "title": "The attachment itself",
+        "type": "object"
+      },
+      "filter_expression": {
+        "description": "A JEXL to filter records. See\nhttps://remote-settings.readthedocs.io/en/latest/target-filters.html#how",
+        "pattern": "^[a-zA-Z0-9-_=!\"'{} .<>|&()+*/[\\]:,\\\\^%]*$",
+        "title": "Filter Expression",
+        "type": "string"
+      },
+      "id": {
+        "type": "string"
+      },
+      "name": {
+        "description": "The name of the language identification model",
+        "title": "Name",
+        "type": "string"
+      },
+      "version": {
+        "description": "The version of the model",
+        "title": "Version",
+        "type": "string"
+      }
+    },
+    "required": [
+      "name",
+      "version"
+    ],
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "1xkbe8xs9dzyc2c9zgknz7fa2y",
+    "signature": "--b1H-qRItbB6jG49R4AeyYuhNYmbNywyEiFzdXpAwIe3LxO4n7V6M8FaiUZ8_k7bY7F1NMPN2zhve0ferpLYJHi-Qx084Qt8OZyAeQ88fkXRg6R4K5PNgQEc-xAmxpq",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "1xkbe8xs9dzyc2c9zgknz7fa2y",
+      "signature": "--b1H-qRItbB6jG49R4AeyYuhNYmbNywyEiFzdXpAwIe3LxO4n7V6M8FaiUZ8_k7bY7F1NMPN2zhve0ferpLYJHi-Qx084Qt8OZyAeQ88fkXRg6R4K5PNgQEc-xAmxpq",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "363uzxd49bldt1bhf8w41wxgep",
+      "signature": "EGuSJuRryeeecIP5VcycAleD1LcZDfz3JyCQDKgmQtUiUrI4B7oeIcmzyzwi-JY6rCTwa8bcNYxgaT1lNkkfgUglpQug13mJPigxlVafr8HCvy6Ak9SIJUL3hLew5CvS",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ]
+}
