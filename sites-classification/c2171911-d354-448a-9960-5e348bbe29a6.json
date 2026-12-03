@@ -1,1 +1,38 @@
-{"criteria":[{"sld":"yahoo"},{"hostname":"msn.com"},{"hostname":"digg.com"},{"hostname":"aol.com"},{"hostname":"cnn.com"},{"hostname":"bbc.com"},{"hostname":"bbc.co.uk"},{"hostname":"nytimes.com"},{"hostname":"qq.com"},{"hostname":"sohu.com"}],"id":"c2171911-d354-448a-9960-5e348bbe29a6","last_modified":1539302789672,"type":"news-portal","weight":1}
+{
+  "criteria": [
+    {
+      "sld": "yahoo"
+    },
+    {
+      "hostname": "msn.com"
+    },
+    {
+      "hostname": "digg.com"
+    },
+    {
+      "hostname": "aol.com"
+    },
+    {
+      "hostname": "cnn.com"
+    },
+    {
+      "hostname": "bbc.com"
+    },
+    {
+      "hostname": "bbc.co.uk"
+    },
+    {
+      "hostname": "nytimes.com"
+    },
+    {
+      "hostname": "qq.com"
+    },
+    {
+      "hostname": "sohu.com"
+    }
+  ],
+  "id": "c2171911-d354-448a-9960-5e348bbe29a6",
+  "last_modified": 1539302789672,
+  "type": "news-portal",
+  "weight": 1
+}
