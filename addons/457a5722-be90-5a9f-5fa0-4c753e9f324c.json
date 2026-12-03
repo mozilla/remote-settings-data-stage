@@ -1,1 +1,23 @@
-{"blockID":"i482","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=938476","created":"2013-11-14T09:36:55Z","name":"Mozilla Security Pack (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on is malware that hijacks Facebook accounts."},"enabled":true,"guid":"brasilescapeeight@facebook.com","id":"457a5722-be90-5a9f-5fa0-4c753e9f324c","last_modified":1470403729988,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i482",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=938476",
+    "created": "2013-11-14T09:36:55Z",
+    "name": "Mozilla Security Pack (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is malware that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "brasilescapeeight@facebook.com",
+  "id": "457a5722-be90-5a9f-5fa0-4c753e9f324c",
+  "last_modified": 1470403729988,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

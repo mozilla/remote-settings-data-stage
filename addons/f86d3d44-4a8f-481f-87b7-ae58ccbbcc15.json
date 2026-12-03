@@ -1,1 +1,19 @@
-{"details":{"name":"emails","why":"bulk block from kinto - second attempt"},"enabled":true,"guid":"{f86d3d44-4a8f-481f-87b7-ae58ccbbcc15}","id":"f86d3d44-4a8f-481f-87b7-ae58ccbbcc15","last_modified":1588928156066,"schema":1588927301802,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "details": {
+    "name": "emails",
+    "why": "bulk block from kinto - second attempt"
+  },
+  "enabled": true,
+  "guid": "{f86d3d44-4a8f-481f-87b7-ae58ccbbcc15}",
+  "id": "f86d3d44-4a8f-481f-87b7-ae58ccbbcc15",
+  "last_modified": 1588928156066,
+  "schema": 1588927301802,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

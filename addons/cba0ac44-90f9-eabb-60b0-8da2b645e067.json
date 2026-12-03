@@ -1,1 +1,23 @@
-{"blockID":"i584","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=974104","created":"2014-05-22T11:07:00Z","name":"Web Check (Free Driver Scout bundle)","who":"All Firefox users who have these add-ons installed. If you wish to continue using these add-ons, you can enable them in the Add-ons Manager.","why":"Versions of this add-on are silently installed by the Free Driver Scout installer, in violation of our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{52b0f3db-f988-4788-b9dc-861d016f4487}","id":"cba0ac44-90f9-eabb-60b0-8da2b645e067","last_modified":1470403720774,"prefs":[],"versionRange":[{"maxVersion":"0.1.9999999","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i584",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=974104",
+    "created": "2014-05-22T11:07:00Z",
+    "name": "Web Check (Free Driver Scout bundle)",
+    "who": "All Firefox users who have these add-ons installed. If you wish to continue using these add-ons, you can enable them in the Add-ons Manager.",
+    "why": "Versions of this add-on are silently installed by the Free Driver Scout installer, in violation of our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{52b0f3db-f988-4788-b9dc-861d016f4487}",
+  "id": "cba0ac44-90f9-eabb-60b0-8da2b645e067",
+  "last_modified": 1470403720774,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "0.1.9999999",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i1078","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1240561","created":"2016-01-18T10:31:51Z","name":"Adobe Flash Player (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious extension that tries to pass itself for the Adobe Flash Player and hides itself in the Add-ons Manager."},"enabled":true,"guid":"/^(jid1-W4CLFIRExukJIFW@jetpack|jid1-W4CLFIRExukJIFW@jetpack_1|jid1-W3CLwrP[a-z]+@jetpack)$/","id":"b026fe67-ec77-a240-2fa1-e78f581a6fe4","last_modified":1470403724955,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1078",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1240561",
+    "created": "2016-01-18T10:31:51Z",
+    "name": "Adobe Flash Player (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious extension that tries to pass itself for the Adobe Flash Player and hides itself in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "/^(jid1-W4CLFIRExukJIFW@jetpack|jid1-W4CLFIRExukJIFW@jetpack_1|jid1-W3CLwrP[a-z]+@jetpack)$/",
+  "id": "b026fe67-ec77-a240-2fa1-e78f581a6fe4",
+  "last_modified": 1470403724955,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

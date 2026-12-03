@@ -1,1 +1,24 @@
-{"blockID":"i59","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=723683","created":"2012-02-02T16:32:15Z","name":"Ghost Viewer (malware)","who":"All Firefox users who have installed this add-on.","why":"Malicious add-on that automatically posts to Facebook."},"enabled":true,"guid":"ghostviewer@youtube2.com","id":"06dfe833-8c3d-90ee-3aa8-37c3c28f7c56","last_modified":1483004193944,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i59",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=723683",
+    "created": "2012-02-02T16:32:15Z",
+    "name": "Ghost Viewer (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "Malicious add-on that automatically posts to Facebook."
+  },
+  "enabled": true,
+  "guid": "ghostviewer@youtube2.com",
+  "id": "06dfe833-8c3d-90ee-3aa8-37c3c28f7c56",
+  "last_modified": 1483004193944,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

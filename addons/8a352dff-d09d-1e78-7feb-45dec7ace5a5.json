@@ -1,1 +1,24 @@
-{"blockID":"i104","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=763065","created":"2012-06-08T14:33:31Z","name":"Play Now (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious add-on that inserts scripts into Facebook and hijacks the user's session.\r\n"},"enabled":true,"guid":"yasd@youasdr3.com","id":"8a352dff-d09d-1e78-7feb-45dec7ace5a5","last_modified":1483004197687,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i104",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=763065",
+    "created": "2012-06-08T14:33:31Z",
+    "name": "Play Now (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious add-on that inserts scripts into Facebook and hijacks the user's session.\r\n"
+  },
+  "enabled": true,
+  "guid": "yasd@youasdr3.com",
+  "id": "8a352dff-d09d-1e78-7feb-45dec7ace5a5",
+  "last_modified": 1483004197687,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i352","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=872211","created":"2013-05-14T13:42:04Z","name":"SQLlite Addon (malware)","who":"All Firefox users who have this add-on installed.","why":"Uses a deceptive name and injects ads into pages without user consent."},"enabled":true,"guid":"vpyekkifgv@vpyekkifgv.org","id":"8fd981ab-7ee0-e367-d804-0efe29d63178","last_modified":1470403763146,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i352",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=872211",
+    "created": "2013-05-14T13:42:04Z",
+    "name": "SQLlite Addon (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "Uses a deceptive name and injects ads into pages without user consent."
+  },
+  "enabled": true,
+  "guid": "vpyekkifgv@vpyekkifgv.org",
+  "id": "8fd981ab-7ee0-e367-d804-0efe29d63178",
+  "last_modified": 1470403763146,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

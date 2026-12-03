@@ -1,1 +1,23 @@
-{"blockID":"i754","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1080850","created":"2014-10-17T16:27:32Z","name":"AdvanceElite","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"This add-on is silently installed into users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{bb7b7a60-f574-47c2-8a0b-4c56f2da9802}","id":"f222ceb2-9b69-89d1-8dce-042d8131a12e","last_modified":1470403721349,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i754",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1080850",
+    "created": "2014-10-17T16:27:32Z",
+    "name": "AdvanceElite",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "This add-on is silently installed into users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{bb7b7a60-f574-47c2-8a0b-4c56f2da9802}",
+  "id": "f222ceb2-9b69-89d1-8dce-042d8131a12e",
+  "last_modified": 1470403721349,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

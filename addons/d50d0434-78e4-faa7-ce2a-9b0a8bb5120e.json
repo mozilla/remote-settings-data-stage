@@ -1,1 +1,23 @@
-{"blockID":"i340","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=867156","created":"2013-04-30T07:44:09Z","name":"Cache Manager (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious add-on that logs keyboard input and sends it to a remote server."},"enabled":true,"guid":"chiang@programmer.net","id":"d50d0434-78e4-faa7-ce2a-9b0a8bb5120e","last_modified":1470403726476,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i340",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=867156",
+    "created": "2013-04-30T07:44:09Z",
+    "name": "Cache Manager (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious add-on that logs keyboard input and sends it to a remote server."
+  },
+  "enabled": true,
+  "guid": "chiang@programmer.net",
+  "id": "d50d0434-78e4-faa7-ce2a-9b0a8bb5120e",
+  "last_modified": 1470403726476,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

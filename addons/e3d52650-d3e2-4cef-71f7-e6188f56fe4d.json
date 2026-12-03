@@ -1,1 +1,23 @@
-{"blockID":"i856","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1130323","created":"2015-02-09T15:51:11Z","name":"AdvanceElite (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed and performs unwanted actions, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"/^({94d62e35-4b43-494c-bf52-ba5935df36ef}|firefox@advanceelite\\.com|{bb7b7a60-f574-47c2-8a0b-4c56f2da9802})$/","id":"e3d52650-d3e2-4cef-71f7-e6188f56fe4d","last_modified":1470403720184,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i856",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1130323",
+    "created": "2015-02-09T15:51:11Z",
+    "name": "AdvanceElite (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed and performs unwanted actions, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "/^({94d62e35-4b43-494c-bf52-ba5935df36ef}|firefox@advanceelite\\.com|{bb7b7a60-f574-47c2-8a0b-4c56f2da9802})$/",
+  "id": "e3d52650-d3e2-4cef-71f7-e6188f56fe4d",
+  "last_modified": 1470403720184,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

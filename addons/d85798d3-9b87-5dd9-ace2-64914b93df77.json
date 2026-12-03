@@ -1,1 +1,23 @@
-{"blockID":"i576","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=997986","created":"2014-04-22T14:34:42Z","name":"Facebook Service Pack (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on is malware that hijacks Facebook user accounts and sends spam on the user's behalf."},"enabled":true,"guid":"newmoz@facebook.com","id":"d85798d3-9b87-5dd9-ace2-64914b93df77","last_modified":1470403719336,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i576",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=997986",
+    "created": "2014-04-22T14:34:42Z",
+    "name": "Facebook Service Pack (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is malware that hijacks Facebook user accounts and sends spam on the user's behalf."
+  },
+  "enabled": true,
+  "guid": "newmoz@facebook.com",
+  "id": "d85798d3-9b87-5dd9-ace2-64914b93df77",
+  "last_modified": 1470403719336,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

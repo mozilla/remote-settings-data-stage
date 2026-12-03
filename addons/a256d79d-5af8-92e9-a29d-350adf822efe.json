@@ -1,1 +1,24 @@
-{"blockID":"i12","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=542081","created":"2010-02-05T15:01:27Z","name":"Master File (malware)","who":"All users of this add-on for all Mozilla applications.","why":"This add-on is malware and attempts to install a Trojan on the user's computer."},"enabled":true,"guid":"masterfiler@gmail.com","id":"a256d79d-5af8-92e9-a29d-350adf822efe","last_modified":1483004193526,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i12",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=542081",
+    "created": "2010-02-05T15:01:27Z",
+    "name": "Master File (malware)",
+    "who": "All users of this add-on for all Mozilla applications.",
+    "why": "This add-on is malware and attempts to install a Trojan on the user's computer."
+  },
+  "enabled": true,
+  "guid": "masterfiler@gmail.com",
+  "id": "a256d79d-5af8-92e9-a29d-350adf822efe",
+  "last_modified": 1483004193526,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i495","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=945426","created":"2013-12-02T15:09:42Z","name":"Facebook Security Service (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious Firefox extension that uses a deceptive name and hijacks users' Facebook accounts."},"enabled":true,"guid":"kallow@facebook.com","id":"1a2c37a9-e7cc-2d03-2043-098d36b8aca2","last_modified":1470403724023,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i495",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=945426",
+    "created": "2013-12-02T15:09:42Z",
+    "name": "Facebook Security Service (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious Firefox extension that uses a deceptive name and hijacks users' Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "kallow@facebook.com",
+  "id": "1a2c37a9-e7cc-2d03-2043-098d36b8aca2",
+  "last_modified": 1470403724023,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

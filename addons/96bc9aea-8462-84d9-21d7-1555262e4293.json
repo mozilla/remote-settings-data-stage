@@ -1,1 +1,24 @@
-{"blockID":"i1183","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1272222","created":"2016-10-13T07:33:47Z","name":"BlocklistCosminAndroid7","who":"123123123123","why":"13123123123"},"enabled":true,"guid":"{649185e7-5493-4478-a484-3b455784698d}","id":"96bc9aea-8462-84d9-21d7-1555262e4293","last_modified":1483004193978,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"1.0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i1183",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1272222",
+    "created": "2016-10-13T07:33:47Z",
+    "name": "BlocklistCosminAndroid7",
+    "who": "123123123123",
+    "why": "13123123123"
+  },
+  "enabled": true,
+  "guid": "{649185e7-5493-4478-a484-3b455784698d}",
+  "id": "96bc9aea-8462-84d9-21d7-1555262e4293",
+  "last_modified": 1483004193978,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "1.0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

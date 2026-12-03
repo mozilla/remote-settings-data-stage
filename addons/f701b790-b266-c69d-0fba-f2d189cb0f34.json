@@ -1,1 +1,23 @@
-{"blockID":"i680","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=979856","created":"2014-08-01T16:34:01Z","name":"Trusted Shopper","who":"All Firefox users who have this add-on installed. Users who wish to continue using this add-on can enable it in the Add-ons Manager.","why":"This add-on is silently installed into user's systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"jid1-bKSXgRwy1UQeRA@jetpack","id":"f701b790-b266-c69d-0fba-f2d189cb0f34","last_modified":1470403719988,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i680",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=979856",
+    "created": "2014-08-01T16:34:01Z",
+    "name": "Trusted Shopper",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using this add-on can enable it in the Add-ons Manager.",
+    "why": "This add-on is silently installed into user's systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "jid1-bKSXgRwy1UQeRA@jetpack",
+  "id": "f701b790-b266-c69d-0fba-f2d189cb0f34",
+  "last_modified": 1470403719988,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

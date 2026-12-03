@@ -1,1 +1,24 @@
-{"blockID":"i1158","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=838845","created":"2016-10-11T07:22:41Z","name":"Add-on with GUID","who":"testing","why":"testing"},"enabled":true,"guid":"{c75c406e-ab73-11d8-be73-000a95be3b12}","id":"64eebef2-e974-0076-88a6-e82dc9e62234","last_modified":1480331337503,"prefs":[],"schema":1480331335778,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i1158",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=838845",
+    "created": "2016-10-11T07:22:41Z",
+    "name": "Add-on with GUID",
+    "who": "testing",
+    "why": "testing"
+  },
+  "enabled": true,
+  "guid": "{c75c406e-ab73-11d8-be73-000a95be3b12}",
+  "id": "64eebef2-e974-0076-88a6-e82dc9e62234",
+  "last_modified": 1480331337503,
+  "prefs": [],
+  "schema": 1480331335778,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i539","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=963826","created":"2014-01-28T14:00:30Z","name":"ScorpionSaver","who":"All Firefox users who have this add-on installed. If you wish to continue using this add-on, you can enable it in the Add-ons Manager.","why":"This add-on is being silently installed, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>"},"enabled":true,"guid":"ScorpionSaver@jetpack","id":"3499c968-6e8b-37f1-5f6e-2384807c2a6d","last_modified":1470403726575,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i539",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=963826",
+    "created": "2014-01-28T14:00:30Z",
+    "name": "ScorpionSaver",
+    "who": "All Firefox users who have this add-on installed. If you wish to continue using this add-on, you can enable it in the Add-ons Manager.",
+    "why": "This add-on is being silently installed, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>"
+  },
+  "enabled": true,
+  "guid": "ScorpionSaver@jetpack",
+  "id": "3499c968-6e8b-37f1-5f6e-2384807c2a6d",
+  "last_modified": 1470403726575,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

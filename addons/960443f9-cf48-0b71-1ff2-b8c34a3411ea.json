@@ -1,1 +1,24 @@
-{"blockID":"i86","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=748993","created":"2012-04-25T16:33:21Z","name":"Mukemmel Face+","who":"All Firefox users who have this add-on installed.","why":"This add-on injects scripts into Facebook and performs malicious activity."},"enabled":true,"guid":"{45147e67-4020-47e2-8f7a-55464fb535aa}","id":"960443f9-cf48-0b71-1ff2-b8c34a3411ea","last_modified":1483003938518,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i86",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=748993",
+    "created": "2012-04-25T16:33:21Z",
+    "name": "Mukemmel Face+",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on injects scripts into Facebook and performs malicious activity."
+  },
+  "enabled": true,
+  "guid": "{45147e67-4020-47e2-8f7a-55464fb535aa}",
+  "id": "960443f9-cf48-0b71-1ff2-b8c34a3411ea",
+  "last_modified": 1483003938518,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

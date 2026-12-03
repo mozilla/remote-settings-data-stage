@@ -1,1 +1,30 @@
-{"blockID":"i2","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=408445","created":"2011-03-31T16:28:25Z","name":"Free Download Manager","who":"Users of Firefox 3 and later with versions 1.0 through 1.3.1 of Free Download Manager","why":"This add-on causes a high volume of crashes."},"enabled":true,"guid":"fdm_ffext@freedownloadmanager.org","id":"fc46f8e7-0489-b90f-a373-d93109479ca5","last_modified":1483004197653,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"1.3.1","minVersion":"1.0","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"3.0a1"}]}]}
+{
+  "blockID": "i2",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=408445",
+    "created": "2011-03-31T16:28:25Z",
+    "name": "Free Download Manager",
+    "who": "Users of Firefox 3 and later with versions 1.0 through 1.3.1 of Free Download Manager",
+    "why": "This add-on causes a high volume of crashes."
+  },
+  "enabled": true,
+  "guid": "fdm_ffext@freedownloadmanager.org",
+  "id": "fc46f8e7-0489-b90f-a373-d93109479ca5",
+  "last_modified": 1483004197653,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "1.3.1",
+      "minVersion": "1.0",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "3.0a1"
+        }
+      ]
+    }
+  ]
+}

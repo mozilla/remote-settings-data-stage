@@ -1,1 +1,23 @@
-{"blockID":"i503","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=947384","created":"2013-12-06T11:58:38Z","name":"XUL Cache (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious extension that uses a deceptive name to stay in users' systems."},"enabled":true,"guid":"{9CE11043-9A15-4207-A565-0C94C42D590D}","id":"dcdae267-8d3a-5671-dff2-f960febbbb20","last_modified":1470403724988,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i503",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=947384",
+    "created": "2013-12-06T11:58:38Z",
+    "name": "XUL Cache (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious extension that uses a deceptive name to stay in users' systems."
+  },
+  "enabled": true,
+  "guid": "{9CE11043-9A15-4207-A565-0C94C42D590D}",
+  "id": "dcdae267-8d3a-5671-dff2-f960febbbb20",
+  "last_modified": 1470403724988,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

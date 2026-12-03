@@ -1,1 +1,29 @@
-{"blockID":"i1056","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1225639","created":"2015-11-17T14:03:05Z","name":"Skype Click to Call","who":"All users who have this add-on installed in Firefox 43 and above. User who wish to continue using this add-on can enable it in the Add-ons Manager.","why":"This add-on is associated with frequent shutdown crashes in Firefox."},"enabled":true,"guid":"{82AF8DCA-6DE9-405D-BD5E-43525BDAD38A}","id":"484f8386-c415-7499-a8a0-f4e16f5a142f","last_modified":1470403720952,"prefs":[],"versionRange":[{"maxVersion":"7.5.0.9082","minVersion":"0","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"43.0a1"}]}]}
+{
+  "blockID": "i1056",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1225639",
+    "created": "2015-11-17T14:03:05Z",
+    "name": "Skype Click to Call",
+    "who": "All users who have this add-on installed in Firefox 43 and above. User who wish to continue using this add-on can enable it in the Add-ons Manager.",
+    "why": "This add-on is associated with frequent shutdown crashes in Firefox."
+  },
+  "enabled": true,
+  "guid": "{82AF8DCA-6DE9-405D-BD5E-43525BDAD38A}",
+  "id": "484f8386-c415-7499-a8a0-f4e16f5a142f",
+  "last_modified": 1470403720952,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "7.5.0.9082",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "43.0a1"
+        }
+      ]
+    }
+  ]
+}

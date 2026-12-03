@@ -1,1 +1,23 @@
-{"blockID":"i324","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=841791","created":"2013-03-22T14:48:00Z","name":"Flash Player (malware)","who":"All users who have this add-on installed.","why":"This extension is malware, installed pretending to be the Flash Player plugin."},"enabled":true,"guid":"/^((34qEOefiyYtRJT@IM5Munavn\\.com)|(Mro5Fm1Qgrmq7B@ByrE69VQfZvZdeg\\.com)|(KtoY3KGxrCe5ie@yITPUzbBtsHWeCdPmGe\\.com)|(9NgIdLK5Dq4ZMwmRo6zk@FNt2GCCLGyUuOD\\.com)|(NNux7bWWW@RBWyXdnl6VGls3WAwi\\.com)|(E3wI2n@PEHTuuNVu\\.com)|(2d3VuWrG6JHBXbQdbr@3BmSnQL\\.com))$/","id":"5be3a399-af3e-644e-369d-628273b3fdc2","last_modified":1470403721316,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i324",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=841791",
+    "created": "2013-03-22T14:48:00Z",
+    "name": "Flash Player (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This extension is malware, installed pretending to be the Flash Player plugin."
+  },
+  "enabled": true,
+  "guid": "/^((34qEOefiyYtRJT@IM5Munavn\\.com)|(Mro5Fm1Qgrmq7B@ByrE69VQfZvZdeg\\.com)|(KtoY3KGxrCe5ie@yITPUzbBtsHWeCdPmGe\\.com)|(9NgIdLK5Dq4ZMwmRo6zk@FNt2GCCLGyUuOD\\.com)|(NNux7bWWW@RBWyXdnl6VGls3WAwi\\.com)|(E3wI2n@PEHTuuNVu\\.com)|(2d3VuWrG6JHBXbQdbr@3BmSnQL\\.com))$/",
+  "id": "5be3a399-af3e-644e-369d-628273b3fdc2",
+  "last_modified": 1470403721316,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

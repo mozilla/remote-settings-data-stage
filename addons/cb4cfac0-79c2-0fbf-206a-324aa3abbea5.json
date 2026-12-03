@@ -1,1 +1,23 @@
-{"blockID":"i1050","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1220461","created":"2015-11-02T14:53:21Z","name":"Trace Video (malware)","who":"All users who have this add-on installed.","why":"This is a malicious add-on that poses as a video update and hijacks Facebook accounts."},"enabled":true,"guid":"87aukfkausiopoawjsuifhasefgased278djasi@jetpack","id":"cb4cfac0-79c2-0fbf-206a-324aa3abbea5","last_modified":1470403723138,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1050",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1220461",
+    "created": "2015-11-02T14:53:21Z",
+    "name": "Trace Video (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that poses as a video update and hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "87aukfkausiopoawjsuifhasefgased278djasi@jetpack",
+  "id": "cb4cfac0-79c2-0fbf-206a-324aa3abbea5",
+  "last_modified": 1470403723138,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

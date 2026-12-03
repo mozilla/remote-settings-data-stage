@@ -1,1 +1,24 @@
-{"blockID":"i108","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=766852","created":"2012-06-21T09:24:11Z","name":"Aplicativo (malware)","who":"All Firefox user who have this add-on installed.","why":"This is malware disguised as an Adobe product. It spams Facebook pages."},"enabled":true,"guid":"{28bfb930-7620-11e1-b0c4-0800200c9a66}","id":"908dc4fb-ebc9-cea1-438f-55e4507ba834","last_modified":1483003935055,"prefs":[],"schema":1483003923848,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i108",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=766852",
+    "created": "2012-06-21T09:24:11Z",
+    "name": "Aplicativo (malware)",
+    "who": "All Firefox user who have this add-on installed.",
+    "why": "This is malware disguised as an Adobe product. It spams Facebook pages."
+  },
+  "enabled": true,
+  "guid": "{28bfb930-7620-11e1-b0c4-0800200c9a66}",
+  "id": "908dc4fb-ebc9-cea1-438f-55e4507ba834",
+  "last_modified": 1483003935055,
+  "prefs": [],
+  "schema": 1483003923848,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

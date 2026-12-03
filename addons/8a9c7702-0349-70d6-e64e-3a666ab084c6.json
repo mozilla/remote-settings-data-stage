@@ -1,1 +1,26 @@
-{"blockID":"i770","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1088726","created":"2014-10-30T14:52:52Z","name":"Astrmenda Search","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed and is considered malware, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{8dc5c42e-9204-2a64-8b97-fa94ff8a241f}","id":"8a9c7702-0349-70d6-e64e-3a666ab084c6","last_modified":1470403726264,"prefs":["browser.startup.homepage","browser.search.defaultenginename"],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i770",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1088726",
+    "created": "2014-10-30T14:52:52Z",
+    "name": "Astrmenda Search",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed and is considered malware, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{8dc5c42e-9204-2a64-8b97-fa94ff8a241f}",
+  "id": "8a9c7702-0349-70d6-e64e-3a666ab084c6",
+  "last_modified": 1470403726264,
+  "prefs": [
+    "browser.startup.homepage",
+    "browser.search.defaultenginename"
+  ],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

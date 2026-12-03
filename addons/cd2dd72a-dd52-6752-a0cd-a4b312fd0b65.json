@@ -1,1 +1,24 @@
-{"blockID":"i52","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=719296","created":"2012-01-19T08:26:35Z","name":"Youtube player (malware)","who":"All Firefox users that have this add-on installed.","why":"This add-on poses as a YouTube player while posting spam into Facebook account."},"enabled":true,"guid":"ff-ext@youtube","id":"cd2dd72a-dd52-6752-a0cd-a4b312fd0b65","last_modified":1483003934879,"prefs":[],"schema":1483003923848,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i52",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=719296",
+    "created": "2012-01-19T08:26:35Z",
+    "name": "Youtube player (malware)",
+    "who": "All Firefox users that have this add-on installed.",
+    "why": "This add-on poses as a YouTube player while posting spam into Facebook account."
+  },
+  "enabled": true,
+  "guid": "ff-ext@youtube",
+  "id": "cd2dd72a-dd52-6752-a0cd-a4b312fd0b65",
+  "last_modified": 1483003934879,
+  "prefs": [],
+  "schema": 1483003923848,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

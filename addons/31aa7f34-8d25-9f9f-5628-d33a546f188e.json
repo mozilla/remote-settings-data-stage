@@ -1,1 +1,24 @@
-{"blockID":"i1159","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1307861","created":"2016-10-11T08:06:32Z","name":"BlocklistMadalin01","who":"test","why":"test"},"enabled":true,"guid":"{11b3cb1c-4750-41c0-846d-dc6e657f8e4b}","id":"31aa7f34-8d25-9f9f-5628-d33a546f188e","last_modified":1483004193700,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"1.0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i1159",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1307861",
+    "created": "2016-10-11T08:06:32Z",
+    "name": "BlocklistMadalin01",
+    "who": "test",
+    "why": "test"
+  },
+  "enabled": true,
+  "guid": "{11b3cb1c-4750-41c0-846d-dc6e657f8e4b}",
+  "id": "31aa7f34-8d25-9f9f-5628-d33a546f188e",
+  "last_modified": 1483004193700,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "1.0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i115","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=779014","created":"2012-08-01T13:53:00Z","name":"Adobe Flash Player (malware)","who":"All Firefox users who have this add-on installed.","why":"This extension is malware that is installed under false pretenses, and it conducts attacks against certain video websites."},"enabled":true,"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","id":"aef9312d-5f2e-a44d-464d-6113394148e3","last_modified":1470403726979,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i115",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=779014",
+    "created": "2012-08-01T13:53:00Z",
+    "name": "Adobe Flash Player (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This extension is malware that is installed under false pretenses, and it conducts attacks against certain video websites."
+  },
+  "enabled": true,
+  "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+  "id": "aef9312d-5f2e-a44d-464d-6113394148e3",
+  "last_modified": 1470403726979,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i1119","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1242721","created":"2016-01-25T13:31:43Z","name":"test.org add-ons (malware)","who":"All users who have these add-ons installed.","why":"These add-ons are malicious, or at least attempts at being malicious, using misleading names and including risky code."},"enabled":true,"guid":"/^(test3@test.org|test2@test.org|test@test.org|support@mozilla.org)$/","id":"afd2a0d7-b050-44c9-4e45-b63696d9b22f","last_modified":1470403720645,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1119",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1242721",
+    "created": "2016-01-25T13:31:43Z",
+    "name": "test.org add-ons (malware)",
+    "who": "All users who have these add-ons installed.",
+    "why": "These add-ons are malicious, or at least attempts at being malicious, using misleading names and including risky code."
+  },
+  "enabled": true,
+  "guid": "/^(test3@test.org|test2@test.org|test@test.org|support@mozilla.org)$/",
+  "id": "afd2a0d7-b050-44c9-4e45-b63696d9b22f",
+  "last_modified": 1470403720645,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

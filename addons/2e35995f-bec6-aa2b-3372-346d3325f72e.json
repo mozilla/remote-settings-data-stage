@@ -1,1 +1,23 @@
-{"blockID":"i338","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=844979","created":"2013-04-24T11:30:28Z","name":"DataMngr (malware)","who":"All Firefox users who have this add-on installed.","why":"This extension overrides search settings, and monitors any further changes done to them so that they can be reverted. This violates our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">add-on guidelines</a>."},"enabled":true,"guid":"{1FD91A9C-410C-4090-BBCC-55D3450EF433}","id":"2e35995f-bec6-aa2b-3372-346d3325f72e","last_modified":1470403720219,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i338",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=844979",
+    "created": "2013-04-24T11:30:28Z",
+    "name": "DataMngr (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This extension overrides search settings, and monitors any further changes done to them so that they can be reverted. This violates our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">add-on guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{1FD91A9C-410C-4090-BBCC-55D3450EF433}",
+  "id": "2e35995f-bec6-aa2b-3372-346d3325f72e",
+  "last_modified": 1470403720219,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,20 @@
-{"details":{"bug":"","name":"testing\r\n\r\nediting after the legacy submit switch has been re-enabled","why":"VERSION RANGE EDITED IN KINTO\nVERSION 0.10.3 SHOULD BE UNBLOCKED\nVERSION 0.10.4 OR HIGHER SHOULD BE BLOCKED\nBLOCKLIST V2 AND V3 E2E"},"enabled":true,"guid":"trackmenot@mrl.nyu.edu","id":"lexakinto","last_modified":1589533298802,"prefs":[],"schema":1589459713918,"versionRange":[{"maxVersion":"*","minVersion":"0.10.4","severity":3}]}
+{
+  "details": {
+    "bug": "",
+    "name": "testing\r\n\r\nediting after the legacy submit switch has been re-enabled",
+    "why": "VERSION RANGE EDITED IN KINTO\nVERSION 0.10.3 SHOULD BE UNBLOCKED\nVERSION 0.10.4 OR HIGHER SHOULD BE BLOCKED\nBLOCKLIST V2 AND V3 E2E"
+  },
+  "enabled": true,
+  "guid": "trackmenot@mrl.nyu.edu",
+  "id": "lexakinto",
+  "last_modified": 1589533298802,
+  "prefs": [],
+  "schema": 1589459713918,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0.10.4",
+      "severity": 3
+    }
+  ]
+}

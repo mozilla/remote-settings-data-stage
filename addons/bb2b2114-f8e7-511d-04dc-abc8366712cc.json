@@ -1,1 +1,23 @@
-{"blockID":"i706","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1053469","created":"2014-08-27T14:50:32Z","name":"The Fox, Only Better (malicious versions)","who":"All Firefox users who have any of these versions of the add-on installed.","why":"Certain versions of The Fox, Only Better weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."},"enabled":true,"guid":"thefoxonlybetter@quicksaver","id":"bb2b2114-f8e7-511d-04dc-abc8366712cc","last_modified":1470403727767,"prefs":[],"versionRange":[{"maxVersion":"1.6.160","minVersion":"1.6.160","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i706",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1053469",
+    "created": "2014-08-27T14:50:32Z",
+    "name": "The Fox, Only Better (malicious versions)",
+    "who": "All Firefox users who have any of these versions of the add-on installed.",
+    "why": "Certain versions of The Fox, Only Better weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."
+  },
+  "enabled": true,
+  "guid": "thefoxonlybetter@quicksaver",
+  "id": "bb2b2114-f8e7-511d-04dc-abc8366712cc",
+  "last_modified": 1470403727767,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "1.6.160",
+      "minVersion": "1.6.160",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

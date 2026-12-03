@@ -1,1 +1,26 @@
-{"blockID":"i708","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1047102","created":"2014-09-02T16:29:08Z","name":"Astromenda New Tab","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"This add-on is silently installed and changes homepage and search settings without the user's consent, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{849ded12-59e9-4dae-8f86-918b70d213dc}","id":"a319bfee-464f-1c33-61ad-738c52842fbd","last_modified":1470403723285,"prefs":["browser.startup.homepage","browser.search.defaultenginename"],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i708",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1047102",
+    "created": "2014-09-02T16:29:08Z",
+    "name": "Astromenda New Tab",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "This add-on is silently installed and changes homepage and search settings without the user's consent, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{849ded12-59e9-4dae-8f86-918b70d213dc}",
+  "id": "a319bfee-464f-1c33-61ad-738c52842fbd",
+  "last_modified": 1470403723285,
+  "prefs": [
+    "browser.startup.homepage",
+    "browser.search.defaultenginename"
+  ],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

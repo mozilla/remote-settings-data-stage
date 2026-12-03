@@ -1,1 +1,24 @@
-{"blockID":"i68","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=722526","created":"2012-02-21T13:55:10Z","name":"Flash Update (malware)","who":"All Firefox users who have this add-on installed.","why":"Add-on is malware, installed under false pretenses."},"enabled":true,"guid":"flashupdate@adobe.com","id":"1ba5b46e-790d-5af2-9580-a5f1e6e65522","last_modified":1483003935468,"prefs":[],"schema":1483003923848,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i68",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=722526",
+    "created": "2012-02-21T13:55:10Z",
+    "name": "Flash Update (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "Add-on is malware, installed under false pretenses."
+  },
+  "enabled": true,
+  "guid": "flashupdate@adobe.com",
+  "id": "1ba5b46e-790d-5af2-9580-a5f1e6e65522",
+  "last_modified": 1483003935468,
+  "prefs": [],
+  "schema": 1483003923848,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

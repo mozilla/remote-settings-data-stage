@@ -1,1 +1,23 @@
-{"blockID":"i570","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=990291","created":"2014-03-31T16:17:27Z","name":"SmileysWeLove","who":"All Firefox users who have this add-on installed. Those who wish to continue using it can enable it in the Add-ons Manager.","why":"This add-on is silently installed, reverts settings changes to enforce its own, and is also causing stability problems in Firefox, all in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"jid1-vW9nopuIAJiRHw@jetpack","id":"bf2abd66-f910-650e-89aa-cd1d5c2f8a89","last_modified":1470403723154,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i570",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=990291",
+    "created": "2014-03-31T16:17:27Z",
+    "name": "SmileysWeLove",
+    "who": "All Firefox users who have this add-on installed. Those who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "This add-on is silently installed, reverts settings changes to enforce its own, and is also causing stability problems in Firefox, all in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "jid1-vW9nopuIAJiRHw@jetpack",
+  "id": "bf2abd66-f910-650e-89aa-cd1d5c2f8a89",
+  "last_modified": 1470403723154,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

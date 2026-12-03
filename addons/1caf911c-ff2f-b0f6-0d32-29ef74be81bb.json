@@ -1,1 +1,23 @@
-{"blockID":"i346","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=867333","created":"2013-05-06T17:06:06Z","name":"Startnow","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed, violating our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>. Also, it doesn't reset its settings changes on uninstall.\r\n\r\nUsers who wish to continue using this add-on can enable it in the Add-ons Manager."},"enabled":true,"guid":"{a6e67e6f-8615-4fe0-a599-34a73fc3fba5}","id":"1caf911c-ff2f-b0f6-0d32-29ef74be81bb","last_modified":1470403728430,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i346",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=867333",
+    "created": "2013-05-06T17:06:06Z",
+    "name": "Startnow",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed, violating our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>. Also, it doesn't reset its settings changes on uninstall.\r\n\r\nUsers who wish to continue using this add-on can enable it in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "{a6e67e6f-8615-4fe0-a599-34a73fc3fba5}",
+  "id": "1caf911c-ff2f-b0f6-0d32-29ef74be81bb",
+  "last_modified": 1470403728430,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

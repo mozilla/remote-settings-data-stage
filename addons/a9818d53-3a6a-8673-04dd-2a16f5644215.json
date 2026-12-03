@@ -1,1 +1,30 @@
-{"blockID":"i4","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=441649","created":"2008-07-08T10:23:31Z","name":"Crawler Toolbar","who":"Users of Firefox 3 and later with version 1.2 of Crawler Toolbar","why":"This add-on causes a high volume of crashes."},"enabled":true,"guid":"{4B3803EA-5230-4DC3-A7FC-33638F3D3542}","id":"a9818d53-3a6a-8673-04dd-2a16f5644215","last_modified":1483004193807,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"1.2","minVersion":"1.2","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"3.0a1"}]}]}
+{
+  "blockID": "i4",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=441649",
+    "created": "2008-07-08T10:23:31Z",
+    "name": "Crawler Toolbar",
+    "who": "Users of Firefox 3 and later with version 1.2 of Crawler Toolbar",
+    "why": "This add-on causes a high volume of crashes."
+  },
+  "enabled": true,
+  "guid": "{4B3803EA-5230-4DC3-A7FC-33638F3D3542}",
+  "id": "a9818d53-3a6a-8673-04dd-2a16f5644215",
+  "last_modified": 1483004193807,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "1.2",
+      "minVersion": "1.2",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "3.0a1"
+        }
+      ]
+    }
+  ]
+}

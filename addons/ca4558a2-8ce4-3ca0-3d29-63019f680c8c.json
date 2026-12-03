@@ -1,1 +1,23 @@
-{"blockID":"i786","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1073810","created":"2014-11-18T12:33:13Z","name":"FF-Plugin","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed into users' systems. It uses very unsafe practices to load its code, and leaks information of all web browsing activity. These are all violations of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{63eb5ed4-e1b3-47ec-a253-f8462f205350}","id":"ca4558a2-8ce4-3ca0-3d29-63019f680c8c","last_modified":1470403726460,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i786",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1073810",
+    "created": "2014-11-18T12:33:13Z",
+    "name": "FF-Plugin",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed into users' systems. It uses very unsafe practices to load its code, and leaks information of all web browsing activity. These are all violations of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{63eb5ed4-e1b3-47ec-a253-f8462f205350}",
+  "id": "ca4558a2-8ce4-3ca0-3d29-63019f680c8c",
+  "last_modified": 1470403726460,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

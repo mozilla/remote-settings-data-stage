@@ -1,1 +1,30 @@
-{"blockID":"i46","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=712369","created":"2011-12-20T11:38:17Z","name":"Nectar Search Toolbar","who":"Users of all versions of Nectar Search Toolbar in Firefox 9.","why":"This add-on causes crashes and other stability issues in Firefox."},"enabled":true,"guid":"{841468a1-d7f4-4bd3-84e6-bb0f13a06c64}","id":"b660dabd-0dc0-a55c-4b86-416080b345d9","last_modified":1483003935226,"prefs":[],"schema":1483003923848,"versionRange":[{"maxVersion":"*","minVersion":"0.1","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"9.0","minVersion":"9.0a1"}]}]}
+{
+  "blockID": "i46",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=712369",
+    "created": "2011-12-20T11:38:17Z",
+    "name": "Nectar Search Toolbar",
+    "who": "Users of all versions of Nectar Search Toolbar in Firefox 9.",
+    "why": "This add-on causes crashes and other stability issues in Firefox."
+  },
+  "enabled": true,
+  "guid": "{841468a1-d7f4-4bd3-84e6-bb0f13a06c64}",
+  "id": "b660dabd-0dc0-a55c-4b86-416080b345d9",
+  "last_modified": 1483003935226,
+  "prefs": [],
+  "schema": 1483003923848,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0.1",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "9.0",
+          "minVersion": "9.0a1"
+        }
+      ]
+    }
+  ]
+}

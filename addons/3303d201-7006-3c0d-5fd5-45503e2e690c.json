@@ -1,1 +1,23 @@
-{"blockID":"i501","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=946420","created":"2013-12-04T15:34:32Z","name":"Video Plugin Facebook (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious Firefox extension that uses a deceptive name and hijacks users' Facebook accounts."},"enabled":true,"guid":"xivars@aol.com","id":"3303d201-7006-3c0d-5fd5-45503e2e690c","last_modified":1470403720726,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i501",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=946420",
+    "created": "2013-12-04T15:34:32Z",
+    "name": "Video Plugin Facebook (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious Firefox extension that uses a deceptive name and hijacks users' Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "xivars@aol.com",
+  "id": "3303d201-7006-3c0d-5fd5-45503e2e690c",
+  "last_modified": 1470403720726,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

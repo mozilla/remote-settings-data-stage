@@ -1,1 +1,24 @@
-{"blockID":"i72","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=729614","created":"2012-03-08T13:19:56Z","name":"McAfee Site Advisor","who":"All Firefox users who have installed the McAfee Site Advisor on Windows and have a version older than 3.4.1.195.\r\nVersions 3.4.1.195 and above should be unaffected by this block.","why":"Versions of the McAfee Site Advisor extension older than 3.4.1.195 have a major memory leak problem that can make Firefox consume large amounts of memory and possibly crash after extensive use. All users should upgrade their McAfee software to the latest available version, which fixes the memory leak and isn't affected by this block."},"enabled":true,"guid":"{4ED1F68A-5463-4931-9384-8FFF5ED91D92}","id":"11ec8e61-baaa-c96a-1c21-72003b3857d4","last_modified":1470663199831,"os":"WINNT","prefs":[],"versionRange":[{"maxVersion":"3.4.1.194","minVersion":"3.4.1","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i72",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=729614",
+    "created": "2012-03-08T13:19:56Z",
+    "name": "McAfee Site Advisor",
+    "who": "All Firefox users who have installed the McAfee Site Advisor on Windows and have a version older than 3.4.1.195.\r\nVersions 3.4.1.195 and above should be unaffected by this block.",
+    "why": "Versions of the McAfee Site Advisor extension older than 3.4.1.195 have a major memory leak problem that can make Firefox consume large amounts of memory and possibly crash after extensive use. All users should upgrade their McAfee software to the latest available version, which fixes the memory leak and isn't affected by this block."
+  },
+  "enabled": true,
+  "guid": "{4ED1F68A-5463-4931-9384-8FFF5ED91D92}",
+  "id": "11ec8e61-baaa-c96a-1c21-72003b3857d4",
+  "last_modified": 1470663199831,
+  "os": "WINNT",
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "3.4.1.194",
+      "minVersion": "3.4.1",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

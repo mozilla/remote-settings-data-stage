@@ -1,1 +1,23 @@
-{"blockID":"i472","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=935779","created":"2013-11-07T15:38:38Z","name":"Installer bundle (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on is part of a malicious Firefox installer bundle."},"enabled":true,"guid":"linksicle@linksicle.com","id":"9b5b15b3-6da7-cb7c-3c44-30b4fe079d52","last_modified":1470403724412,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i472",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=935779",
+    "created": "2013-11-07T15:38:38Z",
+    "name": "Installer bundle (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is part of a malicious Firefox installer bundle."
+  },
+  "enabled": true,
+  "guid": "linksicle@linksicle.com",
+  "id": "9b5b15b3-6da7-cb7c-3c44-30b4fe079d52",
+  "last_modified": 1470403724412,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,24 @@
-{"blockID":"i92","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=755443","created":"2012-05-15T13:27:22Z","name":"Lastest Flash PLayer (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on impersonates a Flash Player update (poorly), and inserts malicious scripts into Facebook."},"enabled":true,"guid":"play5@vide04flash.com","id":"7190860e-fc1f-cd9f-5d25-778e1e9043b2","last_modified":1483004193666,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i92",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=755443",
+    "created": "2012-05-15T13:27:22Z",
+    "name": "Lastest Flash PLayer (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on impersonates a Flash Player update (poorly), and inserts malicious scripts into Facebook."
+  },
+  "enabled": true,
+  "guid": "play5@vide04flash.com",
+  "id": "7190860e-fc1f-cd9f-5d25-778e1e9043b2",
+  "last_modified": 1483004193666,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

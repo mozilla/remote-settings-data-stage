@@ -1,1 +1,24 @@
-{"blockID":"i16","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=599971","created":"2011-03-31T16:28:25Z","name":"Search Helper Extension (Microsoft)","who":"Users of version 1.0 of this add-on in all versions of Firefox.","why":"This add-on has security issues and was blocked at Microsoft's request. For more information, please see <a href=\"http://support.microsoft.com/kb/2430460\">this article</a>."},"enabled":true,"guid":"{27182e60-b5f3-411c-b545-b44205977502}","id":"2655f230-11f3-fe4c-7c3d-757d37d5f9a5","last_modified":1483003935295,"prefs":[],"schema":1483003923848,"versionRange":[{"maxVersion":"1.0","minVersion":"1.0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i16",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=599971",
+    "created": "2011-03-31T16:28:25Z",
+    "name": "Search Helper Extension (Microsoft)",
+    "who": "Users of version 1.0 of this add-on in all versions of Firefox.",
+    "why": "This add-on has security issues and was blocked at Microsoft's request. For more information, please see <a href=\"http://support.microsoft.com/kb/2430460\">this article</a>."
+  },
+  "enabled": true,
+  "guid": "{27182e60-b5f3-411c-b545-b44205977502}",
+  "id": "2655f230-11f3-fe4c-7c3d-757d37d5f9a5",
+  "last_modified": 1483003935295,
+  "prefs": [],
+  "schema": 1483003923848,
+  "versionRange": [
+    {
+      "maxVersion": "1.0",
+      "minVersion": "1.0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,24 @@
-{"blockID":"i1219","details":{"bug":"http://www.com.com","created":"2016-10-13T14:22:37Z","name":"blocklistsase","who":"das","why":"das"},"enabled":true,"guid":"blocklistsase@test.com","id":"c6e5f29e-dfc7-7322-ee18-e5fae178b7b6","last_modified":1480331337243,"prefs":[],"schema":1480331335778,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i1219",
+  "details": {
+    "bug": "http://www.com.com",
+    "created": "2016-10-13T14:22:37Z",
+    "name": "blocklistsase",
+    "who": "das",
+    "why": "das"
+  },
+  "enabled": true,
+  "guid": "blocklistsase@test.com",
+  "id": "c6e5f29e-dfc7-7322-ee18-e5fae178b7b6",
+  "last_modified": 1480331337243,
+  "prefs": [],
+  "schema": 1480331335778,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

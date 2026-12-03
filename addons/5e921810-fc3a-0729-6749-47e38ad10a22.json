@@ -1,1 +1,23 @@
-{"blockID":"i676","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=881511","created":"2014-07-22T16:31:56Z","name":"SpecialSavings","who":"All Firefox users who have this add-on installed. Users who wish to continue using this add-on can enable it in the Add-ons Manager.","why":"This is add-on is generally considered to be unwanted and is probably silently installed, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"SpecialSavings@SpecialSavings.com","id":"5e921810-fc3a-0729-6749-47e38ad10a22","last_modified":1470403725198,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i676",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=881511",
+    "created": "2014-07-22T16:31:56Z",
+    "name": "SpecialSavings",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using this add-on can enable it in the Add-ons Manager.",
+    "why": "This is add-on is generally considered to be unwanted and is probably silently installed, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "SpecialSavings@SpecialSavings.com",
+  "id": "5e921810-fc3a-0729-6749-47e38ad10a22",
+  "last_modified": 1470403725198,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

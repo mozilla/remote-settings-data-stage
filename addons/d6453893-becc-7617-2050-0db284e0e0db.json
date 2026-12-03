@@ -1,1 +1,23 @@
-{"blockID":"i1042","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1212174","created":"2015-10-07T13:12:54Z","name":"Avant Player (malware)","who":"All users who have this add-on installed.","why":"This is a malicious add-on that takes over Facebook accounts."},"enabled":true,"guid":"gjhrjenrengoe@jfdnkwelfwkm.com","id":"d6453893-becc-7617-2050-0db284e0e0db","last_modified":1470403726541,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1042",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1212174",
+    "created": "2015-10-07T13:12:54Z",
+    "name": "Avant Player (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that takes over Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "gjhrjenrengoe@jfdnkwelfwkm.com",
+  "id": "d6453893-becc-7617-2050-0db284e0e0db",
+  "last_modified": 1470403726541,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

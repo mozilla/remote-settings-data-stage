@@ -1,1 +1,23 @@
-{"blockID":"i740","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=963776","created":"2014-10-17T15:39:59Z","name":"Advanced SystemCare Surfing Protection","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"This add-on is silently installed into users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"ascsurfingprotection@iobit.com","id":"4405f99d-c9b7-c496-1b45-268163ce29b7","last_modified":1470403721914,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i740",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=963776",
+    "created": "2014-10-17T15:39:59Z",
+    "name": "Advanced SystemCare Surfing Protection",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "This add-on is silently installed into users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "ascsurfingprotection@iobit.com",
+  "id": "4405f99d-c9b7-c496-1b45-268163ce29b7",
+  "last_modified": 1470403721914,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

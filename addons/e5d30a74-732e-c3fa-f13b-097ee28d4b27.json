@@ -1,1 +1,23 @@
-{"blockID":"i508","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=950773","created":"2013-12-16T10:15:01Z","name":"Microsoft .NET Framework Assistant (malware)","who":"All Firefox users who have this add-on installed.","why":"This is not the <a href=\"https://addons.mozilla.org/addon/microsoft-net-framework-assist/\">Microsoft .NET Framework Assistant</a> created and distributed by Microsoft. It is a malicious extension that is distributed under the same name to trick users into installing it, and turns users into a botnet that conducts SQL injection attacks on visited websites."},"enabled":true,"guid":"advance@windowsclient.com","id":"e5d30a74-732e-c3fa-f13b-097ee28d4b27","last_modified":1470403727209,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i508",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=950773",
+    "created": "2013-12-16T10:15:01Z",
+    "name": "Microsoft .NET Framework Assistant (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is not the <a href=\"https://addons.mozilla.org/addon/microsoft-net-framework-assist/\">Microsoft .NET Framework Assistant</a> created and distributed by Microsoft. It is a malicious extension that is distributed under the same name to trick users into installing it, and turns users into a botnet that conducts SQL injection attacks on visited websites."
+  },
+  "enabled": true,
+  "guid": "advance@windowsclient.com",
+  "id": "e5d30a74-732e-c3fa-f13b-097ee28d4b27",
+  "last_modified": 1470403727209,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

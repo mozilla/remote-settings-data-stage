@@ -1,1 +1,24 @@
-{"blockID":"i76","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=738282","created":"2012-03-22T10:38:47Z","name":"Fblixx (malware)","who":"All Firefox users who have installed this add-on.","why":"This add-on compromises Facebook privacy and security and spams friends lists without user intervention."},"enabled":true,"guid":"crossriderapp3924@crossrider.com","id":"39d0a019-62fb-837b-1f1f-6831e56442b5","last_modified":1483003938552,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i76",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=738282",
+    "created": "2012-03-22T10:38:47Z",
+    "name": "Fblixx (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "This add-on compromises Facebook privacy and security and spams friends lists without user intervention."
+  },
+  "enabled": true,
+  "guid": "crossriderapp3924@crossrider.com",
+  "id": "39d0a019-62fb-837b-1f1f-6831e56442b5",
+  "last_modified": 1483003938552,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

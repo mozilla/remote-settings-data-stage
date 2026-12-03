@@ -1,1 +1,23 @@
-{"blockID":"i485","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=938835","created":"2013-11-14T15:57:03Z","name":"Facebook Video Pack (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on is malware that hijacks Facebook accounts."},"enabled":true,"guid":"/^brasilescape.*\\@facebook\\.com$//","id":"17a2bf85-b44a-4745-1b48-8be0c151d697","last_modified":1470403726330,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i485",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=938835",
+    "created": "2013-11-14T15:57:03Z",
+    "name": "Facebook Video Pack (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is malware that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "/^brasilescape.*\\@facebook\\.com$//",
+  "id": "17a2bf85-b44a-4745-1b48-8be0c151d697",
+  "last_modified": 1470403726330,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

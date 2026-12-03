@@ -1,1 +1,23 @@
-{"blockID":"i870","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1131159","created":"2015-03-04T14:34:08Z","name":"Flash Player 11 (malware)","who":"All users who have this add-on installed.","why":"This is a malicious add-on that goes by the the name \"Flash Player 11\"."},"enabled":true,"guid":"M1uwW0@47z8gRpK8sULXXLivB.com","id":"71d961b2-37d1-d393-76f5-3afeef57e749","last_modified":1470403723743,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i870",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1131159",
+    "created": "2015-03-04T14:34:08Z",
+    "name": "Flash Player 11 (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that goes by the the name \"Flash Player 11\"."
+  },
+  "enabled": true,
+  "guid": "M1uwW0@47z8gRpK8sULXXLivB.com",
+  "id": "71d961b2-37d1-d393-76f5-3afeef57e749",
+  "last_modified": 1470403723743,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

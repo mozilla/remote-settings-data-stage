@@ -1,1 +1,23 @@
-{"blockID":"i481","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=937728","created":"2013-11-12T12:53:42Z","name":"Video Player 1.3 (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on is malware that hijacks Facebook accounts."},"enabled":true,"guid":"{B40794A0-7477-4335-95C5-8CB9BBC5C4A5}","id":"3b601280-b325-b414-8b3c-76424ade387f","last_modified":1470663199864,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i481",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=937728",
+    "created": "2013-11-12T12:53:42Z",
+    "name": "Video Player 1.3 (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is malware that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "{B40794A0-7477-4335-95C5-8CB9BBC5C4A5}",
+  "id": "3b601280-b325-b414-8b3c-76424ade387f",
+  "last_modified": 1470663199864,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

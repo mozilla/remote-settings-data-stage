@@ -1,1 +1,24 @@
-{"blockID":"i1230","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=838845","created":"2016-10-17T10:05:29Z","name":"valentina-sev1-popup","who":"test","why":"test"},"enabled":true,"guid":"valentina-popup@valentina.com","id":"6bc49e9f-322f-9952-15a6-0a723a61c2d9","last_modified":1480331335344,"prefs":[],"schema":1480273028114,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i1230",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=838845",
+    "created": "2016-10-17T10:05:29Z",
+    "name": "valentina-sev1-popup",
+    "who": "test",
+    "why": "test"
+  },
+  "enabled": true,
+  "guid": "valentina-popup@valentina.com",
+  "id": "6bc49e9f-322f-9952-15a6-0a723a61c2d9",
+  "last_modified": 1480331335344,
+  "prefs": [],
+  "schema": 1480273028114,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

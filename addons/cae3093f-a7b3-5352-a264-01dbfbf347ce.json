@@ -1,1 +1,24 @@
-{"blockID":"i60","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=723753","created":"2012-02-02T16:38:41Z","name":"Video extension (malware)","who":"All Firefox users who have this extension installed.","why":"Malicious extension installed under false pretenses."},"enabled":true,"guid":"youtb3@youtb3.com","id":"cae3093f-a7b3-5352-a264-01dbfbf347ce","last_modified":1483004197965,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i60",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=723753",
+    "created": "2012-02-02T16:38:41Z",
+    "name": "Video extension (malware)",
+    "who": "All Firefox users who have this extension installed.",
+    "why": "Malicious extension installed under false pretenses."
+  },
+  "enabled": true,
+  "guid": "youtb3@youtb3.com",
+  "id": "cae3093f-a7b3-5352-a264-01dbfbf347ce",
+  "last_modified": 1483004197965,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

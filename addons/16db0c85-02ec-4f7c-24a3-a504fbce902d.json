@@ -1,1 +1,23 @@
-{"blockID":"i642","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1036757","created":"2014-07-10T15:02:26Z","name":"Flash and Video Download, between 40.10.1 and 44.10.1","who":"All Firefox users who have this version of the add-on installed.","why":"Certain versions of the Flash and Video Download extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."},"enabled":true,"guid":"{bee6eb20-01e0-ebd1-da83-080329fb9a3a}","id":"16db0c85-02ec-4f7c-24a3-a504fbce902d","last_modified":1470403727144,"prefs":[],"versionRange":[{"maxVersion":"44.10.1","minVersion":"40.10.1","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i642",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1036757",
+    "created": "2014-07-10T15:02:26Z",
+    "name": "Flash and Video Download, between 40.10.1 and 44.10.1",
+    "who": "All Firefox users who have this version of the add-on installed.",
+    "why": "Certain versions of the Flash and Video Download extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."
+  },
+  "enabled": true,
+  "guid": "{bee6eb20-01e0-ebd1-da83-080329fb9a3a}",
+  "id": "16db0c85-02ec-4f7c-24a3-a504fbce902d",
+  "last_modified": 1470403727144,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "44.10.1",
+      "minVersion": "40.10.1",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

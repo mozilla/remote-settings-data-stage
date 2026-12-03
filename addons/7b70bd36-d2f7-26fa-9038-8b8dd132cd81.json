@@ -1,1 +1,23 @@
-{"blockID":"i724","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1080835","created":"2014-10-13T16:00:08Z","name":"Website Counselor Pro","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed into users' systems. It uses very unsafe practices to load its code, and leaks information of all web browsing activity. These are all violations of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{1cdbda58-45f8-4d91-b566-8edce18f8d0a}","id":"7b70bd36-d2f7-26fa-9038-8b8dd132cd81","last_modified":1470403722666,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i724",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1080835",
+    "created": "2014-10-13T16:00:08Z",
+    "name": "Website Counselor Pro",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed into users' systems. It uses very unsafe practices to load its code, and leaks information of all web browsing activity. These are all violations of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{1cdbda58-45f8-4d91-b566-8edce18f8d0a}",
+  "id": "7b70bd36-d2f7-26fa-9038-8b8dd132cd81",
+  "last_modified": 1470403722666,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

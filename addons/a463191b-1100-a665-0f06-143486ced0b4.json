@@ -1,1 +1,24 @@
-{"blockID":"i61","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=723792","created":"2012-02-03T09:20:59Z","name":"Prenium plugin (malware)","who":"All Firefox users who have installed this add-on.","why":"Malware add-on installed under false pretenses, posing as a video plugin."},"enabled":true,"guid":"youtube@youtube3.com","id":"a463191b-1100-a665-0f06-143486ced0b4","last_modified":1483004197618,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i61",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=723792",
+    "created": "2012-02-03T09:20:59Z",
+    "name": "Prenium plugin (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "Malware add-on installed under false pretenses, posing as a video plugin."
+  },
+  "enabled": true,
+  "guid": "youtube@youtube3.com",
+  "id": "a463191b-1100-a665-0f06-143486ced0b4",
+  "last_modified": 1483004197618,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i966","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1175425","created":"2015-07-17T13:42:28Z","name":"Quick Translator","who":"All users who have this add-on installed.","why":"This add-on is vulnerable to a cross-site scripting attack, putting users at risk when using it in arbitrary websites."},"enabled":true,"guid":"{5C655500-E712-41e7-9349-CE462F844B19}","id":"f34b00a6-c783-7851-a441-0d80fb1d1031","last_modified":1470403762963,"prefs":[],"versionRange":[{"maxVersion":"1.0.1-signed","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i966",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1175425",
+    "created": "2015-07-17T13:42:28Z",
+    "name": "Quick Translator",
+    "who": "All users who have this add-on installed.",
+    "why": "This add-on is vulnerable to a cross-site scripting attack, putting users at risk when using it in arbitrary websites."
+  },
+  "enabled": true,
+  "guid": "{5C655500-E712-41e7-9349-CE462F844B19}",
+  "id": "f34b00a6-c783-7851-a441-0d80fb1d1031",
+  "last_modified": 1470403762963,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "1.0.1-signed",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

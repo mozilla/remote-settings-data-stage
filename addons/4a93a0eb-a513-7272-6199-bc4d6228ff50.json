@@ -1,1 +1,24 @@
-{"blockID":"i57","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=722823","created":"2012-01-31T13:54:20Z","name":"Divx 2012 Plugin (malware)","who":"All Firefox users that have installed this add-on.","why":"Malware installed on false pretenses."},"enabled":true,"guid":"youtube@youtube3.com","id":"4a93a0eb-a513-7272-6199-bc4d6228ff50","last_modified":1483004197826,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i57",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=722823",
+    "created": "2012-01-31T13:54:20Z",
+    "name": "Divx 2012 Plugin (malware)",
+    "who": "All Firefox users that have installed this add-on.",
+    "why": "Malware installed on false pretenses."
+  },
+  "enabled": true,
+  "guid": "youtube@youtube3.com",
+  "id": "4a93a0eb-a513-7272-6199-bc4d6228ff50",
+  "last_modified": 1483004197826,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

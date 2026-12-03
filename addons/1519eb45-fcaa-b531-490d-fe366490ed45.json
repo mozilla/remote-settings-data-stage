@@ -1,1 +1,23 @@
-{"blockID":"i478","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=935796","created":"2013-11-08T15:42:28Z","name":"SweetPacks","who":"All Firefox users who have this add-on installed.","why":"This add-on violates the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. Users who wish to continue using this add-on can enable it in the Add-ons Manager."},"enabled":true,"guid":"{7e8a1050-cf67-4575-92df-dcc60e7d952d}","id":"1519eb45-fcaa-b531-490d-fe366490ed45","last_modified":1470403727602,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i478",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=935796",
+    "created": "2013-11-08T15:42:28Z",
+    "name": "SweetPacks",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on violates the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. Users who wish to continue using this add-on can enable it in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "{7e8a1050-cf67-4575-92df-dcc60e7d952d}",
+  "id": "1519eb45-fcaa-b531-490d-fe366490ed45",
+  "last_modified": 1470403727602,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

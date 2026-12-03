@@ -1,1 +1,24 @@
-{"blockID":"i5","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=459850","created":"2009-02-13T18:39:01Z","name":"Daemon Tools Toolbar","who":"Users of Daemon Tools Toolbar version 1.0.0.5 and older for all Mozilla applications.","why":"This add-on causes a high volume of crashes."},"enabled":true,"guid":"support@daemon-tools.cc","id":"8cabafd3-576a-b487-31c8-ab59e0349a0e","last_modified":1483003935192,"prefs":[],"schema":1483003923848,"versionRange":[{"maxVersion":"1.0.0.5","minVersion":" ","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i5",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=459850",
+    "created": "2009-02-13T18:39:01Z",
+    "name": "Daemon Tools Toolbar",
+    "who": "Users of Daemon Tools Toolbar version 1.0.0.5 and older for all Mozilla applications.",
+    "why": "This add-on causes a high volume of crashes."
+  },
+  "enabled": true,
+  "guid": "support@daemon-tools.cc",
+  "id": "8cabafd3-576a-b487-31c8-ab59e0349a0e",
+  "last_modified": 1483003935192,
+  "prefs": [],
+  "schema": 1483003923848,
+  "versionRange": [
+    {
+      "maxVersion": "1.0.0.5",
+      "minVersion": " ",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

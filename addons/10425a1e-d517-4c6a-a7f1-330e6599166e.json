@@ -1,1 +1,26 @@
-{"details":{"name":"victortest5","why":"test"},"enabled":true,"guid":"{7acef258-0f28-4c92-bda3-25be4f283d17}","id":"10425a1e-d517-4c6a-a7f1-330e6599166e","last_modified":1565358851545,"prefs":[],"schema":1565358607281,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"0"}]}]}
+{
+  "details": {
+    "name": "victortest5",
+    "why": "test"
+  },
+  "enabled": true,
+  "guid": "{7acef258-0f28-4c92-bda3-25be4f283d17}",
+  "id": "10425a1e-d517-4c6a-a7f1-330e6599166e",
+  "last_modified": 1565358851545,
+  "prefs": [],
+  "schema": 1565358607281,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "0"
+        }
+      ]
+    }
+  ]
+}

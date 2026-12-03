@@ -1,1 +1,24 @@
-{"blockID":"i127","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=783356","created":"2012-08-16T13:03:10Z","name":"Youtube Facebook Player (malware)","who":"All users who have this add-on installed.","why":"This add-on tries to pass as a YouTube player and runs malicious scripts on webpages."},"enabled":true,"guid":"plugin@youtubeplayer.com","id":"17a8bece-e2df-a55d-8a72-95faff028b83","last_modified":1483003935434,"prefs":[],"schema":1483003923848,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i127",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=783356",
+    "created": "2012-08-16T13:03:10Z",
+    "name": "Youtube Facebook Player (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This add-on tries to pass as a YouTube player and runs malicious scripts on webpages."
+  },
+  "enabled": true,
+  "guid": "plugin@youtubeplayer.com",
+  "id": "17a8bece-e2df-a55d-8a72-95faff028b83",
+  "last_modified": 1483003935434,
+  "prefs": [],
+  "schema": 1483003923848,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

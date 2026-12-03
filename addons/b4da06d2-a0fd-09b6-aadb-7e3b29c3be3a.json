@@ -1,1 +1,23 @@
-{"blockID":"i506","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=939254","created":"2013-12-10T15:10:31Z","name":"BetterSurf (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on appears to be malware and is installed silently in violation of the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"/^ext@bettersurfplus/","id":"b4da06d2-a0fd-09b6-aadb-7e3b29c3be3a","last_modified":1470403727783,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i506",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=939254",
+    "created": "2013-12-10T15:10:31Z",
+    "name": "BetterSurf (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on appears to be malware and is installed silently in violation of the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "/^ext@bettersurfplus/",
+  "id": "b4da06d2-a0fd-09b6-aadb-7e3b29c3be3a",
+  "last_modified": 1470403727783,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

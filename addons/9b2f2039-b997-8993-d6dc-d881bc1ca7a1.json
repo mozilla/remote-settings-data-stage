@@ -1,1 +1,24 @@
-{"blockID":"i18","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=599971","created":"2011-03-31T16:28:25Z","name":"Bing Bar","who":"Users of Bing Bar 6.0 and older for all versions of Firefox.","why":"This add-on has security issues and was blocked at Microsoft's request. For more information, please see <a href=\"http://support.microsoft.com/kb/2430460\">this article</a>."},"enabled":true,"guid":"msntoolbar@msn.com","id":"9b2f2039-b997-8993-d6dc-d881bc1ca7a1","last_modified":1483004197722,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"6.*","minVersion":" ","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i18",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=599971",
+    "created": "2011-03-31T16:28:25Z",
+    "name": "Bing Bar",
+    "who": "Users of Bing Bar 6.0 and older for all versions of Firefox.",
+    "why": "This add-on has security issues and was blocked at Microsoft's request. For more information, please see <a href=\"http://support.microsoft.com/kb/2430460\">this article</a>."
+  },
+  "enabled": true,
+  "guid": "msntoolbar@msn.com",
+  "id": "9b2f2039-b997-8993-d6dc-d881bc1ca7a1",
+  "last_modified": 1483004197722,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "6.*",
+      "minVersion": " ",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

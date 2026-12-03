@@ -1,1 +1,23 @@
-{"blockID":"i136","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=790100","created":"2012-09-10T16:09:06Z","name":"Adobe Flash (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on is malware posing as a legitimate Adobe product."},"enabled":true,"guid":"Adobe@flash.com","id":"47ac744e-3176-5cb6-1d02-b460e0c7ada0","last_modified":1470403719939,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i136",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=790100",
+    "created": "2012-09-10T16:09:06Z",
+    "name": "Adobe Flash (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is malware posing as a legitimate Adobe product."
+  },
+  "enabled": true,
+  "guid": "Adobe@flash.com",
+  "id": "47ac744e-3176-5cb6-1d02-b460e0c7ada0",
+  "last_modified": 1470403719939,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i350","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=871610","created":"2013-05-13T09:43:07Z","name":"Mozilla Service Pack (malware)","who":"All Firefox users who have this extension installed.","why":"This extension is malware posing as Mozilla software. It hijacks Facebook accounts and spams other Facebook users."},"enabled":true,"guid":"sqlmoz@facebook.com","id":"715082e8-7a30-b27b-51aa-186c38e078f6","last_modified":1470403729775,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i350",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=871610",
+    "created": "2013-05-13T09:43:07Z",
+    "name": "Mozilla Service Pack (malware)",
+    "who": "All Firefox users who have this extension installed.",
+    "why": "This extension is malware posing as Mozilla software. It hijacks Facebook accounts and spams other Facebook users."
+  },
+  "enabled": true,
+  "guid": "sqlmoz@facebook.com",
+  "id": "715082e8-7a30-b27b-51aa-186c38e078f6",
+  "last_modified": 1470403729775,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

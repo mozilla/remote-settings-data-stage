@@ -1,1 +1,26 @@
-{"blockID":"i696","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1031115","created":"2014-08-21T13:55:41Z","name":"Speedial","who":"All Firefox users who have any of these add-ons installed. Users who wish to continue using these add-ons can enable them in the Add-ons Manager.","why":"These add-ons are silently installed and change homepage and search defaults without user consent, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. They are also distributed under more than one add-on ID."},"enabled":true,"guid":"/^({fa95f577-07cb-4470-ac90-e843f5f83c52}|ffxtlbr@speedial\\.com)$/","id":"130c7419-f727-a2fb-3891-627bc69a43bb","last_modified":1470403720855,"prefs":["browser.startup.homepage","browser.search.defaultenginename"],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i696",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1031115",
+    "created": "2014-08-21T13:55:41Z",
+    "name": "Speedial",
+    "who": "All Firefox users who have any of these add-ons installed. Users who wish to continue using these add-ons can enable them in the Add-ons Manager.",
+    "why": "These add-ons are silently installed and change homepage and search defaults without user consent, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. They are also distributed under more than one add-on ID."
+  },
+  "enabled": true,
+  "guid": "/^({fa95f577-07cb-4470-ac90-e843f5f83c52}|ffxtlbr@speedial\\.com)$/",
+  "id": "130c7419-f727-a2fb-3891-627bc69a43bb",
+  "last_modified": 1470403720855,
+  "prefs": [
+    "browser.startup.homepage",
+    "browser.search.defaultenginename"
+  ],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

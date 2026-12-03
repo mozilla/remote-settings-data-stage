@@ -1,1 +1,23 @@
-{"blockID":"i626","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1027886","created":"2014-06-19T15:16:38Z","name":"V-Bates","who":"All Firefox users who have this add-on installed.","why":"This add-on is probably silently installed, and is causing significant stability issues for users, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{20AD702C-661E-4534-8CE9-BA4EC9AD6ECC}","id":"9b9ccabe-8f9a-e3d1-a689-1aefba1f33b6","last_modified":1470403725606,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i626",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1027886",
+    "created": "2014-06-19T15:16:38Z",
+    "name": "V-Bates",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is probably silently installed, and is causing significant stability issues for users, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{20AD702C-661E-4534-8CE9-BA4EC9AD6ECC}",
+  "id": "9b9ccabe-8f9a-e3d1-a689-1aefba1f33b6",
+  "last_modified": 1470403725606,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

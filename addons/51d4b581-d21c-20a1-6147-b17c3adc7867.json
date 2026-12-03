@@ -1,1 +1,24 @@
-{"blockID":"i3","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=432406","created":"2011-03-31T16:28:25Z","name":"Vietnamese Language Pack","who":"Users of Vietnamese Language Pack version 2.0 for all Mozilla applications.","why":"Corrupted files. For more information, please see <a href=\"http://blog.mozilla.com/security/2008/05/07/compromised-file-in-vietnamese-language-pack-for-firefox-2/\">this blog post</a>."},"enabled":true,"guid":"langpack-vi-VN@firefox.mozilla.org","id":"51d4b581-d21c-20a1-6147-b17c3adc7867","last_modified":1483003938691,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"2.0","minVersion":"2.0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i3",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=432406",
+    "created": "2011-03-31T16:28:25Z",
+    "name": "Vietnamese Language Pack",
+    "who": "Users of Vietnamese Language Pack version 2.0 for all Mozilla applications.",
+    "why": "Corrupted files. For more information, please see <a href=\"http://blog.mozilla.com/security/2008/05/07/compromised-file-in-vietnamese-language-pack-for-firefox-2/\">this blog post</a>."
+  },
+  "enabled": true,
+  "guid": "langpack-vi-VN@firefox.mozilla.org",
+  "id": "51d4b581-d21c-20a1-6147-b17c3adc7867",
+  "last_modified": 1483003938691,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "2.0",
+      "minVersion": "2.0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

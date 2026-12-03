@@ -1,1 +1,30 @@
-{"blockID":"i15","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=590978","created":"2011-03-31T16:28:25Z","name":"Personas Plus","who":"All users of Personas Plus 1.6 in all versions of Firefox.","why":"This version of Personas Plus is incompatible with certain Firefox functionality and other add-ons. Users should upgrade to the latest version."},"enabled":true,"guid":"personas@christopher.beard","id":"e36479c6-ca00-48d4-4fd9-ec677fd032da","last_modified":1483003934811,"prefs":[],"schema":1483003923848,"versionRange":[{"maxVersion":"1.6","minVersion":"1.6","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"3.6.*","minVersion":"3.6"}]}]}
+{
+  "blockID": "i15",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=590978",
+    "created": "2011-03-31T16:28:25Z",
+    "name": "Personas Plus",
+    "who": "All users of Personas Plus 1.6 in all versions of Firefox.",
+    "why": "This version of Personas Plus is incompatible with certain Firefox functionality and other add-ons. Users should upgrade to the latest version."
+  },
+  "enabled": true,
+  "guid": "personas@christopher.beard",
+  "id": "e36479c6-ca00-48d4-4fd9-ec677fd032da",
+  "last_modified": 1483003934811,
+  "prefs": [],
+  "schema": 1483003923848,
+  "versionRange": [
+    {
+      "maxVersion": "1.6",
+      "minVersion": "1.6",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "3.6.*",
+          "minVersion": "3.6"
+        }
+      ]
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i996","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1201165","created":"2015-09-07T13:50:27Z","name":"Secure Player (malware)","who":"All users who have this add-on installed.","why":"This is a malicious add-on that takes over Facebook accounts."},"enabled":true,"guid":"9598582LLKmjasieijkaslesae@jetpack","id":"52f9c6e7-f7d5-f52e-cc35-eb99ef8b4b6a","last_modified":1470403723072,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i996",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1201165",
+    "created": "2015-09-07T13:50:27Z",
+    "name": "Secure Player (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that takes over Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "9598582LLKmjasieijkaslesae@jetpack",
+  "id": "52f9c6e7-f7d5-f52e-cc35-eb99ef8b4b6a",
+  "last_modified": 1470403723072,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

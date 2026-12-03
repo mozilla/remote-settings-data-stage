@@ -1,1 +1,23 @@
-{"blockID":"i756","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1080846","created":"2014-10-17T16:30:30Z","name":"SmarterPower","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"This add-on is silently installed into users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{5eeb83d0-96ea-4249-942c-beead6847053}","id":"e101dbc0-190c-f6d8-e168-0c1380581cc9","last_modified":1470403719679,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i756",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1080846",
+    "created": "2014-10-17T16:30:30Z",
+    "name": "SmarterPower",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "This add-on is silently installed into users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{5eeb83d0-96ea-4249-942c-beead6847053}",
+  "id": "e101dbc0-190c-f6d8-e168-0c1380581cc9",
+  "last_modified": 1470403719679,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

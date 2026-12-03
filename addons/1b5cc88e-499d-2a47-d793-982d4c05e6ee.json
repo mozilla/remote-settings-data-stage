@@ -1,1 +1,26 @@
-{"blockID":"i884","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1152614","created":"2015-04-10T16:21:34Z","name":"Security Protection (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on appears to be malware, hijacking user settings, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"detgdp@gmail.com","id":"1b5cc88e-499d-2a47-d793-982d4c05e6ee","last_modified":1470403724331,"prefs":["browser.startup.homepage","browser.search.defaultenginename"],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i884",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1152614",
+    "created": "2015-04-10T16:21:34Z",
+    "name": "Security Protection (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on appears to be malware, hijacking user settings, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "detgdp@gmail.com",
+  "id": "1b5cc88e-499d-2a47-d793-982d4c05e6ee",
+  "last_modified": 1470403724331,
+  "prefs": [
+    "browser.startup.homepage",
+    "browser.search.defaultenginename"
+  ],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

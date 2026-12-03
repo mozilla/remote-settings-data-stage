@@ -1,1 +1,23 @@
-{"blockID":"i342","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=863385","created":"2013-05-06T16:18:14Z","name":"RapidFinda","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed, violating our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>. It also appears to install itself both locally and globally, producing a confusing uninstall experience."},"enabled":true,"guid":"lbmsrvfvxcblvpane@lpaezhjez.org","id":"98fb4536-07a4-d03a-f7c5-945acecc8203","last_modified":1470403729057,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i342",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=863385",
+    "created": "2013-05-06T16:18:14Z",
+    "name": "RapidFinda",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed, violating our <a href=\"https://developer.mozilla.org/en-US/docs/Addons/Add-on_guidelines\">Add-on Guidelines</a>. It also appears to install itself both locally and globally, producing a confusing uninstall experience."
+  },
+  "enabled": true,
+  "guid": "lbmsrvfvxcblvpane@lpaezhjez.org",
+  "id": "98fb4536-07a4-d03a-f7c5-945acecc8203",
+  "last_modified": 1470403729057,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

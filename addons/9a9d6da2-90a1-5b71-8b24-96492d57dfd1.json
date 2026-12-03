@@ -1,1 +1,26 @@
-{"blockID":"i862","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1131230","created":"2015-02-26T12:51:25Z","name":"Ebay Shopping Assistant by Spigot","who":"All users who have this add-on installed. Users who wish to continue using the add-on can enable it in the Add-ons Manager.","why":"This add-on is silently installed into users' systems, in violation of our <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{CA8C84C6-3918-41b1-BE77-049B2BDD887C}","id":"9a9d6da2-90a1-5b71-8b24-96492d57dfd1","last_modified":1470403729808,"prefs":["browser.startup.homepage","browser.search.defaultenginename"],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i862",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1131230",
+    "created": "2015-02-26T12:51:25Z",
+    "name": "Ebay Shopping Assistant by Spigot",
+    "who": "All users who have this add-on installed. Users who wish to continue using the add-on can enable it in the Add-ons Manager.",
+    "why": "This add-on is silently installed into users' systems, in violation of our <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{CA8C84C6-3918-41b1-BE77-049B2BDD887C}",
+  "id": "9a9d6da2-90a1-5b71-8b24-96492d57dfd1",
+  "last_modified": 1470403729808,
+  "prefs": [
+    "browser.startup.homepage",
+    "browser.search.defaultenginename"
+  ],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

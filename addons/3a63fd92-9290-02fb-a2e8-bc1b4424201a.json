@@ -1,1 +1,23 @@
-{"blockID":"i435","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=903544","created":"2013-08-09T13:12:14Z","name":"Facebook Pluggets Plugin (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on is malware that hijacks users' Facebook accounts and posts spam on their behalf. "},"enabled":true,"guid":"pluggets@gmail.com","id":"3a63fd92-9290-02fb-a2e8-bc1b4424201a","last_modified":1470403726378,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i435",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=903544",
+    "created": "2013-08-09T13:12:14Z",
+    "name": "Facebook Pluggets Plugin (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is malware that hijacks users' Facebook accounts and posts spam on their behalf. "
+  },
+  "enabled": true,
+  "guid": "pluggets@gmail.com",
+  "id": "3a63fd92-9290-02fb-a2e8-bc1b4424201a",
+  "last_modified": 1470403726378,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

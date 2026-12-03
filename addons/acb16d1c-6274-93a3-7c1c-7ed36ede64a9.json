@@ -1,1 +1,26 @@
-{"blockID":"i864","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1131220","created":"2015-02-26T12:56:19Z","name":"BlockAndSurf","who":"All users who have this add-on installed. Users who wish to continue using the add-on can enable it in the Add-ons Manager.","why":"This add-on is silently installed into users' systems and makes unwanted settings changes, in violation of our <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{0A92F062-6AC6-8180-5881-B6E0C0DC2CC5}","id":"acb16d1c-6274-93a3-7c1c-7ed36ede64a9","last_modified":1470403724609,"prefs":["browser.startup.homepage","browser.search.defaultenginename"],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i864",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1131220",
+    "created": "2015-02-26T12:56:19Z",
+    "name": "BlockAndSurf",
+    "who": "All users who have this add-on installed. Users who wish to continue using the add-on can enable it in the Add-ons Manager.",
+    "why": "This add-on is silently installed into users' systems and makes unwanted settings changes, in violation of our <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{0A92F062-6AC6-8180-5881-B6E0C0DC2CC5}",
+  "id": "acb16d1c-6274-93a3-7c1c-7ed36ede64a9",
+  "last_modified": 1470403724609,
+  "prefs": [
+    "browser.startup.homepage",
+    "browser.search.defaultenginename"
+  ],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i163","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=806451","created":"2012-10-29T16:40:07Z","name":"Codec-C (malware)","who":"All Firefox users who have these add-ons installed.","why":"These are malicious add-ons that are distributed with a trojan and negatively affect web browsing."},"enabled":true,"guid":"info@allpremiumplay.info","id":"6afbf9b8-ae3a-6a48-0f6c-7a3e065ec043","last_modified":1470403727080,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i163",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=806451",
+    "created": "2012-10-29T16:40:07Z",
+    "name": "Codec-C (malware)",
+    "who": "All Firefox users who have these add-ons installed.",
+    "why": "These are malicious add-ons that are distributed with a trojan and negatively affect web browsing."
+  },
+  "enabled": true,
+  "guid": "info@allpremiumplay.info",
+  "id": "6afbf9b8-ae3a-6a48-0f6c-7a3e065ec043",
+  "last_modified": 1470403727080,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

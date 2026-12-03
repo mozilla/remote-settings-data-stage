@@ -1,1 +1,23 @@
-{"blockID":"i538","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=964081","created":"2014-01-27T10:13:17Z","name":"Show Mask ON (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious add-on that hijacks Facebook accounts."},"enabled":true,"guid":"{354dbb0a-71d5-4e9f-9c02-6c88b9d387ba}","id":"aad90253-8921-b5df-3658-45a70d75f3d7","last_modified":1470403725720,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i538",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=964081",
+    "created": "2014-01-27T10:13:17Z",
+    "name": "Show Mask ON (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious add-on that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "{354dbb0a-71d5-4e9f-9c02-6c88b9d387ba}",
+  "id": "aad90253-8921-b5df-3658-45a70d75f3d7",
+  "last_modified": 1470403725720,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

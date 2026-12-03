@@ -1,1 +1,23 @@
-{"blockID":"i1129","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1251911","created":"2016-03-01T21:20:05Z","name":"YouTube Unblocker","who":"All users who have this add-on installed.","why":"The add-on has a mechanism that updates certain configuration files from the developer\u2019s website. This mechanism has a vulnerability that is being exploited through this website (unblocker.yt) to change security settings in Firefox and install malicious add-ons."},"enabled":true,"guid":"youtubeunblocker__web@unblocker.yt","id":"aa246b36-0a80-81e3-2129-4847e872d5fe","last_modified":1470403725983,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1129",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1251911",
+    "created": "2016-03-01T21:20:05Z",
+    "name": "YouTube Unblocker",
+    "who": "All users who have this add-on installed.",
+    "why": "The add-on has a mechanism that updates certain configuration files from the developer\u2019s website. This mechanism has a vulnerability that is being exploited through this website (unblocker.yt) to change security settings in Firefox and install malicious add-ons."
+  },
+  "enabled": true,
+  "guid": "youtubeunblocker__web@unblocker.yt",
+  "id": "aa246b36-0a80-81e3-2129-4847e872d5fe",
+  "last_modified": 1470403725983,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

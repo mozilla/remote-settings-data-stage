@@ -1,1 +1,23 @@
-{"blockID":"i216","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=789700","created":"2012-11-27T12:47:51Z","name":"Free Download Manager","who":"All Firefox users who have installed version 1.5.7.5 of the Free Download Manager extension.","why":"Version 1.5.7.5 of the Free Download Manager extension is causing frequent crashes in recent versions of Firefox. Version 1.5.7.6 corrects this problem, but it is currently not available on addons.mozilla.org. We recommend all users to update to the new version once it becomes available."},"enabled":true,"guid":"fdm_ffext@freedownloadmanager.org","id":"736417a2-6161-9973-991a-aff566314733","last_modified":1470403727865,"prefs":[],"versionRange":[{"maxVersion":"1.5.7.5","minVersion":"1.5.7.5","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i216",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=789700",
+    "created": "2012-11-27T12:47:51Z",
+    "name": "Free Download Manager",
+    "who": "All Firefox users who have installed version 1.5.7.5 of the Free Download Manager extension.",
+    "why": "Version 1.5.7.5 of the Free Download Manager extension is causing frequent crashes in recent versions of Firefox. Version 1.5.7.6 corrects this problem, but it is currently not available on addons.mozilla.org. We recommend all users to update to the new version once it becomes available."
+  },
+  "enabled": true,
+  "guid": "fdm_ffext@freedownloadmanager.org",
+  "id": "736417a2-6161-9973-991a-aff566314733",
+  "last_modified": 1470403727865,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "1.5.7.5",
+      "minVersion": "1.5.7.5",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

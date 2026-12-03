@@ -1,1 +1,24 @@
-{"blockID":"i1199","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1283443","created":"2016-10-13T09:08:44Z","name":"CheckForVictorIssue","who":"test","why":"test"},"enabled":true,"guid":"axlD939M2@mozilla.org","id":"5fcba6ef-b9c8-478b-c2b9-0f1aeab71cf5","last_modified":1480331337146,"prefs":[],"schema":1480331335778,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i1199",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1283443",
+    "created": "2016-10-13T09:08:44Z",
+    "name": "CheckForVictorIssue",
+    "who": "test",
+    "why": "test"
+  },
+  "enabled": true,
+  "guid": "axlD939M2@mozilla.org",
+  "id": "5fcba6ef-b9c8-478b-c2b9-0f1aeab71cf5",
+  "last_modified": 1480331337146,
+  "prefs": [],
+  "schema": 1480331335778,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

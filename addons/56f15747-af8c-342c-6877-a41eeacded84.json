@@ -1,1 +1,23 @@
-{"blockID":"i509","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=950846","created":"2013-12-16T16:15:15Z","name":"Face follow","who":"All Firefox users who have this add-on installed.","why":"This add-on spams users' Facebook accounts."},"enabled":true,"guid":"contato@facefollow.net","id":"56f15747-af8c-342c-6877-a41eeacded84","last_modified":1470403723644,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i509",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=950846",
+    "created": "2013-12-16T16:15:15Z",
+    "name": "Face follow",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on spams users' Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "contato@facefollow.net",
+  "id": "56f15747-af8c-342c-6877-a41eeacded84",
+  "last_modified": 1470403723644,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,24 @@
-{"blockID":"i1172","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=838845","created":"2016-10-11T12:32:09Z","name":"Webext without ID","who":"test","why":"test"},"enabled":true,"guid":"{f823a647-6b39-46f4-b7b8-bd72de24867f}","id":"d4322a40-24a9-29e6-3847-d960ce045674","last_modified":1480331339970,"prefs":[],"schema":1480331335778,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1172",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=838845",
+    "created": "2016-10-11T12:32:09Z",
+    "name": "Webext without ID",
+    "who": "test",
+    "why": "test"
+  },
+  "enabled": true,
+  "guid": "{f823a647-6b39-46f4-b7b8-bd72de24867f}",
+  "id": "d4322a40-24a9-29e6-3847-d960ce045674",
+  "last_modified": 1480331339970,
+  "prefs": [],
+  "schema": 1480331335778,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

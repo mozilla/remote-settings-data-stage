@@ -1,1 +1,23 @@
-{"blockID":"i694","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1053540","created":"2014-08-21T13:46:30Z","name":"JsInjectExtension","who":"All Firefox users who have this add-ons installed. Users who wish to continue using this add-on can enable it in the Add-ons Manager.","why":"This is a suspicious add-on that appears to be installed without user consent, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"59D317DB041748fdB89B47E6F96058F3@jetpack","id":"75692bd4-18e5-a9be-7ec3-9327e159ef68","last_modified":1470403763479,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i694",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1053540",
+    "created": "2014-08-21T13:46:30Z",
+    "name": "JsInjectExtension",
+    "who": "All Firefox users who have this add-ons installed. Users who wish to continue using this add-on can enable it in the Add-ons Manager.",
+    "why": "This is a suspicious add-on that appears to be installed without user consent, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "59D317DB041748fdB89B47E6F96058F3@jetpack",
+  "id": "75692bd4-18e5-a9be-7ec3-9327e159ef68",
+  "last_modified": 1470403763479,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,24 @@
-{"blockID":"i55","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=721646","created":"2012-01-27T09:39:31Z","name":"Plugin Video (malware)","who":"All Firefox users with this add-on installed.","why":"This is malware posing as video software."},"enabled":true,"guid":"youtube@youtube7.com","id":"08ceedf5-c7c1-f54f-db0c-02f01f0e319a","last_modified":1483003938622,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i55",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=721646",
+    "created": "2012-01-27T09:39:31Z",
+    "name": "Plugin Video (malware)",
+    "who": "All Firefox users with this add-on installed.",
+    "why": "This is malware posing as video software."
+  },
+  "enabled": true,
+  "guid": "youtube@youtube7.com",
+  "id": "08ceedf5-c7c1-f54f-db0c-02f01f0e319a",
+  "last_modified": 1483003938622,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

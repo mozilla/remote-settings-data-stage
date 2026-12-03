@@ -1,1 +1,26 @@
-{"blockID":"i628","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=866943","created":"2014-06-26T15:47:15Z","name":"Iminent Minibar","who":"All Firefox users who have any of these add-ons installed. Users who wish to continue using them can enable them in the Add-ons Manager.","why":"These add-ons have been silently installed repeatedly, and change settings without user consent, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"ffxtlbr@iminent.com","id":"4387ad94-8500-d74d-68e3-20564a9aac9e","last_modified":1470403729662,"prefs":["browser.startup.homepage","browser.search.defaultenginename"],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i628",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=866943",
+    "created": "2014-06-26T15:47:15Z",
+    "name": "Iminent Minibar",
+    "who": "All Firefox users who have any of these add-ons installed. Users who wish to continue using them can enable them in the Add-ons Manager.",
+    "why": "These add-ons have been silently installed repeatedly, and change settings without user consent, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "ffxtlbr@iminent.com",
+  "id": "4387ad94-8500-d74d-68e3-20564a9aac9e",
+  "last_modified": 1470403729662,
+  "prefs": [
+    "browser.startup.homepage",
+    "browser.search.defaultenginename"
+  ],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

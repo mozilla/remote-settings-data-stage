@@ -1,1 +1,24 @@
-{"blockID":"i1245","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=838845","created":"2016-10-19T08:43:30Z","name":"sev1-popup-vv-addon","who":"test","why":"test"},"enabled":true,"guid":"thefoxonlybetter@quicksaver","id":"d727d8c5-3329-c98a-7c7e-38b0813ca516","last_modified":1480331339841,"prefs":[],"schema":1480331335778,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i1245",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=838845",
+    "created": "2016-10-19T08:43:30Z",
+    "name": "sev1-popup-vv-addon",
+    "who": "test",
+    "why": "test"
+  },
+  "enabled": true,
+  "guid": "thefoxonlybetter@quicksaver",
+  "id": "d727d8c5-3329-c98a-7c7e-38b0813ca516",
+  "last_modified": 1480331339841,
+  "prefs": [],
+  "schema": 1480331335778,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

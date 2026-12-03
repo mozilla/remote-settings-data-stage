@@ -1,1 +1,23 @@
-{"blockID":"i552","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=974041","created":"2014-02-19T15:26:37Z","name":"Extension_Protected (malware)","who":"All Firefox users who have this extension installed.","why":"This extension is malware that attempts to make it impossible for a second extension and itself to be disabled, and also forces the new tab page to have a specific URL."},"enabled":true,"guid":"jid0-O6MIff3eO5dIGf5Tcv8RsJDKxrs@jetpack","id":"e53063b4-5702-5b66-c860-d368cba4ccb6","last_modified":1470403730037,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i552",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=974041",
+    "created": "2014-02-19T15:26:37Z",
+    "name": "Extension_Protected (malware)",
+    "who": "All Firefox users who have this extension installed.",
+    "why": "This extension is malware that attempts to make it impossible for a second extension and itself to be disabled, and also forces the new tab page to have a specific URL."
+  },
+  "enabled": true,
+  "guid": "jid0-O6MIff3eO5dIGf5Tcv8RsJDKxrs@jetpack",
+  "id": "e53063b4-5702-5b66-c860-d368cba4ccb6",
+  "last_modified": 1470403730037,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

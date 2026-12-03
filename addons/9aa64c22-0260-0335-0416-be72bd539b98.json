@@ -1,1 +1,23 @@
-{"blockID":"i236","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=806345","created":"2012-12-06T09:11:46Z","name":"SweetIM Toolbar","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed along with other software, without user consent. It changes settings like the homepage and other search preferences, also without consent. It is generally regarded as malware and most users didn't intend to install it."},"enabled":true,"guid":"{EEE6C361-6118-11DC-9C72-001320C79847}","id":"9aa64c22-0260-0335-0416-be72bd539b98","last_modified":1470663200240,"prefs":[],"versionRange":[{"maxVersion":"1.7.999","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i236",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=806345",
+    "created": "2012-12-06T09:11:46Z",
+    "name": "SweetIM Toolbar",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed along with other software, without user consent. It changes settings like the homepage and other search preferences, also without consent. It is generally regarded as malware and most users didn't intend to install it."
+  },
+  "enabled": true,
+  "guid": "{EEE6C361-6118-11DC-9C72-001320C79847}",
+  "id": "9aa64c22-0260-0335-0416-be72bd539b98",
+  "last_modified": 1470663200240,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "1.7.999",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

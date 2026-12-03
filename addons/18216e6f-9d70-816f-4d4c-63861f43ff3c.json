@@ -1,1 +1,24 @@
-{"blockID":"i63","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=724691","created":"2012-02-06T15:39:38Z","name":"Mozilla Essentials (malware)","who":"All Firefox users who have installed this add-on.","why":"Installs under false pretenses and delivers malware."},"enabled":true,"guid":"youtube@youtuber.com","id":"18216e6f-9d70-816f-4d4c-63861f43ff3c","last_modified":1483003939306,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i63",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=724691",
+    "created": "2012-02-06T15:39:38Z",
+    "name": "Mozilla Essentials (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "Installs under false pretenses and delivers malware."
+  },
+  "enabled": true,
+  "guid": "youtube@youtuber.com",
+  "id": "18216e6f-9d70-816f-4d4c-63861f43ff3c",
+  "last_modified": 1483003939306,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

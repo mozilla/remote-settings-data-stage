@@ -1,1 +1,24 @@
-{"blockID":"i58","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=722844","created":"2012-01-31T14:51:06Z","name":"Buzz Video (malware)","who":"All Firefox users who have installed this add-on.","why":"Malware add-on that is installed under false pretenses."},"enabled":true,"guid":"webmaster@buzzzzvideos.info","id":"f7aab105-e2c2-42f5-d9be-280eb9c0c8f7","last_modified":1483004194151,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i58",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=722844",
+    "created": "2012-01-31T14:51:06Z",
+    "name": "Buzz Video (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "Malware add-on that is installed under false pretenses."
+  },
+  "enabled": true,
+  "guid": "webmaster@buzzzzvideos.info",
+  "id": "f7aab105-e2c2-42f5-d9be-280eb9c0c8f7",
+  "last_modified": 1483004194151,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i546","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=936244","created":"2014-01-30T12:26:57Z","name":"BrowseFox","who":"All Firefox users who have this add-on installed. If you want to continue using it, it can be enabled in the Add-ons Manager.","why":"This add-on is silently installed, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"firefox@browsefox.com","id":"407d8c84-8939-cd28-b284-9b680e529bf6","last_modified":1470403729286,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i546",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=936244",
+    "created": "2014-01-30T12:26:57Z",
+    "name": "BrowseFox",
+    "who": "All Firefox users who have this add-on installed. If you want to continue using it, it can be enabled in the Add-ons Manager.",
+    "why": "This add-on is silently installed, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "firefox@browsefox.com",
+  "id": "407d8c84-8939-cd28-b284-9b680e529bf6",
+  "last_modified": 1470403729286,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

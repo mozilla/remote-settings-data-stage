@@ -1,1 +1,23 @@
-{"blockID":"i376","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=857847","created":"2013-06-18T14:16:25Z","name":"The Social Networks (malware)","who":"All Firefox users who have installed this add-on.","why":"This add-on is malware that hijacks Facebook accounts and posts content on it."},"enabled":true,"guid":"{9e09ac65-43c0-4b9d-970f-11e2e9616c55}","id":"753638b4-65ca-6d71-f1f5-ce32ba2edf3b","last_modified":1470403729743,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i376",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=857847",
+    "created": "2013-06-18T14:16:25Z",
+    "name": "The Social Networks (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "This add-on is malware that hijacks Facebook accounts and posts content on it."
+  },
+  "enabled": true,
+  "guid": "{9e09ac65-43c0-4b9d-970f-11e2e9616c55}",
+  "id": "753638b4-65ca-6d71-f1f5-ce32ba2edf3b",
+  "last_modified": 1470403729743,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

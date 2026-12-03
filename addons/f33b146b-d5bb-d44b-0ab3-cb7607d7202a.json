@@ -1,1 +1,23 @@
-{"blockID":"i644","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1036757","created":"2014-07-10T15:05:53Z","name":"YouTube Unblocker, versions between 43.4.1 and 77.5.1","who":"All Firefox users who have this version of the add-on installed.","why":"Certain versions of the YouTube Unblocker extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."},"enabled":true,"guid":"youtubeunblocker@unblocker.yt","id":"f33b146b-d5bb-d44b-0ab3-cb7607d7202a","last_modified":1470663200256,"prefs":[],"versionRange":[{"maxVersion":"77.5.1","minVersion":"43.4.1","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i644",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1036757",
+    "created": "2014-07-10T15:05:53Z",
+    "name": "YouTube Unblocker, versions between 43.4.1 and 77.5.1",
+    "who": "All Firefox users who have this version of the add-on installed.",
+    "why": "Certain versions of the YouTube Unblocker extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."
+  },
+  "enabled": true,
+  "guid": "youtubeunblocker@unblocker.yt",
+  "id": "f33b146b-d5bb-d44b-0ab3-cb7607d7202a",
+  "last_modified": 1470663200256,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "77.5.1",
+      "minVersion": "43.4.1",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

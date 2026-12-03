@@ -1,1 +1,29 @@
-{"blockID":"i914","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1170633","created":"2015-06-02T09:56:58Z","name":"RealPlayer Browser Record Plugin","who":"All Firefox users who have this add-on installed in Firefox 39 and above.","why":"Certain versions of this extension are causing startup crashes in Firefox 39 and above."},"enabled":true,"guid":"{0153E448-190B-4987-BDE1-F256CADA672F}","id":"2bfe0d89-e458-9d0e-f944-ddeaf8c4db6c","last_modified":1470403724939,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"39.0a1"}]}]}
+{
+  "blockID": "i914",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1170633",
+    "created": "2015-06-02T09:56:58Z",
+    "name": "RealPlayer Browser Record Plugin",
+    "who": "All Firefox users who have this add-on installed in Firefox 39 and above.",
+    "why": "Certain versions of this extension are causing startup crashes in Firefox 39 and above."
+  },
+  "enabled": true,
+  "guid": "{0153E448-190B-4987-BDE1-F256CADA672F}",
+  "id": "2bfe0d89-e458-9d0e-f944-ddeaf8c4db6c",
+  "last_modified": 1470403724939,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "39.0a1"
+        }
+      ]
+    }
+  ]
+}

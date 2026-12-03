@@ -1,1 +1,24 @@
-{"blockID":"i53","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=719605","created":"2012-01-19T15:58:10Z","name":"Peliculas-FLV (malware)","who":"All users of Firefox with this add-on installed.","why":"This add-on is being offered as an online movie viewer, when it reality it only inserts scripts and ads into known sites."},"enabled":true,"guid":"{a3a5c777-f583-4fef-9380-ab4add1bc2a8}","id":"07bc0962-60da-087b-c3ab-f2a6ab84d81c","last_modified":1483003935157,"prefs":[],"schema":1483003923848,"versionRange":[{"maxVersion":"2.0.3","minVersion":"2.0.3","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i53",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=719605",
+    "created": "2012-01-19T15:58:10Z",
+    "name": "Peliculas-FLV (malware)",
+    "who": "All users of Firefox with this add-on installed.",
+    "why": "This add-on is being offered as an online movie viewer, when it reality it only inserts scripts and ads into known sites."
+  },
+  "enabled": true,
+  "guid": "{a3a5c777-f583-4fef-9380-ab4add1bc2a8}",
+  "id": "07bc0962-60da-087b-c3ab-f2a6ab84d81c",
+  "last_modified": 1483003935157,
+  "prefs": [],
+  "schema": 1483003923848,
+  "versionRange": [
+    {
+      "maxVersion": "2.0.3",
+      "minVersion": "2.0.3",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

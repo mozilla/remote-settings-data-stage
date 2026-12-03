@@ -1,1 +1,23 @@
-{"blockID":"i220","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=811433","created":"2012-11-29T16:18:26Z","name":"PricePeep","who":"All Firefox users who have Pricepeed below 2.1.0.20 installed.","why":"Versions older than 2.1.0.20 of the PricePeep add-on were silently side-installed with other software, injecting advertisements in Firefox. Versions 2.1.0.20 and above don't have the install problems are not blocked."},"enabled":true,"guid":"pricepeep@getpricepeep.com","id":"227b9a8d-c18d-239c-135e-d79e614fe392","last_modified":1470403727260,"prefs":[],"versionRange":[{"maxVersion":"2.1.0.19.99","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i220",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=811433",
+    "created": "2012-11-29T16:18:26Z",
+    "name": "PricePeep",
+    "who": "All Firefox users who have Pricepeed below 2.1.0.20 installed.",
+    "why": "Versions older than 2.1.0.20 of the PricePeep add-on were silently side-installed with other software, injecting advertisements in Firefox. Versions 2.1.0.20 and above don't have the install problems are not blocked."
+  },
+  "enabled": true,
+  "guid": "pricepeep@getpricepeep.com",
+  "id": "227b9a8d-c18d-239c-135e-d79e614fe392",
+  "last_modified": 1470403727260,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "2.1.0.19.99",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

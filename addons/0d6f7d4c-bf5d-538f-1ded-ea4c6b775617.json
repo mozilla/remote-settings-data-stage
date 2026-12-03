@@ -1,1 +1,24 @@
-{"blockID":"i6","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=527135","created":"2009-06-17T13:12:12Z","name":"AVG SafeSearch","who":"Users of AVG SafeSearch version 8.5 and older for all Mozilla applications.","why":"This add-on causes a high volume of crashes and causes other stability issues."},"enabled":true,"guid":"{3f963a5b-e555-4543-90e2-c3908898db71}","id":"0d6f7d4c-bf5d-538f-1ded-ea4c6b775617","last_modified":1483003934984,"prefs":[],"schema":1483003923848,"versionRange":[{"maxVersion":"8.5","minVersion":" ","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i6",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=527135",
+    "created": "2009-06-17T13:12:12Z",
+    "name": "AVG SafeSearch",
+    "who": "Users of AVG SafeSearch version 8.5 and older for all Mozilla applications.",
+    "why": "This add-on causes a high volume of crashes and causes other stability issues."
+  },
+  "enabled": true,
+  "guid": "{3f963a5b-e555-4543-90e2-c3908898db71}",
+  "id": "0d6f7d4c-bf5d-538f-1ded-ea4c6b775617",
+  "last_modified": 1483003934984,
+  "prefs": [],
+  "schema": 1483003923848,
+  "versionRange": [
+    {
+      "maxVersion": "8.5",
+      "minVersion": " ",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

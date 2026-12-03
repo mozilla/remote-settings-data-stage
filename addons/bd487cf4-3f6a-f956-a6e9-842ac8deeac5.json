@@ -1,1 +1,29 @@
-{"blockID":"i23","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=629634","created":"2011-03-01T23:30:23Z","name":"Bandoo","who":"Users of Bandoo version 5.0 for Firefox 3.6 and later.","why":"This add-on causes a high volume of Firefox crashes."},"enabled":true,"guid":"firefox@bandoo.com","id":"bd487cf4-3f6a-f956-a6e9-842ac8deeac5","last_modified":1470403720580,"prefs":[],"versionRange":[{"maxVersion":"5.0","minVersion":"5.0","severity":1,"targetApplication":[{"guid":"{ec8030f7-c20a-464f-9b0e-13a3a9e97384}","maxVersion":"*","minVersion":"3.7a1pre"}]}]}
+{
+  "blockID": "i23",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=629634",
+    "created": "2011-03-01T23:30:23Z",
+    "name": "Bandoo",
+    "who": "Users of Bandoo version 5.0 for Firefox 3.6 and later.",
+    "why": "This add-on causes a high volume of Firefox crashes."
+  },
+  "enabled": true,
+  "guid": "firefox@bandoo.com",
+  "id": "bd487cf4-3f6a-f956-a6e9-842ac8deeac5",
+  "last_modified": 1470403720580,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "5.0",
+      "minVersion": "5.0",
+      "severity": 1,
+      "targetApplication": [
+        {
+          "guid": "{ec8030f7-c20a-464f-9b0e-13a3a9e97384}",
+          "maxVersion": "*",
+          "minVersion": "3.7a1pre"
+        }
+      ]
+    }
+  ]
+}

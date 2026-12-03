@@ -1,1 +1,23 @@
-{"blockID":"i664","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1036757","created":"2014-07-10T15:41:24Z","name":"Taringa MP3 / Adobe Flash","who":"All Firefox users who have this add-on installed.","why":"This is a malicious add-on that attempts to hide itself by impersonating the Adobe Flash plugin."},"enabled":true,"guid":"123456789@offeringmedia.com","id":"6d0a7dda-d92a-c8e2-21be-c92b0a88ac8d","last_modified":1470403721251,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i664",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1036757",
+    "created": "2014-07-10T15:41:24Z",
+    "name": "Taringa MP3 / Adobe Flash",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious add-on that attempts to hide itself by impersonating the Adobe Flash plugin."
+  },
+  "enabled": true,
+  "guid": "123456789@offeringmedia.com",
+  "id": "6d0a7dda-d92a-c8e2-21be-c92b0a88ac8d",
+  "last_modified": 1470403721251,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

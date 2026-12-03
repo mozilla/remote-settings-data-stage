@@ -1,1 +1,23 @@
-{"blockID":"i439","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=902569","created":"2013-08-09T16:08:18Z","name":"Mixi DJ V45","who":"All Firefox users who have this add-on installed.","why":"This is another instance of the <a href=\"https://addons.mozilla.org/en-US/firefox/blocked/i354\">previously blocked</a> Mixi DJ add-on, which doesn't follow our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. If you wish to continue using it, it can be enabled in the Add-ons Manager."},"enabled":true,"guid":"{d2cf9842-af95-48cd-b873-bfbb48cd7f5e}","id":"e81c31fc-265e-61b9-d4c1-0e2f31f1652e","last_modified":1470403722126,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i439",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=902569",
+    "created": "2013-08-09T16:08:18Z",
+    "name": "Mixi DJ V45",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is another instance of the <a href=\"https://addons.mozilla.org/en-US/firefox/blocked/i354\">previously blocked</a> Mixi DJ add-on, which doesn't follow our <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>. If you wish to continue using it, it can be enabled in the Add-ons Manager."
+  },
+  "enabled": true,
+  "guid": "{d2cf9842-af95-48cd-b873-bfbb48cd7f5e}",
+  "id": "e81c31fc-265e-61b9-d4c1-0e2f31f1652e",
+  "last_modified": 1470403722126,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i430","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=901770","created":"2013-08-05T16:42:24Z","name":" Mozilla Service Pack (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious add-on that uses a deceptive name and hijacks social networks."},"enabled":true,"guid":"1chtw@facebook.com","id":"bf1e31c7-ba50-1075-29ae-47368ac1d6de","last_modified":1470403727735,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i430",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=901770",
+    "created": "2013-08-05T16:42:24Z",
+    "name": " Mozilla Service Pack (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious add-on that uses a deceptive name and hijacks social networks."
+  },
+  "enabled": true,
+  "guid": "1chtw@facebook.com",
+  "id": "bf1e31c7-ba50-1075-29ae-47368ac1d6de",
+  "last_modified": 1470403727735,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

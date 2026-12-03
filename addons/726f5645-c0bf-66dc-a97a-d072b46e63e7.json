@@ -1,1 +1,23 @@
-{"blockID":"i533","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=949597","created":"2013-12-20T15:04:18Z","name":"FastFreeConverter","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"The installer that includes this add-on violates the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> by silently installing it."},"enabled":true,"guid":"extension@Fast_Free_Converter.com","id":"726f5645-c0bf-66dc-a97a-d072b46e63e7","last_modified":1470403728513,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i533",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=949597",
+    "created": "2013-12-20T15:04:18Z",
+    "name": "FastFreeConverter",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "The installer that includes this add-on violates the <a href=\"https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> by silently installing it."
+  },
+  "enabled": true,
+  "guid": "extension@Fast_Free_Converter.com",
+  "id": "726f5645-c0bf-66dc-a97a-d072b46e63e7",
+  "last_modified": 1470403728513,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

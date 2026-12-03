@@ -1,1 +1,23 @@
-{"blockID":"i362","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=863387","created":"2013-06-06T12:57:29Z","name":"Default Tab","who":"All users who have this add-on installed. Users who wish to enable it again can do so in the Add-ons Manager tab.","why":"Old versions of this add-on had been silently installed into users' systems, without showing the opt-in install page that is built into Firefox."},"enabled":true,"guid":"addon@defaulttab.com","id":"df3fe753-5bae-bfb4-022b-6b6bfc534937","last_modified":1470403723825,"prefs":[],"versionRange":[{"maxVersion":"1.4.4","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i362",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=863387",
+    "created": "2013-06-06T12:57:29Z",
+    "name": "Default Tab",
+    "who": "All users who have this add-on installed. Users who wish to enable it again can do so in the Add-ons Manager tab.",
+    "why": "Old versions of this add-on had been silently installed into users' systems, without showing the opt-in install page that is built into Firefox."
+  },
+  "enabled": true,
+  "guid": "addon@defaulttab.com",
+  "id": "df3fe753-5bae-bfb4-022b-6b6bfc534937",
+  "last_modified": 1470403723825,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "1.4.4",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i39","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=665775","created":"2011-07-19T10:18:12Z","name":"MediaBar","who":"Users of MediaBar versions 4.3.1.00 and below in all versions of Firefox.","why":"This add-on causes a high volume of crashes and is incompatible with certain versions of Firefox."},"enabled":true,"guid":"{c2d64ff7-0ab8-4263-89c9-ea3b0f8f050c}","id":"e928a115-9d8e-86a4-e2c7-de39627bd9bf","last_modified":1470403722567,"prefs":[],"versionRange":[{"maxVersion":"4.3.1.00","minVersion":"0.1","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i39",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=665775",
+    "created": "2011-07-19T10:18:12Z",
+    "name": "MediaBar",
+    "who": "Users of MediaBar versions 4.3.1.00 and below in all versions of Firefox.",
+    "why": "This add-on causes a high volume of crashes and is incompatible with certain versions of Firefox."
+  },
+  "enabled": true,
+  "guid": "{c2d64ff7-0ab8-4263-89c9-ea3b0f8f050c}",
+  "id": "e928a115-9d8e-86a4-e2c7-de39627bd9bf",
+  "last_modified": 1470403722567,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "4.3.1.00",
+      "minVersion": "0.1",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

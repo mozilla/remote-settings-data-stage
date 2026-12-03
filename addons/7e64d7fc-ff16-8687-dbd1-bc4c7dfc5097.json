@@ -1,1 +1,23 @@
-{"blockID":"i648","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1036757","created":"2014-07-10T15:12:48Z","name":"YouTube Enhancer Plus, versions between 199.7.0 and 208.7.0","who":"All Firefox users who have this version of the add-on installed.","why":"Certain versions of the YouTube Enhancer Plus extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."},"enabled":true,"guid":"firefoxaddon@youtubeenhancer.com","id":"7e64d7fc-ff16-8687-dbd1-bc4c7dfc5097","last_modified":1470403723841,"prefs":[],"versionRange":[{"maxVersion":"208.7.0","minVersion":"199.7.0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i648",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1036757",
+    "created": "2014-07-10T15:12:48Z",
+    "name": "YouTube Enhancer Plus, versions between 199.7.0 and 208.7.0",
+    "who": "All Firefox users who have this version of the add-on installed.",
+    "why": "Certain versions of the YouTube Enhancer Plus extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."
+  },
+  "enabled": true,
+  "guid": "firefoxaddon@youtubeenhancer.com",
+  "id": "7e64d7fc-ff16-8687-dbd1-bc4c7dfc5097",
+  "last_modified": 1470403723841,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "208.7.0",
+      "minVersion": "199.7.0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

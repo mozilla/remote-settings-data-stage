@@ -1,1 +1,23 @@
-{"blockID":"i588","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1011316","created":"2014-06-03T15:53:15Z","name":"Quick Start (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on appears to be malware that is installed without user consent."},"enabled":true,"guid":"quick_start@gmail.com","id":"2affbebe-8776-3edb-28b9-237cb8b85f97","last_modified":1470403723253,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i588",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1011316",
+    "created": "2014-06-03T15:53:15Z",
+    "name": "Quick Start (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on appears to be malware that is installed without user consent."
+  },
+  "enabled": true,
+  "guid": "quick_start@gmail.com",
+  "id": "2affbebe-8776-3edb-28b9-237cb8b85f97",
+  "last_modified": 1470403723253,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

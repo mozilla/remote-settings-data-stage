@@ -1,1 +1,23 @@
-{"blockID":"i586","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1011286","created":"2014-06-03T15:50:19Z","name":"ep (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on appears to be malware installed without user consent."},"enabled":true,"guid":"jid1-0xtMKhXFEs4jIg@jetpack","id":"50ca2179-83ab-1817-163d-39ed2a9fbd28","last_modified":1470403729205,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i586",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1011286",
+    "created": "2014-06-03T15:50:19Z",
+    "name": "ep (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on appears to be malware installed without user consent."
+  },
+  "enabled": true,
+  "guid": "jid1-0xtMKhXFEs4jIg@jetpack",
+  "id": "50ca2179-83ab-1817-163d-39ed2a9fbd28",
+  "last_modified": 1470403729205,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

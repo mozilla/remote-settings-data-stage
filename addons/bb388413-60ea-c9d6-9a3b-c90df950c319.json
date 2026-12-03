@@ -1,1 +1,23 @@
-{"blockID":"i374","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=781088","created":"2013-06-18T13:58:38Z","name":"Premium Update (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious extension that hijacks Facebook accounts."},"enabled":true,"guid":"update@firefox.com","id":"bb388413-60ea-c9d6-9a3b-c90df950c319","last_modified":1470403729792,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i374",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=781088",
+    "created": "2013-06-18T13:58:38Z",
+    "name": "Premium Update (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious extension that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "update@firefox.com",
+  "id": "bb388413-60ea-c9d6-9a3b-c90df950c319",
+  "last_modified": 1470403729792,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

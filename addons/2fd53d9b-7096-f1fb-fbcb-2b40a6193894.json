@@ -1,1 +1,23 @@
-{"blockID":"i468","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=935135","created":"2013-11-07T14:43:39Z","name":"Trojan.DownLoader9.50268 (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on appears to be part of a <a href=\"https://www.drwebhk.com/en/virus_techinfo/Trojan.DownLoader9.50268.html\">Trojan software</a> package."},"enabled":true,"guid":"05dd836e-2cbd-4204-9ff3-2f8a8665967d@a8876730-fb0c-4057-a2fc-f9c09d438e81.com","id":"2fd53d9b-7096-f1fb-fbcb-2b40a6193894","last_modified":1470403729237,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i468",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=935135",
+    "created": "2013-11-07T14:43:39Z",
+    "name": "Trojan.DownLoader9.50268 (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on appears to be part of a <a href=\"https://www.drwebhk.com/en/virus_techinfo/Trojan.DownLoader9.50268.html\">Trojan software</a> package."
+  },
+  "enabled": true,
+  "guid": "05dd836e-2cbd-4204-9ff3-2f8a8665967d@a8876730-fb0c-4057-a2fc-f9c09d438e81.com",
+  "id": "2fd53d9b-7096-f1fb-fbcb-2b40a6193894",
+  "last_modified": 1470403729237,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

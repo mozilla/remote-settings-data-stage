@@ -1,1 +1,23 @@
-{"blockID":"i455","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=919792","created":"2013-09-25T10:28:36Z","name":"Video Console (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious extension that hijacks Facebook accounts and posts spam to the users' friends."},"enabled":true,"guid":"7d51fb17-b199-4d8f-894e-decaff4fc36a@a298838b-7f50-4c7c-9277-df6abbd42a0c.com","id":"dd4d2e17-4ce6-36b0-3035-93e9cc5846d4","last_modified":1470403727964,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i455",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=919792",
+    "created": "2013-09-25T10:28:36Z",
+    "name": "Video Console (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious extension that hijacks Facebook accounts and posts spam to the users' friends."
+  },
+  "enabled": true,
+  "guid": "7d51fb17-b199-4d8f-894e-decaff4fc36a@a298838b-7f50-4c7c-9277-df6abbd42a0c.com",
+  "id": "dd4d2e17-4ce6-36b0-3035-93e9cc5846d4",
+  "last_modified": 1470403727964,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

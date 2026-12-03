@@ -1,1 +1,26 @@
-{"blockID":"i768","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1088726","created":"2014-10-30T14:52:09Z","name":"Astro New Tab","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed and is considered malware, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{f2548724-373f-45fe-be6a-3a85e87b7711}","id":"8510e9e2-c7d8-90d0-a2ff-eb09293acc6e","last_modified":1470403723334,"prefs":["browser.startup.homepage","browser.search.defaultenginename"],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i768",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1088726",
+    "created": "2014-10-30T14:52:09Z",
+    "name": "Astro New Tab",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed and is considered malware, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{f2548724-373f-45fe-be6a-3a85e87b7711}",
+  "id": "8510e9e2-c7d8-90d0-a2ff-eb09293acc6e",
+  "last_modified": 1470403723334,
+  "prefs": [
+    "browser.startup.homepage",
+    "browser.search.defaultenginename"
+  ],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

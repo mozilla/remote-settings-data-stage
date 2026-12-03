@@ -1,1 +1,24 @@
-{"blockID":"i105","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=763065","created":"2012-06-08T14:34:25Z","name":"Eklenti D\u00fcnyas\u0131 (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious add-on that inserts scripts into Facebook and hijacks the user's session.\r\n"},"enabled":true,"guid":"{95ff02bc-ffc6-45f0-a5c8-619b8226a9de}","id":"afbbc08d-2414-f51e-fdb8-74c0a2d90323","last_modified":1483004197895,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i105",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=763065",
+    "created": "2012-06-08T14:34:25Z",
+    "name": "Eklenti D\u00fcnyas\u0131 (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious add-on that inserts scripts into Facebook and hijacks the user's session.\r\n"
+  },
+  "enabled": true,
+  "guid": "{95ff02bc-ffc6-45f0-a5c8-619b8226a9de}",
+  "id": "afbbc08d-2414-f51e-fdb8-74c0a2d90323",
+  "last_modified": 1483004197895,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

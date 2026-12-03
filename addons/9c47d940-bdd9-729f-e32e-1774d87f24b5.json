@@ -1,1 +1,23 @@
-{"blockID":"i1018","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1208196","created":"2015-09-24T16:04:53Z","name":"GreenPlayer (malware)","who":"All users who have this add-on installed.","why":"This is a malicious add-on that hijacks Facebook accounts."},"enabled":true,"guid":"grjkntbhr@hgergerherg.com","id":"9c47d940-bdd9-729f-e32e-1774d87f24b5","last_modified":1470403723269,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1018",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1208196",
+    "created": "2015-09-24T16:04:53Z",
+    "name": "GreenPlayer (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "grjkntbhr@hgergerherg.com",
+  "id": "9c47d940-bdd9-729f-e32e-1774d87f24b5",
+  "last_modified": 1470403723269,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

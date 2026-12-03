@@ -1,1 +1,23 @@
-{"blockID":"i1040","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1212451","created":"2015-10-07T13:03:37Z","name":"Async Codec (malware)","who":"All users who have this add-on installed.","why":"This is a malicious add-on that hijacks Facebook accounts."},"enabled":true,"guid":"frhegnejkgner@grhjgewfewf.com","id":"fb6ab4ce-5517-bd68-2cf7-a93a109a528a","last_modified":1470403721832,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1040",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1212451",
+    "created": "2015-10-07T13:03:37Z",
+    "name": "Async Codec (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "frhegnejkgner@grhjgewfewf.com",
+  "id": "fb6ab4ce-5517-bd68-2cf7-a93a109a528a",
+  "last_modified": 1470403721832,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

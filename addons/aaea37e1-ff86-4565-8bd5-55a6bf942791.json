@@ -1,1 +1,24 @@
-{"blockID":"i19","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=621660","created":"2011-03-31T16:28:25Z","name":"Stylish","who":"Users of Stylish version 1.1b1 for Firefox.","why":"Version 1.1b1 of this add-on causes compatibility issues with Firefox. Users should update to the latest version."},"enabled":true,"guid":"{46551EC9-40F0-4e47-8E18-8E5CF550CFB8}","id":"aaea37e1-ff86-4565-8bd5-55a6bf942791","last_modified":1483004193909,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"1.1b1","minVersion":"1.1b1","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i19",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=621660",
+    "created": "2011-03-31T16:28:25Z",
+    "name": "Stylish",
+    "who": "Users of Stylish version 1.1b1 for Firefox.",
+    "why": "Version 1.1b1 of this add-on causes compatibility issues with Firefox. Users should update to the latest version."
+  },
+  "enabled": true,
+  "guid": "{46551EC9-40F0-4e47-8E18-8E5CF550CFB8}",
+  "id": "aaea37e1-ff86-4565-8bd5-55a6bf942791",
+  "last_modified": 1483004193909,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "1.1b1",
+      "minVersion": "1.1b1",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

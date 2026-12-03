@@ -1,1 +1,23 @@
-{"blockID":"i453","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=918566","created":"2013-09-20T09:54:04Z","name":"Brasil Escape (malware)","who":"All Firefox users who have these add-ons installed.","why":"This is a group of malicious add-ons that use deceitful names like \"Facebook Video Pack\" or \"Mozilla Service Pack\" and hijack Facebook accounts."},"enabled":true,"guid":"/^brasilescape.*\\@facebook\\.com$/","id":"8e6b1176-1794-2117-414e-f0821443f27b","last_modified":1470403763111,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i453",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=918566",
+    "created": "2013-09-20T09:54:04Z",
+    "name": "Brasil Escape (malware)",
+    "who": "All Firefox users who have these add-ons installed.",
+    "why": "This is a group of malicious add-ons that use deceitful names like \"Facebook Video Pack\" or \"Mozilla Service Pack\" and hijack Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "/^brasilescape.*\\@facebook\\.com$/",
+  "id": "8e6b1176-1794-2117-414e-f0821443f27b",
+  "last_modified": 1470403763111,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

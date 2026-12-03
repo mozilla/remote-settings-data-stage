@@ -1,1 +1,23 @@
-{"blockID":"i782","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1097696","created":"2014-11-12T14:20:44Z","name":"SafeBrowse","who":"All Firefox users who have this add-on installed.","why":"This add-on loads scripts with malicious code that appears intended to steal usernames, passwords, and other private information."},"enabled":true,"guid":"safebrowse@safebrowse.co","id":"edd81c91-383b-f041-d8f6-d0b9a90230bd","last_modified":1470403729156,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i782",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1097696",
+    "created": "2014-11-12T14:20:44Z",
+    "name": "SafeBrowse",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on loads scripts with malicious code that appears intended to steal usernames, passwords, and other private information."
+  },
+  "enabled": true,
+  "guid": "safebrowse@safebrowse.co",
+  "id": "edd81c91-383b-f041-d8f6-d0b9a90230bd",
+  "last_modified": 1470403729156,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

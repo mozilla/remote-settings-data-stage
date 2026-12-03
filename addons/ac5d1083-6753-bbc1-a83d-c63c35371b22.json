@@ -1,1 +1,23 @@
-{"blockID":"i646","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1036757","created":"2014-07-10T15:10:05Z","name":"Youtube Video Replay, version 178.7.0","who":"All Firefox users who have this version of the add-on installed.","why":"Certain versions of the Youtube Video Replay extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."},"enabled":true,"guid":"{e1aaa9f8-4500-47f1-9a0a-b02bd60e4076}","id":"ac5d1083-6753-bbc1-a83d-c63c35371b22","last_modified":1470403722683,"prefs":[],"versionRange":[{"maxVersion":"178.7.0","minVersion":"178.7.0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i646",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1036757",
+    "created": "2014-07-10T15:10:05Z",
+    "name": "Youtube Video Replay, version 178.7.0",
+    "who": "All Firefox users who have this version of the add-on installed.",
+    "why": "Certain versions of the Youtube Video Replay extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."
+  },
+  "enabled": true,
+  "guid": "{e1aaa9f8-4500-47f1-9a0a-b02bd60e4076}",
+  "id": "ac5d1083-6753-bbc1-a83d-c63c35371b22",
+  "last_modified": 1470403722683,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "178.7.0",
+      "minVersion": "178.7.0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

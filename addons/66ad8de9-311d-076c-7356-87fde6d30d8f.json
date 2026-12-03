@@ -1,1 +1,24 @@
-{"blockID":"i84","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=743484","created":"2012-04-09T10:13:51Z","name":"Facebook Rosa (malware)","who":"All Firefox users who have this add-on installed","why":"Add-on acts like malware and performs user actions on Facebook without their consent."},"enabled":true,"guid":"pink@rosaplugin.info","id":"66ad8de9-311d-076c-7356-87fde6d30d8f","last_modified":1483004198034,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i84",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=743484",
+    "created": "2012-04-09T10:13:51Z",
+    "name": "Facebook Rosa (malware)",
+    "who": "All Firefox users who have this add-on installed",
+    "why": "Add-on acts like malware and performs user actions on Facebook without their consent."
+  },
+  "enabled": true,
+  "guid": "pink@rosaplugin.info",
+  "id": "66ad8de9-311d-076c-7356-87fde6d30d8f",
+  "last_modified": 1483004198034,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

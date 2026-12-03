@@ -1,1 +1,23 @@
-{"blockID":"i822","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1126353","created":"2015-01-27T09:50:40Z","name":"{6af08a71-380e-42dd-9312-0111d2bc0630} (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on appears to be malware, hiding itself in the Add-ons Manager, and keeping track of certain user actions."},"enabled":true,"guid":"{6af08a71-380e-42dd-9312-0111d2bc0630}","id":"96d0c12b-a6cf-4539-c1cf-a1c75c14ff24","last_modified":1470403721996,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i822",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1126353",
+    "created": "2015-01-27T09:50:40Z",
+    "name": "{6af08a71-380e-42dd-9312-0111d2bc0630} (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on appears to be malware, hiding itself in the Add-ons Manager, and keeping track of certain user actions."
+  },
+  "enabled": true,
+  "guid": "{6af08a71-380e-42dd-9312-0111d2bc0630}",
+  "id": "96d0c12b-a6cf-4539-c1cf-a1c75c14ff24",
+  "last_modified": 1470403721996,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

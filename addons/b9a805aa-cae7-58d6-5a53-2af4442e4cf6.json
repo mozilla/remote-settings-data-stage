@@ -1,1 +1,24 @@
-{"blockID":"i109","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=769781","created":"2012-06-29T13:20:22Z","name":"Zaman Tuneline Hay\u0131r! (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on pretends to be developed by Facebook and injects scripts that manipulate users' Facebook accounts."},"enabled":true,"guid":"{392e123b-b691-4a5e-b52f-c4c1027e749c}","id":"b9a805aa-cae7-58d6-5a53-2af4442e4cf6","last_modified":1483004197791,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i109",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=769781",
+    "created": "2012-06-29T13:20:22Z",
+    "name": "Zaman Tuneline Hay\u0131r! (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on pretends to be developed by Facebook and injects scripts that manipulate users' Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "{392e123b-b691-4a5e-b52f-c4c1027e749c}",
+  "id": "b9a805aa-cae7-58d6-5a53-2af4442e4cf6",
+  "last_modified": 1483004197791,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,24 @@
-{"blockID":"i51","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=717165","created":"2012-01-18T14:34:55Z","name":"Youtube player (malware)","who":"All Firefox users with this extension installed.","why":"This add-on is malware, doing nothing more than inserting advertisements into websites through iframes."},"enabled":true,"guid":"admin@youtubeplayer.com","id":"16b2ce94-88db-0d79-33fc-a93070ceb509","last_modified":1483003939375,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i51",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=717165",
+    "created": "2012-01-18T14:34:55Z",
+    "name": "Youtube player (malware)",
+    "who": "All Firefox users with this extension installed.",
+    "why": "This add-on is malware, doing nothing more than inserting advertisements into websites through iframes."
+  },
+  "enabled": true,
+  "guid": "admin@youtubeplayer.com",
+  "id": "16b2ce94-88db-0d79-33fc-a93070ceb509",
+  "last_modified": 1483003939375,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

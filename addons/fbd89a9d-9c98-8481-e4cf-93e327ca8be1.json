@@ -1,1 +1,23 @@
-{"blockID":"i431","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=901770","created":"2013-08-05T16:43:24Z","name":"F-Secure Security Pack (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious add-on that uses a deceptive name and hijacks social networks."},"enabled":true,"guid":"chinaescapeone@facebook.com","id":"fbd89a9d-9c98-8481-e4cf-93e327ca8be1","last_modified":1470403721494,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i431",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=901770",
+    "created": "2013-08-05T16:43:24Z",
+    "name": "F-Secure Security Pack (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious add-on that uses a deceptive name and hijacks social networks."
+  },
+  "enabled": true,
+  "guid": "chinaescapeone@facebook.com",
+  "id": "fbd89a9d-9c98-8481-e4cf-93e327ca8be1",
+  "last_modified": 1470403721494,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

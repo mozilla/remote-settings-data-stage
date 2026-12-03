@@ -1,1 +1,23 @@
-{"blockID":"i868","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1086574","created":"2015-02-26T14:58:59Z","name":"Word Proser","who":"All users who have this add-on installed. Users who wish to continue using the add-on can enable it in the Add-ons Manager.","why":"This add-on is silently installed into users' systems, in violation of our <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{6e7f6f9f-8ce6-4611-add2-05f0f7049ee6}","id":"f54797da-cdcd-351a-c95e-874b64b0d226","last_modified":1470403722715,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i868",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1086574",
+    "created": "2015-02-26T14:58:59Z",
+    "name": "Word Proser",
+    "who": "All users who have this add-on installed. Users who wish to continue using the add-on can enable it in the Add-ons Manager.",
+    "why": "This add-on is silently installed into users' systems, in violation of our <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{6e7f6f9f-8ce6-4611-add2-05f0f7049ee6}",
+  "id": "f54797da-cdcd-351a-c95e-874b64b0d226",
+  "last_modified": 1470403722715,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

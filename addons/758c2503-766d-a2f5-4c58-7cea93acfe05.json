@@ -1,1 +1,23 @@
-{"blockID":"i477","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=936249","created":"2013-11-08T15:35:51Z","name":"Mozilla Security Service (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on is malware that hijacks Facebook accounts."},"enabled":true,"guid":"mbrnovone@facebook.com","id":"758c2503-766d-a2f5-4c58-7cea93acfe05","last_modified":1470403727012,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i477",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=936249",
+    "created": "2013-11-08T15:35:51Z",
+    "name": "Mozilla Security Service (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is malware that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "mbrnovone@facebook.com",
+  "id": "758c2503-766d-a2f5-4c58-7cea93acfe05",
+  "last_modified": 1470403727012,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

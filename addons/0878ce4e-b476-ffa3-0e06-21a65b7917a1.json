@@ -1,1 +1,24 @@
-{"blockID":"i66","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=726787","created":"2012-02-13T15:44:20Z","name":"Plug VDS (malware)","who":"All Firefox users who have installed this add-on.","why":"Add-on behaves maliciously, and is installed under false pretenses."},"enabled":true,"guid":"youtubeer@youtuber.com","id":"0878ce4e-b476-ffa3-0e06-21a65b7917a1","last_modified":1483004197513,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i66",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=726787",
+    "created": "2012-02-13T15:44:20Z",
+    "name": "Plug VDS (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "Add-on behaves maliciously, and is installed under false pretenses."
+  },
+  "enabled": true,
+  "guid": "youtubeer@youtuber.com",
+  "id": "0878ce4e-b476-ffa3-0e06-21a65b7917a1",
+  "last_modified": 1483004197513,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

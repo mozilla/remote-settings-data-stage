@@ -1,1 +1,26 @@
-{"blockID":"i874","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1082758","created":"2015-03-04T14:54:10Z","name":"FindWide Toolbars","who":"All users who have this add-on installed. Users who wish to continue using the add-on can enable it in the Add-ons Manager.","why":"This add-on is silently installed into users' systems, in violation of our <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>.\r\n"},"enabled":true,"guid":"/^toolbar[0-9]*@findwide\\.com$/","id":"a317ad9f-af4d-e086-4afd-cd5eead1ed62","last_modified":1470403727932,"prefs":["browser.startup.homepage","browser.search.defaultenginename"],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i874",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1082758",
+    "created": "2015-03-04T14:54:10Z",
+    "name": "FindWide Toolbars",
+    "who": "All users who have this add-on installed. Users who wish to continue using the add-on can enable it in the Add-ons Manager.",
+    "why": "This add-on is silently installed into users' systems, in violation of our <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>.\r\n"
+  },
+  "enabled": true,
+  "guid": "/^toolbar[0-9]*@findwide\\.com$/",
+  "id": "a317ad9f-af4d-e086-4afd-cd5eead1ed62",
+  "last_modified": 1470403727932,
+  "prefs": [
+    "browser.startup.homepage",
+    "browser.search.defaultenginename"
+  ],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

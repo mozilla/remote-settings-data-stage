@@ -1,1 +1,24 @@
-{"blockID":"i93","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=755635","created":"2012-05-16T10:44:42Z","name":"Zaman T\u00fcnelini Kald\u0131r! (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious add-on that post content on Facebook accounts and steals user data."},"enabled":true,"guid":"{68b8676b-99a5-46d1-b390-22411d8bcd61}","id":"733aff15-9b1f-ec04-288f-b78a55165a1c","last_modified":1483003939203,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i93",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=755635",
+    "created": "2012-05-16T10:44:42Z",
+    "name": "Zaman T\u00fcnelini Kald\u0131r! (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious add-on that post content on Facebook accounts and steals user data."
+  },
+  "enabled": true,
+  "guid": "{68b8676b-99a5-46d1-b390-22411d8bcd61}",
+  "id": "733aff15-9b1f-ec04-288f-b78a55165a1c",
+  "last_modified": 1483003939203,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

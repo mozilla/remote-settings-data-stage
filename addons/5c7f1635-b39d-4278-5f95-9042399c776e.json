@@ -1,1 +1,23 @@
-{"blockID":"i488","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=942935","created":"2013-11-25T12:14:57Z","name":"Hola, version 1.2.50","who":"All Firefox users who have version 1.2.50 of the Hola extension. Updating to the latest version should remove the block.","why":"Version 1.2.50 of the Hola extension is causing frequent crashes in Firefox. All users are strongly recommended to update to the latest version, which shouldn't have this problem."},"enabled":true,"guid":"jid1-4P0kohSJxU1qGg@jetpack","id":"5c7f1635-b39d-4278-5f95-9042399c776e","last_modified":1470403724626,"prefs":[],"versionRange":[{"maxVersion":"1.2.50","minVersion":"1.2.50","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i488",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=942935",
+    "created": "2013-11-25T12:14:57Z",
+    "name": "Hola, version 1.2.50",
+    "who": "All Firefox users who have version 1.2.50 of the Hola extension. Updating to the latest version should remove the block.",
+    "why": "Version 1.2.50 of the Hola extension is causing frequent crashes in Firefox. All users are strongly recommended to update to the latest version, which shouldn't have this problem."
+  },
+  "enabled": true,
+  "guid": "jid1-4P0kohSJxU1qGg@jetpack",
+  "id": "5c7f1635-b39d-4278-5f95-9042399c776e",
+  "last_modified": 1470403724626,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "1.2.50",
+      "minVersion": "1.2.50",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

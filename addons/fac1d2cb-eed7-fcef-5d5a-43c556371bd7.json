@@ -1,1 +1,23 @@
-{"blockID":"i968","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1164243","created":"2015-08-04T09:41:27Z","name":"Java String Helper (malware)","who":"All users who have this add-on installed.","why":"This is a malicious add-on that poses as a Java extension."},"enabled":true,"guid":"{184AA5E6-741D-464a-820E-94B3ABC2F3B4}","id":"fac1d2cb-eed7-fcef-5d5a-43c556371bd7","last_modified":1470403728001,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i968",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1164243",
+    "created": "2015-08-04T09:41:27Z",
+    "name": "Java String Helper (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that poses as a Java extension."
+  },
+  "enabled": true,
+  "guid": "{184AA5E6-741D-464a-820E-94B3ABC2F3B4}",
+  "id": "fac1d2cb-eed7-fcef-5d5a-43c556371bd7",
+  "last_modified": 1470403728001,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

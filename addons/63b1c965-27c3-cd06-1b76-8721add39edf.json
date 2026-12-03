@@ -1,1 +1,23 @@
-{"blockID":"i598","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1011322","created":"2014-06-12T13:21:25Z","name":"Mega Browse","who":"All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.","why":"This add-on is silently installed, in violation with our <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{29b136c9-938d-4d3d-8df8-d649d9b74d02}","id":"63b1c965-27c3-cd06-1b76-8721add39edf","last_modified":1470403722747,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i598",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1011322",
+    "created": "2014-06-12T13:21:25Z",
+    "name": "Mega Browse",
+    "who": "All Firefox users who have this add-on installed. Users who wish to continue using it can enable it in the Add-ons Manager.",
+    "why": "This add-on is silently installed, in violation with our <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{29b136c9-938d-4d3d-8df8-d649d9b74d02}",
+  "id": "63b1c965-27c3-cd06-1b76-8721add39edf",
+  "last_modified": 1470403722747,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

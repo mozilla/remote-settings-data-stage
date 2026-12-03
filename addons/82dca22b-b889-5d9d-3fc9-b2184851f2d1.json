@@ -1,1 +1,23 @@
-{"blockID":"i660","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1036757","created":"2014-07-10T15:31:04Z","name":"YouPlayer, versions between 79.9.8 and 208.0.1","who":"All Firefox users who have this version of the add-on installed.","why":"Certain versions of the YouPlayer extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."},"enabled":true,"guid":"youplayer@addons.mozilla.org","id":"82dca22b-b889-5d9d-3fc9-b2184851f2d1","last_modified":1470403721234,"prefs":[],"versionRange":[{"maxVersion":"208.0.1","minVersion":"79.9.8","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i660",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1036757",
+    "created": "2014-07-10T15:31:04Z",
+    "name": "YouPlayer, versions between 79.9.8 and 208.0.1",
+    "who": "All Firefox users who have this version of the add-on installed.",
+    "why": "Certain versions of the YouPlayer extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."
+  },
+  "enabled": true,
+  "guid": "youplayer@addons.mozilla.org",
+  "id": "82dca22b-b889-5d9d-3fc9-b2184851f2d1",
+  "last_modified": 1470403721234,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "208.0.1",
+      "minVersion": "79.9.8",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

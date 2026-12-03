@@ -1,1 +1,23 @@
-{"blockID":"i543","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=963809","created":"2014-01-28T14:28:18Z","name":"Address Bar Search","who":"All Firefox users who have this add-on installed. If you wish to continue using this add-on, you can enable it in the Add-ons Manager.","why":"This add-on is apparently malware that is silently installed into users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"{badea1ae-72ed-4f6a-8c37-4db9a4ac7bc9}","id":"8c1dd68e-7df6-0c37-2f41-107745a7be54","last_modified":1470403727848,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i543",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=963809",
+    "created": "2014-01-28T14:28:18Z",
+    "name": "Address Bar Search",
+    "who": "All Firefox users who have this add-on installed. If you wish to continue using this add-on, you can enable it in the Add-ons Manager.",
+    "why": "This add-on is apparently malware that is silently installed into users' systems, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "{badea1ae-72ed-4f6a-8c37-4db9a4ac7bc9}",
+  "id": "8c1dd68e-7df6-0c37-2f41-107745a7be54",
+  "last_modified": 1470403727848,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,24 @@
-{"blockID":"i78","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=739441","created":"2012-03-26T16:46:55Z","name":"Social Network Tools (malware)","who":"All Firefox users who have installed this add-on.","why":"This add-on hijacks the Facebook UI and adds scripts to track users."},"enabled":true,"guid":"socialnetworktools@mozilla.doslash.org","id":"1064cd25-3b87-64bb-b0a6-2518ad281574","last_modified":1483003935020,"prefs":[],"schema":1483003923848,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i78",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=739441",
+    "created": "2012-03-26T16:46:55Z",
+    "name": "Social Network Tools (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "This add-on hijacks the Facebook UI and adds scripts to track users."
+  },
+  "enabled": true,
+  "guid": "socialnetworktools@mozilla.doslash.org",
+  "id": "1064cd25-3b87-64bb-b0a6-2518ad281574",
+  "last_modified": 1483003935020,
+  "prefs": [],
+  "schema": 1483003923848,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i450","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=917861","created":"2013-09-18T16:19:34Z","name":"Addons Engine (malware)","who":"All Firefox users who have this add-on installed.","why":"This is add-on is malware that silently redirects popular search queries to a third party."},"enabled":true,"guid":"{dff137ae-1ffd-11e3-8277-b8ac6f996f26}","id":"8e583fe4-1c09-9bea-2473-faecf3260685","last_modified":1470403725639,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i450",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=917861",
+    "created": "2013-09-18T16:19:34Z",
+    "name": "Addons Engine (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is add-on is malware that silently redirects popular search queries to a third party."
+  },
+  "enabled": true,
+  "guid": "{dff137ae-1ffd-11e3-8277-b8ac6f996f26}",
+  "id": "8e583fe4-1c09-9bea-2473-faecf3260685",
+  "last_modified": 1470403725639,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i658","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1036757","created":"2014-07-10T15:27:51Z","name":"Low Quality Flash, versions between 46.2 and 47.1","who":"All Firefox users who have this version of the add-on installed.","why":"Certain versions of the Low Quality Flash extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."},"enabled":true,"guid":"low_quality_flash@pie2k.com","id":"b869fae6-c18c-0d39-59a2-603814656404","last_modified":1470403722142,"prefs":[],"versionRange":[{"maxVersion":"47.1","minVersion":"46.2","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i658",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1036757",
+    "created": "2014-07-10T15:27:51Z",
+    "name": "Low Quality Flash, versions between 46.2 and 47.1",
+    "who": "All Firefox users who have this version of the add-on installed.",
+    "why": "Certain versions of the Low Quality Flash extension weren't developed by the original developer, and are likely malicious in nature. This violates the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a> for reusing an already existent ID."
+  },
+  "enabled": true,
+  "guid": "low_quality_flash@pie2k.com",
+  "id": "b869fae6-c18c-0d39-59a2-603814656404",
+  "last_modified": 1470403722142,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "47.1",
+      "minVersion": "46.2",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i256","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=806451","created":"2013-01-22T12:16:13Z","name":"Codec extensions (malware)","who":"All Firefox users who have installed any of these add-ons.","why":"The set of extensions labeled as Codec, Codec-M, Codec-C and other names are malware being distributed as genuine add-ons.\r\n\r\nIf you think an add-on you installed was incorrectly blocked and the block dialog pointed you to this page, please comment on <a href=\"https://blog.mozilla.org/addons/2013/01/22/blocklisting-malicious-codec-add-ons/\">this blog post</a>."},"enabled":true,"guid":"/^[0-9a-f]+@[0-9a-f]+\\.info/","id":"0c654540-00f2-0ad4-c9be-7ca2ace5341e","last_modified":1470403720677,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i256",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=806451",
+    "created": "2013-01-22T12:16:13Z",
+    "name": "Codec extensions (malware)",
+    "who": "All Firefox users who have installed any of these add-ons.",
+    "why": "The set of extensions labeled as Codec, Codec-M, Codec-C and other names are malware being distributed as genuine add-ons.\r\n\r\nIf you think an add-on you installed was incorrectly blocked and the block dialog pointed you to this page, please comment on <a href=\"https://blog.mozilla.org/addons/2013/01/22/blocklisting-malicious-codec-add-ons/\">this blog post</a>."
+  },
+  "enabled": true,
+  "guid": "/^[0-9a-f]+@[0-9a-f]+\\.info/",
+  "id": "0c654540-00f2-0ad4-c9be-7ca2ace5341e",
+  "last_modified": 1470403720677,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

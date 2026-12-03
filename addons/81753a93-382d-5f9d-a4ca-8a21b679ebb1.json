@@ -1,1 +1,24 @@
-{"blockID":"i77","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=738419","created":"2012-03-22T14:39:08Z","name":"Adobe Flash (malware)","who":"All Firefox users who have installed this add-on.","why":"This add-on is malware that is installed under false pretenses as an Adobe plugin."},"enabled":true,"guid":"{fa277cfc-1d75-4949-a1f9-4ac8e41b2dfd}","id":"81753a93-382d-5f9d-a4ca-8a21b679ebb1","last_modified":1483003939167,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i77",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=738419",
+    "created": "2012-03-22T14:39:08Z",
+    "name": "Adobe Flash (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "This add-on is malware that is installed under false pretenses as an Adobe plugin."
+  },
+  "enabled": true,
+  "guid": "{fa277cfc-1d75-4949-a1f9-4ac8e41b2dfd}",
+  "id": "81753a93-382d-5f9d-a4ca-8a21b679ebb1",
+  "last_modified": 1483003939167,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

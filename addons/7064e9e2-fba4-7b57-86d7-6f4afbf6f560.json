@@ -1,1 +1,23 @@
-{"blockID":"i492","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=945126","created":"2013-12-02T12:45:06Z","name":"Facebook (malware)","who":"All Firefox users who have this add-on installed.","why":"This is a malicious Firefox extension that uses a deceptive name and hijacks users' Facebook accounts."},"enabled":true,"guid":"{af95cc15-3b9b-45ae-8d9b-98d08eda3111}","id":"7064e9e2-fba4-7b57-86d7-6f4afbf6f560","last_modified":1470403729140,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i492",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=945126",
+    "created": "2013-12-02T12:45:06Z",
+    "name": "Facebook (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This is a malicious Firefox extension that uses a deceptive name and hijacks users' Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "{af95cc15-3b9b-45ae-8d9b-98d08eda3111}",
+  "id": "7064e9e2-fba4-7b57-86d7-6f4afbf6f560",
+  "last_modified": 1470403729140,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

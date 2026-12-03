@@ -1,1 +1,23 @@
-{"blockID":"i140","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=791867","created":"2012-09-17T16:04:10Z","name":"Google YouTube HD Player (malware)","who":"All Firefox users who have installed this add-on.","why":"This is a malicious add-on that tries to monetize on its users by embedding unauthorized affiliate codes on shopping websites, and sometimes redirecting users to alternate sites that could be malicious in nature."},"enabled":true,"guid":"mozillahmpg@mozilla.org","id":"98150e2e-cb45-1fee-8458-28d3602ec2ec","last_modified":1470403729727,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i140",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=791867",
+    "created": "2012-09-17T16:04:10Z",
+    "name": "Google YouTube HD Player (malware)",
+    "who": "All Firefox users who have installed this add-on.",
+    "why": "This is a malicious add-on that tries to monetize on its users by embedding unauthorized affiliate codes on shopping websites, and sometimes redirecting users to alternate sites that could be malicious in nature."
+  },
+  "enabled": true,
+  "guid": "mozillahmpg@mozilla.org",
+  "id": "98150e2e-cb45-1fee-8458-28d3602ec2ec",
+  "last_modified": 1470403729727,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

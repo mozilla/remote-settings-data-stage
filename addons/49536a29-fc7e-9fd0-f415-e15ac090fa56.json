@@ -1,1 +1,23 @@
-{"blockID":"i850","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1128269","created":"2015-02-09T15:29:21Z","name":"unIsaless","who":"All Firefox users who have this add-on installed.","why":"This add-on is silently installed and performs unwanted actions, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."},"enabled":true,"guid":"P2@D.edu","id":"49536a29-fc7e-9fd0-f415-e15ac090fa56","last_modified":1470403724428,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i850",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1128269",
+    "created": "2015-02-09T15:29:21Z",
+    "name": "unIsaless",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is silently installed and performs unwanted actions, in violation of the <a href=\"https://developer.mozilla.org/en-US/Add-ons/Add-on_guidelines\">Add-on Guidelines</a>."
+  },
+  "enabled": true,
+  "guid": "P2@D.edu",
+  "id": "49536a29-fc7e-9fd0-f415-e15ac090fa56",
+  "last_modified": 1470403724428,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

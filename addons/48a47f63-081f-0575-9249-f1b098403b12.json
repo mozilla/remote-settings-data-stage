@@ -1,1 +1,24 @@
-{"blockID":"i1156","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1166831","created":"2016-10-05T22:01:51Z","name":"test block to check kinto migration","who":"classicretweet@jonpierce.com ","why":"classicretweet@jonpierce.com "},"enabled":true,"guid":"classicretweet@jonpierce.com","id":"48a47f63-081f-0575-9249-f1b098403b12","last_modified":1483003938725,"prefs":[],"schema":1483003935482,"versionRange":[{"maxVersion":"*","minVersion":"42","severity":1,"targetApplication":[]}]}
+{
+  "blockID": "i1156",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1166831",
+    "created": "2016-10-05T22:01:51Z",
+    "name": "test block to check kinto migration",
+    "who": "classicretweet@jonpierce.com ",
+    "why": "classicretweet@jonpierce.com "
+  },
+  "enabled": true,
+  "guid": "classicretweet@jonpierce.com",
+  "id": "48a47f63-081f-0575-9249-f1b098403b12",
+  "last_modified": 1483003938725,
+  "prefs": [],
+  "schema": 1483003935482,
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "42",
+      "severity": 1,
+      "targetApplication": []
+    }
+  ]
+}

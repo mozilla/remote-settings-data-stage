@@ -1,1 +1,23 @@
-{"blockID":"i1000","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=1201163","created":"2015-09-07T14:00:20Z","name":"Secure Video (malware)","who":"All users who have this add-on installed.","why":"This is a malicious add-on that hijacks Facebook accounts."},"enabled":true,"guid":"jufa098j-LKooapd9jasJ9jliJsd@jetpack","id":"c3a98025-0f4e-3bb4-b475-97329e7b1426","last_modified":1470403728397,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i1000",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1201163",
+    "created": "2015-09-07T14:00:20Z",
+    "name": "Secure Video (malware)",
+    "who": "All users who have this add-on installed.",
+    "why": "This is a malicious add-on that hijacks Facebook accounts."
+  },
+  "enabled": true,
+  "guid": "jufa098j-LKooapd9jasJ9jliJsd@jetpack",
+  "id": "c3a98025-0f4e-3bb4-b475-97329e7b1426",
+  "last_modified": 1470403728397,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}

@@ -1,1 +1,23 @@
-{"blockID":"i429","details":{"bug":"https://bugzilla.mozilla.org/show_bug.cgi?id=899178","created":"2013-07-30T14:31:17Z","name":"Video Player 1.3 (malware)","who":"All Firefox users who have this add-on installed.","why":"This add-on is malware that spreads spam through Facebook."},"enabled":true,"guid":"{B40794A0-7477-4335-95C5-8CB9BBC5C4A5}","id":"d98b2b76-4082-3387-ae33-971d973fa278","last_modified":1470403723858,"prefs":[],"versionRange":[{"maxVersion":"*","minVersion":"0","severity":3,"targetApplication":[]}]}
+{
+  "blockID": "i429",
+  "details": {
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=899178",
+    "created": "2013-07-30T14:31:17Z",
+    "name": "Video Player 1.3 (malware)",
+    "who": "All Firefox users who have this add-on installed.",
+    "why": "This add-on is malware that spreads spam through Facebook."
+  },
+  "enabled": true,
+  "guid": "{B40794A0-7477-4335-95C5-8CB9BBC5C4A5}",
+  "id": "d98b2b76-4082-3387-ae33-971d973fa278",
+  "last_modified": 1470403723858,
+  "prefs": [],
+  "versionRange": [
+    {
+      "maxVersion": "*",
+      "minVersion": "0",
+      "severity": 3,
+      "targetApplication": []
+    }
+  ]
+}
