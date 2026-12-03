@@ -1,0 +1,88 @@
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "adsBackend",
+          "value": {
+            "flags": {
+              "traffic_study_1": false
+            }
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "f0"
+    },
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "adsBackend",
+          "value": {
+            "flags": {
+              "traffic_study_1": false
+            }
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "f5"
+    }
+  ],
+  "bucketConfig": {
+    "count": 100,
+    "namespace": "firefox-desktop-adsBackend-nightly-group_id-1",
+    "randomizationUnit": "group_id",
+    "start": 100,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "adsBackend"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": "",
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": "",
+  "firefoxLabsTitle": "",
+  "id": "glenda-multi-branch-phase2",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": false,
+  "last_modified": 1796326240948,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [
+    {
+      "priority": "primary",
+      "slug": "incrementality_sponsored_tiles"
+    }
+  ],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": null,
+  "referenceBranch": "f0",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "glenda-multi-branch-phase2",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"nightly\"]) && (\n    (\n        (\n            os.isWindows\n            ||\n            os.isMac\n        )\n        &&\n        'termsofuse.acceptedVersion'|preferenceValue >= 4\n        &&\n        'browser.newtabpage.activity-stream.feeds.topsites'|preferenceValue\n        &&\n        'browser.newtabpage.activity-stream.showSponsoredTopSites'|preferenceValue\n    )\n    ) && (version|versionCompare('149.!') >= 0) && (region in ['US']) && (((enrollmentsMap['glenda-multi-branch-test'] == 'f0') || (enrollmentsMap['glenda-multi-branch-test'] == 'f1') || (enrollmentsMap['glenda-multi-branch-test'] == 'f10') || (enrollmentsMap['glenda-multi-branch-test'] == 'f11')))",
+  "userFacingDescription": "phase 2",
+  "userFacingName": "Glenda multi branch phase2"
+}
