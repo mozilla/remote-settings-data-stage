@@ -1,1 +1,112 @@
-{"bucket":"main-preview","id":"newtab-section-layouts","last_modified":1796142344249,"schema":{"additionalProperties":false,"properties":{"name":{"description":"Unique identifier for the layout configuration","type":"string"},"responsiveLayouts":{"description":"Array of layouts for different column counts","items":{"additionalProperties":false,"properties":{"columnCount":{"description":"Number of columns for this responsive layout","maximum":5,"minimum":1,"type":"integer"},"tiles":{"description":"Array of tile configurations for this layout","items":{"additionalProperties":false,"properties":{"allowsWidget":{"description":"Whether a widget can be placed in this tile position","type":"boolean"},"hasAd":{"description":"Whether this tile position displays an advertisement","type":"boolean"},"hasExcerpt":{"description":"Whether this tile displays an excerpt/description","type":"boolean"},"position":{"description":"Position index of the tile in the layout","minimum":0,"type":"integer"},"size":{"description":"Visual size of the tile","enum":["small","medium","large"],"type":"string"}},"required":["size","position","hasAd","hasExcerpt"],"type":"object"},"minItems":1,"type":"array"}},"required":["columnCount","tiles"],"type":"object"},"minItems":1,"type":"array"}},"required":["name","responsiveLayouts"],"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"1uyvqlvosffq83csqkpw1f2fl5","signature":"5xyZEpME6JbbD-RaHdy9-jyzxEmMEcaFmGmGu-ms6T_QzdyQLmEC7kpyBd9SD6rPQYCVg6UAhr4-BoqZkGaecPk5MzVgNZ2DljbMtpXPjWPWuuD6HVdeyu-mG1Iq7liS","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"1uyvqlvosffq83csqkpw1f2fl5","signature":"5xyZEpME6JbbD-RaHdy9-jyzxEmMEcaFmGmGu-ms6T_QzdyQLmEC7kpyBd9SD6rPQYCVg6UAhr4-BoqZkGaecPk5MzVgNZ2DljbMtpXPjWPWuuD6HVdeyu-mG1Iq7liS","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"brk9prvc9d1a258otvd3v4695","signature":"5hM7LpH-nGyXnIguT0J2TdJ5Vd78ZSEtXjfT-r_S15jA8XrcRc3B0avSTi3Txf3xtYnAZlIrak93rGOSY5qy_kT5XWcvyHVO7y5sVK1X-B7rUzbAb0PvH41BqmNZjdJH","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}]}
+{
+  "bucket": "main-preview",
+  "id": "newtab-section-layouts",
+  "last_modified": 1796142344249,
+  "schema": {
+    "additionalProperties": false,
+    "properties": {
+      "name": {
+        "description": "Unique identifier for the layout configuration",
+        "type": "string"
+      },
+      "responsiveLayouts": {
+        "description": "Array of layouts for different column counts",
+        "items": {
+          "additionalProperties": false,
+          "properties": {
+            "columnCount": {
+              "description": "Number of columns for this responsive layout",
+              "maximum": 5,
+              "minimum": 1,
+              "type": "integer"
+            },
+            "tiles": {
+              "description": "Array of tile configurations for this layout",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "allowsWidget": {
+                    "description": "Whether a widget can be placed in this tile position",
+                    "type": "boolean"
+                  },
+                  "hasAd": {
+                    "description": "Whether this tile position displays an advertisement",
+                    "type": "boolean"
+                  },
+                  "hasExcerpt": {
+                    "description": "Whether this tile displays an excerpt/description",
+                    "type": "boolean"
+                  },
+                  "position": {
+                    "description": "Position index of the tile in the layout",
+                    "minimum": 0,
+                    "type": "integer"
+                  },
+                  "size": {
+                    "description": "Visual size of the tile",
+                    "enum": [
+                      "small",
+                      "medium",
+                      "large"
+                    ],
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "size",
+                  "position",
+                  "hasAd",
+                  "hasExcerpt"
+                ],
+                "type": "object"
+              },
+              "minItems": 1,
+              "type": "array"
+            }
+          },
+          "required": [
+            "columnCount",
+            "tiles"
+          ],
+          "type": "object"
+        },
+        "minItems": 1,
+        "type": "array"
+      }
+    },
+    "required": [
+      "name",
+      "responsiveLayouts"
+    ],
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "1uyvqlvosffq83csqkpw1f2fl5",
+    "signature": "5xyZEpME6JbbD-RaHdy9-jyzxEmMEcaFmGmGu-ms6T_QzdyQLmEC7kpyBd9SD6rPQYCVg6UAhr4-BoqZkGaecPk5MzVgNZ2DljbMtpXPjWPWuuD6HVdeyu-mG1Iq7liS",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "1uyvqlvosffq83csqkpw1f2fl5",
+      "signature": "5xyZEpME6JbbD-RaHdy9-jyzxEmMEcaFmGmGu-ms6T_QzdyQLmEC7kpyBd9SD6rPQYCVg6UAhr4-BoqZkGaecPk5MzVgNZ2DljbMtpXPjWPWuuD6HVdeyu-mG1Iq7liS",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "brk9prvc9d1a258otvd3v4695",
+      "signature": "5hM7LpH-nGyXnIguT0J2TdJ5Vd78ZSEtXjfT-r_S15jA8XrcRc3B0avSTi3Txf3xtYnAZlIrak93rGOSY5qy_kT5XWcvyHVO7y5sVK1X-B7rUzbAb0PvH41BqmNZjdJH",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ]
+}
