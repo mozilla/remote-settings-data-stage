@@ -1,1 +1,64 @@
-{"attachment":{"enabled":false,"required":false},"bucket":"main-preview","displayFields":[],"flags":["startup"],"id":"third-party-cookie-blocking-exempt-urls","last_modified":1796142352356,"schema":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{"fpSite":{"description":"The first-party site associated with the exception entry. Use '*' to match all sites. Only legit sites allowed.","pattern":"^(https?:\\/\\/)?(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\\.)+[a-z]{2,}$|^\\*$","type":"string"},"tpSite":{"description":"The third-party site associated with the exception entry. Only legit domains allowed. Leave this field empty if the override is only for the first-party context.","pattern":"^(https?:\\/\\/)?(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\\.)+[a-z]{2,}$","type":"string"}},"required":["fpSite","tpSite"],"title":"Third Party Cookie Blocking Exception entry","type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"1qvlru2y3cmh1gptvwlq0r1a","signature":"FdeLc1l5TEkt3F5JEDd5XrAgV5TYJVlAOfX_J0eN3yaHzGihQny54K3Dvc912eidZmvL8mQ-Ff0qDO3YRf4cAkzDVB7m1cWSwLIqDKF6rwY4hfkyDS73HEJIn-dJbZLN","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"1qvlru2y3cmh1gptvwlq0r1a","signature":"FdeLc1l5TEkt3F5JEDd5XrAgV5TYJVlAOfX_J0eN3yaHzGihQny54K3Dvc912eidZmvL8mQ-Ff0qDO3YRf4cAkzDVB7m1cWSwLIqDKF6rwY4hfkyDS73HEJIn-dJbZLN","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"1s8v1i7hzovmm3n0xwot7cnls0","signature":"_vCRgzQdNlSSXDphNVfjesi2usKHdmyvgG8GVXD-kaGc76ux0WeCDt7UObwwe8wLZTKDZ2Ljd9PZsGYt2M5IrtzD2oFAl3GNop3SEDbWQvjXyRjLfRm8OxRiPQcEJHl4","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}],"sort":"-last_modified"}
+{
+  "attachment": {
+    "enabled": false,
+    "required": false
+  },
+  "bucket": "main-preview",
+  "displayFields": [],
+  "flags": [
+    "startup"
+  ],
+  "id": "third-party-cookie-blocking-exempt-urls",
+  "last_modified": 1796142352356,
+  "schema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "properties": {
+      "fpSite": {
+        "description": "The first-party site associated with the exception entry. Use '*' to match all sites. Only legit sites allowed.",
+        "pattern": "^(https?:\\/\\/)?(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\\.)+[a-z]{2,}$|^\\*$",
+        "type": "string"
+      },
+      "tpSite": {
+        "description": "The third-party site associated with the exception entry. Only legit domains allowed. Leave this field empty if the override is only for the first-party context.",
+        "pattern": "^(https?:\\/\\/)?(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\\.)+[a-z]{2,}$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "fpSite",
+      "tpSite"
+    ],
+    "title": "Third Party Cookie Blocking Exception entry",
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "1qvlru2y3cmh1gptvwlq0r1a",
+    "signature": "FdeLc1l5TEkt3F5JEDd5XrAgV5TYJVlAOfX_J0eN3yaHzGihQny54K3Dvc912eidZmvL8mQ-Ff0qDO3YRf4cAkzDVB7m1cWSwLIqDKF6rwY4hfkyDS73HEJIn-dJbZLN",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "1qvlru2y3cmh1gptvwlq0r1a",
+      "signature": "FdeLc1l5TEkt3F5JEDd5XrAgV5TYJVlAOfX_J0eN3yaHzGihQny54K3Dvc912eidZmvL8mQ-Ff0qDO3YRf4cAkzDVB7m1cWSwLIqDKF6rwY4hfkyDS73HEJIn-dJbZLN",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "1s8v1i7hzovmm3n0xwot7cnls0",
+      "signature": "_vCRgzQdNlSSXDphNVfjesi2usKHdmyvgG8GVXD-kaGc76ux0WeCDt7UObwwe8wLZTKDZ2Ljd9PZsGYt2M5IrtzD2oFAl3GNop3SEDbWQvjXyRjLfRm8OxRiPQcEJHl4",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ],
+  "sort": "-last_modified"
+}
