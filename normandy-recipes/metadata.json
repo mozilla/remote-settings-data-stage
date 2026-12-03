@@ -1,1 +1,39 @@
-{"bucket":"main-preview","displayFields":["id","recipe.name"],"id":"normandy-recipes","last_modified":1796142355255,"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"3plh8azwkqm34pv1f53c3w66c","signature":"8lsUXfRLpvb7kR3rOPt5S1M80o-50Zkw-s4n_qJf9eUA6NU12FCR_iW5lfkZKD93kAtcVUrlPOd_mhqr_RxQUDjeyIIGoEyBimNnuoUOOYXXkSlwhw-P69X9pzfP4rmr","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"3plh8azwkqm34pv1f53c3w66c","signature":"8lsUXfRLpvb7kR3rOPt5S1M80o-50Zkw-s4n_qJf9eUA6NU12FCR_iW5lfkZKD93kAtcVUrlPOd_mhqr_RxQUDjeyIIGoEyBimNnuoUOOYXXkSlwhw-P69X9pzfP4rmr","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"1fan4ytdr49gs318uhih0jpajl","signature":"TpOog5wI8uZkNFI56jT-qdsXluy2dbgptm52b_MOEixYxrQ4cJvB8QsZ4T9AE0ZHNHOjurxQbh_OqbquxINM2VFVR2V3PYgoSO5W4cHWkPKsLXOgNNnljRIlTuI27YSw","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}],"status":"to-resign"}
+{
+  "bucket": "main-preview",
+  "displayFields": [
+    "id",
+    "recipe.name"
+  ],
+  "id": "normandy-recipes",
+  "last_modified": 1796142355255,
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "3plh8azwkqm34pv1f53c3w66c",
+    "signature": "8lsUXfRLpvb7kR3rOPt5S1M80o-50Zkw-s4n_qJf9eUA6NU12FCR_iW5lfkZKD93kAtcVUrlPOd_mhqr_RxQUDjeyIIGoEyBimNnuoUOOYXXkSlwhw-P69X9pzfP4rmr",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "3plh8azwkqm34pv1f53c3w66c",
+      "signature": "8lsUXfRLpvb7kR3rOPt5S1M80o-50Zkw-s4n_qJf9eUA6NU12FCR_iW5lfkZKD93kAtcVUrlPOd_mhqr_RxQUDjeyIIGoEyBimNnuoUOOYXXkSlwhw-P69X9pzfP4rmr",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "1fan4ytdr49gs318uhih0jpajl",
+      "signature": "TpOog5wI8uZkNFI56jT-qdsXluy2dbgptm52b_MOEixYxrQ4cJvB8QsZ4T9AE0ZHNHOjurxQbh_OqbquxINM2VFVR2V3PYgoSO5W4cHWkPKsLXOgNNnljRIlTuI27YSw",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ],
+  "status": "to-resign"
+}
