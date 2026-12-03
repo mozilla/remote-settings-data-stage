@@ -1,1 +1,97 @@
-{"appId":"org.mozilla.fenix","appName":"fenix","application":"org.mozilla.fenix","arguments":{},"branches":[{"feature":{"enabled":false,"featureId":"this-is-included-for-mobile-pre-96-support","value":{}},"features":[{"enabled":true,"featureId":"nimbus-qa-bool-default","value":{"value":false}},{"enabled":true,"featureId":"nimbus-qa-bool-user","value":{"value":false}}],"ratio":1,"slug":"treatment-b"},{"feature":{"enabled":false,"featureId":"this-is-included-for-mobile-pre-96-support","value":{}},"features":[{"enabled":true,"featureId":"nimbus-qa-bool-default","value":{"value":true}},{"enabled":true,"featureId":"nimbus-qa-bool-user","value":{"value":true}}],"ratio":1,"slug":"treatment-c"}],"bucketConfig":{"count":10000,"namespace":"fenix-nimbus-qa-bool-default-nimbus-qa-bool-user-nightly-1","randomizationUnit":"nimbus_id","start":0,"total":10000},"channel":"nightly","endDate":null,"enrollmentEndDate":null,"featureIds":["nimbus-qa-bool-default","nimbus-qa-bool-user"],"featureValidationOptOut":false,"firefoxLabsDescription":"","firefoxLabsDescriptionLinks":null,"firefoxLabsGroup":"","firefoxLabsTitle":"","id":"cfat-1-bug-2042814-bug-fix-verification","isEnrollmentPaused":false,"isFirefoxLabsOptIn":false,"isRollout":false,"last_modified":1781523085831,"locales":null,"localizations":null,"outcomes":[],"probeSets":[],"proposedDuration":28,"proposedEnrollment":7,"publishedDate":"2026-06-15T11:31:24.481267Z","referenceBranch":"treatment-c","requiresRestart":false,"schemaVersion":"1.12.0","slug":"cfat-1-bug-2042814-bug-fix-verification","startDate":null,"targeting":"(app_version|versionCompare('151.!') >= 0)","userFacingDescription":"test 1","userFacingName":"[cfat] 1 Bug 2042814 Bug fix verification"}
+{
+  "appId": "org.mozilla.fenix",
+  "appName": "fenix",
+  "application": "org.mozilla.fenix",
+  "arguments": {},
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-mobile-pre-96-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "nimbus-qa-bool-default",
+          "value": {
+            "value": false
+          }
+        },
+        {
+          "enabled": true,
+          "featureId": "nimbus-qa-bool-user",
+          "value": {
+            "value": false
+          }
+        }
+      ],
+      "ratio": 1,
+      "slug": "treatment-b"
+    },
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-mobile-pre-96-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "nimbus-qa-bool-default",
+          "value": {
+            "value": true
+          }
+        },
+        {
+          "enabled": true,
+          "featureId": "nimbus-qa-bool-user",
+          "value": {
+            "value": true
+          }
+        }
+      ],
+      "ratio": 1,
+      "slug": "treatment-c"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "fenix-nimbus-qa-bool-default-nimbus-qa-bool-user-nightly-1",
+    "randomizationUnit": "nimbus_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "nightly",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "nimbus-qa-bool-default",
+    "nimbus-qa-bool-user"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": "",
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": "",
+  "firefoxLabsTitle": "",
+  "id": "cfat-1-bug-2042814-bug-fix-verification",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": false,
+  "last_modified": 1781523085831,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "probeSets": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": "2026-06-15T11:31:24.481267Z",
+  "referenceBranch": "treatment-c",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "cfat-1-bug-2042814-bug-fix-verification",
+  "startDate": null,
+  "targeting": "(app_version|versionCompare('151.!') >= 0)",
+  "userFacingDescription": "test 1",
+  "userFacingName": "[cfat] 1 Bug 2042814 Bug fix verification"
+}

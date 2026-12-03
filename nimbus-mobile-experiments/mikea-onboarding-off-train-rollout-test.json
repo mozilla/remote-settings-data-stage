@@ -1,1 +1,71 @@
-{"appId":"org.mozilla.fenix","appName":"fenix","application":"org.mozilla.fenix","arguments":{},"branches":[{"feature":{"enabled":false,"featureId":"this-is-included-for-mobile-pre-96-support","value":{}},"features":[{"enabled":true,"featureId":"juno-onboarding","value":{"cards":{"notification-permission":{"enabled":false}}}}],"ratio":1,"slug":"control"}],"bucketConfig":{"count":10000,"namespace":"fenix-juno-onboarding-nightly-no_targeting-rollout-2","randomizationUnit":"nimbus_id","start":0,"total":10000},"channel":"nightly","endDate":null,"enrollmentEndDate":null,"featureIds":["juno-onboarding"],"featureValidationOptOut":false,"id":"mikea-onboarding-off-train-rollout-test","isEnrollmentPaused":false,"isRollout":true,"last_modified":1729280277353,"locales":null,"localizations":null,"outcomes":[{"priority":"primary","slug":"onboarding"},{"priority":"secondary","slug":"mr_2022"}],"probeSets":[],"proposedDuration":28,"proposedEnrollment":7,"publishedDate":"2024-10-18T19:37:57.157446Z","referenceBranch":"control","schemaVersion":"1.12.0","slug":"mikea-onboarding-off-train-rollout-test","startDate":null,"targeting":"true","userFacingDescription":"For testing purposes, removing the notification card.","userFacingName":"[mike.a] onboarding off-train rollout test"}
+{
+  "appId": "org.mozilla.fenix",
+  "appName": "fenix",
+  "application": "org.mozilla.fenix",
+  "arguments": {},
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-mobile-pre-96-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "enabled": true,
+          "featureId": "juno-onboarding",
+          "value": {
+            "cards": {
+              "notification-permission": {
+                "enabled": false
+              }
+            }
+          }
+        }
+      ],
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "fenix-juno-onboarding-nightly-no_targeting-rollout-2",
+    "randomizationUnit": "nimbus_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "nightly",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "juno-onboarding"
+  ],
+  "featureValidationOptOut": false,
+  "id": "mikea-onboarding-off-train-rollout-test",
+  "isEnrollmentPaused": false,
+  "isRollout": true,
+  "last_modified": 1729280277353,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [
+    {
+      "priority": "primary",
+      "slug": "onboarding"
+    },
+    {
+      "priority": "secondary",
+      "slug": "mr_2022"
+    }
+  ],
+  "probeSets": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": "2024-10-18T19:37:57.157446Z",
+  "referenceBranch": "control",
+  "schemaVersion": "1.12.0",
+  "slug": "mikea-onboarding-off-train-rollout-test",
+  "startDate": null,
+  "targeting": "true",
+  "userFacingDescription": "For testing purposes, removing the notification card.",
+  "userFacingName": "[mike.a] onboarding off-train rollout test"
+}
