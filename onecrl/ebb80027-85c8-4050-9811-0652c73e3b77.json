@@ -1,1 +1,15 @@
-{"details":{"bug":"1614521","created":"2020-02-12T18:20:39Z","name":"","who":"jc@mozilla.com","why":"Migrate NSS-exceptions to OneCRL - Explicitly Distrust DigiNotar Root CA"},"enabled":true,"id":"ebb80027-85c8-4050-9811-0652c73e3b77","last_modified":1603139989033,"pubKeyHash":"qQOvjAe7kbDZ4/OjDG1TM5/FvUfl1r20dlmIYMBooCQ=","schema":1602722568814,"subject":"MF8xCzAJBgNVBAYTAk5MMRIwEAYDVQQKEwlEaWdpTm90YXIxGjAYBgNVBAMTEURpZ2lOb3RhciBSb290IENBMSAwHgYJKoZIhvcNAQkBFhFpbmZvQGRpZ2lub3Rhci5ubA=="}
+{
+  "details": {
+    "bug": "1614521",
+    "created": "2020-02-12T18:20:39Z",
+    "name": "",
+    "who": "jc@mozilla.com",
+    "why": "Migrate NSS-exceptions to OneCRL - Explicitly Distrust DigiNotar Root CA"
+  },
+  "enabled": true,
+  "id": "ebb80027-85c8-4050-9811-0652c73e3b77",
+  "last_modified": 1603139989033,
+  "pubKeyHash": "qQOvjAe7kbDZ4/OjDG1TM5/FvUfl1r20dlmIYMBooCQ=",
+  "schema": 1602722568814,
+  "subject": "MF8xCzAJBgNVBAYTAk5MMRIwEAYDVQQKEwlEaWdpTm90YXIxGjAYBgNVBAMTEURpZ2lOb3RhciBSb290IENBMSAwHgYJKoZIhvcNAQkBFhFpbmZvQGRpZ2lub3Rhci5ubA=="
+}
