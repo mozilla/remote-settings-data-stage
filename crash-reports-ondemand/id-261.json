@@ -1,9 +1,12 @@
 {
-  "description": "utility (Mac release): IPC::ParamTraits<mozilla::ipc::Shmem>::Read | _ZN3IPC9ReadParamIN7mozilla3ipc5ShmemEEENS_10ReadResultIu11__remove_cvIT_EXoosr3stdE26is_default_constructible_vIS6_Eclsr6detailE40HasDeprecatedReadParamPrivateConstructorIS6_ELi0EEEEEPNS_13MessageReaderE",
+  "description": "content (Linux beta): mozilla::ProcessHangMonitor::Dispatch",
   "hashes": [
-    "f735c5251aaa0d6b2aa53aac371a0aa888f5e584279fe4a6faa8241a31391ce0"
+    "c8416ddf95b7b4834af7b03ba2dd915d34b5e2a7eeeec174f60d90dccf051824",
+    "344f5041b23f6e4dcdf4577079ae1c9de896c123cb5d7f638aa1da06fb62f30a",
+    "c252bef32b12a30fb0d3b85c4bcb5484c091e04e865523f8da6f30488f4b6b83",
+    "19340115ea65f8e72bb678c9c6625e5fe1739d2d8e1684df0d1b6f43107fb410"
   ],
   "id": "id-261",
-  "last_modified": 1796289046527,
-  "schema": 1796288761325
+  "last_modified": 1796380804563,
+  "schema": 1796380550895
 }
