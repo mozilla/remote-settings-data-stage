@@ -2,6 +2,13 @@
   "changes": [
     {
       "bucket": "main",
+      "collection": "devtools-compatibility-browsers",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "7ac45a12-4cac-4943-c752-eedecd30811f",
+      "last_modified": 1796368974096
+    },
+    {
+      "bucket": "main",
       "collection": "addons-approved-fxa",
       "host": "firefox.settings.services.allizom.org",
       "id": "80a66f2a-efad-6a83-b7ac-f0fe516ce823",
@@ -251,13 +258,6 @@
       "host": "firefox.settings.services.allizom.org",
       "id": "655a0649-cc68-0571-49f0-08c4edbb0e02",
       "last_modified": 1795764806473
-    },
-    {
-      "bucket": "main",
-      "collection": "devtools-compatibility-browsers",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "7ac45a12-4cac-4943-c752-eedecd30811f",
-      "last_modified": 1795756895838
     },
     {
       "bucket": "main",
@@ -1691,5 +1691,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796368530401
+  "timestamp": 1796368974096
 }
