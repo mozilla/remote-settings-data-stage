@@ -2,6 +2,20 @@
   "changes": [
     {
       "bucket": "main",
+      "collection": "crash-reports-ondemand",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "a42d170f-7ce8-f7de-0fd7-06b10e993e9a",
+      "last_modified": 1796380807077
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "crash-reports-ondemand",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "399242f0-906c-8cdd-e28e-b023f1546f84",
+      "last_modified": 1796380804841
+    },
+    {
+      "bucket": "main",
       "collection": "tracking-protection-lists",
       "host": "firefox.settings.services.allizom.org",
       "id": "614f978c-c02d-030f-f33c-5390c5ae322f",
@@ -160,20 +174,6 @@
       "host": "firefox.settings.services.allizom.org",
       "id": "5732dc42-f102-712f-d854-ba82a066a1c8",
       "last_modified": 1796309478572
-    },
-    {
-      "bucket": "main",
-      "collection": "crash-reports-ondemand",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "a42d170f-7ce8-f7de-0fd7-06b10e993e9a",
-      "last_modified": 1796289049059
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "crash-reports-ondemand",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "399242f0-906c-8cdd-e28e-b023f1546f84",
-      "last_modified": 1796289046806
     },
     {
       "bucket": "blocklists",
@@ -1691,5 +1691,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796375721118
+  "timestamp": 1796380807077
 }
