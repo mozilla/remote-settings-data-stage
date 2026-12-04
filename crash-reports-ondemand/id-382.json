@@ -1,9 +1,10 @@
 {
-  "description": "content (Android beta): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | <.plt ELF section in libxul.so> | arena_t::Malloc | BaseAllocator::malloc | <.plt ELF section in libxul.so> | MozJemalloc::malloc",
+  "description": "utility (Windows beta): UIItemsView::_OnBatchTimer",
   "hashes": [
-    "2857fecf539e5eb0d74e1f5e1452a7691e3e24bded0b9f27b5b079c3d76955c6"
+    "51b02d154910c6de29f1228d4a15f82921117d783e3d91248ff71564f582f2db",
+    "6f62c663f57848a93dc15c549909f80bc55dff043908eda285aa801f1c3442b3"
   ],
   "id": "id-382",
-  "last_modified": 1796289048267,
-  "schema": 1796288923033
+  "last_modified": 1796380806214,
+  "schema": 1796380706959
 }

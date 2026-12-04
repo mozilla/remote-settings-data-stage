@@ -1,11 +1,10 @@
 {
-  "description": "utility (Mac release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | _ZN3IPC9ReadParamIN7mozilla25ArrayOfRemoteMediaRawData18RemoteMediaRawDataEEENS_10ReadRes...",
+  "description": "content (Mac nightly): mozilla::dom::NavigationWaitForAllScope::CommitNavigateEventSuccessSteps | mozilla::dom::Navigation::RunNavigateEventHandlerSteps::$::operator()",
   "hashes": [
-    "7e4a79b34d86cf152110a415fe90929bb545c6bd98f99240276e938d30d51e53",
-    "50397d82bc9c405fb54b2cdc2a420594846ef563ba7267c96a729c1c29475359",
-    "631eb6c4cc4682c359da0a464ad36c2c63ed74d3c819dfd1dca31ea24c12fd44"
+    "d321196f51abf097dc5fc3ed1dcf77d6622bda4b095da9e95536b71120ddfa25",
+    "dde257e3d7e413bcccbb1eecaf7c895fc47e4f78051aacd1160ecfb8c9522699"
   ],
   "id": "id-313",
-  "last_modified": 1796289048992,
-  "schema": 1796288828911
+  "last_modified": 1796380807002,
+  "schema": 1796380616548
 }
