@@ -1,13 +1,10 @@
 {
-  "description": "utility (Linux release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | IPC::ReadSequenceParamImpl<T> | IPC::ReadSequenceParam<mozilla::ArrayOfRemoteMediaRawData...",
+  "description": "content (Android nightly): mozilla::Maybe<T>::ref | js::gc::GCRuntime::gcOptions",
   "hashes": [
-    "b6e42922e7f7113d26871337cf2f36179b574dae58279edbddb38e6b51741d73",
-    "aa5cc88aaa06e076bf404a8bc3bf34b0b11804d01143dda3f306bb3b3a57baaa",
-    "90b29c3a6cebeecf736dcb8a0f3b0800af369d3271e1fc67f1640a28a6d26484",
-    "455413d3a4888ba99c4dddcf140861a750e9ce976900ee414c7e0d5dfcd45a45",
-    "d4f61240b51e139605caef334a58b3048e6cd9e0ee2ad014eb0780abe5147d89"
+    "afe9a0322b98c6d86b3c874da393595ee6e4e6b3b6d4f06901e5c7e0b4b133b5",
+    "ca59b52cddd0e056ce65575016978afb86f1240e11dfe542058fc50bc216ced2"
   ],
   "id": "id-339",
-  "last_modified": 1796380804252,
-  "schema": 1796380649694
+  "last_modified": 1796461201819,
+  "schema": 1796461045173
 }
