@@ -1,9 +1,14 @@
 {
-  "description": "plugin (Mac release): IPC::ParamTraits<mozilla::gmp::CDMInputBuffer>::Read | _ZN3IPC9ReadParamIN7mozilla3gmp14CDMInputBufferEEENS_10ReadResultIu11__remove_cvIT_EXoosr3stdE26is_default_constructible_vIS6_Eclsr6detailE40HasDeprecatedReadParamPrivateConstructorIS6_ELi0EEEEEPNS...",
+  "description": "gpu (Android release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::ipc::BigBuffer>::Read | mojo::core::ports::Node::SendUserMessageInternal",
   "hashes": [
-    "c839852b6afeb017df5e6577c55111ff37dc4918b7a96bdd5a6a44d36fdda387"
+    "341bd095a047d7652efb0f3d60d652a680887ff09f2016cd736e92e8bdd0942d",
+    "47322bb5ec07b31f3d2eb496001d458324245c6746219def67adce888e1b130a",
+    "15b9dbcbcd6604d796576e1007a9fb0dd728c9eb3f7e6b6b3d1f91109ad6b1f0",
+    "13adcd65144d0906edce88763f6ee4d7a79c13ed56f1ed755fa680f2a69c54e9",
+    "1f8703d0e53cb5aa440aeaae007d86eec5d630c61f306b990ebe3bb2020031da",
+    "eb695de7dec88f6db1e45a25d8b85382ec63f94af94430b092e8b2f77938d9d3"
   ],
   "id": "id-226",
-  "last_modified": 1796380806404,
-  "schema": 1796380503571
+  "last_modified": 1796461204072,
+  "schema": 1796460898994
 }

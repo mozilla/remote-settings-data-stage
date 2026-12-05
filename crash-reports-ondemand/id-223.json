@@ -1,12 +1,10 @@
 {
-  "description": "utility (Windows nightly): ZwWaitForAlertByThreadId",
+  "description": "utility (Windows beta): RtlpWaitOnCriticalSection | RtlpEnterCriticalSectionContended | RtlEnterCriticalSection | CPropMgrImpl::SetPropValue",
   "hashes": [
-    "5b07dd0a9ec98c2e745a8e6940a59bf8dbc8cc29753426db51a4ca9d2c5e36e4",
-    "70dd55c2f2c3e1432270d9ec5dfcdc5380851ee0a6b651deaff7a532e5101966",
-    "813d4c98f3c3db1df6780d62c5c91e903508e0bcab7f6eff0510690798f07012",
-    "e597e450e728e9515d7b9f9095da6ae090345203bb32d7ec88ef6508bde8bb8f"
+    "4fc4b57010ab676f92a028ed4f23db9d79fb436bc5fc0c036587824e51baad01",
+    "d3bed8b9b80fbc4961856cec73fea2169c461fd48cadbd119beb0fc043200dca"
   ],
   "id": "id-223",
-  "last_modified": 1796380805727,
-  "schema": 1796380499828
+  "last_modified": 1796461203382,
+  "schema": 1796460895238
 }

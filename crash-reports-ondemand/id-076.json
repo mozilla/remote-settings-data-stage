@@ -1,9 +1,9 @@
 {
-  "description": "content (Android beta): OOM | unknown | js::AutoEnterOOMUnsafeRegion::crash_impl | <.plt ELF section in libxul.so> | memcpy | js::Nursery::maybeMoveRawBufferOnPromotion",
+  "description": "gpu (Linux nightly): abort | amdgpu_ctx_set_sw_reset_status",
   "hashes": [
-    "dd7d89b8bdcea8bce91a88eaeae36589ac46bc8a6c108ce46f8c541b191b256b"
+    "d43e20608f7ef06df3d77b8ab9794627bff58726abd86f45ac4a857da3e311af"
   ],
   "id": "id-076",
-  "last_modified": 1796380805425,
-  "schema": 1796380310341
+  "last_modified": 1796461203106,
+  "schema": 1796460703503
 }

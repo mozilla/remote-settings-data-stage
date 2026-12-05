@@ -1,9 +1,20 @@
 {
-  "description": "content (Android beta): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | <.plt ELF section in libxul.so> | arena_t::Malloc | BaseAllocator::malloc | <.plt ELF section in libxul.so> | MozJemalloc::malloc",
+  "description": "content (Windows nightly): OOM | large | xul.dll | NS_internal_main",
   "hashes": [
-    "2857fecf539e5eb0d74e1f5e1452a7691e3e24bded0b9f27b5b079c3d76955c6"
+    "b17ef759b943f437bbd08ce5a70aed8ea253ec4514a017795bf24275814137a3",
+    "cac79a0c335eb9a474ade959c464e18ccc6ad00c340b1059ffd79474b454e49e",
+    "103c4f6472db141a3c9035d3ba1a2458585245d0858ef0c1c50d4ea3040887a3",
+    "c0dfe017f875f2d82178104eb9a05cb315444d549735e743157b53ad09d6e867",
+    "eb27c54923198c47e36ef76ef0c99b24415d2770b86830677e4caeccc13df83d",
+    "0e0b5f358fdbc1f014a658c7c0d0f21162315556160832af2dc80807f904dc03",
+    "44c0b3623e6086ef1db17bcddb6718fe735a04497f25131708decb3d5cbdaab2",
+    "77d6a0b63ce3127fa96973dc201bb81d157e23cb1330ff9a13b311d6aa128440",
+    "b7682715dbd562aa1918a5dcb0d6770e3247ebe46f5edf42bb92b5fb725295ef",
+    "81e26793a31a65097a94d617602ec7b3f6f3a36938a8e3cf1df5428c143744e4",
+    "fc31b1f266d63e737e50877c5d511006241548cd65131f1841acbe42c1c010d4",
+    "5e0f0406c870a01a82ac2f1b4ddd03ab2e89bf908ae76d1efcd6ab4d1843f248"
   ],
   "id": "id-428",
-  "last_modified": 1796380806765,
-  "schema": 1796380764906
+  "last_modified": 1796461204353,
+  "schema": 1796461161772
 }
