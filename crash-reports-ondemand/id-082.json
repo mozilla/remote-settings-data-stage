@@ -1,10 +1,9 @@
 {
-  "description": "gpu (Android beta): libc.so | boot.oat",
+  "description": "content (Linux nightly): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | nsTArray_Impl<T>::operator[] | mozilla::RetainedDisplayListBuilder::PreProcessDisplayList",
   "hashes": [
-    "a91ad65ea91da780db6c3cb232c2b503cd3b5aadf3be05a097e5981e4b4adbdb",
-    "2f6b730ac41c81060db7be9c2f636b48e607c08c8a8bd657fef5b1425a6c85b9"
+    "925c6fe0bbaf704dc8ffff7787f22b19ddac1edbd25f0fd492d0638e37f247ad"
   ],
   "id": "id-082",
-  "last_modified": 1796461202162,
-  "schema": 1796460711266
+  "last_modified": 1796546407628,
+  "schema": 1796545916730
 }
