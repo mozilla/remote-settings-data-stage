@@ -1,10 +1,28 @@
 {
-  "description": "content (Android nightly): mozilla::net::HttpBaseChannel::DoApplyContentConversionsInternal",
+  "description": "gpu (Android release): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | Mutex::Unlock",
   "hashes": [
-    "b3f55218cf83bdfd80f281d13751608b162aa7468c6994d586aaafcd6d5e9360",
-    "64b32654bcc2bb00eb60059eddd7d8cda11e9f0e1e13d273061623c04e9b77b6"
+    "244e144c6470acae88350c0cbb793ff5d52b0b7c042ad432f1ecd994f4a2c38e",
+    "c8188d545fa481d6be11d09e7d0e0c7aa03042440aae45a855a4394647a6587f",
+    "38bd3c724964824dc5c7b9421be248acd39fc78201465654bcbe66c620f90cc7",
+    "e4f731ccdab5b048813609a523092ea325ca029dc9e2836955361cf33825d7fe",
+    "2c3f0db33fbabc5943098e271ae000ffb5a834e7fbedebee49ed2c31c779792f",
+    "c43ae70a67e082b18f0115ecc3a9f2667e4de8c1aff776c6761d0170573961d4",
+    "ed02d3ab80f8aa39fbbd2e3478640c3c8ee6994a1f635553a830eaf82c51a339",
+    "f415f8151edb5e18d7f5266884c1d51128c0a7f28a0dd898aa9c2cc7461bf828",
+    "b4d2dcb144150cede4fc07c8a1b63853d0dde882907a3221e96d1f971d5892cb",
+    "95e5157c48cff99e8ef51c61f630506dfcc5ec293698048dc83241ea0d8e6c8a",
+    "7e3ac5c4deae74b0e4cd9866402c1dbfd61ef4a2ad6dde4de43e2a39d974586c",
+    "aadf543f4f1d2614cdf9376abd2549502fc9e5758fc3b16c019c086bbcddc8f2",
+    "fcc573a6bdab6fd0be52fe0639ea1c2e0aad954792f8105005c3c0b3067085fa",
+    "626d8e2bfb4472db5643abd60de01d276d714a52aa032a92e9bc9ac82de2a935",
+    "5e1baf470b5401cb5dfdca536875331583cf2f3b24adb77415724bd352b4c708",
+    "3de473d0e274985f2a33574b059cea192c3f5529be659d770b595dcf5c82426b",
+    "04d95404d45d2731d76cb2da54f36da4f4c00df19a5e0781b5fbbfb9eafd1c44",
+    "f48bd59c6adf1ffee71ae37414e5b21bf2b09d89786dd0ce3a8843ec5c9fee69",
+    "178b35735fd25c6e5a647a511cc2f79ac743a5a2e0972ebae46b9c3d3242fa1a",
+    "3ec0d6db0818c3ee976f1f483f0373d254d1766c86b2ee6c0c1ea034b8c16dd6"
   ],
   "id": "id-122",
-  "last_modified": 1796461204378,
-  "schema": 1796460765035
+  "last_modified": 1796546409556,
+  "schema": 1796545967984
 }

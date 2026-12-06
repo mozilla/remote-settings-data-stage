@@ -1,9 +1,10 @@
 {
-  "description": "main (Mac beta): js::gc::MarkingTracerT<T>::processMarkStackTop",
+  "description": "utility (Windows beta): RtlpWaitOnCriticalSection | RtlpEnterCriticalSectionContended | RtlEnterCriticalSection | CPropMgrImpl::SetPropValue",
   "hashes": [
-    "c1e82f9ab2ccbd263a10dd9522d7d387ab0afb80552984e8a1f99e687fe69c60"
+    "d3bed8b9b80fbc4961856cec73fea2169c461fd48cadbd119beb0fc043200dca",
+    "4fc4b57010ab676f92a028ed4f23db9d79fb436bc5fc0c036587824e51baad01"
   ],
   "id": "id-407",
-  "last_modified": 1796461203415,
-  "schema": 1796461134381
+  "last_modified": 1796546408719,
+  "schema": 1796546337071
 }

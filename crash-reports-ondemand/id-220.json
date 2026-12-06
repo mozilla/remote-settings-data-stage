@@ -1,11 +1,18 @@
 {
-  "description": "rdd (Windows beta): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | nsTArray_Impl<T>::operator[] | mozilla::WMFVideoMFTManager::Output",
+  "description": "main (Windows nightly): mozilla::net::Http2Session::VerifyStream",
   "hashes": [
-    "6caf01d82660dd225e3fc34c201a016937529dfd565074a94b8676e7d76ac085",
-    "95de99273e2264a4fc4a48628ba34ddef3d98799dc83af25a401229c57d2dcc2",
-    "f30c5cc20c5bfeb92fbcc449bfd7448a24ba7451f8f77901103786f7beb9d557"
+    "1298660d217814dc7b0acd649cf5a92ae079aeceac3ca0c44c7060a5711171de",
+    "22b0a0fb18979b344c1223a5b76456f60d90b79e4bf0d4f14d90658818215e06",
+    "917a1fb0b474556693a365c6b663d9dd340a4a2f29444d258f65e57aba9777b5",
+    "a65e41f7c7b639ef75f6af2f255b0f107ab7039b2a663b687af444e90ceb5fea",
+    "24bc13add519473bff206be29a32c0022538cac17a179f07efeb61ce1e562182",
+    "ccb4c7bd6e06bd95e4e69c8540d42a5a3db8db5f5cfa8f8f66ba41c6677840f5",
+    "8d2d1e0262c1c775957d03a82c06512c8a63894cffeeb5e2245dacb6c1fc4047",
+    "588ca185959f0c45d24118339cebd637b2ec783cc6131fc7e1cbee4921d7d97f",
+    "d0b9c195850cbb32e1003aa03d92460e69dcc4b724476c8e3330f2ead350752f",
+    "f96c3f38580802822f6ed2a8c81d8fa9e857f087e021eae6f4ee1cde3c8a3432"
   ],
   "id": "id-220",
-  "last_modified": 1796461204631,
-  "schema": 1796460891529
+  "last_modified": 1796546409779,
+  "schema": 1796546094456
 }
