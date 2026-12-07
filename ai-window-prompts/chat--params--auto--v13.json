@@ -4,7 +4,7 @@
   "inference_model": "qwen38-flash-next",
   "is_default": true,
   "kind": "params",
-  "last_modified": 1796160993008,
+  "last_modified": 1796677738046,
   "model": "auto",
   "model_choice_id": "4",
   "model_details": "{\"model\": \"qwen38-flash-next\", \"ownerName\": \"Alibaba\", \"labelId\": \"allpurpose\", \"shortName\": \"Qwen3.8-Flash-Next\", \"brandName\": \"Qwen\"}",
@@ -39,7 +39,7 @@
     },
     {
       "name": "pages",
-      "version": "1.6"
+      "version": "1.7"
     },
     {
       "name": "browser-context",
@@ -49,7 +49,7 @@
   "owner_name": "AutoModel",
   "parameters": "{\"temperature\": 1.0}",
   "purpose": "chat",
-  "schema": 1796116153366,
+  "schema": 1796160994253,
   "service_type": "ai",
-  "version": "13.1"
+  "version": "13.2"
 }

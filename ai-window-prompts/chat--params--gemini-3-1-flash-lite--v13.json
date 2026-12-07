@@ -3,7 +3,7 @@
   "id": "chat--params--gemini-3-1-flash-lite--v13",
   "is_default": false,
   "kind": "params",
-  "last_modified": 1796160993016,
+  "last_modified": 1796677738050,
   "model": "gemini-3.1-flash-lite",
   "model_choice_id": "1",
   "model_details": "{\"model\": \"gemini-flash-3.1-lite\", \"ownerName\": \"Google\", \"labelId\": \"fast\", \"shortName\": \"Gemini 3.1 Flash Lite\", \"brandName\": \"Gemini\"}",
@@ -38,7 +38,7 @@
     },
     {
       "name": "pages",
-      "version": "1.6"
+      "version": "1.7"
     },
     {
       "name": "browser-context",
@@ -48,7 +48,7 @@
   "owner_name": "Google",
   "parameters": "{\"temperature\": 1.0}",
   "purpose": "chat",
-  "schema": 1796116153366,
+  "schema": 1796160994253,
   "service_type": "ai",
-  "version": "13.1"
+  "version": "13.2"
 }
