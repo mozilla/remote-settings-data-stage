@@ -1,9 +1,10 @@
 {
-  "description": "content (Linux nightly): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | nsTArray_Impl<T>::operator[] | mozilla::RetainedDisplayListBuilder::PreProcessDisplayList",
+  "description": "main (Linux beta): __syscall_cancel_arch",
   "hashes": [
-    "925c6fe0bbaf704dc8ffff7787f22b19ddac1edbd25f0fd492d0638e37f247ad"
+    "2c25996b25e5f14a6e90841ac6e3a7d61ea436aa8626f15b49d3846090b98b32",
+    "d605f80b6b201ad4fcdae2959eda1e19f869a417b51d5c84206f56e1ff924e61"
   ],
   "id": "id-082",
-  "last_modified": 1796546409290,
-  "schema": 1796545916730
+  "last_modified": 1796632817333,
+  "schema": 1796632317558
 }
