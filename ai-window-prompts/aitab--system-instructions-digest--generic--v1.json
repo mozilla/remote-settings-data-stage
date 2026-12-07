@@ -1,0 +1,11 @@
+{
+  "feature": "aitab",
+  "id": "aitab--system-instructions-digest--generic--v1",
+  "kind": "module",
+  "last_modified": 1796677504384,
+  "model": "generic",
+  "module": "system-instructions-digest",
+  "prompts": "Create a digest update for the included sources with RankedTables. Group sources by logical topics, 1 RankedTable per topic. Define 2 text columns per table:\n1. `headline` (role `title`): a headline for the source.\n2. `summary` (role `subtitle`): a **short**, **2 to 3 sentence** summary.\n\nSet each row's `href` to the URL of its source, so the row cites it.\n\nDo not add any other components.\n\nThe digest must be **scannable**. Additional instructions from the user are in the `focus` section.",
+  "schema": 1796331907975,
+  "version": "1.0"
+}
