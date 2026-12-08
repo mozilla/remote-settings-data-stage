@@ -1,9 +1,12 @@
 {
-  "description": "content (Mac nightly): OOM | large | NS_ABORT_OOM | nsTArray_Impl<T>::AppendElementInternal<T> | nsTArray<T>::AppendElement<T> | mozilla::AnimationEventDispatcher::QueueEvent",
+  "description": "plugin (Windows beta): mozilla::gmp::GMPLoader::Load",
   "hashes": [
-    "17272fcfe5d134b5d45d7b3b0cd0dd1be11010115ced9b25c55049f470c45c17"
+    "07858ba5948826b2365e3d97e735b3b179fda6279bfe73935bccd3eeedda5eb2",
+    "cc2f398efc297e5cf10681a8fd6725a5a508feb9eefda9f57d1cc3400f1680e9",
+    "07b6df8d4abcbdb5feadf4f027616d4ae4380a1ee23c8ac38600a7cbc3712381",
+    "00cfb801491109239d3c8ec115b0930e51c74cd1a480ed8a595393463276b1dc"
   ],
   "id": "id-066",
-  "last_modified": 1796632813788,
-  "schema": 1796632296599
+  "last_modified": 1796719812392,
+  "schema": 1796719297379
 }
