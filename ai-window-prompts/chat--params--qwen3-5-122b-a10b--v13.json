@@ -3,7 +3,7 @@
   "id": "chat--params--qwen3-5-122b-a10b--v13",
   "is_default": false,
   "kind": "params",
-  "last_modified": 1796141107290,
+  "last_modified": 1796756705354,
   "model": "qwen3.5-122b-a10b",
   "model_details": "{\"model\": \"qwen3.5-122b-a10b\", \"ownerName\": \"Alibaba\", \"labelId\": \"allpurpose\", \"shortName\": \"Qwen 3.5 122B\", \"brandName\": \"Qwen\"}",
   "modules": [
@@ -33,7 +33,7 @@
     },
     {
       "name": "response-rules",
-      "version": "2.0"
+      "version": "2.1"
     },
     {
       "name": "browser-context",
@@ -43,7 +43,7 @@
   "owner_name": "Alibaba",
   "parameters": "{\"temperature\": 1.0}",
   "purpose": "chat",
-  "schema": 1796116153366,
+  "schema": 1796677739364,
   "service_type": "ai",
-  "version": "13.1"
+  "version": "13.2"
 }

@@ -3,7 +3,7 @@
   "id": "chat--params--gpt-oss-120b--v13",
   "is_default": false,
   "kind": "params",
-  "last_modified": 1796141107273,
+  "last_modified": 1796756705350,
   "model": "gpt-oss-120b",
   "model_details": "{\"model\": \"gpt-oss-120b\", \"ownerName\": \"OpenAI\", \"labelId\": \"personal\", \"shortName\": \"GPT OSS 120B\", \"brandName\": \"GPT OSS\"}",
   "modules": [
@@ -33,7 +33,7 @@
     },
     {
       "name": "response-rules",
-      "version": "2.0"
+      "version": "2.1"
     },
     {
       "name": "browser-context",
@@ -43,7 +43,7 @@
   "owner_name": "OpenAI",
   "parameters": "{\"temperature\": 1.0}",
   "purpose": "chat",
-  "schema": 1796116153366,
+  "schema": 1796677739364,
   "service_type": "ai",
-  "version": "13.1"
+  "version": "13.2"
 }

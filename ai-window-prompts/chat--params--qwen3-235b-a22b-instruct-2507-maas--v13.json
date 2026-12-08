@@ -3,7 +3,7 @@
   "id": "chat--params--qwen3-235b-a22b-instruct-2507-maas--v13",
   "is_default": false,
   "kind": "params",
-  "last_modified": 1796331906238,
+  "last_modified": 1796756705377,
   "model": "qwen3-235b-a22b-instruct-2507-maas",
   "model_details": "{\"model\": \"qwen3-235b-a22b-instruct-2507-maas\", \"ownerName\": \"Alibaba\", \"labelId\": \"allpurpose\", \"shortName\": \"Qwen 3 235B\", \"brandName\": \"Qwen\"}",
   "modules": [
@@ -33,7 +33,7 @@
     },
     {
       "name": "response-rules",
-      "version": "2.0"
+      "version": "2.1"
     },
     {
       "name": "pages",
@@ -47,7 +47,7 @@
   "owner_name": "Alibaba",
   "parameters": "{\"temperature\": 1.0}",
   "purpose": "chat",
-  "schema": 1796160994253,
+  "schema": 1796677739364,
   "service_type": "ai",
-  "version": "13.2"
+  "version": "13.3"
 }
