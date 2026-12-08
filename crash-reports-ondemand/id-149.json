@@ -1,9 +1,13 @@
 {
-  "description": "content (Linux nightly): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | nsTArray_Impl<T>::operator[] | mozilla::RetainedDisplayListBuilder::PreProcessDisplayList",
+  "description": "gpu (Windows nightly): amdxx64.dll | delete",
   "hashes": [
-    "925c6fe0bbaf704dc8ffff7787f22b19ddac1edbd25f0fd492d0638e37f247ad"
+    "61aa34fc72683c80b6c7300094fe8ee6843cbe3d9bf6b1f45a8fd272aed4149d",
+    "edc71c889309e398c9916edb43d5bc436e75baed61a6f6d6b7d18f9b0197d559",
+    "70b3554679ae9d8f0612db92bfbc0382c5960e5a64b0ca6ab2cb7bc1f73c257d",
+    "06a65a21f06fd0bc50921bf9d485243f0fa3f51dddb02a6b85187db9211c86c7",
+    "cca27d799ff500b4d7ef4e324af230e9864f1ce3e73bd047d77dde48e2c24e50"
   ],
   "id": "id-149",
-  "last_modified": 1796632816414,
-  "schema": 1796632408409
+  "last_modified": 1796719814858,
+  "schema": 1796719408681
 }

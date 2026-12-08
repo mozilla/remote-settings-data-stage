@@ -1,11 +1,23 @@
 {
-  "description": "rdd (Windows beta): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | nsTArray_Impl<T>::operator[] | mozilla::WMFVideoMFTManager::Output",
+  "description": "gpu (Android release): libxul.so | mozilla::wr::RenderThread::HandleFrameOneDocInner",
   "hashes": [
-    "876b422679d83b8b8c497ffe892808367d92fa91e80801fb072daf90b89c7ff2",
-    "3067d7fea08982e0af70901f171da7976768abc29ebe288de0b9d0e351e3fe8a",
-    "f30c5cc20c5bfeb92fbcc449bfd7448a24ba7451f8f77901103786f7beb9d557"
+    "a958274c93316c2ef1a9d7e58a31e34ba5e0eff2fa4d95a716633af9a5699bda",
+    "b1d0b436eb353242f5c4a7bf54f546361fe473dd30044a791a42d3c71f1de399",
+    "80d00e643c34a9334524fbf7387bd20c4853deac7926d8e73b0b967e66ced9a9",
+    "3b0b6940f4300c446b5342a52ab9a93f9173f4143374a50ebcd6fe63512df8b7",
+    "13462a5826a1ef8ae5bdd6e24548fa62cfcedfb66f34fd050f2e35a636f1d35f",
+    "d92833a5cdbabec446f965f172e3a297a997334f91af7dda3996e461b7909c0f",
+    "444b460730cb9470e157b9c3236a2bd9b4370ac30db6de7edd77744a6500bd7d",
+    "862ede21fba126c05b41fd9f04105b5c12f56b8f95dd6b9e81e491774fa23653",
+    "15b5c07348a6c37eb7f68ec1707053131c9f8ee6ad74a0921b63c06b0a90c4df",
+    "2aa7285beb6537b359273aedde3b59dffe48c9d89cf35eccf4e14a0ddfbaa318",
+    "4a7a602ddb6d661e133da6b0640cfd84725ddb059ee69b31b8568b561dd7d0b2",
+    "f46a2dcd9ea949000aa26d1e84e2828bbc602c1fc20910d575a8c9904a5156c4",
+    "25af48cc7f0906e03519f50ee2cb4fa26a793cb324a9a5481a755dcbb9800237",
+    "7e9537eec390d819eaf99d1ce083d8fa534c841e0e4540dd14c768e51e9cbf34",
+    "ca3f900836a611927ea698512b5cc7d81f7054a9db806b67a10e80b3e74e9972"
   ],
   "id": "id-238",
-  "last_modified": 1796632816205,
-  "schema": 1796632526029
+  "last_modified": 1796719814686,
+  "schema": 1796719524655
 }
