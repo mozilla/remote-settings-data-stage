@@ -1,0 +1,82 @@
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "fxms-message",
+          "value": {}
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    },
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "fxms-message",
+          "value": {}
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 19,
+      "slug": "treatment-a"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "firefox-desktop-fxms-message-beta-esr-nightly-release-group_id-1",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "fxms-message"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": "",
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": "",
+  "firefoxLabsTitle": "",
+  "id": "firefox-backup-opt-out-holdback-stage-clone",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": false,
+  "last_modified": 1796737224156,
+  "locales": [
+    "en-GB",
+    "en-CA",
+    "en-US",
+    "fr",
+    "de",
+    "it"
+  ],
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": "2026-12-08T13:40:12.066806Z",
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "firefox-backup-opt-out-holdback-stage-clone",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"beta\", \"esr\", \"nightly\", \"release\"]) && (version|versionCompare('162.!') >= 0) && (locale in ['de', 'en-CA', 'en-GB', 'en-US', 'fr', 'it'])",
+  "userFacingDescription": "Holdback experiment for the Firefox Backup Opt-out rollout",
+  "userFacingName": "Firefox Backup Opt-out Holdback (stage clone)"
+}
