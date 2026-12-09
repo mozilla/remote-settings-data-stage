@@ -6,16 +6,16 @@
   "ExcludedCategories": [],
   "Name": "social-tracking-protection-twitter-digest256",
   "Type": "Tracker",
-  "Version": 1796692204,
+  "Version": 1796778610,
   "attachment": {
     "filename": "social-tracking-protection-twitter-digest256",
-    "hash": "c64656c4a7df2054018ec4102737ba043ad2b3fc9e45df01b8508a5f86c2793f",
-    "location": "main-workspace/tracking-protection-lists/20261208011520--social-tracking-protection-twitter-digest256-140--71ed1e86-870d-4b46-bcc6-f8dab1509012",
+    "hash": "7970d55596afa6363321d91aee155e21fd555f7b51b33768997596b4c7ca671d",
+    "location": "main-workspace/tracking-protection-lists/20261209011528--social-tracking-protection-twitter-digest256-140--caf874e5-abf0-40f7-b174-e4b73b017aef",
     "mimetype": "text/plain",
     "size": 276
   },
   "filter_expression": "env.version|versionCompare(\"140.0a1\") <= 0",
   "id": "social-tracking-protection-twitter-digest256-140",
-  "last_modified": 1796692622755,
-  "schema": 1796692519634
+  "last_modified": 1796779032770,
+  "schema": 1796778926910
 }
