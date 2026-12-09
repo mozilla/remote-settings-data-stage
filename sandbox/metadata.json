@@ -1,0 +1,100 @@
+{
+  "attachment": {
+    "enabled": true,
+    "required": true
+  },
+  "bucket": "thunderbird",
+  "id": "sandbox",
+  "last_modified": 1796808319246,
+  "schema": {
+    "properties": {
+      "attachment": {
+        "additionalProperties": false,
+        "description": "Information about the attached file.",
+        "properties": {
+          "filename": {
+            "title": "Filename",
+            "type": "string"
+          },
+          "hash": {
+            "title": "Hash",
+            "type": "string"
+          },
+          "location": {
+            "title": "URL",
+            "type": "string"
+          },
+          "mimetype": {
+            "title": "MIME type",
+            "type": "string"
+          },
+          "original": {
+            "additionalProperties": false,
+            "properties": {
+              "filename": {
+                "title": "Filename",
+                "type": "string"
+              },
+              "hash": {
+                "title": "Hash",
+                "type": "string"
+              },
+              "mimetype": {
+                "title": "MIME type",
+                "type": "string"
+              },
+              "size": {
+                "title": "Size (bytes)",
+                "type": "number"
+              }
+            },
+            "title": "Pre-gzipped file",
+            "type": "object"
+          },
+          "size": {
+            "title": "Size (bytes)",
+            "type": "number"
+          }
+        },
+        "title": "The attachment itself",
+        "type": "object"
+      },
+      "filter_expression": {
+        "description": "A JEXL to filter records. See\nhttps://remote-settings.readthedocs.io/en/latest/target-filters.html#how",
+        "pattern": "^[a-zA-Z0-9-_=!\"'{} .<>|&()+*/[\\]:,\\\\^%]*$",
+        "title": "Filter Expression",
+        "type": "string"
+      }
+    },
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEScaPwop5D11mxf44MkGTGfs2tuZX2i6KvJWIsUMl9zv0AVd2ghA2rCPjsQ7a5isODE3RUabbG0rKTyIMcJE35TebWuBa9xRKWnNgj+/kujOFOsiuL5b80MwoROVyCAOS",
+    "ref": "t5y98leua8qmuodd2yknhni3",
+    "signature": "qiTbpGnPp-zQt9oE7xP9V1bb-xtvYTO_yzVPdAovmqdCnOmsZR2Ad1eL2upopCCi6_3x064qV5ZHNK8rk62ZS_bPFO0-pFoKuEnm7vCiLMcoEkJihf0qkSRP5n5mU_pu",
+    "signer_id": "thunderbird_202611",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/thunderbird.content-signature.mozilla.org-2027-01-14-15-28-50.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEScaPwop5D11mxf44MkGTGfs2tuZX2i6KvJWIsUMl9zv0AVd2ghA2rCPjsQ7a5isODE3RUabbG0rKTyIMcJE35TebWuBa9xRKWnNgj+/kujOFOsiuL5b80MwoROVyCAOS",
+      "ref": "t5y98leua8qmuodd2yknhni3",
+      "signature": "qiTbpGnPp-zQt9oE7xP9V1bb-xtvYTO_yzVPdAovmqdCnOmsZR2Ad1eL2upopCCi6_3x064qV5ZHNK8rk62ZS_bPFO0-pFoKuEnm7vCiLMcoEkJihf0qkSRP5n5mU_pu",
+      "signer_id": "thunderbird_202611",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/thunderbird.content-signature.mozilla.org-2027-01-14-15-28-50.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEScaPwop5D11mxf44MkGTGfs2tuZX2i6KvJWIsUMl9zv0AVd2ghA2rCPjsQ7a5isODE3RUabbG0rKTyIMcJE35TebWuBa9xRKWnNgj+/kujOFOsiuL5b80MwoROVyCAOS",
+      "ref": "1yezs8bfeuiyv24kmfmqo00fxj",
+      "signature": "yL_vNp8A595OI2Bxlczmft8A2lMS-CFDf-GY-D9ArBwTCKcM4FZazso0wWawx45IeQOu7Zy08chqy1MWqiNNERhQpaYw9JwJvjHB-jR81VzVHgfBCxWvid0o3ZzsBqYN",
+      "signer_id": "thunderbird_202611",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/thunderbird.content-signature.mozilla.org-2027-01-14-15-28-50.chain"
+    }
+  ]
+}
