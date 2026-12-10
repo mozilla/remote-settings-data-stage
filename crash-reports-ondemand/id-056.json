@@ -1,11 +1,10 @@
 {
-  "description": "gpu (Android beta): libc.so | libGLESv2_powervr.so",
+  "description": "utility (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx | mozilla::widget::WinUtils::WaitForMessage | nsAppShell::ProcessNextNativeEvent",
   "hashes": [
-    "44baefdbcf618442251f0922e2608e316db6aeec2a96f9fd42b6a7d9adfe9756",
-    "af53401ab9801db216a5508089f02e18c75646c9486ec8e948ed214d13c48092",
-    "12ef9cd989ae2314f8830ab99e1d0cfeff323af9fc46243a6b32fd08864bca2e"
+    "fb92c682f5f13f39df5bc832e4592dd74cee9d298505d30c92b830c7c1162773",
+    "721c4d83e8351fae7a9e9b6485d7843e1028967846b3bc60d000fe2569685253"
   ],
   "id": "id-056",
-  "last_modified": 1796719815085,
-  "schema": 1796719283583
+  "last_modified": 1796806204588,
+  "schema": 1796805679311
 }

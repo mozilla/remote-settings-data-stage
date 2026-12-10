@@ -1,9 +1,11 @@
 {
-  "description": "content (Linux nightly): proxy_Finalize",
+  "description": "gpu (Android beta): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | Mutex::Unlock",
   "hashes": [
-    "5ba8ac20ac5220449c8d57f4f26227039ad54b5a9105f396af2479d77c7065ef"
+    "ee04b2e01ff28a04550d8b08651721ea806c481fa32a00c3dfd8ef2b9b7548ce",
+    "bfe5ce7e544733f19d177af14b836090fdca6be2066bf95135e24f2c47ab73f6",
+    "4af2a4e97202e1f5733462821fb3196b6aaeef6873caf1fb547cf4d52d54a220"
   ],
   "id": "id-241",
-  "last_modified": 1796719816392,
-  "schema": 1796719528554
+  "last_modified": 1796806205937,
+  "schema": 1796805924665
 }
