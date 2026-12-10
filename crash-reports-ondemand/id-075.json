@@ -1,10 +1,11 @@
 {
-  "description": "utility (Windows beta): QzhddrGuard64.dll | ole32.dll | QzhddrGuard64.dll",
+  "description": "gpu (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx | mozilla::widget::WinUtils::WaitForMessage | nsAppShell::ProcessNextNativeEvent",
   "hashes": [
-    "1b045c0d988cbb1921b9d17dbfb9ee43dc61ebcf7b76bc2f4602839ee2bfcc4e",
-    "cfa4474ce2db3112fdf336698ee86138b2b8154f968363d6533bc92edf97c61b"
+    "15182ab01493fb584c20cc9fa69b332fd297607494be7864df6739f4af0ce707",
+    "d99471ad997bcf24460002ae3ca9a194dd65446d52f383ffdf4753b0c486d031",
+    "1d8e102297efe26c03e16602193c6026086d4e3cde139a99fea16dee7a92fbc7"
   ],
   "id": "id-075",
-  "last_modified": 1796806204938,
-  "schema": 1796805704718
+  "last_modified": 1796891986563,
+  "schema": 1796891508104
 }

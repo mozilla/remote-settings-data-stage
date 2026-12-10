@@ -1,9 +1,9 @@
 {
-  "description": "main (Mac nightly): XPCWrappedNative::GetScriptable",
+  "description": "utility (Mac release): IPC::MessageWriter::WriteUInt32 | IPC::ParamTraitsFixed<T>::Write | IPC::ParamTraits<mozilla::ArrayOfRemoteAudioData::RemoteAudioData>::Write | _ZN3IPC18WriteSequenceParamION7mozilla22ArrayOfRemoteAudioData15RemoteAudioDataEEEvPNS_13MessageWriterEPu20_...",
   "hashes": [
-    "d19c08c32bbce87911473258204e7e3e1e8872761f1a03215c92813d65ef75db"
+    "54dc726a166c701475a78ce365b34bc823bd258e822a615b664b279dcf6530bd"
   ],
   "id": "id-118",
-  "last_modified": 1796806203741,
-  "schema": 1796805762517
+  "last_modified": 1796891986094,
+  "schema": 1796891562892
 }

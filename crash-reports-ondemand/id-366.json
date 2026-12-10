@@ -1,10 +1,15 @@
 {
-  "description": "utility (Windows beta): RtlpWaitOnCriticalSection | RtlpEnterCriticalSectionContended | RtlEnterCriticalSection | CPropMgrImpl::SetPropValue",
+  "description": "gpu (Android release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::ipc::BigBuffer>::Read | mojo::core::ports::Node::SendUserMessageInternal",
   "hashes": [
-    "4fc4b57010ab676f92a028ed4f23db9d79fb436bc5fc0c036587824e51baad01",
-    "dadf1377fa46280c5d7cf2176b2885eafb62075367c3ae1ed9a1d2d2ad81fb8e"
+    "e4f11d37bb8ae6ab8cf4726c292ea725b3f1768e620656236f897ff68a7496e1",
+    "66cca8d4a7145ea567347b34fc845c30454022aeb4a42901115455d716d97684",
+    "78432232efadc57fcbe152bde436514e3ece350f23a3b8cb5156c65849d952dc",
+    "56263c192679a93030108eba0099b7c4a2bacee730071a6b170eefaae43e1bbf",
+    "856b922269b439f596dcc0dfd67548f95e2bce65df593599735461aa4619e9be",
+    "13adcd65144d0906edce88763f6ee4d7a79c13ed56f1ed755fa680f2a69c54e9",
+    "180b03978b641402f7e2cdaa99ffe69100dfe00ff6730c21945a221e31240594"
   ],
   "id": "id-366",
-  "last_modified": 1796806205055,
-  "schema": 1796806088894
+  "last_modified": 1796891986653,
+  "schema": 1796891885933
 }
