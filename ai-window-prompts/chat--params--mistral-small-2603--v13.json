@@ -3,7 +3,7 @@
   "id": "chat--params--mistral-small-2603--v13",
   "is_default": false,
   "kind": "params",
-  "last_modified": 1796756705373,
+  "last_modified": 1796918704958,
   "model": "mistral-small-2603",
   "model_choice_id": "3",
   "model_details": "{\"model\": \"mistral-small-2603\", \"ownerName\": \"Mistral\", \"labelId\": \"personal\", \"shortName\": \"Mistral Small 4\", \"brandName\": \"Mistral\"}",
@@ -38,7 +38,7 @@
     },
     {
       "name": "pages",
-      "version": "1.7"
+      "version": "1.8"
     },
     {
       "name": "browser-context",
@@ -48,7 +48,7 @@
   "owner_name": "Mistral",
   "parameters": "{\"temperature\": 1.0, \"top_p\": 0.0001}",
   "purpose": "chat",
-  "schema": 1796677739364,
+  "schema": 1796756706742,
   "service_type": "ai",
   "version": "13.3"
 }

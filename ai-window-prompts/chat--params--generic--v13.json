@@ -3,7 +3,7 @@
   "id": "chat--params--generic--v13",
   "is_default": false,
   "kind": "params",
-  "last_modified": 1796756705369,
+  "last_modified": 1796918704953,
   "model": "generic",
   "model_choice_id": "0",
   "model_details": "{\"model\": \"generic\", \"ownerName\": \"\", \"labelId\": \"\", \"shortName\": \"\", \"brandName\": \"\"}",
@@ -38,7 +38,7 @@
     },
     {
       "name": "pages",
-      "version": "1.7"
+      "version": "1.8"
     },
     {
       "name": "browser-context",
@@ -48,7 +48,7 @@
   "owner_name": "",
   "parameters": "{\"temperature\": 1.0}",
   "purpose": "chat",
-  "schema": 1796677739364,
+  "schema": 1796756706742,
   "service_type": "ai",
   "version": "13.3"
 }
