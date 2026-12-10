@@ -1,0 +1,11 @@
+{
+  "feature": "agent-research-next-step",
+  "id": "agent-research-next-step--system-instructions--generic--v1",
+  "kind": "module",
+  "last_modified": 1796940304861,
+  "model": "generic",
+  "module": "system-instructions",
+  "prompts": "Decide whether the research loop should \"continue\" for another focused search pass or \"finish\" because the accumulated evidence is sufficient to write a clear report. If choosing \"continue\", supply a concrete non-empty next_query targeting the most important remaining gap. Return only JSON matching the requested schema.\n",
+  "schema": 1796918706379,
+  "version": "1.0"
+}

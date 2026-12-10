@@ -1,0 +1,19 @@
+{
+  "feature": "agent-research-page-selection",
+  "id": "agent-research-page-selection--params--generic--v1",
+  "is_default": false,
+  "kind": "params",
+  "last_modified": 1796940304880,
+  "model": "generic",
+  "modules": [
+    {
+      "name": "system-instructions",
+      "version": "1.0"
+    }
+  ],
+  "parameters": "{\"temperature\": 0.2}",
+  "purpose": "research",
+  "schema": 1796918706379,
+  "service_type": "agent",
+  "version": "1.0"
+}
