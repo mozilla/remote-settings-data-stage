@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "main-preview",
+      "collection": "tracking-protection-lists",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "fd947d26-9e63-0bea-323c-a586fd5793ef",
+      "last_modified": 1796865426651
+    },
+    {
       "bucket": "blocklists",
       "collection": "addons-bloomfilters",
       "host": "firefox.settings.services.allizom.org",
@@ -118,13 +125,6 @@
       "host": "firefox.settings.services.allizom.org",
       "id": "ee857b8b-fcc4-f127-4f50-090671060120",
       "last_modified": 1796782214649
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "tracking-protection-lists",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "fd947d26-9e63-0bea-323c-a586fd5793ef",
-      "last_modified": 1796779032894
     },
     {
       "bucket": "main-preview",
@@ -1618,17 +1618,17 @@
       "last_modified": 1569443058391
     },
     {
-      "bucket": "main-preview",
-      "collection": "anti-tracking-url-decoration",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "03bcab83-b642-649a-aa7c-9a69b44f0c13",
-      "last_modified": 1564432188516
-    },
-    {
       "bucket": "main",
       "collection": "anti-tracking-url-decoration",
       "host": "firefox.settings.services.allizom.org",
       "id": "898811c9-00c3-20c5-57e1-836f554405e6",
+      "last_modified": 1564432188516
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "anti-tracking-url-decoration",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "03bcab83-b642-649a-aa7c-9a69b44f0c13",
       "last_modified": 1564432188516
     },
     {
@@ -1646,13 +1646,6 @@
       "last_modified": 1549472234947
     },
     {
-      "bucket": "main",
-      "collection": "language-dictionaries",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "e0ace33d-96c1-50ef-71c9-e6e679313b6c",
-      "last_modified": 1548335156781
-    },
-    {
       "bucket": "main-preview",
       "collection": "language-dictionaries",
       "host": "firefox.settings.services.allizom.org",
@@ -1661,16 +1654,23 @@
     },
     {
       "bucket": "main",
-      "collection": "sites-classification",
+      "collection": "language-dictionaries",
       "host": "firefox.settings.services.allizom.org",
-      "id": "1b173a97-d68d-6642-1728-079d7e1335cf",
-      "last_modified": 1544029975306
+      "id": "e0ace33d-96c1-50ef-71c9-e6e679313b6c",
+      "last_modified": 1548335156781
     },
     {
       "bucket": "main-preview",
       "collection": "sites-classification",
       "host": "firefox.settings.services.allizom.org",
       "id": "1dd19061-40b7-3a0a-1a12-d55711aaf57c",
+      "last_modified": 1544029975306
+    },
+    {
+      "bucket": "main",
+      "collection": "sites-classification",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "1b173a97-d68d-6642-1728-079d7e1335cf",
       "last_modified": 1544029975306
     },
     {
@@ -1705,5 +1705,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796862970358
+  "timestamp": 1796865426651
 }
