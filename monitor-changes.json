@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "security-state",
+      "collection": "cert-revocations",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "b2878206-63ac-2e04-4268-4048f2b0f885",
+      "last_modified": 1796921822305
+    },
+    {
       "bucket": "security-state-preview",
       "collection": "cert-revocations",
       "host": "firefox.settings.services.allizom.org",
@@ -153,13 +160,6 @@
       "host": "firefox.settings.services.allizom.org",
       "id": "8db20943-6146-c214-5470-5d518e69a050",
       "last_modified": 1796808318886
-    },
-    {
-      "bucket": "security-state",
-      "collection": "cert-revocations",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "b2878206-63ac-2e04-4268-4048f2b0f885",
-      "last_modified": 1796788622316
     },
     {
       "bucket": "main",
@@ -1618,17 +1618,17 @@
       "last_modified": 1569443058391
     },
     {
-      "bucket": "main-preview",
-      "collection": "anti-tracking-url-decoration",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "03bcab83-b642-649a-aa7c-9a69b44f0c13",
-      "last_modified": 1564432188516
-    },
-    {
       "bucket": "main",
       "collection": "anti-tracking-url-decoration",
       "host": "firefox.settings.services.allizom.org",
       "id": "898811c9-00c3-20c5-57e1-836f554405e6",
+      "last_modified": 1564432188516
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "anti-tracking-url-decoration",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "03bcab83-b642-649a-aa7c-9a69b44f0c13",
       "last_modified": 1564432188516
     },
     {
@@ -1660,17 +1660,17 @@
       "last_modified": 1548335156781
     },
     {
-      "bucket": "main",
-      "collection": "sites-classification",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "1b173a97-d68d-6642-1728-079d7e1335cf",
-      "last_modified": 1544029975306
-    },
-    {
       "bucket": "main-preview",
       "collection": "sites-classification",
       "host": "firefox.settings.services.allizom.org",
       "id": "1dd19061-40b7-3a0a-1a12-d55711aaf57c",
+      "last_modified": 1544029975306
+    },
+    {
+      "bucket": "main",
+      "collection": "sites-classification",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "1b173a97-d68d-6642-1728-079d7e1335cf",
       "last_modified": 1544029975306
     },
     {
@@ -1705,5 +1705,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796921231750
+  "timestamp": 1796921822305
 }
