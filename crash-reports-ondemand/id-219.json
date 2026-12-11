@@ -1,9 +1,13 @@
 {
-  "description": "plugin (Mac release): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | mozilla::gmp::PChromiumCDMChild::SendIncreaseShmemPoolSize",
+  "description": "content (Linux nightly): IPCError-content | ShutDownKill",
   "hashes": [
-    "bcd533e1d2ed79fad7cf012177dae22cf637bb2448599d083c4b8b8dcb89e34a"
+    "fbdc9134c751baf0bee681f38e6e11f1534a87f020937f04bb64582148e166c9",
+    "a8ffacdb254f286670145f2178f8e4e1bb655c4714f08e0185b7447e58da0986",
+    "179eff531f3aeb9e7ddc3fd5944d244afd43d8ef1209586083424d1723c68556",
+    "5fa054f187289b9058c84ee13479e4480b21e7469fce4ac2d43c82c9c17d604f",
+    "74d367ba7a98034fbcbd0c4dfa12bb6c8af0d0f515a291f90b5037d71caa9026"
   ],
   "id": "id-219",
-  "last_modified": 1796891986866,
-  "schema": 1796891694587
+  "last_modified": 1796976619114,
+  "schema": 1796976314626
 }

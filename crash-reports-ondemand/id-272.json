@@ -1,9 +1,12 @@
 {
-  "description": "content (Linux nightly): libxul.so",
+  "description": "main (Windows nightly): Abort | nsTSubstring<T>::ReleaseData | nsTSubstring<T>::Finalize | nsTSubstring<T>::~nsTSubstring | NS_DebugBreak | nsDebugImpl::Abort | XPTC__InvokebyIndex",
   "hashes": [
-    "41b829ce51196a0540e817b3be526f4d3dee9537a62e7bdb749d881bbe546b48"
+    "72c602fa9122c06e0545571ced986077740a727761165bbfef88f4d7676d1911",
+    "a8cf78853c16d47a9cc9be67db241467d1201eaf00eb2297ba7a39fd5f6318ed",
+    "952c17ccabfcb4997a6044bc8e3f8e32a438ec5804da422cd80c5cc134b2436b",
+    "e83e39a1301edc5e6165ad5687b361543b080462a7057da378edb5bf4755d914"
   ],
   "id": "id-272",
-  "last_modified": 1796891986252,
-  "schema": 1796891764416
+  "last_modified": 1796976618410,
+  "schema": 1796976384008
 }
