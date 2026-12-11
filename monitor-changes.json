@@ -2,6 +2,13 @@
   "changes": [
     {
       "bucket": "main-preview",
+      "collection": "fxmonitor-breaches",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "e4ca5cbd-bcc8-7d38-0705-5679c44d90c3",
+      "last_modified": 1796947216364
+    },
+    {
+      "bucket": "main-preview",
       "collection": "ai-window-prompts",
       "host": "firefox.settings.services.allizom.org",
       "id": "cb9ad843-4a5a-68a8-ad2a-89cba3877c6a",
@@ -195,13 +202,6 @@
       "host": "firefox.settings.services.allizom.org",
       "id": "f8b4caeb-bd16-8064-1e76-ae6adde839d8",
       "last_modified": 1796695809876
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "fxmonitor-breaches",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "e4ca5cbd-bcc8-7d38-0705-5679c44d90c3",
-      "last_modified": 1796688027829
     },
     {
       "bucket": "main",
@@ -1632,13 +1632,6 @@
       "last_modified": 1564432188516
     },
     {
-      "bucket": "main-preview",
-      "collection": "focus-experiments",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "0615b196-066c-ac05-3f1d-f6bf9103fb58",
-      "last_modified": 1549472234947
-    },
-    {
       "bucket": "main",
       "collection": "focus-experiments",
       "host": "firefox.settings.services.allizom.org",
@@ -1647,16 +1640,23 @@
     },
     {
       "bucket": "main-preview",
-      "collection": "language-dictionaries",
+      "collection": "focus-experiments",
       "host": "firefox.settings.services.allizom.org",
-      "id": "34c05ac9-2746-cbb6-4333-0a3b45dfb587",
-      "last_modified": 1548335156781
+      "id": "0615b196-066c-ac05-3f1d-f6bf9103fb58",
+      "last_modified": 1549472234947
     },
     {
       "bucket": "main",
       "collection": "language-dictionaries",
       "host": "firefox.settings.services.allizom.org",
       "id": "e0ace33d-96c1-50ef-71c9-e6e679313b6c",
+      "last_modified": 1548335156781
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "language-dictionaries",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "34c05ac9-2746-cbb6-4333-0a3b45dfb587",
       "last_modified": 1548335156781
     },
     {
@@ -1705,5 +1705,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796940304903
+  "timestamp": 1796947216364
 }
