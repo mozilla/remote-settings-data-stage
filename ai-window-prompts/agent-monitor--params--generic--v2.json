@@ -3,12 +3,12 @@
   "id": "agent-monitor--params--generic--v2",
   "is_default": false,
   "kind": "params",
-  "last_modified": 1789160704274,
+  "last_modified": 1797012304448,
   "model": "generic",
   "modules": [
     {
       "name": "system-instructions",
-      "version": "2.3"
+      "version": "2.4"
     },
     {
       "name": "user-data",
@@ -17,7 +17,7 @@
   ],
   "parameters": "{\"temperature\": 0.01}",
   "purpose": "monitor",
-  "schema": 1789077904832,
+  "schema": 1797011014149,
   "service_type": "agent",
-  "version": "2.2"
+  "version": "2.3"
 }
