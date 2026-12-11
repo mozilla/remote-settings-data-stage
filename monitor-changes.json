@@ -2,6 +2,13 @@
   "changes": [
     {
       "bucket": "main-preview",
+      "collection": "tracking-protection-lists",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "fd947d26-9e63-0bea-323c-a586fd5793ef",
+      "last_modified": 1796951792332
+    },
+    {
+      "bucket": "main-preview",
       "collection": "devtools-compatibility-browsers",
       "host": "firefox.settings.services.allizom.org",
       "id": "ba7875c1-abbd-c3a5-e39e-6a2bb60301b8",
@@ -118,13 +125,6 @@
       "host": "firefox.settings.services.allizom.org",
       "id": "ee857b8b-fcc4-f127-4f50-090671060120",
       "last_modified": 1796868609585
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "tracking-protection-lists",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "fd947d26-9e63-0bea-323c-a586fd5793ef",
-      "last_modified": 1796865426651
     },
     {
       "bucket": "main-preview",
@@ -1705,5 +1705,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796947507825
+  "timestamp": 1796951792332
 }
