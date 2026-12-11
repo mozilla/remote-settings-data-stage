@@ -1,0 +1,62 @@
+{
+  "appId": "org.mozilla.ios.Firefox",
+  "appName": "firefox_ios",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-mobile-pre-96-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "vpn-feature",
+          "value": {
+            "enabled": true,
+            "leak-guard-toast": true,
+            "onboarding-sheet": true
+          }
+        }
+      ],
+      "ratio": 1,
+      "slug": "vpn"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "ios-vpn-feature-release-1",
+    "randomizationUnit": "nimbus_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "release",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "vpn-feature"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": "",
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": "",
+  "firefoxLabsTitle": "",
+  "id": "ppop-iosv1",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": false,
+  "last_modified": 1796986087739,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": null,
+  "referenceBranch": "vpn",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "ppop-iosv1",
+  "startDate": null,
+  "targeting": "(app_version|versionCompare('162.!') >= 0)",
+  "userFacingDescription": "test",
+  "userFacingName": "ppop-iosV1"
+}
