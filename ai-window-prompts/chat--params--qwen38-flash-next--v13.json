@@ -3,7 +3,7 @@
   "id": "chat--params--qwen38-flash-next--v13",
   "is_default": true,
   "kind": "params",
-  "last_modified": 1796677738167,
+  "last_modified": 1797011012867,
   "model": "qwen38-flash-next",
   "model_choice_id": "2",
   "model_details": "{\"model\": \"qwen38-flash-next\", \"ownerName\": \"Alibaba\", \"labelId\": \"allpurpose\", \"shortName\": \"Qwen3.8-Flash-Next\", \"brandName\": \"Qwen\"}",
@@ -34,11 +34,11 @@
     },
     {
       "name": "response-rules",
-      "version": "2.0"
+      "version": "2.1"
     },
     {
       "name": "pages",
-      "version": "1.7"
+      "version": "1.8"
     },
     {
       "name": "browser-context",
@@ -48,7 +48,7 @@
   "owner_name": "Alibaba",
   "parameters": "{\"temperature\": 1.0}",
   "purpose": "chat",
-  "schema": 1796160994253,
+  "schema": 1796756706742,
   "service_type": "ai",
-  "version": "13.2"
+  "version": "13.3"
 }

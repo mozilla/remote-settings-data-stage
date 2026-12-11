@@ -1,0 +1,11 @@
+{
+  "feature": "resume-activity-conversation-starter",
+  "id": "resume-activity-conversation-starter--user-data--generic--v2",
+  "kind": "module",
+  "last_modified": 1797011012902,
+  "model": "generic",
+  "module": "user-data",
+  "prompts": "Generate conversation-starter cards for the following {memoryCount} memories.\n\nFollow all instructions. Return exactly {memoryCount} objects in the same order as the input. Return only the valid JSON array.\n\n<memory_input>\n{memoryInput}\n</memory_input>",
+  "schema": 1796940306324,
+  "version": "2.0"
+}
