@@ -1,0 +1,93 @@
+{
+  "appId": "org.mozilla.ios.Firefox",
+  "appName": "firefox_ios",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-mobile-pre-96-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "messaging",
+          "value": {
+            "messages": {
+              "ios-vpn-microsurvey-en": {
+                "button-label": "Microsurvey/Microsurvey.Prompt.Button.v127",
+                "experiment": "{experiment}",
+                "microsurveyConfig": {
+                  "icon": "foxDefaultBrowser",
+                  "options": [
+                    "Yes",
+                    "No",
+                    "I don't know"
+                  ],
+                  "utm-content": "vpn"
+                },
+                "should-randomize-options": false,
+                "style": "MICROSURVEY",
+                "surface": "microsurvey",
+                "text": "Prior to this message, were you aware of the built-in VPN button located in your Firefox menu?",
+                "title": "Microsurvey/Microsurvey.Prompt.TitleLabel.v127",
+                "trigger-if-all": [
+                  "USER_10_TO_17_DAYS"
+                ]
+              }
+            },
+            "on-control": "show-next-message",
+            "triggers": {
+              "USER_10_TO_17_DAYS": "days_since_install >= 10 && days_since_install < 17"
+            }
+          }
+        },
+        {
+          "featureId": "microsurvey-feature",
+          "value": {
+            "enabled": true
+          }
+        }
+      ],
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "ios-messaging-microsurvey-feature-release-no_targeting-rollout-1",
+    "randomizationUnit": "nimbus_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "release",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "messaging",
+    "microsurvey-feature"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": null,
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": null,
+  "firefoxLabsTitle": null,
+  "id": "ppop-ioss1",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1796986304395,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": null,
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "ppop-ioss1",
+  "startDate": null,
+  "targeting": "(('ppop-ioss1' in active_experiments) || ((app_version|versionCompare('162.!') >= 0) && (language in ['en']) && (((enrollments_map['ppop-iosv1'] == 'vpn')))))",
+  "userFacingDescription": "test",
+  "userFacingName": "ppop-iosS1"
+}
