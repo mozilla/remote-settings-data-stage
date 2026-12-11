@@ -1,10 +1,9 @@
 {
-  "description": "content (Mac beta): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::streams_abstract::ReadableStreamReaderGenericRelease",
+  "description": "gpu (Android nightly): mozilla::ipc::FatalError | mozilla::ipc::IProtocol::HandleFatalError | IPC::ReadSequenceParam<mozilla::layers::TimedTexture, IPC::ParamTraits<nsTArray<mozilla::layers::TimedTexture> >::Read::{lambda#1}> | IPC::ParamTraits<nsTArray<T> >::Read | _ZN3IPC9...",
   "hashes": [
-    "3bf8527e286066cd5c8e67b3ec4ee694e6fde6667d88b1d3a5dbf8183d554692",
-    "ceb7ec0f5c8b3fda0158df1c6f7c3b93779888af276d763702387463295011b2"
+    "05ebc8b907abd70fc1b8ecc2c0bf9e9cb0318df9af7feb94f1ace99b77545dc8"
   ],
   "id": "id-345",
-  "last_modified": 1796891985171,
-  "schema": 1796891856749
+  "last_modified": 1796976617284,
+  "schema": 1796976484631
 }

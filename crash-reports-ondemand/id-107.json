@@ -1,12 +1,11 @@
 {
-  "description": "content (Android beta): mozilla::AudioCallbackDriver::OutputChannelCount",
+  "description": "gpu (Android beta): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | Mutex::Unlock",
   "hashes": [
-    "fe0620c41a1f51b68d45843900fa17ae09077a0d6f08ac680a819b862e9d5131",
-    "480adc3e89d0497960b208c3f02ad608cb1a40115a82ae2090a75387ad787606",
-    "0c819f577aa9b6555141483cc6875dca2ae41a80c73188317f1a8e5b2230ed75",
-    "45512b1b3118fbfc5684847827ac014580b065d013d0e1fa917c087bacde04be"
+    "bfe5ce7e544733f19d177af14b836090fdca6be2066bf95135e24f2c47ab73f6",
+    "ee04b2e01ff28a04550d8b08651721ea806c481fa32a00c3dfd8ef2b9b7548ce",
+    "4af2a4e97202e1f5733462821fb3196b6aaeef6873caf1fb547cf4d52d54a220"
   ],
   "id": "id-107",
-  "last_modified": 1796891984425,
-  "schema": 1796891548839
+  "last_modified": 1796976616355,
+  "schema": 1796976158220
 }
