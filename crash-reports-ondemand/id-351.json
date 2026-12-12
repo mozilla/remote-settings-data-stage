@@ -1,9 +1,13 @@
 {
-  "description": "gpu (Android nightly): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | arm_neon_blt",
+  "description": "content (Linux beta): mozilla::ProcessHangMonitor::Dispatch",
   "hashes": [
-    "e707747f3253b3a02f1e5a61609cdf3a34bf94d68a61e3c33f8152f24146f275"
+    "c47a267228bc5882ef34a5774ff41d61f755079e736d8fa012f7867adb8693a2",
+    "b12ff7241654588cd8594714af0ba10578608dbe1021eb5b4093b44ee543cb34",
+    "d1dd7d971841ee3604a237fd5907dd02b7df8e9af1992b9d21800b7468efa34e",
+    "ec90f0110f557abca78db46ba600e094353ecfc366e0db33d12f4250522ebbfd",
+    "dc33d707811623274c7377edce3f6f97a51585f0da8fb04f8453bb68dc82747e"
   ],
   "id": "id-351",
-  "last_modified": 1796976617165,
-  "schema": 1796976492551
+  "last_modified": 1797063604751,
+  "schema": 1797063467775
 }

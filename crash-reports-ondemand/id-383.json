@@ -1,9 +1,13 @@
 {
-  "description": "content (Android nightly): OOM | unknown | js::AutoEnterOOMUnsafeRegion::crash_impl | mozilla::TimeStamp::operator- | mozilla::PerformanceRecorderImpl<T>::Record<T>",
+  "description": "gpu (Android release): libc.so | egl",
   "hashes": [
-    "54a78b03cb22a8d6516688cbdb898c67738b729dec3c1f108e5d8ae6d81fb901"
+    "ead08b09017822ad04567a4b56c1d5b6acbb78fc250214581d5478dabc861e4c",
+    "0720c9ddefac5180a92ac78eb3ff8a1cb5fb744810ef3d965ea904acb0863d29",
+    "eec9aacf77d15c8b8b804d5783afd33c562a79c86b7729176e0c92d141bd7be1",
+    "c8cf6a2b23c5c51f8ddbc79e1f6ea64c57a2414e579b09a763fc82b6d01c48ff",
+    "274b7a9c116aa1c089ad3937ec0eadc4fd91376dae62d509442feaad278c3469"
   ],
   "id": "id-383",
-  "last_modified": 1796976616894,
-  "schema": 1796976535542
+  "last_modified": 1797063604454,
+  "schema": 1797063511915
 }

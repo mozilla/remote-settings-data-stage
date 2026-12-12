@@ -1,9 +1,9 @@
 {
-  "description": "content (Android nightly): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | nsTSubstring<T>::ReleaseData | nsTSubstring<T>::Finalize | nsTSubstring<T>::~nsTSubstring | mozilla::net::nsStandardURL::SetSpecWithEncoding",
+  "description": "gpu (Mac beta): mozilla::layers::APZBridgeParent::APZBridgeParent",
   "hashes": [
-    "6362f454354eb89035694478adfbf5fee70d75f322b6a63b28d311d1a6c92002"
+    "51f7c089c55319b4558699ec5daa0d8d1bcd061ee0f12bca1e78f8b6de21656c"
   ],
   "id": "id-381",
-  "last_modified": 1796976617656,
-  "schema": 1796976532858
+  "last_modified": 1797063605620,
+  "schema": 1797063509115
 }

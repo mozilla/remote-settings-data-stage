@@ -1,12 +1,9 @@
 {
-  "description": "main (Windows nightly): Abort | nsTSubstring<T>::ReleaseData | nsTSubstring<T>::Finalize | nsTSubstring<T>::~nsTSubstring | NS_DebugBreak | nsDebugImpl::Abort | XPTC__InvokebyIndex",
+  "description": "content (Mac beta): js::gc::TenuredCell::zoneFromAnyThread",
   "hashes": [
-    "72c602fa9122c06e0545571ced986077740a727761165bbfef88f4d7676d1911",
-    "a8cf78853c16d47a9cc9be67db241467d1201eaf00eb2297ba7a39fd5f6318ed",
-    "952c17ccabfcb4997a6044bc8e3f8e32a438ec5804da422cd80c5cc134b2436b",
-    "e83e39a1301edc5e6165ad5687b361543b080462a7057da378edb5bf4755d914"
+    "8d267acd9e8236e5df377c11fd6d18d1a0468ba0c74bdb1165ade487f9352f0d"
   ],
   "id": "id-272",
-  "last_modified": 1796976616255,
-  "schema": 1796976384008
+  "last_modified": 1797063603650,
+  "schema": 1797063362993
 }

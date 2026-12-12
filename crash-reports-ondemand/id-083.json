@@ -1,13 +1,11 @@
 {
-  "description": "main (Mac beta): shutdownhang | mozilla::(anonymous namespace)::RunWatchdog",
+  "description": "gpu (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx | mozilla::widget::WinUtils::WaitForMessage | nsAppShell::ProcessNextNativeEvent",
   "hashes": [
-    "a75f287f1d6dff998eb18e534c32ddd54e0884ded5e0f9b6801c454467188da7",
-    "0f44edd24cc7409cec751981b1d367b98271df806932ae6991294967f0deb390",
-    "dee0e1df40723c5eea7c534bc1428ff225aac982a3c510693e6433518bd7377c",
-    "fdc7f0dc02a973038f529db542f09fdd4b83d7dd1d751119596bbe90cf4b296b",
-    "93478b51a7d0e84f8855858ff196e7a17307c9977bf15b8cc6a3ebcc87ff2750"
+    "15182ab01493fb584c20cc9fa69b332fd297607494be7864df6739f4af0ce707",
+    "1d8e102297efe26c03e16602193c6026086d4e3cde139a99fea16dee7a92fbc7",
+    "d99471ad997bcf24460002ae3ca9a194dd65446d52f383ffdf4753b0c486d031"
   ],
   "id": "id-083",
-  "last_modified": 1796976617152,
-  "schema": 1796976126012
+  "last_modified": 1797063605054,
+  "schema": 1797063115805
 }
