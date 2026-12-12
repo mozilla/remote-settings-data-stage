@@ -4,16 +4,16 @@
   "ExcludedCategories": [],
   "Name": "google-trackwhite-digest256",
   "Type": "Entity",
-  "Version": 1796951405,
+  "Version": 1797037805,
   "attachment": {
     "filename": "google-trackwhite-digest256",
-    "hash": "c8d7b1248da18d85714d09da7a0297d2c2dc2279b7809fff9922c8b0ebd1a94a",
-    "location": "main-workspace/tracking-protection-lists/20261211011507--google-trackwhite-digest256-140--cf90ce0c-0732-447f-8576-37e02dba0f57",
+    "hash": "e2fd9e7aef74f553eeba2d5379e17f84be5656fe1fc5a6d9a828a42dcf251676",
+    "location": "main-workspace/tracking-protection-lists/20261212011512--google-trackwhite-digest256-140--88c86f3c-d703-4893-a860-82ddda4c1f12",
     "mimetype": "text/plain",
     "size": 1470360
   },
   "filter_expression": "env.version|versionCompare(\"140.0a1\") <= 0",
   "id": "google-trackwhite-digest256-140",
-  "last_modified": 1796951792194,
-  "schema": 1796951706522
+  "last_modified": 1797038199762,
+  "schema": 1797038111196
 }
