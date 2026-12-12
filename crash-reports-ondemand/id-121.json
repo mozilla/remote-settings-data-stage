@@ -1,9 +1,15 @@
 {
-  "description": "content (Mac nightly): mozilla::TimeStamp::operator- | mozilla::dom::WorkerPrivate::TimeStampToDOMHighRes",
+  "description": "main (Windows nightly): AsyncShutdownTimeout | Places Clients shutdown | sanitize.js: Sanitize on shutdown",
   "hashes": [
-    "773075a1567e262268729e3a9c0cd6f54640edcd90dfa71b1cec1a2991daf99a"
+    "ddcb07667e5cc035a90380ee76804eec7fde1cd6b57f634df28e6eb26983c430",
+    "9aaa155f30c7497bc441e555c09ce73714dd230df808897faab1f80cbe8652c3",
+    "41cf75115aa115c38560b6cefe22696606547fea19254883c0c2edd36ba5eb9d",
+    "20f492eb916a5da30c3462438c06399c0be43914b48c62d9fdc7b8c6ee8881a8",
+    "206c7d29c5632776bce28f83c043681d06a75b6318d9337f63d09338d33bacd7",
+    "c6bb1cb00bead738aac1aec3f41776d0ea6fd2ff555419a40a9418d2a339d86c",
+    "cded93a3bc682edb1193f6661de15e3dcac10781b1ed299956e6bfccd3a7a900"
   ],
   "id": "id-121",
-  "last_modified": 1796976618507,
-  "schema": 1796976179840
+  "last_modified": 1797063606838,
+  "schema": 1797063165023
 }

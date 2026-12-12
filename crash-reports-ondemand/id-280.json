@@ -1,9 +1,10 @@
 {
-  "description": "content (Linux nightly): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | nsTArray_Impl<T>::operator[] | mozilla::RetainedDisplayListBuilder::PreProcessDisplayList",
+  "description": "main (Linux beta): mozilla::widget::WlLogHandler",
   "hashes": [
-    "925c6fe0bbaf704dc8ffff7787f22b19ddac1edbd25f0fd492d0638e37f247ad"
+    "48a775debb279cc4317222ffef568ebc111832070125ea3f9b881e749fa855eb",
+    "33ee49ce6420625d4a3b112476f8a32a50b5d4c46182ce711c7abd5f29162dfb"
   ],
   "id": "id-280",
-  "last_modified": 1796976618614,
-  "schema": 1796976394904
+  "last_modified": 1797063607033,
+  "schema": 1797063375932
 }

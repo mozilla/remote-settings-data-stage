@@ -1,9 +1,11 @@
 {
-  "description": "gpu (Android nightly): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | libmedia_jni.so",
+  "description": "utility (Linux release): mozilla::InstallSyscallFilter",
   "hashes": [
-    "701bdd08ca236b8879de35fe3d91e1e5837cb21e640bdae801f4bd25dbd5f9ce"
+    "62163802a8d8209c78cbf795d753c4a0829dd5f0277c5fc7b544d65f659bf10c",
+    "187f7348af8e39fc534d1409fc302fec8662b6963205126db98128d2d0d9f9f1",
+    "9014cc41c169da47857bcc137748866cd2039e8efd173da15994048fbeceba50"
   ],
   "id": "id-156",
-  "last_modified": 1796976619166,
-  "schema": 1796976226449
+  "last_modified": 1797063607941,
+  "schema": 1797063209904
 }

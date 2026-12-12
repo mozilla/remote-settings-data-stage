@@ -1,10 +1,11 @@
 {
-  "description": "main (Linux beta): mozilla::widget::WlLogHandler",
+  "description": "gpu (Android beta): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | Mutex::Unlock",
   "hashes": [
-    "33ee49ce6420625d4a3b112476f8a32a50b5d4c46182ce711c7abd5f29162dfb",
-    "48a775debb279cc4317222ffef568ebc111832070125ea3f9b881e749fa855eb"
+    "4af2a4e97202e1f5733462821fb3196b6aaeef6873caf1fb547cf4d52d54a220",
+    "ee04b2e01ff28a04550d8b08651721ea806c481fa32a00c3dfd8ef2b9b7548ce",
+    "18091f2e2dbd65e3ca81f15c16c9f594837db2419a74110a9d8200d8594cb406"
   ],
   "id": "id-424",
-  "last_modified": 1796976618467,
-  "schema": 1796976592901
+  "last_modified": 1797063606773,
+  "schema": 1797063565324
 }
