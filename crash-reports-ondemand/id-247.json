@@ -1,9 +1,11 @@
 {
-  "description": "rdd (Linux nightly): libvulkan.so.1",
+  "description": "gpu (Android nightly): libc.so | libsfplugin_ccodec.so",
   "hashes": [
-    "f857ab7dee4e2e91907da1fdcdd31eef19b23d0e7c8082d580f7f4676506c0f7"
+    "f31b5fe81a49fe861dca2fea0809284daecc56dcab72f174d2fbda8cf5378235",
+    "acea2942d9947e2f25f02255da6a0dcda6cbb8f1874b1fe3737c0e2c2887db18",
+    "740e97898cca7589a8281c5ee4abdc6e9ffa3f65baf7abbd8cb066cfd7610657"
   ],
   "id": "id-247",
-  "last_modified": 1797063607227,
-  "schema": 1797063330487
+  "last_modified": 1797150033667,
+  "schema": 1797149737383
 }

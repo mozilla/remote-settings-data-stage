@@ -1,9 +1,10 @@
 {
-  "description": "gpu (Android nightly): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | libmedia_jni.so",
+  "description": "content (Android beta): nsWrapperCache::GetWrapperMaybeDead",
   "hashes": [
-    "701bdd08ca236b8879de35fe3d91e1e5837cb21e640bdae801f4bd25dbd5f9ce"
+    "05541143710655de100df120b3fe908d72b2282dbf162d56c9659fb06d8857f0",
+    "dad57e24d36660daf9c10b4f363c7449c44233b5db39903bb6a1583c3766fc06"
   ],
   "id": "id-067",
-  "last_modified": 1797063607283,
-  "schema": 1797063092762
+  "last_modified": 1797150033694,
+  "schema": 1797149496584
 }
