@@ -1,11 +1,12 @@
 {
-  "description": "content (Windows nightly): gfxPlatform::Init | gfxPlatform::InitChild | mozilla::dom::ContentChild::InitGraphicsDeviceData",
+  "description": "main (Linux nightly): mozilla::layers::NativeLayerWayland::MainThreadMap",
   "hashes": [
-    "465b298b015c164b74f2891451c360c75a3adeb6e1339e48f5957aabd4149a2b",
-    "92ae706a8c9de5c21e9b87decc180520ae5455e0a4b2daeacd1640821325f529",
-    "6a37ab23b6a897d140c50f6e48dd4c0327605bc9eaa19d39a7a1dad4742ca95c"
+    "09388802fbba3e09163c6737b9bbfff8e997343684f9a3aadf261e3c9a987821",
+    "dd229b5900cf4e8baec0fbbfa1ed65d67a4c27a7ddd7a61318494561411e0a8d",
+    "3f26024124b6774cbae6b5602647762a044f73103e3bea2b73fe6d26c306f033",
+    "8b893bd5db17e3be236e30155f2e1304ead0055fe70af60084bf36eb1e7607d3"
   ],
   "id": "id-032",
-  "last_modified": 1797150031335,
-  "schema": 1797149450890
+  "last_modified": 1797237076428,
+  "schema": 1797236451845
 }
