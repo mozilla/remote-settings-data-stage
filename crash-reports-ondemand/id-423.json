@@ -1,15 +1,9 @@
 {
-  "description": "main (Windows nightly): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash | js::gc::AllocateTenuredCellInGC",
+  "description": "gpu (Linux nightly): mozilla::ipc::UntypedEndpoint::Bind",
   "hashes": [
-    "e3fe570e77fe559dd75a66f6fe7ac5bbe4b7df9be37847944bb68ecdf835e2fa",
-    "233d00aa233ae4f2beda2d6dac3f30addb69f96371feb7984342e3417175602d",
-    "a04b223bbf231d99c0807e11d69275c43eb51d5953f797e2b06495a3fcf195f8",
-    "bf7384c73eb6b4673104feb1cfc9d7e63384dc298c919a0d7df691996cee6f06",
-    "e04727a8db4b81a08f2c111f3d6e4c65dd06fd92e6d0a8f5859e78325ca8c22b",
-    "892b3d398f4a5235be00d63c4db41db98f10833017023b42456754765d2e5ebd",
-    "b0ce49bb3abe810c890ed5a80a4e62a2950e830a89f8837c823aa94ae1ffa990"
+    "daa6264dee857c581f771bd3cb1ce55a8568a78529b57e398679b922c4995f9e"
   ],
   "id": "id-423",
-  "last_modified": 1797150033652,
-  "schema": 1797149971047
+  "last_modified": 1797237078772,
+  "schema": 1797237005838
 }
