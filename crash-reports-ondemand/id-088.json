@@ -1,10 +1,10 @@
 {
-  "description": "main (Mac beta): AsyncShutdownTimeout | AddonManager: Waiting to start provider shutdown. | AddonRepository Background Updater",
+  "description": "gpu (Android nightly): mozilla::ipc::FatalError | mozilla::ipc::IProtocol::HandleFatalError | IPC::ReadSequenceParam<mozilla::layers::TimedTexture, IPC::ParamTraits<nsTArray<mozilla::layers::TimedTexture> >::Read::{lambda#1}> | IPC::ParamTraits<nsTArray<T> >::Read | _ZN3IPC9...",
   "hashes": [
-    "4a9727e7965b446c43eed9457a02c3f3cf95fa3d6169798decc4dedaeb895177",
-    "61b563b5a9f61a8e07f81450ba20b115c3d646925a40c202e817b2f00d798335"
+    "05ebc8b907abd70fc1b8ecc2c0bf9e9cb0318df9af7feb94f1ace99b77545dc8",
+    "ae64c6fa051726b1b8e37ca957981e026e585095e3627c077f273b6424888649"
   ],
   "id": "id-088",
-  "last_modified": 1797237079064,
-  "schema": 1797236528655
+  "last_modified": 1797324763396,
+  "schema": 1797324143171
 }
