@@ -1,6 +1,20 @@
 {
   "changes": [
     {
+      "bucket": "main",
+      "collection": "content-classifier-lists",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "fba41dde-299b-13ae-19a3-a7e728377f7f",
+      "last_modified": 1797418141662
+    },
+    {
+      "bucket": "main",
+      "collection": "url-classifier-exceptions",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "8350bd34-9ce5-33ef-4e9a-39b2834dbbf8",
+      "last_modified": 1797418126000
+    },
+    {
       "bucket": "blocklists",
       "collection": "addons-bloomfilters",
       "host": "firefox.settings.services.allizom.org",
@@ -142,13 +156,6 @@
     },
     {
       "bucket": "main",
-      "collection": "content-classifier-lists",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "fba41dde-299b-13ae-19a3-a7e728377f7f",
-      "last_modified": 1797341737397
-    },
-    {
-      "bucket": "main",
       "collection": "partitioning-exempt-urls",
       "host": "firefox.settings.services.allizom.org",
       "id": "6482534d-52b3-324e-6ea6-e40e587ca74b",
@@ -258,13 +265,6 @@
       "host": "firefox.settings.services.allizom.org",
       "id": "024c0741-884b-c5ff-89a4-e853374c127a",
       "last_modified": 1796828667519
-    },
-    {
-      "bucket": "main",
-      "collection": "url-classifier-exceptions",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "8350bd34-9ce5-33ef-4e9a-39b2834dbbf8",
-      "last_modified": 1796824776640
     },
     {
       "bucket": "main-preview",
@@ -1705,5 +1705,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797402982782
+  "timestamp": 1797418141662
 }
