@@ -1,0 +1,22 @@
+{
+  "feature": "memories-initial-generation",
+  "id": "memories-initial-generation--params--gemini-3-1-flash-lite--v1",
+  "is_default": true,
+  "kind": "params",
+  "last_modified": 1797451504854,
+  "model": "gemini-3.1-flash-lite",
+  "modules": [
+    {
+      "name": "system-instructions",
+      "version": "1.0"
+    },
+    {
+      "name": "user-data",
+      "version": "1.0"
+    }
+  ],
+  "parameters": "{}",
+  "schema": 1797365105988,
+  "service_type": "memories",
+  "version": "1.0"
+}
