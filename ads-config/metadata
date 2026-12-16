@@ -1,0 +1,102 @@
+{
+  "bucket": "main-preview",
+  "displayFields": [
+    "id",
+    "type",
+    "redirect-blocker.addon_id",
+    "filter_expression"
+  ],
+  "id": "ads-config",
+  "last_modified": 1797421497704,
+  "schema": {
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "type": {
+              "const": "redirect-blocker"
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "redirect-blocker"
+          ]
+        }
+      }
+    ],
+    "properties": {
+      "filter_expression": {
+        "description": "A JEXL to filter records. See\nhttps://remote-settings.readthedocs.io/en/latest/target-filters.html#how",
+        "pattern": "^[a-zA-Z0-9-_=!\"'{} .<>|&()+*/[\\]:,\\\\^%]*$",
+        "title": "Filter Expression",
+        "type": "string"
+      },
+      "id": {
+        "description": "<type>-<name>, for example redirect-blocker-ublock-origin.",
+        "pattern": "^[a-z0-9-]+$",
+        "title": "Record ID",
+        "type": "string"
+      },
+      "redirect-blocker": {
+        "additionalProperties": false,
+        "description": "An add-on that blocks the redirects on the path to an ad's landing page.",
+        "properties": {
+          "addon_id": {
+            "description": "For example uBlock0@raymondhill.net",
+            "pattern": "^\\{[0-9a-fA-F-]{36}\\}$|^[a-zA-Z0-9._-]*@[a-zA-Z0-9._-]+$",
+            "title": "Add-on ID",
+            "type": "string"
+          }
+        },
+        "required": [
+          "addon_id"
+        ],
+        "title": "Redirect blocker",
+        "type": "object"
+      },
+      "type": {
+        "enum": [
+          "redirect-blocker"
+        ],
+        "title": "Record type",
+        "type": "string"
+      }
+    },
+    "required": [
+      "id",
+      "type"
+    ],
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
+    "ref": "2mht2smet2tnebwfc6ts2gv2e",
+    "signature": "jNgkdwipTh3u-Bsaw7F2qaMnZz9UV8DKcSJrH5em9k_xeI8Z_O1cLolKbtS0_bSS3ESEdDMU-Gz5s9AzhtYmvEj4mkwNdDIii6hpc2lSg60LiFe07T5tTcBmVDoF5P-x",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
+      "ref": "2mht2smet2tnebwfc6ts2gv2e",
+      "signature": "jNgkdwipTh3u-Bsaw7F2qaMnZz9UV8DKcSJrH5em9k_xeI8Z_O1cLolKbtS0_bSS3ESEdDMU-Gz5s9AzhtYmvEj4mkwNdDIii6hpc2lSg60LiFe07T5tTcBmVDoF5P-x",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
+      "ref": "2g8ejv479giei3008d1dagryjb",
+      "signature": "pgPAWNQ1G_kbmvjLbX5RMdlorTfHRsaEHTz-0Vi06I8jMHBU8cQghLXiJFECQzYvaP3FozPWQG-9CigiCSwFwPxng3VkQthEXY5R-V4EwIM3oxxIGjGANR4At4AaXn5_",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
+    }
+  ],
+  "sort": "-last_modified"
+}
