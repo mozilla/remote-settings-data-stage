@@ -6,20 +6,20 @@
     "Content",
     "FingerprintingInvasive"
   ],
-  "Checksum": "b8efccafac0256b5f31ff139726c36819cdb72973ad2631d3109ac7bdbbdf2da",
+  "Checksum": "cdcceccc3438fa5e2201cc9c0d61f7146b426c4cfc8a2bdafe9c527ef006952a",
   "ExcludedCategories": [],
   "Name": "base-fingerprinting-track-digest256",
   "Type": "Tracker",
-  "Version": 1797297005,
+  "Version": 1797383406,
   "attachment": {
     "filename": "base-fingerprinting-track-digest256",
-    "hash": "64794d74b8ee924543a6054944b1cb6b068f496862ce5bb0d33cbe9dbdedbf14",
-    "location": "main-workspace/tracking-protection-lists/20261215011051--base-fingerprinting-track-digest256--98634790-598c-47ec-bb28-288fccb75421",
+    "hash": "766eea725a81f710d139e597b85301bde12e44dc7c04960bee090acefb7a0656",
+    "location": "main-workspace/tracking-protection-lists/20261216011057--base-fingerprinting-track-digest256--8d9e119d-2cdd-482a-a33d-371f2398dba7",
     "mimetype": "text/plain",
-    "size": 5781
+    "size": 5717
   },
   "filter_expression": "env.version|versionCompare(\"161.0a1\") >= 0",
   "id": "base-fingerprinting-track-digest256",
-  "last_modified": 1797297418469,
-  "schema": 1797297050362
+  "last_modified": 1797383845358,
+  "schema": 1797383456113
 }

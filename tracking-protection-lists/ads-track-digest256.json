@@ -2,20 +2,20 @@
   "Categories": [
     "Advertising"
   ],
-  "Checksum": "c472d8f042e4ca4924461c721aeb09a66770659aae2cc65de98a1f2273999d04",
+  "Checksum": "eebab4a41530877d962a742758af309edd606976629e120b66c7c7882429727a",
   "ExcludedCategories": [],
   "Name": "ads-track-digest256",
   "Type": "Tracker",
-  "Version": 1797297005,
+  "Version": 1797383406,
   "attachment": {
     "filename": "ads-track-digest256",
-    "hash": "122d894ecdb4be2e4660b4b6dd0a0554cd24f7428b05bf7f5fdd9832488d4eda",
-    "location": "main-workspace/tracking-protection-lists/20261215011019--ads-track-digest256--4e3d7474-c8f6-4956-b5a4-9dc4707af5f8",
+    "hash": "45fda8c995e0dad3a516dca71644fd21e88ec9ae666170b3ddeccf2899deac8a",
+    "location": "main-workspace/tracking-protection-lists/20261216011019--ads-track-digest256--42cb2677-ee37-46e3-9a94-7dfee5a525f9",
     "mimetype": "text/plain",
-    "size": 88022
+    "size": 87990
   },
   "filter_expression": "env.version|versionCompare(\"161.0a1\") >= 0",
   "id": "ads-track-digest256",
-  "last_modified": 1797297418419,
-  "schema": 1797297018123
+  "last_modified": 1797383845276,
+  "schema": 1797383417819
 }
