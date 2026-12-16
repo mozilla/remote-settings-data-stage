@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "security-state-preview",
+      "collection": "cert-revocations",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "39d9b334-211e-01cc-0102-09e60c44822b",
+      "last_modified": 1797436025685
+    },
+    {
       "bucket": "security-state",
       "collection": "intermediates",
       "host": "firefox.settings.services.allizom.org",
@@ -69,13 +76,6 @@
       "host": "firefox.settings.services.allizom.org",
       "id": "b2878206-63ac-2e04-4268-4048f2b0f885",
       "last_modified": 1797393422411
-    },
-    {
-      "bucket": "security-state-preview",
-      "collection": "cert-revocations",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "39d9b334-211e-01cc-0102-09e60c44822b",
-      "last_modified": 1797392830949
     },
     {
       "bucket": "main-preview",
@@ -1719,5 +1719,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797433022873
+  "timestamp": 1797436025685
 }
