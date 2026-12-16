@@ -3,7 +3,7 @@
   "id": "chat--params--generic--v13",
   "is_default": false,
   "kind": "params",
-  "last_modified": 1797011012856,
+  "last_modified": 1797452818693,
   "model": "generic",
   "model_choice_id": "0",
   "model_details": "{\"model\": \"generic\", \"ownerName\": \"\", \"labelId\": \"\", \"shortName\": \"\", \"brandName\": \"\"}",
@@ -22,7 +22,7 @@
     },
     {
       "name": "style",
-      "version": "1.2"
+      "version": "2.0"
     },
     {
       "name": "skills",
@@ -30,7 +30,7 @@
     },
     {
       "name": "trust-and-safety",
-      "version": "1.2"
+      "version": "2.0"
     },
     {
       "name": "response-rules",
@@ -48,7 +48,7 @@
   "owner_name": "",
   "parameters": "{\"temperature\": 1.0}",
   "purpose": "chat",
-  "schema": 1796756706742,
+  "schema": 1797027197531,
   "service_type": "ai",
-  "version": "13.3"
+  "version": "13.4"
 }
