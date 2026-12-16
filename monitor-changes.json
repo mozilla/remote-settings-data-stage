@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "security-state-preview",
+      "collection": "intermediates",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "86753795-3320-7e4f-e2c8-9e3a5c375954",
+      "last_modified": 1797386600963
+    },
+    {
       "bucket": "main-preview",
       "collection": "tracking-protection-lists-ios",
       "host": "firefox.settings.services.allizom.org",
@@ -181,13 +188,6 @@
       "host": "firefox.settings.services.allizom.org",
       "id": "400047c3-ea9e-c615-c794-b35c2591bc61",
       "last_modified": 1797087422874
-    },
-    {
-      "bucket": "security-state-preview",
-      "collection": "intermediates",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "86753795-3320-7e4f-e2c8-9e3a5c375954",
-      "last_modified": 1797084141938
     },
     {
       "bucket": "main",
@@ -1705,5 +1705,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797383863372
+  "timestamp": 1797386600963
 }
