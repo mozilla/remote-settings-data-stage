@@ -1,9 +1,18 @@
 {
-  "description": "content (Android nightly): OOM | unknown | js::AutoEnterOOMUnsafeRegion::crash_impl | mozilla::TimeStamp::operator- | mozilla::PerformanceRecorderImpl<T>::Record<T>",
+  "description": "main (Windows nightly): mozilla::net::LoadInfo::SetReservedClientInfo",
   "hashes": [
-    "54a78b03cb22a8d6516688cbdb898c67738b729dec3c1f108e5d8ae6d81fb901"
+    "db547a7a35de89248f784c2d59ba3d56248963bb8dd3a8b8256523799a7e01e4",
+    "d22d826f793623c4284bd3e3aef79baebc8f6ce657a47e856638c8d6578fc790",
+    "63c3236714dd99fa22a53d8accd07ae8252f64aadcc58955647c5e8b43b4f5e2",
+    "4600546c0991be57617732e1c2b86d653af2bd2b0eaf5055c4b710e050fc41ba",
+    "ee285cbf0ab93890aa3a5b374531d0a6639746794ef8b198f042a2d6684953b6",
+    "e0eab912f2955e94221f060e5c019388dc6b3e63b747a36ccf9c4b5457aac219",
+    "41ab0db19856bb2cb6b196d22d714cc986a2be701470fe2976f79028dfd37807",
+    "aafdd50ecc9f864f1d8bfa04e19c3b1f54ccd9f7a69066dd81f1c8f09dc76c5d",
+    "81caf1077288b448426c7213ac4cfd81a79464f7cd690dabf5dc773058cb73ca",
+    "06b6a3e815d9a7509b2c9caf7b8fd1c3530431d092156e43aa4dc1f6c503503b"
   ],
   "id": "id-104",
-  "last_modified": 1797324760642,
-  "schema": 1797324171220
+  "last_modified": 1797497545781,
+  "schema": 1797496962830
 }

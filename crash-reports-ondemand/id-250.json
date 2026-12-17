@@ -1,12 +1,9 @@
 {
-  "description": "content (Windows nightly): gfxPlatform::Init | gfxPlatform::InitChild | mozilla::dom::ContentChild::InitGraphicsDeviceData",
+  "description": "gpu (Linux release): IPCError-content | GPUProcessKill",
   "hashes": [
-    "6a37ab23b6a897d140c50f6e48dd4c0327605bc9eaa19d39a7a1dad4742ca95c",
-    "92ae706a8c9de5c21e9b87decc180520ae5455e0a4b2daeacd1640821325f529",
-    "465b298b015c164b74f2891451c360c75a3adeb6e1339e48f5957aabd4149a2b",
-    "4609f1ba4c3f7e942369e304c37dde6880009668c5bc8653dfc5ac499e215de8"
+    "5cff9568e8f02dfa657e65623abbcfb97543b22c04859aedacb53b91eaded787"
   ],
   "id": "id-250",
-  "last_modified": 1797324760957,
-  "schema": 1797324399609
+  "last_modified": 1797497546055,
+  "schema": 1797497180817
 }
