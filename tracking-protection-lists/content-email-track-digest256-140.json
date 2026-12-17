@@ -6,16 +6,16 @@
   "ExcludedCategories": [],
   "Name": "content-email-track-digest256",
   "Type": "Tracker",
-  "Version": 1797297005,
+  "Version": 1797469812,
   "attachment": {
     "filename": "content-email-track-digest256",
-    "hash": "d073ae280894aa6d9238a9431d3f18fd9e9ad89ebcc51c5c9360dfdca2be5f1b",
-    "location": "main-workspace/tracking-protection-lists/20261215011546--content-email-track-digest256-140--16ecc1c4-7447-406b-bfdf-efc130740019",
+    "hash": "d60e204d812e8b65f29202d6a0b45c70cdb5929c4210b1ec5ad81107e983b14f",
+    "location": "main-workspace/tracking-protection-lists/20261217011537--content-email-track-digest256-140--04a7c61a-e78e-44ec-95d6-98e2eda8d577",
     "mimetype": "text/plain",
     "size": 8629
   },
   "filter_expression": "env.version|versionCompare(\"140.0a1\") <= 0",
   "id": "content-email-track-digest256-140",
-  "last_modified": 1797341789294,
-  "schema": 1797297345450
+  "last_modified": 1797514132797,
+  "schema": 1797470135557
 }

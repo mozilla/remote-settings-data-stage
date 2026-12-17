@@ -2,20 +2,20 @@
   "Categories": [
     "Anti-fraud"
   ],
-  "Checksum": "2f66aad36afe986f49a3be1882acaa98aae478ae0ea99209e803aecf8c325e68",
+  "Checksum": "1142ae347801c3289418fe04924676e012b96f1c7236c0f4164f8304df85350b",
   "ExcludedCategories": [],
   "Name": "anti-fraud-track-digest256",
   "Type": "Tracker",
-  "Version": 1797297005,
+  "Version": 1797469812,
   "attachment": {
     "filename": "anti-fraud-track-digest256",
-    "hash": "b7852db23d81b2f282de4a70c9c295423391e7755982c144228ace881b72f616",
-    "location": "main-workspace/tracking-protection-lists/20261215011117--anti-fraud-track-digest256--21587c72-74cb-4030-91ab-06078ba64e24",
+    "hash": "7d65b8cc876cf0bccfc95e82ea82ba984be54cc219b74e0979474f51777efa84",
+    "location": "main-workspace/tracking-protection-lists/20261217011120--anti-fraud-track-digest256--69fb3d80-810d-47a4-bd2a-688f1d991e5b",
     "mimetype": "text/plain",
-    "size": 980
+    "size": 1012
   },
   "filter_expression": "env.version|versionCompare(\"161.0a1\") >= 0",
   "id": "anti-fraud-track-digest256",
-  "last_modified": 1797341789314,
-  "schema": 1797297075689
+  "last_modified": 1797514132808,
+  "schema": 1797469878986
 }

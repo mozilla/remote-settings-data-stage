@@ -4,20 +4,20 @@
     "Analytics",
     "Social"
   ],
-  "Checksum": "e6632b181210d26c0778d70194a3dd65b44eb62ff0ad3fe263ef8e7a06fb7cd9",
+  "Checksum": "c4518fdecb7b03fddbcd7078d38ff8d96fc3c08dbc131c95accac7697fabcf70",
   "ExcludedCategories": [],
   "Name": "base-track-digest256",
   "Type": "Tracker",
-  "Version": 1797297005,
+  "Version": 1797469812,
   "attachment": {
     "filename": "base-track-digest256",
-    "hash": "a97e69db84cf216d740a3b48dad5389e05e0561c7e573e582e8df16e38623282",
-    "location": "main-workspace/tracking-protection-lists/20261215011012--base-track-digest256--83b5641f-2d41-4e1a-9e9e-6d96b538dc5d",
+    "hash": "473b23c74ac7c7f391c46998622c9fe68fac3e1c2642ba1ec258fe7f0a29527b",
+    "location": "main-workspace/tracking-protection-lists/20261217011019--base-track-digest256--62ccb7d3-4c50-4928-94d1-1df3129491a5",
     "mimetype": "text/plain",
-    "size": 106231
+    "size": 106199
   },
   "filter_expression": "env.version|versionCompare(\"161.0a1\") >= 0",
   "id": "base-track-digest256",
-  "last_modified": 1797341789422,
-  "schema": 1797297011369
+  "last_modified": 1797514132900,
+  "schema": 1797469818138
 }
