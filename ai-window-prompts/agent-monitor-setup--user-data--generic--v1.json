@@ -2,10 +2,10 @@
   "feature": "agent-monitor-setup",
   "id": "agent-monitor-setup--user-data--generic--v1",
   "kind": "module",
-  "last_modified": 1794600305213,
+  "last_modified": 1797627905039,
   "model": "generic",
   "module": "user-data",
-  "prompts": "{#pages}Pages to watch:\n{pages}\n{/pages}\n{#existingTitles}The user's existing task names:\n{existingTitles}\n{/existingTitles}\n{#memories}What Smart Window remembers about the user that may bear on these pages:\n<memories>\n{memories}\n</memories>\n{/memories}\n{#chatHistory}Recent chat between the user and the assistant, oldest first:\n<recent_chat>\n{chatHistory}\n</recent_chat>\n{/chatHistory}\n{#previousDrafts}Earlier drafts you wrote for this form, oldest first. The user asked for another take:\n<earlier_drafts>\n{previousDrafts}\n</earlier_drafts>\n{/previousDrafts}\n{#pageText}Text of the pages:\n<page_text>\n{pageText}\n</page_text>\n{/pageText}\nLanguage for the title and the condition: the language of the user's own messages in the recent chat. If there are no such messages, it is {language}. The language of the pages does not decide it.\n",
-  "schema": 1794521825813,
-  "version": "1.0"
+  "prompts": "{#pages}Pages to watch:\n{pages}\n{/pages}\n{#existingTitles}The user's existing task names:\n{existingTitles}\n{/existingTitles}\n{#memories}What Smart Window remembers about the user that may bear on these pages:\n<memories>\n{memories}\n</memories>\n{/memories}\n{#previousDrafts}Earlier drafts you wrote for this form, oldest first. The user asked for another take:\n<earlier_drafts>\n{previousDrafts}\n</earlier_drafts>\n{/previousDrafts}\n{#pageText}Text of the pages:\n<page_text>\n{pageText}\n</page_text>\n{/pageText}\n{#language}Write both the title and the condition in {language}{#chatHistory} only if the chat below has no User lines{/chatHistory}. The page language does not decide it.{/language}\n{#chatHistory}Recent chat between the user and the assistant, oldest first:\n<recent_chat>\n{chatHistory}\n</recent_chat>\n\nIf there are User lines in this chat, write both the title and condition in the language of those lines. Ignore quoted phrases and Assistant replies when choosing the language. Check the wording of the title as well as the condition.\n{/chatHistory}\n",
+  "schema": 1797622054358,
+  "version": "1.1"
 }
