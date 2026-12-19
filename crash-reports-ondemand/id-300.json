@@ -1,9 +1,20 @@
 {
-  "description": "plugin (Windows beta): mozilla::gmp::GMPChild::ProcessingError",
+  "description": "main (Windows nightly): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash | js::gc::AllocateTenuredCellInGC",
   "hashes": [
-    "2cfc3fa7893313bb1dba94030a1c092d00c9314399f297dd2cae23a9aa2f42a2"
+    "888539e3f8aba55705cb34dd75d941a20e815387f05301185f9cccdab81d71bf",
+    "c4eab065c63ab60c34b6be3b13730c9bf255dd40e06c966ccd0478cddff4344a",
+    "96b854bfefd44a83f98ef3ee6187459d9fa8e18eb6a18707f8fec001c95a2a00",
+    "15fc02870106d0598519d85cc8415c667189e2b1acc15815490a0a74c85a8447",
+    "e04727a8db4b81a08f2c111f3d6e4c65dd06fd92e6d0a8f5859e78325ca8c22b",
+    "233d00aa233ae4f2beda2d6dac3f30addb69f96371feb7984342e3417175602d",
+    "2c4da2b8f8a58076dc426cbdaed10dd513ffc94abdb10c64b20c057de6dde371",
+    "083300b5579bf659c1c5dae775b21f855e67974a986969622326b5a735943ea7",
+    "d08a75030a2ab7197cf025fad5785c9988fcf8170884c42c149f12afc3086207",
+    "707a5b5fd4099a2ed79f307105d8268876f6554fe0259349f6309a66f6de6bb0",
+    "062288580b85820c6f51b00aa4fbdaf5eb04776e6ff378437d3c3068909d4a36",
+    "6a94b1a05c9efb423cb58c27ff4beaee1e0d3acf5ab002e525789301bb46fadf"
   ],
   "id": "id-300",
-  "last_modified": 1797497548748,
-  "schema": 1797497252927
+  "last_modified": 1797670363327,
+  "schema": 1797670054025
 }
