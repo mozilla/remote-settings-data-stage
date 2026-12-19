@@ -1,9 +1,11 @@
 {
-  "description": "utility (Mac release): libobjc.A.dylib | CoreFoundation",
+  "description": "gpu (Android nightly): mozilla::ipc::FatalError | mozilla::ipc::IProtocol::HandleFatalError | IPC::ReadSequenceParam<mozilla::layers::TimedTexture, IPC::ParamTraits<nsTArray<mozilla::layers::TimedTexture> >::Read::{lambda#1}> | IPC::ParamTraits<nsTArray<T> >::Read | _ZN3IPC9...",
   "hashes": [
-    "2f9a390783bfb7747668a26130f3bb854c8faa5e92c0a96de06e53fc39b903bb"
+    "db9dfa105ec07b5ee99417d087133adcd1f04d93ea612e926aed2d5653b75cdc",
+    "ae64c6fa051726b1b8e37ca957981e026e585095e3627c077f273b6424888649",
+    "644d57c8bd5c570335db66a27dcdf183b5f34247201e06c607498f85946d3e64"
   ],
   "id": "id-253",
-  "last_modified": 1797497545691,
-  "schema": 1797497185068
+  "last_modified": 1797670360181,
+  "schema": 1797669985505
 }

@@ -1,9 +1,10 @@
 {
-  "description": "main (Mac beta): AsyncShutdownTimeout | IOUtils: waiting for profileBeforeChange IO to complete | CrashMonitor: Writing notifications to file after receiving profile-before-change and awaiting all checkpoints written",
+  "description": "content (Mac nightly): mozilla::ContentCache::AssertIfInvalid",
   "hashes": [
-    "05ae2d39f05c04e0a9fcf901d687712ce96276d9e07643dbc652c26b1b51e7b3"
+    "ff9572dc89a5ff793f827c53a481fa62359931cbb66a5913259e0cdf1ab17ec5",
+    "6d5a79567941caedb11cac9ed632fc1c2fe30b3fc517e1f88cff2b20d1f148cc"
   ],
   "id": "id-247",
-  "last_modified": 1797497546632,
-  "schema": 1797497176475
+  "last_modified": 1797670361225,
+  "schema": 1797669976885
 }

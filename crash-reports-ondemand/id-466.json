@@ -1,10 +1,9 @@
 {
-  "description": "main (Android nightly): mozilla::AndroidBridge::GetMethodID",
+  "description": "gpu (Android beta): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | Mutex::Unlock",
   "hashes": [
-    "5093aa720061f490b7cc8da0858deda50babaf84c85c8d76f621919683d8d956",
-    "f216bfb28fa6f471e42adabfd072f4d31c687f8a73045eb545b74b27c7b8dad0"
+    "fa56230242bbadafc699d4bd216263af039804bc54a017ae311332d479f5881e"
   ],
   "id": "id-466",
-  "last_modified": 1797497545587,
-  "schema": 1797497498859
+  "last_modified": 1797670360049,
+  "schema": 1797670311394
 }
