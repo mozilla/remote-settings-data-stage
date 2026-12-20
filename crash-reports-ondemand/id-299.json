@@ -1,9 +1,11 @@
 {
-  "description": "plugin (Windows beta): widevinecdm.dll | mozilla::gmp::ChromiumCDMChild::RecvUpdateSession",
+  "description": "gpu (Android nightly): libc.so | <webrender::device::gl::GlDevice as webrender::device::GpuBackend>::delete_texture",
   "hashes": [
-    "32dbb283ae7719f88f26bbda41d437ec8afdaadaac6bf50fc0ab314561c9f712"
+    "5dbfe69596f178ba98984ba75a92d1450b26c72ef4246a8a917a29dba94e8e4f",
+    "df31859f1b8b9f5ba6c5c3e2f1e2fa1352334cee8ece3dd0c1632c2af94f1bc7",
+    "eae0128d4d214cba019650f1a2d60789e14181e3041ee7cde0276274695234dd"
   ],
   "id": "id-299",
-  "last_modified": 1797670361241,
-  "schema": 1797670052587
+  "last_modified": 1797756168354,
+  "schema": 1797755864343
 }
