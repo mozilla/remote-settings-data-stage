@@ -1,9 +1,10 @@
 {
-  "description": "utility (Mac release): Abort | NS_DebugBreak | mozilla::Logger::~Logger",
+  "description": "utility (Linux release): arena_dalloc | BaseAllocator::free | MozJemalloc::free | PageFree",
   "hashes": [
-    "f2b621cef909f2184fc430c081c3f5f59ddfd38fd7eccef88e1b11c91cc2fd9a"
+    "4227d06f227d9287b6ddbb8dc037f835eb285ee898e894f84cd4ffa435148390",
+    "f7baa4ecf08b0eaeb1783389ca14b91303388a06ace24541c83ded8dd29956c1"
   ],
   "id": "id-221",
-  "last_modified": 1797670362528,
-  "schema": 1797669935624
+  "last_modified": 1797756169715,
+  "schema": 1797755746705
 }
