@@ -1,0 +1,21 @@
+{
+  "attachment": {
+    "filename": "20261220-1-compat.filter",
+    "hash": "8a8a65af4bc52aa64c5728c702047ea1fcd1f5e59e3ec1dde5c57838595d96f5",
+    "location": "security-state-staging/cert-revocations/20261220154711--b8019c32-d3aa-4699-b599-a6c2a4bab6fc--11c01077-3cf7-4513-b0e4-dafe1ab21524.filter",
+    "mimetype": "application/x-protobuf",
+    "size": 2644734
+  },
+  "channel": "compat",
+  "coverage": [],
+  "details": {
+    "name": "2026-12-20T13:00:52+00:00Z-full"
+  },
+  "effectiveTimestamp": 1797771652000,
+  "enrolledIssuers": [],
+  "filter_expression": "env.version|versionCompare('133.!') >= 0 && 'compat' == 'security.pki.crlite_channel'|preferenceValue('none')",
+  "id": "b8019c32-d3aa-4699-b599-a6c2a4bab6fc",
+  "incremental": false,
+  "last_modified": 1797781632675,
+  "schema": 1797781631191
+}
