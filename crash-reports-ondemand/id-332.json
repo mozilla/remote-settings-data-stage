@@ -1,9 +1,21 @@
 {
-  "description": "plugin (Windows nightly): widevinecdm.dll | mozilla::gmp::ChromiumCDMChild::RecvDecryptAndDecodeFrame",
+  "description": "plugin (Windows release): mozilla::ChromiumCDMAdapter::GMPInit",
   "hashes": [
-    "7ba0ded73b38924bf9c89fc6ae0b8ab066a0cef23e6fb23d028a06950100fda4"
+    "335c0bc4d68dd62c16a2759c2a225ebd990db347e12f5d82a36d237cb7aad6a3",
+    "539f23ea4091d8b5a4ee494fe3e04235f62b12e46e9f1989fb76d606f358aa70",
+    "69487c620b9b8106e98d2e522a336dbecd35c093f672045e6aa248072252c526",
+    "bf7c72afd3548d2f11c1579d6d0bf1a742bf1471fd24df5391c4fe1dcb87180e",
+    "2586e7c19722c28339b2a65a3e4570d850164dd1b89e6de36b1aec171d89210d",
+    "b440041b5c70501ea0647ce3eea80c0720e76dae59ddd12942e8b00d2e8cd24a",
+    "c36d133cedcc7249df79010ec74cf8521a33e3b9462a8c355e9fe9d690bfb9ee",
+    "bfab3760369caa456540bfb1e0a65d68b627866d9b0ac45977742a384b41a20d",
+    "f44fb6a66a12cf5a7e5474ab1fc55ddb511c0abbebed4218d6d5fb527cc0017a",
+    "965ebdd90ca11d7afa12b71d654aede881596dce4ce8bb18f40c478c6b27cc24",
+    "9497f37883744419906918fff83db3fc703c84d9126f1de11c22762cbe9e1cfa",
+    "e51a2b532abf4685c86d2e16c159d85ce444a15921ad99d9f7e33f407777ec16",
+    "8ef5fee6b70f35f79e8e51a35c3d3cf23dd97dede42be473f2375f731c15e439"
   ],
   "id": "id-332",
-  "last_modified": 1797756170315,
-  "schema": 1797755912511
+  "last_modified": 1797843780601,
+  "schema": 1797843508382
 }
