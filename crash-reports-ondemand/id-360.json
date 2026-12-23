@@ -1,10 +1,9 @@
 {
-  "description": "content (Android nightly): OOM | unknown | NS_ABORT_OOM | mozilla::dom::ContentChild::RecvConstructBrowser",
+  "description": "content (Android beta): OOM | unknown | js::AutoEnterOOMUnsafeRegion::crash_impl | js::frontend::ListNode::accept<T>((anonymous namespace)::NameResolver&)",
   "hashes": [
-    "88f10ef9df856e7103d743d0b435d73c67f25bb77f8caa10a0c9ac9bc7e1bf78",
-    "857df82082b6975fc4b9b08663c44032b4b554b44257b91310cd522f2dd53653"
+    "8a4666f4b87c7ce378dbf7537715ffd07e90ff2fbdfe0d7c8059ad5685c55ee9"
   ],
   "id": "id-360",
-  "last_modified": 1797843780995,
-  "schema": 1797843552569
+  "last_modified": 1798015945178,
+  "schema": 1798015740740
 }

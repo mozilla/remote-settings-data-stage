@@ -1,22 +1,9 @@
 {
-  "description": "main (Windows nightly): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash | js::gc::AllocateTenuredCellInGC",
+  "description": "content (Mac nightly): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::streams_abstract::SetUpReadableStreamDefaultController",
   "hashes": [
-    "6a94b1a05c9efb423cb58c27ff4beaee1e0d3acf5ab002e525789301bb46fadf",
-    "4c06edb2c2ec378869003a892540784b84a24e71f756bf5967b1245ce355a0e2",
-    "c4eab065c63ab60c34b6be3b13730c9bf255dd40e06c966ccd0478cddff4344a",
-    "15fc02870106d0598519d85cc8415c667189e2b1acc15815490a0a74c85a8447",
-    "2c4da2b8f8a58076dc426cbdaed10dd513ffc94abdb10c64b20c057de6dde371",
-    "3e6479685a67424c4e83731f2c2638dd5a6a0ff2a349cf5157d514a0c889c36f",
-    "707a5b5fd4099a2ed79f307105d8268876f6554fe0259349f6309a66f6de6bb0",
-    "062288580b85820c6f51b00aa4fbdaf5eb04776e6ff378437d3c3068909d4a36",
-    "3cd5fe9af190de885581f58c5a56eef37a5c0abf56a159d758bfebcd0e2d8a3a",
-    "a4f1dce38d149eb6205b825a0809a69430a8ac044d1337a411d2344798162e3f",
-    "888539e3f8aba55705cb34dd75d941a20e815387f05301185f9cccdab81d71bf",
-    "25386d4dd8f7e4ffa078cbea954b40f29dbf3d1ded253e2819d18dd952dc8bca",
-    "7c43e6256a7e309d734a30dd7762fd9a025558abe19b7391ab6386f6958f0ca1",
-    "d08a75030a2ab7197cf025fad5785c9988fcf8170884c42c149f12afc3086207"
+    "249e3af23ef0427b75551dbaa2b926962e340e22abb1644f65032b2755168325"
   ],
   "id": "id-282",
-  "last_modified": 1797843780780,
-  "schema": 1797843434581
+  "last_modified": 1798015944983,
+  "schema": 1798015623935
 }
