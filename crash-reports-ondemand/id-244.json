@@ -1,9 +1,11 @@
 {
-  "description": "content (Mac nightly): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::ReadableStreamDefaultReader::Read",
+  "description": "content (Linux nightly): nsCycleCollectionParticipant::TraverseNativeAndJS",
   "hashes": [
-    "fe8a344fc9c8fdc6ffca12ac82658851af484966ddd7ab129c007e0f023b095c"
+    "fe89b7597b2b7d690aa0b9f0deb7a12e7a1f567e5465c785d090a124e6227266",
+    "b12e94154c447296e2848cb7e8e1ba159cb21906dffd7bc4f74f1dc2386faf6b",
+    "e7f7ec9783ab8d5dfaf6626b7a0304b898e09a5394cc0fc2b9a7b12c2bd6c5dc"
   ],
   "id": "id-244",
-  "last_modified": 1797843779016,
-  "schema": 1797843375722
+  "last_modified": 1798015943409,
+  "schema": 1798015565736
 }

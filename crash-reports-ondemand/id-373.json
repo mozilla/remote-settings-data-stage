@@ -1,14 +1,11 @@
 {
-  "description": "main (Linux beta): shutdownhang | mozilla::(anonymous namespace)::RunWatchdog",
+  "description": "gpu (Windows nightly): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash | js::gc::AllocateTenuredCellInGC",
   "hashes": [
-    "e5a5df67f5893be0ac4167c4e80162f081fa8b945a65eaee885c4588e40888b4",
-    "1e6c806ee0b02afd8016299a5d305f72bfc573cf510aa16d81a94663ac492b81",
-    "7e4e5e436d6b9118ab10865192cec863a2b00b565a5325ac7bde2d5cb107d7d8",
-    "51c34271c878449adf59ddbbbfad219086f20680e7f09513b595eafdfc2fe19d",
-    "06e15c59815b87cf3bfdf4cf54edb3cf14aba2b3df044f1f1a9a1a17acb0b595",
-    "cb600a06978003581ceb8040c23e4c9852438c2820b2a91a76fc749585410f7b"
+    "69c522a43ca54d2bfb48da4f26f2c0992d22e54ec24dfb0fb588d666c7dd2122",
+    "518b33ee9478801b6ee897be7d0b1a51cc85bdeef863039d5ddda3a83f66459e",
+    "46b089476dc8cb561a9e93f958a4f54a0d942ebde0a60df43f385a2d1a0ee59a"
   ],
   "id": "id-373",
-  "last_modified": 1797843779082,
-  "schema": 1797843571917
+  "last_modified": 1798015943463,
+  "schema": 1798015760537
 }
