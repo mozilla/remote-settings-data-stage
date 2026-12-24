@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "blocklists",
+      "collection": "addons-bloomfilters",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "23795e60-c6ad-fa9d-9bab-ec2d346add7b",
+      "last_modified": 1798072565249
+    },
+    {
       "bucket": "main-preview",
       "collection": "fxmonitor-breaches",
       "host": "firefox.settings.services.allizom.org",
@@ -48,13 +55,6 @@
       "host": "firefox.settings.services.allizom.org",
       "id": "ac615377-64d7-b38a-da01-27329640233a",
       "last_modified": 1798032490311
-    },
-    {
-      "bucket": "blocklists",
-      "collection": "addons-bloomfilters",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "23795e60-c6ad-fa9d-9bab-ec2d346add7b",
-      "last_modified": 1798029371289
     },
     {
       "bucket": "main",
@@ -1719,5 +1719,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1798070419896
+  "timestamp": 1798072565249
 }
