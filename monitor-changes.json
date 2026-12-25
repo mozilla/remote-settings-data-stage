@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "main-preview",
+      "collection": "fxmonitor-breaches",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "e4ca5cbd-bcc8-7d38-0705-5679c44d90c3",
+      "last_modified": 1798156836958
+    },
+    {
       "bucket": "main",
       "collection": "quicksuggest-amp",
       "host": "firefox.settings.services.allizom.org",
@@ -55,13 +62,6 @@
       "host": "firefox.settings.services.allizom.org",
       "id": "fd947d26-9e63-0bea-323c-a586fd5793ef",
       "last_modified": 1798075017083
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "fxmonitor-breaches",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "e4ca5cbd-bcc8-7d38-0705-5679c44d90c3",
-      "last_modified": 1798070419896
     },
     {
       "bucket": "main-preview",
@@ -1719,5 +1719,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1798137249254
+  "timestamp": 1798156836958
 }
