@@ -11,16 +11,16 @@
   ],
   "Name": "content-fingerprinting-track-digest256",
   "Type": "Tracker",
-  "Version": 1798161004,
+  "Version": 1798247405,
   "attachment": {
     "filename": "content-fingerprinting-track-digest256",
-    "hash": "aaa5fde5bd987be7fd7f21d988e4513bd6b6187a95fc0aa5fc0f92eb0f267b40",
-    "location": "main-workspace/tracking-protection-lists/20261225011502--content-fingerprinting-track-digest256-140--0bc416a9-a4b6-49c1-9684-8d3d17d222b1",
+    "hash": "0b4bb559fc4c2f6b9202d79c8bd6bd1fe6d32752ffdf1f8b160e80cd9bff8301",
+    "location": "main-workspace/tracking-protection-lists/20261226011533--content-fingerprinting-track-digest256-140--9531ca48-89dc-4f69-b311-258aeaacd383",
     "mimetype": "text/plain",
     "size": 980
   },
   "filter_expression": "env.version|versionCompare(\"140.0a1\") <= 0",
   "id": "content-fingerprinting-track-digest256-140",
-  "last_modified": 1798161378469,
-  "schema": 1798161301107
+  "last_modified": 1798247820086,
+  "schema": 1798247732158
 }
