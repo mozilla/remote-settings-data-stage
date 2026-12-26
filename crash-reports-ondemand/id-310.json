@@ -1,11 +1,21 @@
 {
-  "description": "gpu (Android nightly): mozilla::ipc::FatalError | mozilla::ipc::IProtocol::HandleFatalError | IPC::ReadSequenceParam<mozilla::layers::TimedTexture, IPC::ParamTraits<nsTArray<mozilla::layers::TimedTexture> >::Read::{lambda#1}> | IPC::ParamTraits<nsTArray<T> >::Read | _ZN3IPC9...",
+  "description": "gpu (Windows nightly): igd12umd64.dll | CGraphicsCommandList::CopyBufferRegion_VariadicHelper<T>::Variadic_Thk",
   "hashes": [
-    "4f7deed922cda1ab655e6fb815d122a2d4545b68a3cf7d44b1f36597c9e430f0",
-    "459418ab02679dcc469b7bf68cb96d27bdb8ff4ec1176fe652a36dd05fef7b21",
-    "4d9d4055b005ac67ab8035173fb7d255c69bfe0cfa1835d34f99cd71f609aa1c"
+    "5fa7c03dc3c0e41c4424d91783182d370ba0aca056615b459db6f37a24458bfa",
+    "497442f41bdc359814ec79d88481f2b6f7c762a8ce44a8c33d204f08c8347f17",
+    "9de1f85e3974e6bbdb854ae6e551e6cd246f875c6c5ae788300314887478e344",
+    "18852e67583c3b2257797b2f4338085b81f5ff1d65a369bf79fd2aae261b21f5",
+    "6bad76713a8a808d0b197a021b3882fa3a94ceb529bc4d40879b7b7f62455de2",
+    "c4a3cf11ffc2ff126145e9e1849c8c361fa68a7aa98a0be6216918e13d8d8cad",
+    "6893a1fb8967ecbfa07fa131c3e93f382d47e96983c0dc4c58b501c8c90b3537",
+    "c1ad920ef16081e5c777cf7bb40b0af3f8897bf2c7726293a1fda7c11c9b2688",
+    "2c84557b4e9e24fe239aabfecdb6f25e724347ad5478b734d9958a24b513daeb",
+    "871c3eab78c31b528aa485e8a75898ca5db7493dfc5e86c123877877fc596840",
+    "21fe0beacad2363266e6a53643a2a16b5ec68af27da2f2347a02abd4037f258d",
+    "403dc9fcc8af3168d93124f58167475b6510b002e2baa52607c258475759ac79",
+    "b5fbd9372cd589e69f16912760a048b2b91a15cfcba10ab513e8422ac9b8d8cc"
   ],
   "id": "id-310",
-  "last_modified": 1798103552604,
-  "schema": 1798103274301
+  "last_modified": 1798274556758,
+  "schema": 1798274276840
 }
