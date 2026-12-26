@@ -1,25 +1,10 @@
 {
-  "description": "gpu (Android release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::ipc::BigBuffer>::Read | mojo::core::ports::Node::SendUserMessageInternal",
+  "description": "gpu (Android beta): <mozglue_static::panic_hook as core::ops::function::FnOnce<>>::call_once",
   "hashes": [
-    "c9aeb3ce652aceb41b98a11cbdcb50dada1461f1f98cc7be3639617d7156e661",
-    "b28234191f29d9bf21deb297c15c438041198b21a19688de7251f2573ae7cfda",
-    "612ffa8b89228ec714e17aab79c1fc6a29d4d13fc5e1b352bf582c993da20216",
-    "12354f3d02dba2e4b3a08fd63398064c7c7bcdf82429e08d3fcfe57db0efb504",
-    "251faa7fa7fe3ca747aaf9e5216d1ccad401f828c16129e55afd31d67f3cec92",
-    "2f1f0b40b5b598018c185bbabb145ac7352ebcfaf1442970399222c16e1b67ca",
-    "bc0bbde76f194b1f58f8a2155ed2bb6bbc8297808cdbf914faeefa0c41918309",
-    "6f7d556078fc93157f0f7400281e3c6c0841b089413b3e5ffd588c9f4e6926a4",
-    "f16e10e2d00f3c551390e322fda320dcf9d129ef377b4bee1f815b5824eb6ef2",
-    "ee3ce52704b9df80b7a21b36da6c679b44239d27db4e9723c7c0aeacf3c8bbbd",
-    "d4f25ff6788a3e0059969eb01e1f638c2c25d3e220ae2c2e1a5e6db2babf0483",
-    "5eb58de1a15ba72360584685289f0abaaf9afab6f9c0a7c6c116b1627a366dbf",
-    "0d7f17b9bda8e68e7f511b67826a77fe10d39f22fe0a468e6015aa5f6441e08d",
-    "0bb4b0dd7001952b7e82315397df8c34bbec17d2b2d74933467fb6046325c8b9",
-    "9e1a36e727d46e04301a4e006576a5fbb35f1bdd910c72bacd6c17a9a0de1b44",
-    "922ad41a89873a834473f94bbcceb373aa27e1da63621804f4eb1925ad489979",
-    "e3496c75632b4e7932e142e8489748a3f3713a8a446c4af309dde9e8990af08d"
+    "21474c0967f54ffb04c4c72783387c79591099686508046eb7510689a9417c42",
+    "a859366a19296b1aa1860e81fbbe33e3d335f58288314cd1cf385325be5977f8"
   ],
   "id": "id-223",
-  "last_modified": 1798103549509,
-  "schema": 1798103143201
+  "last_modified": 1798274553541,
+  "schema": 1798274147822
 }

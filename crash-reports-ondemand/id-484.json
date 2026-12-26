@@ -1,9 +1,10 @@
 {
-  "description": "rdd (Windows nightly): arena_dalloc | BaseAllocator::free | MozJemalloc::free | ReplaceMalloc::free | je_free | nsTArray_Impl<T>::~nsTArray_Impl | mozilla::AutoTaskDispatcher::~AutoTaskDispatcher",
+  "description": "main (Android nightly): libart.so | memfd:frida-agent-64.so (deleted)",
   "hashes": [
-    "568cfa907790e86af624dc6b3d8bc60399221c0e31df2c540ab4a9cc1b03c240"
+    "0eebd24ac0349b5ef1abb57db5115678995dc91ff27ca44940bf43db45e98860",
+    "38727f667d660135abd823fcd67931d4ac40c9ca0bd50588f4f16805a002f095"
   ],
   "id": "id-484",
-  "last_modified": 1798103549389,
-  "schema": 1798103534633
+  "last_modified": 1798274553418,
+  "schema": 1798274538719
 }
