@@ -1,9 +1,11 @@
 {
-  "description": "content (Android beta): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | mozilla::EventListenerManager::MarkForCC",
+  "description": "content (Linux nightly): nsAutoRefCnt::operator++",
   "hashes": [
-    "a426c570c2166826fb455e185d09169ce001295d4adae2b4a382ae72b1420920"
+    "915d310806d864f3be1b4a2cb176e43bcb92d07626472b4411a5cce9aa4601fe",
+    "64c437eb209b17d47e11ce425f356a156afd30da96016271d757105c5a2831ab",
+    "2d868caff2992e1f84a453629680cb18bcac329530481f4184da2e9218797fac"
   ],
   "id": "id-119",
-  "last_modified": 1798274554871,
-  "schema": 1798273992596
+  "last_modified": 1798360957509,
+  "schema": 1798360388040
 }

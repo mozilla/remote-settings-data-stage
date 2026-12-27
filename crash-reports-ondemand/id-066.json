@@ -1,10 +1,15 @@
 {
-  "description": "content (Android nightly): OOM | unknown | NS_ABORT_OOM | mozilla::dom::ContentChild::RecvConstructBrowser",
+  "description": "main (Linux nightly): arena_run_reg_dalloc | arena_t::DallocSmall | arena_dalloc | BaseAllocator::free | MozJemalloc::free | ReplaceMalloc::free | free | dri2_wl_release_buffers",
   "hashes": [
-    "88f10ef9df856e7103d743d0b435d73c67f25bb77f8caa10a0c9ac9bc7e1bf78",
-    "6f5239c0b0fe90ec91553f9c7199cb48768b04e8c12302f3d4195ec602af38ad"
+    "b0f58cb786382885f913f770384eea52285a1a4f81d876d9f3e77dea92435d59",
+    "e1c41b379f8e3c47fd17af8f5fc3f240485bbee95485e61d05586a9f701e8058",
+    "2a92a4d59071949c5ab99c98585e039881c363181911d2308896bc6e39421827",
+    "27374acf01dde0e3c19e5d1b89682093534ca918f250f8eeb785aaaa78ab0ccc",
+    "317db62ee35e4cdc9e14185a2aa9e2aaaeecae530a497ae3dcd9485f8f75d6f6",
+    "e8b0dcca5584a28a249fc58fb3670a227c01eab2b113de996b20d5ea6b449df2",
+    "b42a6df8718da3c7ce0b8716b0079c9db3140b70084fe20480048a97dd4dc76b"
   ],
   "id": "id-066",
-  "last_modified": 1798274554410,
-  "schema": 1798273911437
+  "last_modified": 1798360957207,
+  "schema": 1798360305326
 }
