@@ -1,10 +1,17 @@
 {
-  "description": "content (Android nightly): libc.so | libart.so | libbase.so",
+  "description": "main (Android beta): OOM | unknown | NS_ABORT_OOM | mozilla::jni::ReportException",
   "hashes": [
-    "dc4a8f34147eb76f46815d46377133e2524d6d085f0a4d12cc1df0d5b598868e",
-    "40ba0a1ab181f0b181b5dcad28cb641bdd5a7facd7d5320dd99516102365ae86"
+    "6a7127cdda660da33083162be72db65d229262eafd052bb2553b4534d09030b2",
+    "91464cd3a173d06a163c6ea46c18e492f9b5f706dd23064fb3aef306d3a1cc75",
+    "cd23f2955e6c79fcac1257f351693e7c6e208701022d957804d1fb888db6f57e",
+    "4f66b52a8629236dbafee83854a4824329fb4d28b48ee0c268111c6ad0014334",
+    "4ad143de128ed166c72886e485869933a5a473c3e990c5d6952275d512a1dfef",
+    "29d0366ca99f7f8271e01cb47af2468b1dc58bbe773b58abfa15eb8059cd44be",
+    "4de4adf7ced57241ca2164bcf4fa43bcc32c50bc172202db1f38b65fca781e60",
+    "8d08e0c4f954d9c711c00aa088dfb75f4add0f2be02276e710b313f3e828e991",
+    "1343e0b0d57ac3dcb99bcf6d2f369e956a0f4e30c0ed57ac513d63f8b715a525"
   ],
   "id": "id-085",
-  "last_modified": 1798274555723,
-  "schema": 1798273942489
+  "last_modified": 1798360958575,
+  "schema": 1798360333273
 }

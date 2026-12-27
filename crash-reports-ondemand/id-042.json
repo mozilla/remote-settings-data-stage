@@ -1,11 +1,9 @@
 {
-  "description": "content (Android beta): libc.so | mozilla::FutexSyscall",
+  "description": "rdd (Windows nightly): arena_dalloc | BaseAllocator::free | MozJemalloc::free | ReplaceMalloc::free | je_free | nsTArray_Impl<T>::~nsTArray_Impl | mozilla::AutoTaskDispatcher::~AutoTaskDispatcher",
   "hashes": [
-    "50bebe26bd1053aac28c098668816ebe8b26ad0d2641ff959f4ebf5f8ab5c060",
-    "5c6a68c274867b8b01d3ce8dd235b4e2c30536e80f7c1e4e7cbc50d44dbc29e4",
-    "290e22c0c1dc0a09bb707bdd33afcc6123f0f1e52a1d143ac255a3ab3111d7cf"
+    "568cfa907790e86af624dc6b3d8bc60399221c0e31df2c540ab4a9cc1b03c240"
   ],
   "id": "id-042",
-  "last_modified": 1798274556838,
-  "schema": 1798273873543
+  "last_modified": 1798360959433,
+  "schema": 1798360270321
 }
