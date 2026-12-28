@@ -1,9 +1,11 @@
 {
-  "description": "plugin (Mac release): mozilla::gmp::GMPChild::GetUTF8LibPath",
+  "description": "gpu (Android nightly): mozilla::ipc::FatalError | mozilla::ipc::IProtocol::HandleFatalError | IPC::ReadSequenceParam<mozilla::layers::TimedTexture, IPC::ParamTraits<nsTArray<mozilla::layers::TimedTexture> >::Read::{lambda#1}> | IPC::ParamTraits<nsTArray<T> >::Read | _ZN3IPC9...",
   "hashes": [
-    "33acb699ef3e08f3b10e4649817ab06b978bdbb6edcf0426e7fee679166a7978"
+    "9423b56623cc6a6417506e88a384646ed65bd1d3460b2599e979a7fb5b23513d",
+    "436b02498d365dbd34ae3affa7c2bc3393c65cd9a344b5bc5402db96bb9cbe10",
+    "f7c34b0b2ec54fda43fa0a36df111c97b671e7637fd47df63dc160fe36c19d08"
   ],
   "id": "id-371",
-  "last_modified": 1798360959301,
-  "schema": 1798360775416
+  "last_modified": 1798447355994,
+  "schema": 1798447170160
 }
