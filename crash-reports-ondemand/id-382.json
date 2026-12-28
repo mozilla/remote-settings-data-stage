@@ -1,10 +1,9 @@
 {
-  "description": "gpu (Android beta): OOM | large | NS_ABORT_OOM | mozilla::layers::SharedSurfacesParent::Add",
+  "description": "content (Android beta): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | WarpScriptOracle::maybeInlineIC",
   "hashes": [
-    "92c8d7259058886fd36d6c7785c276cb13d1e963ccdadacc131696372f2fd8e9",
-    "1843c4e92ea142069be40baa68aed179e277c51e6d740e4f9ce6c15c038898e4"
+    "9715339c7cc22e4e595eb6c0bc5a5dd10af889b5dc42b11a3e055695f8f4fb6c"
   ],
   "id": "id-382",
-  "last_modified": 1798360956856,
-  "schema": 1798360791553
+  "last_modified": 1798447352747,
+  "schema": 1798447186337
 }
