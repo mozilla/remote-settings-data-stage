@@ -3,7 +3,7 @@
   "id": "aitab--params--qwen38-flash-next--v3",
   "is_default": true,
   "kind": "params",
-  "last_modified": 1796677504372,
+  "last_modified": 1798657504849,
   "model": "qwen38-flash-next",
   "model_details": "{\"model\": \"qwen38-flash-next\", \"ownerName\": \"Alibaba\"}",
   "modules": [
@@ -18,11 +18,15 @@
     {
       "name": "system-instructions-digest",
       "version": "1.0"
+    },
+    {
+      "name": "manual-edit",
+      "version": "1.0"
     }
   ],
   "parameters": "{\"temperature\": 0.7}",
   "purpose": "aitab",
-  "schema": 1796331907975,
+  "schema": 1798567505603,
   "service_type": "ai",
-  "version": "3.0"
+  "version": "3.1"
 }
