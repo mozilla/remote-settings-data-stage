@@ -1,0 +1,11 @@
+{
+  "feature": "aitab",
+  "id": "aitab--manual-edit--generic--v1",
+  "kind": "module",
+  "last_modified": 1798658560956,
+  "model": "generic",
+  "module": "manual-edit",
+  "prompts": "The user edited the page by hand after your previous response. This is the page as it is now after their edits. It replaces the page in your previous response.\n\n{pageContent}",
+  "schema": 1798567505603,
+  "version": "1.0"
+}

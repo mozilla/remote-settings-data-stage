@@ -1,0 +1,11 @@
+{
+  "feature": "smart-actions",
+  "id": "smart-actions--user-data--generic--v1",
+  "kind": "module",
+  "last_modified": 1798658560980,
+  "model": "generic",
+  "module": "user-data",
+  "prompts": "{#local_actions}Buttons the browser already offers:\n{local_actions}\n{/local_actions}\n{#time}It's now {time}.\n{/time}Current page: {title}\nURL: {url}{#page_text}\n\nPage text, between <page> and </page>:\n<page>\n{page_text|10000}\n</page>{/page_text}{#page_anchors}\n\nSection links on this page:\n{page_anchors|10}{/page_anchors}{#page_facts}\n\nWhat the browser read from the page's metadata:\n{page_facts}{/page_facts}{#page_metadata}\n\nMetadata the page declares about itself, which may be incomplete or wrong, between <metadata> and </metadata>:\n<metadata>\n{page_metadata|4000}\n</metadata>{/page_metadata}{#open_tabs}\n\nOther open tabs, only use them if they relate to this page:\n{open_tabs|5}{/open_tabs}",
+  "schema": 1798243208958,
+  "version": "1.0"
+}
