@@ -1,11 +1,12 @@
 {
-  "description": "gpu (Android nightly): mozilla::ipc::FatalError | mozilla::ipc::IProtocol::HandleFatalError | IPC::ReadSequenceParam<mozilla::layers::TimedTexture, IPC::ParamTraits<nsTArray<mozilla::layers::TimedTexture> >::Read::{lambda#1}> | IPC::ParamTraits<nsTArray<T> >::Read | _ZN3IPC9...",
+  "description": "content (Linux beta): mozilla::ipc::IOThread::StartThread",
   "hashes": [
-    "9423b56623cc6a6417506e88a384646ed65bd1d3460b2599e979a7fb5b23513d",
-    "436b02498d365dbd34ae3affa7c2bc3393c65cd9a344b5bc5402db96bb9cbe10",
-    "f7c34b0b2ec54fda43fa0a36df111c97b671e7637fd47df63dc160fe36c19d08"
+    "f01bbbec1301d6b6eb75a94f064ecaec8f5f86575419317a96f9a1b77eb6bdc8",
+    "4b159041c44f0bf77f84aa0c1a261146c7fe476202c004c822ef10826f72c5f6",
+    "74bf0d0a7fe79740c0cb08045c6d69ae8a1695aa5a311a5f283dd197dbd08b38",
+    "bcadd079b63d5ffcab33e469ede2adfdff2998aaa6e49b808a0a85a0bffa99e7"
   ],
   "id": "id-371",
-  "last_modified": 1798447355994,
-  "schema": 1798447170160
+  "last_modified": 1798621359073,
+  "schema": 1798621172789
 }

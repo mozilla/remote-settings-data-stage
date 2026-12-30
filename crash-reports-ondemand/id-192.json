@@ -1,9 +1,11 @@
 {
-  "description": "content (Mac nightly): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::streams_abstract::ReadableStreamReaderGenericRelease",
+  "description": "plugin (Mac release): mozilla::gmp::GMPLoader::Load",
   "hashes": [
-    "b12754697dc221a605eedf785ed4c945a2f2b6227c9aec64e81dc5385b9c99c1"
+    "d7cae59f0c159a4f8fd6d361aa077ad9893480a41660e1b773d9ebe6e3b9626c",
+    "2424b204b5289860397f247cf17200b3621dccb7ba915b1566c5b30849b23534",
+    "41b14161225ff8937622708b83f85bef9734098f0d711c509cbd43a51c8c8c59"
   ],
   "id": "id-192",
-  "last_modified": 1798447356593,
-  "schema": 1798446902807
+  "last_modified": 1798621359669,
+  "schema": 1798620899835
 }
