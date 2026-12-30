@@ -1,9 +1,12 @@
 {
-  "description": "content (Mac beta): js::gc::TenuredCell::zoneFromAnyThread",
+  "description": "content (Windows nightly): js::gc::MarkingTracerT<T>::eagerlyMarkChildren",
   "hashes": [
-    "959741244a6831d812b02fc7acc35db13f71303a9f757efca7360f2fd47a78c3"
+    "ad402dccfe5081d3bc0392e736a8e7714e3cd61f6f280725eb952d7095542194",
+    "c6b15fbb21ce4a571ca90ead624fbcc16be03b4865097f5a1421fe03ee3cf719",
+    "ffca8d8e115f0b3a7ab13481095049d450439c7d05bf572bea41543a100d0ac3",
+    "33b14dd133247d62d16b153d86b94c7e2bc5a981fff05d767b9dbbe2c77946b8"
   ],
   "id": "id-176",
-  "last_modified": 1798447353783,
-  "schema": 1798446879383
+  "last_modified": 1798621355979,
+  "schema": 1798620875915
 }
