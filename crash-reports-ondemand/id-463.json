@@ -1,9 +1,12 @@
 {
-  "description": "utility (Windows nightly): <unknown in ntdll.dll> | RtlAllocateHeap | <unknown in ucrtbase.dll> | _dyn_tls_init",
+  "description": "gpu (Windows nightly): amdxx64.dll | <unknown in ntdll.dll>",
   "hashes": [
-    "860c4cbf0a40dc41d7e4972f551aada78c02cbaea1d74766f80725ba38e397e9"
+    "bf9eafeeb845bbfcb1d552887a242c232b1973b2a5783717499db09724932ed2",
+    "935738b3341aed52d8ac6b7ff8838aa3b905093bce70a3def3b051fc677ace84",
+    "aae5b400e1f76bfbdc6f658503451101c9e928593a633f026cefa78e5135ad54",
+    "48bc03bcea7cb7272a4e928ddad4296e24518ca94bf51d4e79bd3b90eeaf7ea3"
   ],
   "id": "id-463",
-  "last_modified": 1798621358708,
-  "schema": 1798621312804
+  "last_modified": 1798708350952,
+  "schema": 1798708310795
 }

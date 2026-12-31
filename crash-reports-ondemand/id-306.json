@@ -1,10 +1,9 @@
 {
-  "description": "content (Android beta): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | Mutex::Unlock",
+  "description": "content (Mac nightly): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::ReadableStreamDefaultReader::Read",
   "hashes": [
-    "94fbc512b7a5aeecf0fa4e4ff4351f0b66ee38a25f796fd61f4dec59955a5673",
-    "fd86bfd0f2f48443de71bd9250e7588d60dd439bb0f8514ce2f2705c2be4711a"
+    "dd79793efff0e8a3eaf7216e462f71184ebcff7339dc48c8a09124f7c7cc9b2e"
   ],
   "id": "id-306",
-  "last_modified": 1798621357556,
-  "schema": 1798621072937
+  "last_modified": 1798708350240,
+  "schema": 1798708071094
 }
