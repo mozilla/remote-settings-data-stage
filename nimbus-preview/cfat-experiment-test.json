@@ -1,0 +1,104 @@
+{
+  "appId": "org.mozilla.firefox",
+  "appName": "fenix",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-mobile-pre-96-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "nimbus-l10n-validation",
+          "value": {
+            "enabled": true,
+            "test-value": {
+              "$l10n": {
+                "comment": "Test string",
+                "id": "test-id",
+                "text": "Hello"
+              }
+            }
+          }
+        }
+      ],
+      "ratio": 1,
+      "slug": "control"
+    },
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-mobile-pre-96-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "nimbus-l10n-validation",
+          "value": {
+            "enabled": false,
+            "test-value": {
+              "$l10n": {
+                "comment": "Test string",
+                "id": "test-id",
+                "text": "Hello"
+              }
+            }
+          }
+        }
+      ],
+      "ratio": 1,
+      "slug": "treatment-a"
+    }
+  ],
+  "bucketConfig": {
+    "count": 6000,
+    "namespace": "fenix-nimbus-l10n-validation-release-1",
+    "randomizationUnit": "nimbus_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "release",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "nimbus-l10n-validation"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": "",
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": "",
+  "firefoxLabsTitle": "",
+  "id": "cfat-experiment-test",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": false,
+  "last_modified": 1798700040961,
+  "locales": null,
+  "localizations": {
+    "en": {
+      "test-id": "Hello"
+    },
+    "es": {
+      "test-id": "Buenos d\u00edas"
+    },
+    "fr": {
+      "test-id": "Bonjour"
+    },
+    "ro": {
+      "test-id": "Bun\u0103 ziua"
+    }
+  },
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": null,
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "cfat-experiment-test",
+  "startDate": null,
+  "targeting": "(app_version|versionCompare('164.!') >= 0) && (language in ['en', 'es', 'fr', 'ro'])",
+  "userFacingDescription": "testy",
+  "userFacingName": "[cfat] Experiment Test"
+}
