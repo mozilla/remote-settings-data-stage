@@ -4,7 +4,7 @@
     "id"
   ],
   "id": "newtab-sponsored-topsites-scoring",
-  "last_modified": 1798156817919,
+  "last_modified": 1798761622307,
   "schema": {
     "properties": {
       "allowed_targets": {
@@ -26,33 +26,82 @@
       },
       "lookback_days": {
         "description": "The number of days to lookback when scoring",
-        "minimum": 0,
+        "maximum": 100,
+        "minimum": 1,
         "title": "Lookback Days",
         "type": "integer"
       },
       "normalization_cap": {
         "description": "Controls the normalization of all the related domains ensuring different sized lists remain comparable",
-        "minimum": 0,
+        "minimum": 1,
         "title": "Normalization Cap",
         "type": "integer"
       },
       "privacy_parameter": {
         "description": "The differential privacy parameter by which Laplace noise applied to each score will be scaled inversely proportional",
-        "minimum": 0,
+        "maximum": 300,
+        "minimum": 1,
         "title": "Privacy Parameter",
         "type": "integer"
       },
       "recency_halflife_days": {
         "description": "Controls how quickly older visits lose influence",
-        "minimum": 0,
+        "minimum": 1,
         "title": "Recency Half-life Days",
         "type": "integer"
       },
       "repeat_visit_weight": {
         "description": "Controls how repeated visits to the same domain on the same day contribute to the score",
+        "maximum": 99,
         "minimum": 0,
         "title": "Repeat Visit Weight",
         "type": "integer"
+      },
+      "strategies": {
+        "additionalProperties": {
+          "additionalProperties": false,
+          "properties": {
+            "lookback_days": {
+              "maximum": 100,
+              "minimum": 1,
+              "type": "integer"
+            },
+            "normalization_cap": {
+              "minimum": 1,
+              "type": "integer"
+            },
+            "privacy_parameter": {
+              "maximum": 300,
+              "minimum": 1,
+              "type": "integer"
+            },
+            "recency_halflife_days": {
+              "minimum": 1,
+              "type": "integer"
+            },
+            "repeat_visit_weight": {
+              "maximum": 99,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "trend_days": {
+              "minimum": 1,
+              "type": "integer"
+            }
+          },
+          "type": "object"
+        },
+        "description": "A map of alternative scoring parameter sets",
+        "title": "Strategies",
+        "type": "object"
+      },
+      "target_strategies": {
+        "additionalProperties": {
+          "type": "string"
+        },
+        "description": "Maps a target key to a strategy name. Targets not listed use the top-level values.",
+        "title": "Target Strategies",
+        "type": "object"
       },
       "targets": {
         "additionalProperties": {
@@ -67,7 +116,7 @@
       },
       "trend_days": {
         "description": "The number of lookback days to evaluate the trend and adjust the private relevance scores",
-        "minimum": 0,
+        "minimum": 1,
         "title": "Trend Days",
         "type": "integer"
       }
@@ -88,31 +137,31 @@
   },
   "signature": {
     "mode": "p384ecdsa",
-    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-    "ref": "cw9aoj92rgqe2w2rglovfhdyl",
-    "signature": "hIxmbOTS2wzVSKuIREpEijcE2XqdYipgYAf41BdsRIJBHd2endqbWcPZjV-JsYY0f1bwsWuXeaLnq3nS0gl_eBPvIOnKvTA8U4lKhZGlcpoNq-UqlpwygGONtuf6jH4B",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEzfDdlch3ccT7+ENd9g1OmHfeaOGyn9pa7n6H/RLa/V3hdk6dPbujLFWiZyNDroxuQJSeR6ryIGxJXxSg1rIz/P7tkY5hTYykdcaPBwXspaNNyukd+WinLMVjF/p/NUCM",
+    "ref": "3vummyzcx5ro690c52k5b2rps",
+    "signature": "Qo7AWuw4DrIRcuRxM-moc3lqBoGMXDMrbwvAoGtmHk8QkVcILPz4QM_rURXb9zz6_vcL41YjZV41NLnzy89ii2VPXz77vWesLbelXcRbnDL0407W8_TT_ON6_-6mkH2m",
     "signer_id": "cas_new_remote-settings",
     "type": "contentsignaturepki",
-    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-02-19-18-01-48.chain"
   },
   "signatures": [
     {
       "mode": "p384ecdsa",
-      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-      "ref": "cw9aoj92rgqe2w2rglovfhdyl",
-      "signature": "hIxmbOTS2wzVSKuIREpEijcE2XqdYipgYAf41BdsRIJBHd2endqbWcPZjV-JsYY0f1bwsWuXeaLnq3nS0gl_eBPvIOnKvTA8U4lKhZGlcpoNq-UqlpwygGONtuf6jH4B",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEzfDdlch3ccT7+ENd9g1OmHfeaOGyn9pa7n6H/RLa/V3hdk6dPbujLFWiZyNDroxuQJSeR6ryIGxJXxSg1rIz/P7tkY5hTYykdcaPBwXspaNNyukd+WinLMVjF/p/NUCM",
+      "ref": "3vummyzcx5ro690c52k5b2rps",
+      "signature": "Qo7AWuw4DrIRcuRxM-moc3lqBoGMXDMrbwvAoGtmHk8QkVcILPz4QM_rURXb9zz6_vcL41YjZV41NLnzy89ii2VPXz77vWesLbelXcRbnDL0407W8_TT_ON6_-6mkH2m",
       "signer_id": "cas_new_remote-settings",
       "type": "contentsignaturepki",
-      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-02-19-18-01-48.chain"
     },
     {
       "mode": "p384ecdsa",
-      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-      "ref": "2n0pacobnhp0c30aii09kumbsc",
-      "signature": "cX2MPkl_m1PbB04w8GxsfH7E62cVhjdKQpdGGSXwneUNA6m-oOyXwaim0uvYnsE2f1TerwWZMjXWALGG4XqPcg52BjTCHhmyI7xteE3_P9y4z5swusb-JuUyoLnMOyL7",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEzfDdlch3ccT7+ENd9g1OmHfeaOGyn9pa7n6H/RLa/V3hdk6dPbujLFWiZyNDroxuQJSeR6ryIGxJXxSg1rIz/P7tkY5hTYykdcaPBwXspaNNyukd+WinLMVjF/p/NUCM",
+      "ref": "1l7g3j1t1i9eq2tfueor9xfli7",
+      "signature": "OvlABQPDZ-y9oOdzBC-pDJTD5gk_GImk9EXXllMi0hfDehEZM8ZkaqGwN17VNfXuOCxiOS5ymMT0GcqJ6YZg_jOHzPF8bryT_wubXU7sLJkrBFWhR9CDQ5Rm7NNW294V",
       "signer_id": "cas_new_remote-settings",
       "type": "contentsignaturepki",
-      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-02-19-18-01-48.chain"
     }
   ]
 }
