@@ -1,12 +1,10 @@
 {
-  "description": "gpu (Windows nightly): amdxx64.dll | <unknown in ntdll.dll>",
+  "description": "gpu (Android nightly): mozilla::ipc::FatalError | mozilla::ipc::IProtocol::HandleFatalError | IPC::ReadSequenceParam<mozilla::layers::TimedTexture, IPC::ParamTraits<nsTArray<mozilla::layers::TimedTexture> >::Read::{lambda#1}> | IPC::ParamTraits<nsTArray<T> >::Read | _ZN3IPC9...",
   "hashes": [
-    "bf9eafeeb845bbfcb1d552887a242c232b1973b2a5783717499db09724932ed2",
-    "935738b3341aed52d8ac6b7ff8838aa3b905093bce70a3def3b051fc677ace84",
-    "aae5b400e1f76bfbdc6f658503451101c9e928593a633f026cefa78e5135ad54",
-    "48bc03bcea7cb7272a4e928ddad4296e24518ca94bf51d4e79bd3b90eeaf7ea3"
+    "9423b56623cc6a6417506e88a384646ed65bd1d3460b2599e979a7fb5b23513d",
+    "436b02498d365dbd34ae3affa7c2bc3393c65cd9a344b5bc5402db96bb9cbe10"
   ],
   "id": "id-463",
-  "last_modified": 1798708348673,
-  "schema": 1798708310795
+  "last_modified": 1798792963277,
+  "schema": 1798792917438
 }

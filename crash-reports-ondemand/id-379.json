@@ -1,11 +1,15 @@
 {
-  "description": "gpu (Android beta): mozilla::detail::MutexImpl::lock",
+  "description": "main (Linux nightly): arena_run_reg_dalloc | arena_t::DallocSmall | arena_dalloc | BaseAllocator::free | MozJemalloc::free | ReplaceMalloc::free | free | dri2_wl_release_buffers",
   "hashes": [
-    "eff510fc8a786ad5f9a426a81f9a5b1914af44362f010569865ffdf5ef3f005f",
-    "0e63fea2860e2a1ddca78433314fa31f465c23aed58c48ad8b6072ed68e6f1dd",
-    "7b910896a77b22af27d2b82f27e877fe192195da4dea7f70ae39f5900f5c3efa"
+    "821b45db4dd429163f03e3ace701e00af85f2d4cc152bbee8b44659fa241120d",
+    "b0f58cb786382885f913f770384eea52285a1a4f81d876d9f3e77dea92435d59",
+    "2a92a4d59071949c5ab99c98585e039881c363181911d2308896bc6e39421827",
+    "fd6cd3c045e7fc8c3bc0e1284b5f847a63619b9356e40a68a38fab77960d2278",
+    "e8b0dcca5584a28a249fc58fb3670a227c01eab2b113de996b20d5ea6b449df2",
+    "9be94253ad9a897049b3592d8bd63289654539b5c5fdc2a4b51f6738b81d9a7e",
+    "40a7587f8c67631d3975d5edd7923930ac684cbf62848863394863ed652852bf"
   ],
   "id": "id-379",
-  "last_modified": 1798708349401,
-  "schema": 1798708182090
+  "last_modified": 1798792964027,
+  "schema": 1798792788183
 }

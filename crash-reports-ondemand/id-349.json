@@ -1,10 +1,9 @@
 {
-  "description": "gpu (Android nightly): mozilla::ipc::FatalError | mozilla::ipc::IProtocol::HandleFatalError | IPC::ReadSequenceParam<mozilla::layers::TimedTexture, IPC::ParamTraits<nsTArray<mozilla::layers::TimedTexture> >::Read::{lambda#1}> | IPC::ParamTraits<nsTArray<T> >::Read | _ZN3IPC9...",
+  "description": "utility (Windows nightly): RtlpWaitOnAddressWithTimeout | RtlpWaitOnAddress | RtlWaitOnAddress | WaitOnAddress",
   "hashes": [
-    "436b02498d365dbd34ae3affa7c2bc3393c65cd9a344b5bc5402db96bb9cbe10",
-    "9423b56623cc6a6417506e88a384646ed65bd1d3460b2599e979a7fb5b23513d"
+    "272f5deb9e3bccc31fc396a187f8a29379b2c522d150cfa0ad153b78695ba7df"
   ],
   "id": "id-349",
-  "last_modified": 1798708348274,
-  "schema": 1798708137626
+  "last_modified": 1798792962922,
+  "schema": 1798792740797
 }
