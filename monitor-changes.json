@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "security-state-preview",
+      "collection": "onecrl",
+      "host": "firefox.settings.services.allizom.org",
+      "id": "8c1cf702-3a3e-7cd2-4f3c-697609ff99ca",
+      "last_modified": 1798822954313
+    },
+    {
       "bucket": "main-preview",
       "collection": "change-password-urls",
       "host": "firefox.settings.services.allizom.org",
@@ -97,13 +104,6 @@
       "host": "firefox.settings.services.allizom.org",
       "id": "5dec6643-db02-1256-70fa-7daccef06626",
       "last_modified": 1798654811962
-    },
-    {
-      "bucket": "security-state-preview",
-      "collection": "onecrl",
-      "host": "firefox.settings.services.allizom.org",
-      "id": "8c1cf702-3a3e-7cd2-4f3c-697609ff99ca",
-      "last_modified": 1798650043361
     },
     {
       "bucket": "security-state",
@@ -1719,5 +1719,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1798822896266
+  "timestamp": 1798822954313
 }
