@@ -1,15 +1,9 @@
 {
-  "description": "main (Linux nightly): arena_run_reg_dalloc | arena_t::DallocSmall | arena_dalloc | BaseAllocator::free | MozJemalloc::free | ReplaceMalloc::free | free | dri2_wl_release_buffers",
+  "description": "content (Mac nightly): mozilla::MozPromise<T>::ThenValue<T>::DoResolveOrRejectInternal",
   "hashes": [
-    "821b45db4dd429163f03e3ace701e00af85f2d4cc152bbee8b44659fa241120d",
-    "b0f58cb786382885f913f770384eea52285a1a4f81d876d9f3e77dea92435d59",
-    "2a92a4d59071949c5ab99c98585e039881c363181911d2308896bc6e39421827",
-    "fd6cd3c045e7fc8c3bc0e1284b5f847a63619b9356e40a68a38fab77960d2278",
-    "e8b0dcca5584a28a249fc58fb3670a227c01eab2b113de996b20d5ea6b449df2",
-    "9be94253ad9a897049b3592d8bd63289654539b5c5fdc2a4b51f6738b81d9a7e",
-    "40a7587f8c67631d3975d5edd7923930ac684cbf62848863394863ed652852bf"
+    "0daef612240bae10539f1f1c918658530cdb0a554cb42caa8393102d1174f4cf"
   ],
   "id": "id-379",
-  "last_modified": 1798792964027,
-  "schema": 1798792788183
+  "last_modified": 1798879362070,
+  "schema": 1798879188987
 }
