@@ -10,16 +10,16 @@
   "ExcludedCategories": [],
   "Name": "base-fingerprinting-track-digest256",
   "Type": "Tracker",
-  "Version": 1798765804,
+  "Version": 1798852204,
   "attachment": {
     "filename": "base-fingerprinting-track-digest256",
-    "hash": "60fec74432a330ed6a10819ba06b70fdf2c707056d7c4ec83456cd87748c0160",
-    "location": "main-workspace/tracking-protection-lists/20270101011051--base-fingerprinting-track-digest256--170074d2-f131-4102-b38a-291c58d70e0c",
+    "hash": "e36cf19d2bb4c1d60f67d8c01d508972f07e4d5fc0bcc6ecc44236f78e639f6e",
+    "location": "main-workspace/tracking-protection-lists/20270102011054--base-fingerprinting-track-digest256--bddb0c71-85fc-4802-ab2e-ac4768ae73cf",
     "mimetype": "text/plain",
     "size": 5717
   },
   "filter_expression": "env.version|versionCompare(\"161.0a1\") >= 0",
   "id": "base-fingerprinting-track-digest256",
-  "last_modified": 1798766232598,
-  "schema": 1798765849789
+  "last_modified": 1798852619953,
+  "schema": 1798852252613
 }
