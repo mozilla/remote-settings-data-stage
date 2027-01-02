@@ -1,9 +1,14 @@
 {
-  "description": "plugin (Windows nightly): widevinecdm.dll",
+  "description": "main (Linux nightly): arena_run_reg_dalloc | arena_t::DallocSmall | arena_dalloc | BaseAllocator::free | MozJemalloc::free | ReplaceMalloc::free | free | dri2_wl_release_buffers",
   "hashes": [
-    "fb958441182b853b00dafbf95ddb93c5ead558321c902380f2e82b3b2a57540c"
+    "fd6cd3c045e7fc8c3bc0e1284b5f847a63619b9356e40a68a38fab77960d2278",
+    "821b45db4dd429163f03e3ace701e00af85f2d4cc152bbee8b44659fa241120d",
+    "e8b0dcca5584a28a249fc58fb3670a227c01eab2b113de996b20d5ea6b449df2",
+    "5bd7d6273cf871157fcbf1811df6a9aa74eb08bb809d60d43b57f28e462dece5",
+    "40a7587f8c67631d3975d5edd7923930ac684cbf62848863394863ed652852bf",
+    "9be94253ad9a897049b3592d8bd63289654539b5c5fdc2a4b51f6738b81d9a7e"
   ],
   "id": "id-058",
-  "last_modified": 1798792965107,
-  "schema": 1798792308156
+  "last_modified": 1798879363339,
+  "schema": 1798878702508
 }
